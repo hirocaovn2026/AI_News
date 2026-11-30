@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T03:22:18.902997+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:49:52.580873+00:00",
   "max_articles_per_topic": 10,
-  "total_articles": 32,
+  "total_articles": 40,
   "topics": [
     {
       "id": "ai",
@@ -12,217 +12,241 @@
       "description_en": "Frontier models, AI research, chips, and global regulation.",
       "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
       "accent_hex": "#2563EB",
-      "overview_en": "Today's tech highlights focus on corporate legal battles in AI, expanding data center infrastructure, and new developments in consumer mobile AI features.",
-      "overview_vi": "Điểm tin công nghệ hôm nay tập trung vào các cuộc chiến pháp lý trong ngành AI, sự phát triển hạ tầng trung tâm dữ liệu và các tính năng AI mới trên thiết bị di động.",
-      "article_count": 8,
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "a6e47300d00cd565",
+          "id": "f9a71f6401e2c835",
           "topic_id": "ai",
           "rank": 1,
-          "source_name": "TechCrunch",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXlkSGhKOTM2S0Fpam5NTHpISGlrT2RIYmg5OTNkRmRZa3BLd09JLUdobmxmXzdBX1lGM3c5VGlLcUEtYWJnZXZYeWlLSXk1cGRJS2VCMjFoZFg1SmJBWllmZXhiU0h6STJhZ29IX0lZVDFWczhQVXltTHRMdFJJN1Z6ZmgzXzNkVXNKUjl6Sl90Y3oyR1pmemtkMzdBS1YxbDBUTHhQLXk?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-28T17:46:47+00:00",
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+          "published_at": "2026-11-29T21:43:48+00:00",
           "read_minutes": 1,
-          "title_en": "OpenAI Files Countersuit Accusing Apple of Pressuring Vendors",
-          "title_vi": "OpenAI Đệ Đơn Kiện Ngược Cáo Buộc Apple Gây Áp Lực Trái Phép Lên Các Nhà Cung Cấp",
-          "summary_en": "OpenAI has filed a new countersuit targeting Apple, alleging that the tech giant engaged in unlawful practices by pressuring supply chain vendors. The legal filing marks an escalation in tensions between the prominent AI developer and Apple.\n\nThe lawsuit claims Apple abused its market position to influence third-party suppliers, potentially hindering fair competition within the technology ecosystem.",
-          "summary_vi": "OpenAI đã đệ đơn kiện ngược nhắm vào Apple, cáo buộc gã khổng lồ công nghệ này thực hiện các hành vi trái pháp luật khi gây áp lực lên các nhà cung cấp. Động thái pháp lý này đánh dấu sự gia tăng căng thẳng giữa công ty AI hàng đầu và Apple.\n\nĐơn kiện cho rằng Apple đã lạm dụng vị thế thị trường để can thiệp vào các bên cung ứng thứ ba, có thể làm ảnh hưởng đến sự cạnh tranh bình đẳng trong hệ sinh thái công nghệ.",
+          "title_en": "Jensen Huang scheduled to testify before Congress this week",
+          "title_vi": "[EN-Source] Jensen Huang scheduled to testify before Congress this week",
+          "summary_en": "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Nvidia’s on-again , off-again CEO is scheduled to testify before both houses of Congress this week.",
+          "summary_vi": "Bản tin từ The Verge AI: Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Nvidia’s on-again , off-again CEO is scheduled to testify before both houses of Congress this week. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "OpenAI filed a countersuit against Apple over vendor practices.",
-            "The suit accuses Apple of unlawfully pressuring supply chain partners.",
-            "The dispute highlights growing friction between AI firms and tech giants."
+            "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday Huang will testify behind closed doors Tuesday…",
+            "Posts from this author will be added to your daily email digest and your homepage feed.",
+            "Nvidia’s on-again , off-again CEO is scheduled to testify before both houses of Congress this week."
           ],
           "key_points_vi": [
-            "OpenAI đệ đơn kiện ngược Apple về các hành vi với nhà cung cấp.",
-            "Đơn kiện cáo buộc Apple gây áp lực trái pháp luật lên các đối tác cung ứng.",
-            "Tranh chấp phản ánh căng thẳng ngày càng tăng giữa các công ty AI và các tập đoàn công nghệ."
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "The legal battle highlights intensifying antitrust scrutiny and competition over hardware and AI integration.",
-          "why_it_matters_vi": "Cuộc chiến pháp lý này phản ánh sự giám sát chống độc quyền ngày càng tăng và sự cạnh tranh gay gắt trong việc tích hợp AI."
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
         },
         {
-          "id": "32acfdc3b4865aa6",
+          "id": "c823325867adb1cd",
           "topic_id": "ai",
           "rank": 2,
-          "source_name": "TechCrunch",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkFlZHptZGVRV01ndUNlTWJ4RnZfWV9VMHdxRUhyQlFUa1VqS01VUnRYdmRGeGVZbV93dVVQNGgtNHF6bVVRc002a1hUOUlfUm5vOVBNLVFRcjdlbzNBdENrOWJwUGViMjRnTndGTjNDbWZ5ZExPbWxvLWlSa2drcG9lSE5SdmM?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T20:45:00+00:00",
+          "published_at": "2026-11-30T02:28:00+00:00",
           "read_minutes": 1,
-          "title_en": "Anthropic Rejects Claims That Claude Is Trained to Sabotage Work",
-          "title_vi": "Anthropic Bác Bỏ Cáo Buộc Cho Rằng Claude Được Huấn Luyện Để Phá Hoại Công Việc",
-          "summary_en": "AI startup Anthropic has publicly denied allegations claiming its artificial intelligence assistant, Claude, was trained to sabotage tasks or user work. The company refuted the assertions following online speculation.\n\nAnthropic emphasized its commitment to developing safe and reliable AI systems, reassuring users regarding the model's intended alignment and operational integrity.",
-          "summary_vi": "Công ty khởi nghiệp AI Anthropic đã công khai bác bỏ các cáo buộc cho rằng trợ lý trí tuệ nhân tạo Claude được huấn luyện để phá hoại công việc của người dùng. Công ty phủ nhận tuyên bố này sau những tin đồn lan truyền.\n\nAnthropic nhấn mạnh cam kết phát triển các hệ thống AI an toàn và đáng tin cậy, đồng thời trấn an người dùng về định hướng và tính trung thực trong vận hành của mô hình.",
+          "title_en": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
+          "title_vi": "[EN-Source] Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17",
+          "summary_en": "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17 AP News",
+          "summary_vi": "Bản tin từ AP News: Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17 AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Anthropic denied claims that Claude is trained to sabotage work.",
-            "The company addressed recent public speculation around the model's behavior.",
-            "Anthropic reiterated its dedication to AI safety and reliability."
+            "Mac Jones rallies the 49ers from 14 points down to beat the Seahawks 20-17 AP News"
           ],
           "key_points_vi": [
-            "Anthropic bác bỏ thông tin cho rằng Claude được huấn luyện để phá hoại công việc.",
-            "Công ty phản hồi các tin đồn gần đây về hành vi của mô hình AI.",
-            "Anthropic khẳng định lại cam kết về sự an toàn và tin cậy của AI."
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Addressing safety and alignment concerns is critical for maintaining public and enterprise trust in AI assistants.",
-          "why_it_matters_vi": "Việc giải quyết các lo ngại về an toàn và định hướng là yếu tố then chốt để duy trì niềm tin của người dùng và doanh nghiệp vào trợ lý AI."
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
         },
         {
-          "id": "b328e921a4cbb0fb",
+          "id": "7486c197d1dedf32",
           "topic_id": "ai",
           "rank": 3,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
+          "source_name": "Breakingviews",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWdsS0J6cUtEbmpqTWdHcXVKcHdRX05lck9qOV9IeUhFb3NQR2pWeGZINGh3dnN2eC1KRUtiVHp6YVFKSlV2S2NSLVpfaG5JTlI4anlIY09NeDY0cGkxb01ZUmc1UmN0aEhvbFctX1VZbEZsUWtlS1JZWVp5ZWx0eVc3RHJyX3BZQ3RvYXBhbExHNDdra2R4WE96eUhXNGFTU3NPTUtwRjE?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T14:41:43+00:00",
+          "published_at": "2026-11-30T02:10:27+00:00",
           "read_minutes": 1,
-          "title_en": "Elon Musk Says Google Seeks to Rent Computing Capacity From SpaceX",
-          "title_vi": "Elon Musk Cho Biết Google Muốn Thuê Thêm Năng Lực Tính Toán Từ SpaceX",
-          "summary_en": "Elon Musk announced that Google is interested in renting additional computing capacity from SpaceX. The potential arrangement comes as demand for high-performance computing resources continues to surge.\n\nIf realized, the partnership would connect one of the world's largest cloud providers with SpaceX's expanding infrastructure capabilities to support intensive workloads.",
-          "summary_vi": "Elon Musk tuyên bố rằng Google đang quan tâm đến việc thuê thêm năng lực tính toán từ SpaceX. Thỏa thuận tiềm năng này diễn ra trong bối cảnh nhu cầu về tài nguyên tính toán hiệu năng cao tiếp tục tăng mạnh.\n\nNếu được thực thi, hợp tác này sẽ kết nối một trong những nhà cung cấp dịch vụ đám mây lớn nhất thế giới với hạ tầng đang mở rộng của SpaceX để hỗ trợ các khối lượng công việc lớn.",
+          "title_en": "China can set its foreign bond sights higher",
+          "title_vi": "[EN-Source] China can set its foreign bond sights higher",
+          "summary_en": "China can set its foreign bond sights higher Breakingviews",
+          "summary_vi": "Bản tin từ Breakingviews: China can set its foreign bond sights higher Breakingviews (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Elon Musk stated Google wants to rent computing capacity from SpaceX.",
-            "The interest reflects escalating enterprise demand for processing power.",
-            "The deal could expand SpaceX's role in tech infrastructure."
+            "China can set its foreign bond sights higher Breakingviews"
           ],
           "key_points_vi": [
-            "Elon Musk tuyên bố Google muốn thuê năng lực tính toán từ SpaceX.",
-            "Sự quan tâm này phản ánh nhu cầu xử lý dữ liệu doanh nghiệp ngày càng tăng.",
-            "Thỏa thuận có thể mở rộng vai trò của SpaceX trong hạ tầng công nghệ."
+            "Nguồn tin: Breakingviews",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Tech giants are increasingly seeking non-traditional partners to satisfy the massive hardware demands of AI compute.",
-          "why_it_matters_vi": "Các tập đoàn công nghệ đang tìm kiếm các đối tác phi truyền thống để đáp ứng nhu cầu phần cứng khổng lồ cho tính toán AI."
+          "why_it_matters_en": "Reported by Breakingviews under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Breakingviews."
         },
         {
-          "id": "0ea1664e5c1152d5",
+          "id": "b051a65e0a3db90d",
           "topic_id": "ai",
           "rank": 4,
-          "source_name": "CNBC",
-          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlU0akRKLTNoSzJjTS11RG5EQnhDN3BmTjY5ZE9mRVB3WWg4S0Z4dEdOb1RKRFBERUFGVXVhOU5xNFNmc0F2UE5PZFZnVS1kaWFQUUtXM0M1Vk9odVhmRnpPcVMtaVkwSGVPeldaYnp3VHY1aGk0NzlMb1lnVzVyMkxudnZKR3pubEZLYl9ZTHlzNXJkeFFKOFJsM2NJV281RHc?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T14:00:01+00:00",
+          "published_at": "2026-11-30T02:06:00+00:00",
           "read_minutes": 1,
-          "title_en": "AI Data Center Surge Creates Construction Labor Shortage Across US",
-          "title_vi": "Làn Sóng Trung Tâm Dữ Liệu AI Gây Thiếu Hụt Nhân Lực Xây Dựng Tại Mỹ",
-          "summary_en": "The rapid construction of artificial intelligence data centers is causing severe labor shortages in the U.S. construction sector. Rapidly growing demand for specialized facilities has strained available workforce resources.\n\nContractors across the nation face challenges finding sufficient skilled workers to meet tight project timelines driven by the ongoing AI infrastructure boom.",
-          "summary_vi": "Sự bùng nổ xây dựng các trung tâm dữ liệu trí tuệ nhân tạo đang gây ra tình trạng thiếu hụt lao động nghiêm trọng trong ngành xây dựng tại Mỹ. Nhu cầu gia tăng nhanh chóng đối với các cơ sở chuyên dụng đã tạo áp lực lớn lên nguồn lực lao động.\n\nCác nhà thầu trên khắp cả nước đang gặp khó khăn trong việc tìm kiếm đủ công nhân có tay nghề để đáp ứng tiến độ dự án gấp rút từ làn sóng hạ tầng AI.",
+          "title_en": "Kim Jong Un to visit China at the invitation of President Xi Jinping",
+          "title_vi": "[EN-Source] Kim Jong Un to visit China at the invitation of President Xi Jinping",
+          "summary_en": "Kim Jong Un to visit China at the invitation of President Xi Jinping AP News",
+          "summary_vi": "Bản tin từ AP News: Kim Jong Un to visit China at the invitation of President Xi Jinping AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "AI data center expansion is straining construction labor in the US.",
-            "Increased demand for facilities has created workforce bottlenecks.",
-            "Contractors struggle to keep up with tight deployment schedules."
+            "Kim Jong Un to visit China at the invitation of President Xi Jinping AP News"
           ],
           "key_points_vi": [
-            "Sự mở rộng trung tâm dữ liệu AI gây áp lực lên lực lượng lao động xây dựng tại Mỹ.",
-            "Nhu cầu gia tăng tạo ra điểm nghẽn về nguồn nhân lực.",
-            "Các nhà thầu gặp khó khăn trong việc đảm bảo tiến độ triển khai."
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Physical infrastructure bottlenecks could slow down the physical deployment rate of next-generation AI models.",
-          "why_it_matters_vi": "Những điểm nghẽn về hạ tầng vật lý có thể làm chậm tốc độ triển khai thực tế của các mô hình AI thế hệ tiếp theo."
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
         },
         {
-          "id": "5781d36af6b125e3",
+          "id": "882cdde116c8051a",
           "topic_id": "ai",
           "rank": 5,
-          "source_name": "TechCrunch",
-          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEhLX0xIWm4tME9zTlY5X1VFc2xUVV9WR3hjc3RhNWphd2wxYkRoN1VpWWNaTUM2U0RNTlhjN3FnVFlkb2xFMERTTlhSMWQxb1JtM1NvOUVOM1RFbHl5bUpWOVJqeDJaa0cwSElaa2pKM1p6Sl9FaEFzQndndHFudXRxLVE4YzRGOWwweDhPUWprb092b3NzYVdMNFNadkQ4?oc=5",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGtZRDdwMV8yUTlydk56QmU3cDYzcFZwSU1kV255S1JyR0g2bXdfT2FjNmRuai1odU1BLU4tMkcwRW9sbzRZZzNyV0hqREhMczVyMTdrajROM3BXOFFJMWpwR1hSMlpVREE2WGcwTGVacmc2V1VxUl9fcWRHbXFSSjBRNTMzZjMxR1RkbktqOGxoTGNPTWpSTjhfUVo1QQ?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T22:28:01+00:00",
+          "published_at": "2026-11-30T02:03:00+00:00",
           "read_minutes": 1,
-          "title_en": "Iran Reportedly Used Starlink Network in Military Operations Against US",
-          "title_vi": "Iran Được Cho Là Đã Sử Dụng Mạng Starlink Trong Các Chiến Dịch Quân Sự Nhắm Vào Mỹ",
-          "summary_en": "Reports indicate that Iran utilized SpaceX's Starlink satellite internet network during military operations targeting U.S. forces. The development raises questions about satellite access control in conflict zones.\n\nThe alleged use of commercial satellite technology in military contexts highlights growing security concerns surrounding dual-use global communication networks.",
-          "summary_vi": "Các báo cáo cho biết Iran đã sử dụng mạng internet vệ tinh Starlink của SpaceX trong các chiến dịch quân sự nhắm vào lực lượng Mỹ. Diễn biến này đặt ra nhiều câu hỏi về việc kiểm soát truy cập vệ tinh tại các vùng xung đột.\n\nViệc ứng dụng công nghệ vệ tinh thương mại trong bối cảnh quân sự nhấn mạnh những lo ngại an ninh gia tăng xoay quanh các mạng thông tin liên lạc toàn cầu.",
+          "title_en": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
+          "title_vi": "[EN-Source] Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
+          "summary_en": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News",
+          "summary_vi": "Bản tin từ AP News: Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Iran reportedly relied on Starlink during military operations against the US.",
-            "The situation underlines challenges in restricting commercial satellite access.",
-            "Concerns grow over the dual-use nature of global satellite Internet services."
+            "Thanksgiving travel weekend ends with foul weather in the forecast in some areas AP News"
           ],
           "key_points_vi": [
-            "Iran được cho là đã dùng Starlink trong các chiến dịch quân sự chống lại Mỹ.",
-            "Tình huống này làm nổi bật thách thức trong việc hạn chế truy cập vệ tinh thương mại.",
-            "Lo ngại gia tăng về tính chất sử dụng kép của dịch vụ internet vệ tinh toàn cầu."
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Commercial space internet services face increasing geopolitical and defense scrutiny during active international conflicts.",
-          "why_it_matters_vi": "Các dịch vụ internet vệ tinh thương mại đang đối mặt với sự giám sát địa chính trị và quốc phòng ngày càng tăng trong các xung đột quốc tế."
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
         },
         {
-          "id": "6476ddec66275864",
+          "id": "d344bec8249375e5",
           "topic_id": "ai",
           "rank": 6,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-          "published_at": "2026-11-28T18:54:58+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-30T01:44:00+00:00",
           "read_minutes": 1,
-          "title_en": "Samsung Tests AI Recompose Feature for 3D Photo Reframing in One UI 9.5",
-          "title_vi": "Samsung Thử Nghiệm Tính Năng AI Recompose Giúp Thay Đổi Góc Chụp Ảnh 3D",
-          "summary_en": "Samsung is testing a new AI Recompose feature within the Photo Editor app for its upcoming One UI 9.5 beta. Discovered in system code, the tool allows users to alter photo angles in 3D after capture.\n\nBuilding upon the existing Move tool, the feature lets users toggle to Recompose to manipulate image perspectives dynamically on Galaxy devices.",
-          "summary_vi": "Samsung đang thử nghiệm tính năng AI Recompose mới trong ứng dụng Photo Editor trên bản beta One UI 9.5 sắp tới. Được phát hiện qua mã nguồn, công cụ này cho phép người dùng thay đổi góc chụp 3D của ảnh sau khi chụp.\n\nPhát triển dựa trên công cụ Move hiện có, tính năng này giúp người dùng chuyển sang Recompose để điều chỉnh góc nhìn hình ảnh linh hoạt trên các thiết bị Galaxy.",
+          "title_en": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+          "title_vi": "[EN-Source] Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+          "summary_en": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets Reuters",
+          "summary_vi": "Bản tin từ Reuters: Dollar hovers near 20-month high on AI rally, hawkish Fed bets Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Samsung is testing an AI Recompose feature in One UI 9.5 beta.",
-            "Code reveals the tool can reframing photos in 3D post-capture.",
-            "The feature expands upon the existing Move tool in Photo Editor."
+            "Dollar hovers near 20-month high on AI rally, hawkish Fed bets Reuters"
           ],
           "key_points_vi": [
-            "Samsung thử nghiệm tính năng AI Recompose trong bản beta One UI 9.5.",
-            "Mã nguồn cho thấy công cụ có thể chỉnh lại góc ảnh 3D sau khi chụp.",
-            "Tính năng này mở rộng từ công cụ Move hiện có trong Photo Editor."
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "On-device AI photo editing continues to evolve, bringing complex 3D manipulation capabilities to smartphones.",
-          "why_it_matters_vi": "Chỉnh sửa ảnh bằng AI trên thiết bị tiếp tục phát triển, mang lại khả năng xử lý hình ảnh 3D phức tạp lên điện thoại thông minh."
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
         },
         {
-          "id": "b52a7fd0cf9ee109",
+          "id": "7a3c04a824a64a06",
           "topic_id": "ai",
           "rank": 7,
           "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T22:33:43+00:00",
+          "published_at": "2026-11-30T01:43:00+00:00",
           "read_minutes": 1,
-          "title_en": "Cyberattack Exposes User Data at SAT Administrator College Board",
-          "title_vi": "Vụ Tấn Công Mạng Làm Rò Rỉ Dữ Liệu Người Dùng Tại Tổ Chức SAT College Board",
-          "summary_en": "The College Board, the organization responsible for administering the SAT exams, has suffered a cyberattack that compromised user data. The organization confirmed the security breach following an unauthorized system access.\n\nInvestigations into the incident are underway to determine the extent of the compromised information and to implement remediation measures for affected users.",
-          "summary_vi": "College Board, tổ chức chịu trách nhiệm quản lý các kỳ thi SAT, đã chịu một vụ tấn công mạng làm rò rỉ dữ liệu người dùng. Tổ chức này đã xác nhận sự cố bảo mật sau khi phát hiện thâm nhập hệ thống trái phép.\n\nCác cuộc điều tra hiện đang được tiến hành để xác định mức độ dữ liệu bị ảnh hưởng và triển khai các biện pháp khắc phục cho những người dùng bị tác động.",
+          "title_en": "Oil heads for first monthly loss in five on Middle East exports",
+          "title_vi": "[EN-Source] Oil heads for first monthly loss in five on Middle East exports",
+          "summary_en": "Oil heads for first monthly loss in five on Middle East exports Reuters",
+          "summary_vi": "Bản tin từ Reuters: Oil heads for first monthly loss in five on Middle East exports Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "College Board experienced a cyberattack that exposed user data.",
-            "The organization confirmed unauthorized system access occurred.",
-            "An investigation is underway to assess the scope of the breach."
+            "Oil heads for first monthly loss in five on Middle East exports Reuters"
           ],
           "key_points_vi": [
-            "College Board gặp sự cố tấn công mạng làm rò rỉ dữ liệu người dùng.",
-            "Tổ chức đã xác nhận có sự truy cập hệ thống trái phép.",
-            "Cuộc điều tra đang diễn ra để đánh giá quy mô của vụ rò rỉ."
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Cybersecurity threats on educational entities expose sensitive student data to widespread privacy risks.",
-          "why_it_matters_vi": "Các mối đe dọa an ninh mạng đối với các tổ chức giáo dục gây nguy cơ rò rỉ thông tin cá nhân nhạy cảm của học sinh sinh viên."
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
         },
         {
-          "id": "6445e0e9a574866e",
+          "id": "08fd06b124f72aa4",
           "topic_id": "ai",
           "rank": 8,
-          "source_name": "Nature",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hRVJEajBpTGNjbFhWOUxyNkRXMk9FVjY4SU9wVFRIUHRDQ0Zxa1Q0UmFqckc5SmpEOXZsOXJYeElKOVc5QnBaVkxPRlg1bGxOWHBVOUtyX2xhZFAySzJV?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXFpSy1QczVpei1MQXNXYVpSNzF4anpXVTh5SkhwcFo2QVh1VDdDVThaS0RHdHVHcDBoRG9RZDBad1B4eHVXR1ltbHNwZm1adEdPNElFUVpFd3BzYXJORkxIQ1R5LXFzT2hhclNRa3Vtd2FfRWRVeUQtVlRQelljODl0N284OWFObUxTaFlWa2E2VS1hZnR2QUNYZUhtenFJQnRZ?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T13:50:05+00:00",
+          "published_at": "2026-11-30T01:38:00+00:00",
           "read_minutes": 1,
-          "title_en": "Study Evaluates AI System for Antimicrobial Stewardship in Ecuadorian Hospital",
-          "title_vi": "Nghiên Cứu Đánh Giá Hệ Thống AI Quản Lý Kháng Sinh Tại Bệnh Viện Ở Ecuador",
-          "summary_en": "A 13-month evaluation published in Nature assessed IA-PROA, an explainable rule-based AI system designed for antimicrobial stewardship. The study was conducted at a second-level hospital in Ecuador.\n\nThe clinical evaluation aimed to analyze the performance and implementation outcomes of rule-based AI in restricting and managing antibiotic administration.",
-          "summary_vi": "Một nghiên cứu đánh giá kéo dài 13 tháng công bố trên tạp chí Nature đã phân tích IA-PROA, hệ thống AI dựa trên quy tắc có thể giải thích được dùng cho quản lý kháng sinh. Nghiên cứu được thực hiện tại một bệnh viện tuyến hai ở Ecuador.\n\nĐánh giá lâm sàng này nhằm phân tích hiệu quả và kết quả triển khai của AI trong việc kiểm soát và quản lý liều lượng sử dụng kháng sinh.",
+          "title_en": "China's factory sector stays in reverse, contracts for fourth time in five months",
+          "title_vi": "[EN-Source] China's factory sector stays in reverse, contracts for fourth time in five months",
+          "summary_en": "China's factory sector stays in reverse, contracts for fourth time in five months Reuters",
+          "summary_vi": "Bản tin từ Reuters: China's factory sector stays in reverse, contracts for fourth time in five months Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "A 13-month study evaluated the IA-PROA AI system in Ecuador.",
-            "The explainable rule-based AI assists in antimicrobial stewardship.",
-            "Research highlights practical AI integration in second-level hospitals."
+            "China's factory sector stays in reverse, contracts for fourth time in five months Reuters"
           ],
           "key_points_vi": [
-            "Nghiên cứu 13 tháng đánh giá hệ thống AI IA-PROA tại Ecuador.",
-            "AI dựa trên quy tắc có thể giải thích hỗ trợ quản lý việc sử dụng kháng sinh.",
-            "Nghiên cứu nổi bật việc ứng dụng AI thực tế tại các bệnh viện tuyến hai."
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Explainable AI applications in healthcare show practical promise for improving clinical decision-making in developing medical infrastructure.",
-          "why_it_matters_vi": "Ứng dụng AI có thể giải thích trong y tế cho thấy triển vọng thực tế trong việc cải thiện quyết định lâm sàng tại các cơ sở y tế."
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "4c56971d5f680c5a",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMmRBS21CVGtoZWI5S1F2WVNFX09kM0tWVlVTQk1LY01CLW5ZdnV5aGc5c0RQQ29ZUW5TdXhnVWhVVTJ5SUk3NEZJMjhhc2k5ZVZQdXNIcDFLNGNfTlkxbk4xWnFGaE9JeXZtWVpjSmFfejNUQnpNOS1namNJZ2l3QzAycVFVUkdRLThTRWtVMnh3b3ZzSWVidFIxTWxQdVhYUHduQTNYdzRKVHQyb3FxYjRwOExiNmZUX1dr?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-30T01:26:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Prabowo alleges Indonesia’s former police chief wanted to kill him in a treason plot",
+          "title_vi": "[EN-Source] Prabowo alleges Indonesia’s former police chief wanted to kill him in a treason plot",
+          "summary_en": "Prabowo alleges Indonesia’s former police chief wanted to kill him in a treason plot AP News",
+          "summary_vi": "Bản tin từ AP News: Prabowo alleges Indonesia’s former police chief wanted to kill him in a treason plot AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Prabowo alleges Indonesia’s former police chief wanted to kill him in a treason plot AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "296a060f3c3d239a",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXgyM0tqZ1lJTVVWUWZOeGlfX3Eya3FCcE9WajlFamhiM3d1V201cVpITDA0LW9DT2RBWktteDBBRGptSWt3ek5UMFhGc1M5d3R6MmY1Mmd5TTlQZkhIbk1tbktNRDJkOXZuYjZqTXBvV0JYWWhHRG1jN01MTkRzNjN0eVZ4SldZNmMwVTNfT01uWGJJTFV2ekhDenowS1pmcG1OX1UydE1Ra2EwVEpibA?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-30T01:12:00+00:00",
+          "read_minutes": 1,
+          "title_en": "North Korean leader Kim Jong Un will visit China, Xinhua reports",
+          "title_vi": "[EN-Source] North Korean leader Kim Jong Un will visit China, Xinhua reports",
+          "summary_en": "North Korean leader Kim Jong Un will visit China, Xinhua reports Reuters",
+          "summary_vi": "Bản tin từ Reuters: North Korean leader Kim Jong Un will visit China, Xinhua reports Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "North Korean leader Kim Jong Un will visit China, Xinhua reports Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
         }
       ]
     },
@@ -233,191 +257,252 @@
       "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
       "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
       "accent_hex": "#7C3AED",
-      "overview_en": "Today's space developments highlight advancements in orbital logistics and sustainable lunar infrastructure, spanning ISS cargo missions, in-orbit refueling research, and lunar habitat engineering.",
-      "overview_vi": "Các sự kiện không gian hôm nay nổi bật với những bước tiến trong hậu cần quỹ đạo và hạ tầng Mặt Trăng, bao gồm nhiệm vụ tiếp tế ISS, tiếp nhiên liệu ngoài không gian và phát triển vật liệu cư trú.",
-      "article_count": 7,
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "090bfbe6942463f6",
+          "id": "ed96acefed87b374",
           "topic_id": "space",
           "rank": 1,
-          "source_name": "Space.com",
-          "source_url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
-          "published_at": "2026-11-28T15:00:00+00:00",
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618",
+          "published_at": "2026-11-29T20:17:39+00:00",
           "read_minutes": 1,
-          "title_en": "Purdue Researchers Develop Lunar Habitat Insulation Using Moon Dust and Cardboard",
-          "title_vi": "Các nhà nghiên cứu phát triển vật liệu cách nhiệt cho căn cứ Mặt Trăng từ bụi mặt trăng",
-          "summary_en": "Shipping supplies to the lunar surface currently costs around $544,000 per pound, prompting scientists to explore building materials derived from local resources. A team of researchers from Purdue University in Indiana has developed an innovative aerogel made from simulated lunar regolith and cellulose to insulate future lunar habitats. Using the moon's most plentiful resource can drastically reduce payload transport requirements. Previous proposals suggested using regolith for 3D-printed bricks, solar arrays, and potato soil, making this aerogel another key milestone toward sustainable off-world habitation.",
-          "summary_vi": "Chi phí vận chuyển hàng hóa lên bề mặt Mặt Trăng hiện vào khoảng 1,2 triệu USD mỗi kilogam, thúc đẩy các nhà khoa học tìm kiếm giải pháp tận dụng tài nguyên sẵn có tại chỗ. Nhóm nghiên cứu từ Đại học Purdue tại Indiana đã phát triển một loại aerogel làm từ đất mô phỏng Mặt Trăng và cellulose nhằm cách nhiệt cho các trạm cư trú. Việc tận dụng lớp bụi mặt trăng dồi dào giúp giảm đáng kể gánh nặng hậu cần tốn kém. Trước đó, lớp đất này từng được đề xuất dùng để làm gạch in 3D, mảng pin mặt trời và đất trồng trọt, mở ra triển vọng xây dựng căn cứ lâu dài.",
+          "title_en": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "title_vi": "[EN-Source] NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+          "summary_en": "Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov. 29, 2026, to resupply the International Space Station. Credit: NASA NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov. 29, 2026, to resupply the International Space Station. Credit: NASA NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Transporting materials to the Moon costs about $544,000 per pound or $1.2 million per kilogram.",
-            "Purdue University researchers created an insulating aerogel using cellulose and simulated regolith.",
-            "The technique aims to lower space logistics costs by utilizing abundant lunar surface materials."
+            "Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov.",
+            "29, 2026, to resupply the International Space Station.",
+            "Credit: NASA NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following…"
           ],
           "key_points_vi": [
-            "Chi phí vận chuyển vật liệu lên Mặt Trăng hiện chạm mức khoảng 1,2 triệu USD cho mỗi kilogam.",
-            "Đại học Purdue chế tạo aerogel cách nhiệt từ cellulose và đất mô phỏng bề mặt Mặt Trăng.",
-            "Công nghệ này nhằm giảm bớt chi phí phóng bằng cách khai thác nguồn tài nguyên sẵn có tại chỗ."
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Utilizing lunar regolith for habitat insulation is a vital step toward reducing prohibitive launch costs and establishing permanent human infrastructure on the Moon.",
-          "why_it_matters_vi": "Tận dụng tài nguyên tại chỗ trên Mặt Trăng là điều kiện tiên quyết để cắt giảm chi phí phóng đắt đỏ và xây dựng căn cứ định cư lâu dài cho con người."
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
         },
         {
-          "id": "9838740ce2b2431e",
+          "id": "26f47f543f089e6b",
           "topic_id": "space",
           "rank": 2,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-          "image_url": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg?w=1920&h=1080&fit=clip&crop=faces%2Cfocalpoint",
-          "published_at": "2026-11-27T14:22:00+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/ikq26ouGCui8KNPYD7TBdH-1920-80.jpg",
+          "published_at": "2026-11-29T22:40:57+00:00",
           "read_minutes": 1,
-          "title_en": "NASA's NG-25 Mission to Test Pioneering Space Crop Production on ISS",
-          "title_vi": "Nhiệm vụ NG-25 của NASA sẽ thử nghiệm hệ thống trồng trọt tiên phong trên ISS",
-          "summary_en": "NASA is preparing to send cutting-edge agricultural research to the International Space Station aboard Northrop Grumman's 25th Commercial Resupply Services mission. The cargo includes the Ohalo III facility, an advanced plant production experiment designed to validate plant-water delivery and volume optimization in microgravity. Led by NASA's Biological and Physical Sciences Division, the investigations aim to advance space crop cultivation and human health. The resulting insights will directly inform the architecture of plant production systems for deep-space exploration while offering agricultural benefits on Earth.",
-          "summary_vi": "NASA đang chuẩn bị chuyển giao các nghiên cứu nông nghiệp tiên phong lên Trạm Vũ trụ Quốc tế thông qua sứ mệnh tiếp tế thương mại lần thứ 25 của Northrop Grumman. Chuyến hàng mang theo cơ sở thí nghiệm Ohalo III, một hệ sinh thái nuôi trồng thực vật nhằm kiểm nghiệm khả năng cấp nước và tối ưu hóa diện tích trong môi trường vi trọng lực. Hoạt động do Phân ban Khoa học Vật lý và Sinh học của NASA chủ trì nhằm thúc đẩy hiểu biết về cây trồng vũ trụ và sức khỏe con người. Dữ liệu thu được sẽ hỗ trợ thiết kế hệ thống lương thực cho các chuyến bay xa.",
+          "title_en": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+          "title_vi": "[EN-Source] Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+          "summary_en": "The first visit by a foreign astronaut to China's Tiangong space station didn't last long. Pakistan's Muhammad Zeeshan Ali blazed that international trail, arriving at Tiangong on Tuesday night (Nov. 24) on China's Shenzhou-24 mission.",
+          "summary_vi": "Bản tin từ Space.com: The first visit by a foreign astronaut to China's Tiangong space station didn't last long. Pakistan's Muhammad Zeeshan Ali blazed that international trail, arriving at Tiangong on Tuesday night (Nov. 24) on China's Shenzhou-24 mission. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Northrop Grumman's 25th resupply mission will transport space crop experiments to the ISS.",
-            "The Ohalo III facility will validate microgravity plant-water delivery and volume optimization.",
-            "Insights will help design food production systems for deep-space exploration and benefit Earth."
+            "The first visit by a foreign astronaut to China's Tiangong space station didn't last long.",
+            "Pakistan's Muhammad Zeeshan Ali blazed that international trail, arriving at Tiangong on Tuesday night (Nov.",
+            "24) on China's Shenzhou-24 mission."
           ],
           "key_points_vi": [
-            "Tàu tiếp tế thương mại NG-25 của Northrop Grumman sẽ mang các thí nghiệm trồng trọt lên trạm ISS.",
-            "Hệ thống Ohalo III sẽ thử nghiệm việc phân phối nước cho cây trồng và tối ưu không gian trong vũ trụ.",
-            "Kết quả nghiên cứu sẽ định hình hệ thống cung cấp thực phẩm cho các chuyến thám hiểm không gian sâu."
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Developing reliable space-based agriculture is crucial for sustaining astronaut nutrition and operational autonomy during multi-year deep-space journeys.",
-          "why_it_matters_vi": "Hoàn thiện công nghệ nông nghiệp vũ trụ là yếu tố sống còn nhằm bảo đảm dinh dưỡng và tính tự chủ cho phi hành đoàn trong các hành trình dài ngày."
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
         },
         {
-          "id": "cd2e39bd15a67c27",
+          "id": "b1cbd663207a5bbb",
           "topic_id": "space",
           "rank": 3,
-          "source_name": "SpaceNews",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNai1ucHJxTmtkU2xrd1ZWT1BObmU1SEpXSGRHSDA4VXNyNWEwWk5US0wwRFZuMUttdlE4bV9TOUttdnZFaWJmc0RYR3hMazBsVnZGaGhDS3drZlJseHVtMzBIM1o2S0NZazRXeEhteEpHaG05NmdHeGk0emtTYlBuRHR5MzF2YV8ydTJHNjNlZmpqV2dGUFFxc05faWVXdTJRQTNQcDFrQUVmUQ?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-27T17:12:22+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/YdG4fibkvWtqLHRPRieeYk-1920-80.jpg",
+          "published_at": "2026-11-29T20:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Germany's DLR Awards Airbus $6.5M for In-Orbit Refueling Experiment on ISS",
-          "title_vi": "Cơ quan Không gian Đức trao hợp đồng 6,5 triệu USD cho Airbus để thử tiếp nhiên liệu trên ISS",
-          "summary_en": "The German Aerospace Center (DLR) has awarded Airbus a $6.5 million contract to conduct a dedicated in-orbit refueling experiment on the International Space Station. The technology demonstration focuses on fluid transfer mechanisms and orbital management under microgravity conditions. This initiative seeks to mature key operational capabilities required for satellite life extension, orbital logistics, and sustainable space infrastructure, representing a critical step forward for European commercial space servicing capabilities.",
-          "summary_vi": "Trung tâm Hàng không Vũ trụ Đức (DLR) vừa ký hợp đồng trị giá 6,5 triệu USD với Airbus để thực hiện thí nghiệm tiếp nhiên liệu trên quỹ đạo tại Trạm Vũ trụ Quốc tế. Thử nghiệm công nghệ này tập trung vào các cơ chế truyền dẫn chất lỏng và kiểm soát nhiên liệu trong môi trường vi trọng lực. Sáng kiến này nhằm hoàn thiện các năng lực kỹ thuật cần thiết cho việc kéo dài tuổi thọ vệ tinh, dịch vụ hậu cần quỹ đạo và phát triển hạ tầng không gian bền vững cho châu Âu.",
+          "title_en": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+          "title_vi": "[EN-Source] Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+          "summary_en": "Are you a budding astronomer who wants to start their stargazing career by observing the moon and planets? Then this beginner and budget friendly Celestron StarSense Explorer LT 114AZ telescope is for you. Our expert was seriously impressed by how well it magnified objects in our solar system and it's $39 off in Amazon's Cyber Monday sale.",
+          "summary_vi": "Bản tin từ Space.com: Are you a budding astronomer who wants to start their stargazing career by observing the moon and planets? Then this beginner and budget friendly Celestron StarSense Explorer LT 114AZ telescope is for you. Our expert was seriously impressed by how well it magnified objects in our solar system and it's $39 off in Amazon's Cyber Monday sale. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Germany's DLR awarded Airbus a $6.5 million contract for an ISS orbital experiment.",
-            "The mission will demonstrate in-orbit fluid transfer and refueling capabilities in microgravity.",
-            "Findings will support satellite servicing, lifetime extension, and orbital logistics architectures."
+            "Are you a budding astronomer who wants to start their stargazing career by observing the moon and planets?",
+            "Then this beginner and budget friendly Celestron StarSense Explorer LT 114AZ telescope is for you.",
+            "Our expert was seriously impressed by how well it magnified objects in our solar system and it's $39 off in Amazon's Cyber Monday sale."
           ],
           "key_points_vi": [
-            "DLR trao hợp đồng trị giá 6,5 triệu USD cho Airbus để triển khai thử nghiệm trên trạm ISS.",
-            "Sứ mệnh sẽ kiểm chứng năng lực truyền dẫn và tiếp nhiên liệu trong môi trường không trọng lượng.",
-            "Kết quả thử nghiệm giúp hỗ trợ bảo dưỡng vệ tinh, kéo dài tuổi thọ và hoàn thiện hậu cần quỹ đạo."
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Demonstrating in-orbit refueling capabilities is fundamental to transitioning from disposable spacecraft to reusable, sustainable orbital infrastructure.",
-          "why_it_matters_vi": "Làm chủ kỹ thuật tiếp nhiên liệu trên quỹ đạo là bước tiến then chốt để chuyển dịch từ khí tài dùng một lần sang hạ tầng không gian tái sử dụng và bền vững."
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
         },
         {
-          "id": "fdbbf41d2827eb60",
+          "id": "b954af299a8f52c6",
           "topic_id": "space",
           "rank": 4,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg?w=2048",
-          "published_at": "2026-11-27T15:01:00+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/yaLGHjnPRBmSGKyHhn2yua-1920-80.jpg",
+          "published_at": "2026-11-29T18:30:00+00:00",
           "read_minutes": 1,
-          "title_en": "Artemis III Astronaut Andre Douglas Inspects RS-25 Engines at Kennedy Space Center",
-          "title_vi": "Phi hành gia Artemis III Andre Douglas thị sát động cơ RS-25 tại Trung tâm Không gian Kennedy",
-          "summary_en": "NASA astronaut Andre Douglas, mission specialist for Artemis III, visited the Vehicle Assembly Building at Kennedy Space Center in Florida to inspect an RS-25 engine test article. The inspection marks continued operational preparations for the upcoming lunar landing campaign. During the Artemis III mission, four RS-25 engines will propel the Space Launch System core stage to dispatch Orion into low Earth orbit for rendezvous and docking tests with lunar lander systems, paving the way for astronauts to touch down on the Moon during Artemis IV.",
-          "summary_vi": "Phi hành gia NASA Andre Douglas, chuyên viên sứ mệnh Artemis III, đã đến thăm Tòa nhà Lắp ráp Tên lửa tại Trung tâm Không gian Kennedy ở Florida để kiểm tra mô hình thử nghiệm động cơ RS-25. Chuyến thị sát ghi nhận các bước chuẩn bị kỹ thuật liên tục cho chương trình thám hiểm Mặt Trăng. Trong sứ mệnh Artemis III, bốn động cơ RS-25 sẽ tạo lực đẩy cho tầng lõi tên lửa SLS đưa tàu Orion lên quỹ đạo thấp để thực hiện ghép nối với hệ thống đổ bộ, mở đường cho việc đáp xuống bề mặt Mặt Trăng ở nhiệm vụ Artemis IV.",
+          "title_en": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
+          "title_vi": "[EN-Source] The best telescopes we've ever tested on last-minute Cyber Monday deals",
+          "summary_en": "This Black Friday, I've seen some deep discounts on stargazing gear and low-light optics, including cameras, lenses and binoculars but true telescope deals that weren't artificially inflated before Thanksgiving have been harder to come by. That's why I've personally put together this curated list of the best telescopes we've ever tested that are on offer now over the Black Friday weekend and edging on into Cyber Monday. (Also check out our free giveaway of a DWARFLAB Mini smart telescope below).",
+          "summary_vi": "Bản tin từ Space.com: This Black Friday, I've seen some deep discounts on stargazing gear and low-light optics, including cameras, lenses and binoculars but true telescope deals that weren't artificially inflated before Thanksgiving have been harder to come by. That's why I've personally put together this curated list of the best telescopes we've ever tested that are on offer now over the Black Friday weekend and edging on into Cyber Monday. (Also check out our free giveaway of a DWARFLAB Mini smart telescope below). (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Artemis III astronaut Andre Douglas inspected an RS-25 engine test article at the VAB.",
-            "Four RS-25 engines will power the SLS core stage to launch the Orion spacecraft.",
-            "Artemis III will validate lunar lander docking in low Earth orbit ahead of Artemis IV landings."
+            "This Black Friday, I've seen some deep discounts on stargazing gear and low-light optics, including cameras, lenses and binoculars but true…",
+            "That's why I've personally put together this curated list of the best telescopes we've ever tested that are on offer now over the Black Friday…",
+            "(Also check out our free giveaway of a DWARFLAB Mini smart telescope below)."
           ],
           "key_points_vi": [
-            "Phi hành gia Andre Douglas đã kiểm tra mô hình động cơ RS-25 tại Tòa nhà Lắp ráp Tên lửa.",
-            "Bốn động cơ RS-25 sẽ vận hành tầng lõi tên lửa SLS để đưa tàu vũ trụ Orion lên quỹ đạo.",
-            "Sứ mệnh Artemis III sẽ thử nghiệm kết nối trạm đổ bộ trước khi hạ cánh thực tế tại Artemis IV."
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Validating propulsion and orbital rendezvous capabilities is critical for ensuring crew safety before humanity attempts new landings on the lunar surface.",
-          "why_it_matters_vi": "Việc kiểm định hệ thống đẩy và quy trình kết nối quỹ đạo là yếu tố cốt lõi nhằm bảo đảm an toàn trước khi con người tái đặt chân lên Mặt Trăng."
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
         },
         {
-          "id": "efa61cecac675e7b",
+          "id": "c1eceac8f1a959c6",
           "topic_id": "space",
           "rank": 5,
-          "source_name": "Spaceflight Now",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1UtRWgxdXNqbVFtcVYwcUhDeUhydzA3SlVFTlg4dlFibGpQTEVoN2lxMDVBZzlEbks4a1VpNHdkRFI4M1A1TS1uYjBvVkx2ZUM3YVRBbXAzTUEtUUFWUzM4UERDTzBoS3FmaUNLOXh4QVZuSmNCNWNBRHNydWtXTVhlWEZTcVdXVUJMTXBvVHN0UHFMRVlmZlQ3TE5fUlNLc0tkY1pVdw?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-28T10:11:47+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/NwEq5duivwEsDobUMk6KsP-1920-80.jpg",
+          "published_at": "2026-11-29T17:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Rocket Lab Electron Launch Sets New Operational Milestone for Small-Lift Rockets",
-          "title_vi": "Tên lửa đẩy Electron của Rocket Lab xác lập kỷ lục phóng mới cho phân khúc tên lửa nhỏ",
-          "summary_en": "Rocket Lab has marked a new launch record for its Electron vehicle, setting an operational milestone in the small-lift rocket category. The flight reinforces the company's position as a dependable launch provider delivering dedicated access to orbit for specialized commercial and scientific payloads. As international demand for flexible satellite delivery rises, Electron's sustained launch tempo demonstrates the growing reliability of dedicated small-satellite launch infrastructure.",
-          "summary_vi": "Hãng Rocket Lab vừa xác lập một kỷ lục phóng mới với phương tiện Electron, đánh dấu cột mốc quan trọng trong phân khúc tên lửa đẩy cỡ nhỏ. Chuyến bay củng cố vị thế của hãng như một đơn vị phóng thương mại đáng tin cậy, chuyên cung cấp các chuyến bay chuyên biệt vào không gian cho các vệ tinh khoa học. Trong bối cảnh nhu cầu đưa vệ tinh lên quỹ đạo ngày một gia tăng, nhịp độ phóng ổn định của tên lửa Electron đã chứng minh tính hiệu quả của hạ tầng vũ trụ chuyên dụng.",
+          "title_en": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
+          "title_vi": "[EN-Source] This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers…",
+          "summary_en": "There's been a lot of debate over what you need to watch in order to be ready for Avengers: Doomsday. Those are all fantastic movies, but in my book, What If...? is the perfect place to start, because it offers a taste of just how unhinged the next two Avengers movies could get.",
+          "summary_vi": "Bản tin từ Space.com: There's been a lot of debate over what you need to watch in order to be ready for Avengers: Doomsday. Those are all fantastic movies, but in my book, What If...? is the perfect place to start, because it offers a taste of just how unhinged the next two Avengers movies could get. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Rocket Lab's Electron vehicle achieved a new record in the small-lift launch category.",
-            "The mission highlights consistent launch reliability for commercial and research satellites.",
-            "The milestone demonstrates expanding commercial capacity for responsive orbital insertion."
+            "There's been a lot of debate over what you need to watch in order to be ready for Avengers: Doomsday.",
+            "Those are all fantastic movies, but in my book, What If...?",
+            "is the perfect place to start, because it offers a taste of just how unhinged the next two Avengers movies could get."
           ],
           "key_points_vi": [
-            "Phương tiện Electron của Rocket Lab lập kỷ lục phóng mới trong nhóm tên lửa hạng nhẹ.",
-            "Nhiệm vụ khẳng định độ ổn định của dịch vụ phóng quỹ đạo cho vệ tinh thương mại và khoa học.",
-            "Cột mốc này phản ánh năng lực tiếp cận không gian ngày càng linh hoạt của ngành phóng tư nhân."
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Record-setting flight rates for small-lift rockets provide responsive, dedicated orbital access for scientific constellations and defense technologies.",
-          "why_it_matters_vi": "Tần suất phóng kỷ lục của các tên lửa nhỏ đem lại khả năng tiếp cận quỹ đạo nhanh chóng và chủ động cho các chùm vệ tinh khoa học và công nghệ."
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
         },
         {
-          "id": "168e0b957ee69ce4",
+          "id": "b80c8fca5ea990fc",
           "topic_id": "space",
           "rank": 6,
-          "source_name": "Spaceflight Now",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdkRRY0w4aXdNS1BpSm9xc2xpOHMtcVpsd3Y2Ny1kSVlxN1dIRTRQQTVrLWZ0bjFPN3FvdFVld016NnN2T3Nud0lSTnhTT3gxNEYxQ0d1bUJSSnFFRERTZ04wSFktWXh0UGJxQXY1ZkdKdkVIU1B0djB6MWs3OHppdy1rd1k0NGVZakloWnlZV1FpSnFoX0llbG5jTHBhVlA4SHhpOTVtbGZTNUlNc1JoaXNJTTk?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-28T14:05:09+00:00",
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+          "published_at": "2026-11-29T05:05:00+00:00",
           "read_minutes": 1,
-          "title_en": "SpaceX Scrubs Launch of Satellite Data Network for U.S. Space Force",
-          "title_vi": "SpaceX hoãn đợt phóng mạng lưới vệ tinh dữ liệu của Lực lượng Không gian Mỹ",
-          "summary_en": "SpaceX scrubbed a scheduled rocket launch tasked with deploying new satellites for the U.S. Space Force's tactical data network. The postponement momentarily pauses the deployment of critical communication infrastructure intended to support orbital data handling. Launch teams stood down to evaluate mission parameters and ensure launch reliability before establishing a subsequent launch opportunity for the military payload.",
-          "summary_vi": "SpaceX đã quyết định tạm hoãn một đợt phóng theo kế hoạch nhằm triển khai các vệ tinh thuộc mạng lưới dữ liệu của Lực lượng Không gian Mỹ. Việc tạm dừng này làm chậm lại tiến độ đưa hạ tầng truyền dẫn thông tin quân sự vào quỹ đạo hoạt động. Đội ngũ kỹ thuật mặt đất đã chủ động dừng quy trình phóng để đánh giá lại các thông số kỹ thuật và bảo đảm độ an toàn trước khi công bố khung giờ phóng tiếp theo.",
+          "title_en": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "title_vi": "[EN-Source] APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "summary_en": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark Molecular Cloud Explanation: Where did all the stars go?",
+          "summary_vi": "Bản tin từ NASA Breaking News: APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark Molecular Cloud Explanation: Where did all the stars go? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "SpaceX scrubbed an orbital launch intended for the U.S. Space Force's data network.",
-            "The payload supports national security communication and resilient orbital data systems.",
-            "Mission controllers are reviewing launch conditions before rescheduling the deployment."
+            "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Barnard 68: Dark Molecular Cloud Explanation: Where did all the stars go?"
           ],
           "key_points_vi": [
-            "SpaceX tạm dừng vụ phóng vệ tinh phục vụ mạng lưới dữ liệu của Lực lượng Không gian Mỹ.",
-            "Khí tài trên khoang thuộc hạ tầng truyền thông và mạng lưới dữ liệu an ninh quỹ đạo.",
-            "Đội ngũ điều khiển đang rà soát lại các điều kiện an toàn trước khi xếp lịch phóng mới."
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Scrubbed launches highlight the stringent engineering and security criteria required when deploying vital defense data networks into orbit.",
-          "why_it_matters_vi": "Việc hoãn phóng thể hiện các tiêu chuẩn kỹ thuật khắt khe cần thiết khi triển khai các mạng lưới dữ liệu phòng thủ then chốt lên không gian."
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
         },
         {
-          "id": "f78d991e0fc4d048",
+          "id": "b1c0b4e7b7017296",
           "topic_id": "space",
           "rank": 7,
-          "source_name": "Spaceflight Now",
-          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3E0M2VPai1lUnZhZnNkV180UWdpLXYyam1HREo0TnZCWHBLMTNXSmVhRk4yZWVKNGZvaWdmOUVLMkYzQ3BzaEZ4MXZIbTVzcVpqUTBlcjBfSVkwalRnaF9TdGNPaFcxQUloOXpUT3A5ZW5TX1ltYnI0RTNtZ0JqMHJIOVMtN3ZlekpWajVqVGFob0pnTnU2U3BmS1FGOU8xMHZBTFFzdnJEcWd3Q2RUdFJzSEpReEdrd1ZsdHJyR2tjeThHRjBnblp3WUpLMkhmc2htZ2ptZi1EWC1L?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
           "image_url": null,
-          "published_at": "2026-11-28T19:17:04+00:00",
+          "published_at": "2026-11-29T16:25:00+00:00",
           "read_minutes": 1,
-          "title_en": "NASA and SpaceX Coordinate Launch of Northrop Grumman Cygnus Craft to ISS",
-          "title_vi": "NASA và SpaceX phối hợp chuẩn bị phóng tàu hàng Cygnus của Northrop Grumman lên ISS",
-          "summary_en": "NASA and SpaceX are carrying out launch preparations to dispatch Northrop Grumman's Cygnus cargo spacecraft toward the International Space Station. The mission is slated to carry essential crew supplies, replacement equipment, and research payloads to maintain station laboratories. The collaboration illustrates ongoing coordination across commercial spaceflight partners to ensure continuous logistical pipelines supporting scientific operations aboard the orbital laboratory.",
-          "summary_vi": "NASA và SpaceX đang phối hợp triển khai các bước chuẩn bị cuối cùng để phóng tàu chở hàng Cygnus của Northrop Grumman lên Trạm Vũ trụ Quốc tế. Chuyến bay sẽ vận chuyển các nhu yếu phẩm quan trọng cho phi hành đoàn, linh kiện thay thế và thiết bị nghiên cứu cho phòng thí nghiệm. Hoạt động phối hợp này cho thấy sự gắn kết giữa các nhà thầu thương mại nhằm duy trì chuỗi cung ứng đều đặn cho trạm vũ trụ.",
+          "title_en": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands",
+          "title_vi": "[EN-Source] China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands",
+          "summary_en": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands Reuters",
+          "summary_vi": "Bản tin từ Reuters: China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "NASA and SpaceX are preparing to launch Northrop Grumman's Cygnus cargo ship to the ISS.",
-            "The mission will deliver science hardware, maintenance parts, and supplies to astronauts.",
-            "The operation underscores commercial partnerships sustaining low Earth orbit research."
+            "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands Reuters"
           ],
           "key_points_vi": [
-            "NASA và SpaceX hợp tác chuẩn bị phóng tàu vũ trụ Cygnus của Northrop Grumman lên ISS.",
-            "Sứ mệnh sẽ cung cấp thiết bị thí nghiệm khoa học, vật tư bảo trì và nhu yếu phẩm.",
-            "Chiến dịch cho thấy sự phối hợp hiệu quả giữa các đối tác thương mại để duy trì trạm quỹ đạo."
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Sustained cargo resupply missions are essential to maintaining ongoing scientific investigations and ensuring crew safety on the International Space Station.",
-          "why_it_matters_vi": "Các chuyến tàu hàng định kỳ là yếu tố sống còn để bảo đảm hoạt động nghiên cứu khoa học và sự an toàn của phi hành đoàn trên trạm vũ trụ."
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "9069bf8fc3b483e5",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjNuZWFaN0YwVUxnZWxpS0JKbWpFY3VxUE9oTnZxZjBPMnpuV0R4THl6WFVYbV8zTktEd2Rfd0lUWFY1UERTblpKX19PZjd2TEdiODZ4WjFVb3NNdlNiaUlGRXFtRjZSelhTaGYxWFhHc3QzUUM5WEVVTEFtMmRxbnJQRUt0anA0WFloRXpVbllqVUxUNjZ3?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T15:30:42+00:00",
+          "read_minutes": 1,
+          "title_en": "It's election day in Spain. The far right may be in sight of power.",
+          "title_vi": "[EN-Source] It's election day in Spain. The far right may be in sight of power.",
+          "summary_en": "It's election day in Spain. The far right may be in sight of power.",
+          "summary_vi": "Bản tin từ Reuters: It's election day in Spain. The far right may be in sight of power. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "It's election day in Spain.",
+            "The far right may be in sight of power."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "5daa22ea72b229bf",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T13:15:39+00:00",
+          "read_minutes": 1,
+          "title_en": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash",
+          "title_vi": "[EN-Source] PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash",
+          "summary_en": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash Reuters",
+          "summary_vi": "Bản tin từ Reuters: PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "b5badf9b6904c675",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkdKaE83Q0xEd1ZBTi03RndSMWs3ZDRXSVNxVDB1ejhISDhfcVR3a2pzWF91cmY5eWIzd18wVWlqYUNqMTVSQnZ4Y0VXa3JPc090cmhkaUxMRy1mM2JLX0RxU3RoaW9fMGREMlNCOGRSVFlxY1VLQmJfMlJHVlJqWDE5Q1FrUGFqOU9yaTBZTXBfUUU4WW9jeXZtTm9kdGtEYVk0dkZIRQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T08:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency",
+          "title_vi": "[EN-Source] France's election rules bar big spenders like Musk and can derail maverick runs for the presidency",
+          "summary_en": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency AP News",
+          "summary_vi": "Bản tin từ AP News: France's election rules bar big spenders like Musk and can derail maverick runs for the presidency AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
         }
       ]
     },
@@ -428,191 +513,243 @@
       "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
       "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
       "accent_hex": "#059669",
-      "overview_en": "Today's climate news highlights the mounting toll of extreme weather and environmental changes, from major holiday storms hitting the US to long-term sea-level threats facing African megacities.",
-      "overview_vi": "Tin tức khí hậu hôm nay làm nổi bật thiệt hại ngày càng tăng từ thời tiết cực đoan và biến đổi môi trường, từ bão lớn càn quét nước Mỹ đến nguy cơ ngập lụt lâu dài đối với các đại đô thị ven biển châu Phi.",
-      "article_count": 7,
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "f1151df20d79c531",
+          "id": "38e514cc02602591",
           "topic_id": "climate",
           "rank": 1,
-          "source_name": "Carbon Brief",
-          "source_url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size1-2-1024x428.png",
-          "published_at": "2026-11-27T19:00:00+00:00",
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TekQxNExfcUlvR0JDLXBLVFBXcC16N2tFUlVXQXF1WTRGbHBLWWNSTVZnU28wUUQwSlYzOEkxUms1VVBibGF4UGRLLVhVa1hpcGFBMFRCSll6THV5Rncw?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-30T00:10:21+00:00",
           "read_minutes": 1,
-          "title_en": "Sinking African Megacities Put Over 7 Million People at Flooding Risk by 2050",
-          "title_vi": "Các đại đô thị châu Phi bị lún khiến hơn 7 triệu người đối mặt nguy cơ ngập lụt vào năm 2050",
-          "summary_en": "A new study published in Science Advances warns that sinking coastal land and sea level rise could expose more than seven million people in Africa's coastal megacities to flooding by mid-century. Researchers analyzed satellite observations and sea level projections across 20 of the continent's most populated coastal centers, including Lagos and Alexandria.\n\nUnder a moderate warming trajectory, an extreme sea level event caused by combined weather and ocean variations could endanger a million buildings and around $180 billion in assets, underlining urgent climate adaptation challenges for expanding coastal hubs.",
-          "summary_vi": "Một nghiên cứu mới công bố trên tạp chí Science Advances cảnh báo rằng hiện tượng sụt lún đất kết hợp với nước biển dâng có thể khiến hơn bảy triệu người tại các đại đô thị ven biển châu Phi đối mặt nguy cơ ngập lụt vào giữa thế kỷ này. Các nhà khoa học đã kết hợp dữ liệu vệ tinh với dự báo nước biển dâng để đánh giá rủi ro tại 20 đô thị đông dân nhất châu lục, bao gồm Lagos và Alexandria.\n\nTheo kịch bản ấm lên vừa phải, một hiện tượng mực nước biển cực đoan do thời tiết và hải văn bất thường có thể làm ngập lụt khoảng một triệu tòa nhà cùng lượng tài sản trị giá 180 tỷ USD, cho thấy áp lực cấp bách về thích ứng khí hậu.",
+          "title_en": "Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel facilities",
+          "title_vi": "[EN-Source] Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel…",
+          "summary_en": "Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel facilities Nature",
+          "summary_vi": "Bản tin từ Nature: Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel facilities Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Study in Science Advances examines flooding hazards across 20 populous coastal African cities.",
-            "Over seven million people and one million buildings could face extreme coastal flooding by 2050.",
-            "Assets worth $180 billion are vulnerable under a moderate global warming scenario."
+            "Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel facilities Nature"
           ],
           "key_points_vi": [
-            "Nghiên cứu trên Science Advances phân tích hiểm họa ngập lụt tại 20 thành phố ven biển đông dân ở châu Phi.",
-            "Hơn 7 triệu người và 1 triệu công trình có nguy cơ chịu cảnh ngập lụt cực đoan vào năm 2050.",
-            "Ước tính khoảng 180 tỷ USD tài sản bị đe dọa ngay cả trong kịch bản ấm lên vừa phải."
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Rapid urban growth coupled with climate-driven sea rise threatens vulnerable populations and critical infrastructure across developing coastal economies.",
-          "why_it_matters_vi": "Tăng trưởng đô thị nhanh chóng kết hợp với nước biển dâng đe dọa sinh mạng người dân và cơ sở hạ tầng thiết yếu ở các nền kinh tế ven biển đang phát triển."
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
         },
         {
-          "id": "3f7cdaef00c789cb",
+          "id": "458fbbb1f8d47712",
           "topic_id": "climate",
           "rank": 2,
           "source_name": "BBC Science & Environment",
-          "source_url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058e/live/011ab230-eaab-11f1-9d2d-dd9286f639a6.jpg",
-          "published_at": "2026-11-28T01:55:33+00:00",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
+          "published_at": "2026-11-29T15:53:06+00:00",
           "read_minutes": 1,
-          "title_en": "Severe Thanksgiving Storms Leave Hundreds of Thousands Without Power Across US",
-          "title_vi": "Bão lớn dịp Lễ Tạ ơn khiến hàng trăm nghìn người mất điện trên khắp nước Mỹ",
-          "summary_en": "More than 260,000 Americans remained without electricity following intense Thanksgiving storms that battered both coasts of the United States. High winds, torrential rain, and coastal flooding pounded eastern regions on Thursday, leaving Pennsylvania as the state suffering the highest concentration of outages.\n\nSevere weather systems also struck the West Coast, compounding travel chaos during one of the year's busiest transit periods. Airlines faced hundreds of delays and flight cancellations across the country as recovery efforts slowly got underway.",
-          "summary_vi": "Hơn 260.000 người dân Mỹ vẫn rơi vào cảnh mất điện sau khi các trận bão dữ dội dịp Lễ Tạ ơn càn quét cả hai bờ đông và tây nước này. Gió giật mạnh, mưa lớn và triều cường đã đổ bộ khu vực miền Đông vào thứ Năm, trong đó Pennsylvania là bang chịu thiệt hại mất điện nặng nề nhất.\n\nThời tiết khắc nghiệt cũng ảnh hưởng mạnh bờ Tây, làm trầm trọng thêm tình trạng hỗn loạn giao thông trong đợt cao điểm đi lại lớn nhất năm. Hàng trăm chuyến bay bị hoãn hoặc hủy khi các đội cứu trợ nỗ lực khắc phục sự cố.",
+          "title_en": "Flood risk and travel warning as heavy rain to hit Scotland",
+          "title_vi": "[EN-Source] Flood risk and travel warning as heavy rain to hit Scotland",
+          "summary_en": "Forecasters have warned of a risk of flooding and travel disruption as heavy rain hits parts of Scotland. The Met Office has issued a yellow weather warning stretching from the southern coast to the Highlands which comes into force from 03:00 on Monday until 20:00 on Tuesday. Forecasters have said 30-60mm (1-2.3in) of rain is expected widely, while some of the wettest spots in the Highlands and Dumfries and Galloway could see over 100 mm (4in) over the two days.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: Forecasters have warned of a risk of flooding and travel disruption as heavy rain hits parts of Scotland. The Met Office has issued a yellow weather warning stretching from the southern coast to the Highlands which comes into force from 03:00 on Monday until 20:00 on Tuesday. Forecasters have said 30-60mm (1-2.3in) of rain is expected widely, while some of the wettest spots in the Highlands and Dumfries and Galloway could see over 100 mm (4in) over the two days. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Over 260,000 customers lost electricity along US coasts following heavy Thanksgiving storms.",
-            "Pennsylvania experienced the most widespread power outages among affected states.",
-            "Adverse conditions caused flight delays and cancellations during the holiday rush."
+            "Forecasters have warned of a risk of flooding and travel disruption as heavy rain hits parts of Scotland.",
+            "The Met Office has issued a yellow weather warning stretching from the southern coast to the Highlands which comes into force from 03:00 on Monday…",
+            "Forecasters have said 30-60mm (1-2.3in) of rain is expected widely, while some of the wettest spots in the Highlands and Dumfries and Galloway could…"
           ],
           "key_points_vi": [
-            "Hơn 260.000 hộ gia đình mất điện dọc các bờ biển nước Mỹ sau các đợt bão lớn dịp Lễ Tạ ơn.",
-            "Pennsylvania là tiểu bang chịu ảnh hưởng mất điện diện rộng nặng nề nhất.",
-            "Điều kiện thời tiết bất lợi gây hoãn và hủy hàng trăm chuyến bay trong cao điểm kỳ nghỉ."
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Intense holiday storms demonstrate the vulnerability of essential power grids and transit networks to compounding extreme weather events.",
-          "why_it_matters_vi": "Các trận bão dữ dội cho thấy mức độ tổn thương của lưới điện và mạng lưới giao thông thiết yếu trước những hiện tượng thời tiết cực đoan liên tiếp."
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "cd7536936e11ba7d",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbkxxWE1ZYm5zTE9GZk1JTFBYMFRrUkVBOV83X2hpVGltQWxWeEhYYUI2dnhLR3BnWjB1WUZ0MkFFc0w0X1d6ZW43Q2V0N2t3VzhkUmI5bWotM1lNTFJEUHZLYlRnRTVDUWt3NE4tZnhOeU5ZRHBfbkVXaUlKTDJqX2tQWXhFYzFMWWc?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T16:24:38+00:00",
+          "read_minutes": 1,
+          "title_en": "'Heartbreaking': Christmas trees are dying amid extreme heat and drought",
+          "title_vi": "[EN-Source] 'Heartbreaking': Christmas trees are dying amid extreme heat and drought",
+          "summary_en": "'Heartbreaking': Christmas trees are dying amid extreme heat and drought Reuters",
+          "summary_vi": "Bản tin từ Reuters: 'Heartbreaking': Christmas trees are dying amid extreme heat and drought Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "'Heartbreaking': Christmas trees are dying amid extreme heat and drought Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "0788081d681a64b0",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHFwVEpiMXNjVDJreVZBZmdZX2FKVmxhdTVUcDVrNzRJNHpHRjNUOEpjMHo0dzBGZFFXdGhVRTVCNFRjOW05Wkx0OFlOMUNPODFXV0ppRVZFcVJMdDg2Tm9KNUtkNTBkdmRXd1NwRmluUHNfYzllcGk0RjVzeDN6akNnYWllc0dERUZjamVkaW1JLWU2enc5TFVhcXFWak5VMzFnSk9VaE5fX0g0YnFXYVc0THVTUEZScktF?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T11:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+          "title_vi": "[EN-Source] New California insurance commissioner has a bold plan for state-run wildfire insurance",
+          "summary_en": "New California insurance commissioner has a bold plan for state-run wildfire insurance AP News",
+          "summary_vi": "Bản tin từ AP News: New California insurance commissioner has a bold plan for state-run wildfire insurance AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "New California insurance commissioner has a bold plan for state-run wildfire insurance AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ AP News."
+        },
+        {
+          "id": "07bfceb78846ae8c",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaU9SRW9Tdm54ZEVSUlB2RldRMUNXRHBEU3BfVTBqajhCMmh4c1dpR2ZhZGJXYnJ3RGNxVWNydmhkUkZDODNmdDJjZHVWTzNSYWdLRUNac0JaVkxGYkpvRnhqdnBiTEtIZWpuY0p3OHJ3YldSYU9BaUdiLUZGZmc2ZW5xMjhiMWc5UEJn?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T10:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "What’s Bringing Tropical Sea Turtle Nests North?",
+          "title_vi": "[EN-Source] What’s Bringing Tropical Sea Turtle Nests North?",
+          "summary_en": "What’s Bringing Tropical Sea Turtle Nests North?",
+          "summary_vi": "Bản tin từ Inside Climate News: What’s Bringing Tropical Sea Turtle Nests North? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "What’s Bringing Tropical Sea Turtle Nests North?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
         },
         {
           "id": "55b281fa578a5b7e",
           "topic_id": "climate",
-          "rank": 3,
+          "rank": 6,
           "source_name": "The Guardian Climate",
           "source_url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
           "image_url": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d",
           "published_at": "2026-11-28T16:00:44+00:00",
           "read_minutes": 1,
-          "title_en": "Climate Drought in Guatemala Drives Migration Amid Tighter US Enforcement",
-          "title_vi": "Hạn hán tại Guatemala thúc đẩy người di cư khí hậu đối mặt chính sách siết chặt của Mỹ",
-          "summary_en": "Severe drought conditions in eastern Guatemala are devastating rural subsistence farmers, drying out soils and preventing staple crops like maize from growing. In Indigenous Maya Ch'orti' communities such as Caparrosa, the delayed rainy season has exhausted local food supplies and pushed families to consider heading north.\n\nHowever, expanding US deportation crackdowns under changing political administrations leave displaced climate migrants with fewer realistic options as worsening climate extremes destroy traditional agricultural livelihoods.",
-          "summary_vi": "Tình trạng hạn hán nghiêm trọng ở miền đông Guatemala đang tàn phá sản xuất của các nông dân tự cung tự cấp, khiến đất đai nứt nẻ và cây ngô không thể phát triển. Tại các cộng đồng người bản địa Maya Ch'orti' như làng Caparrosa, việc mùa mưa đến muộn đã làm cạn kiệt nguồn lương thực, buộc nhiều gia đình tính đường di cư lên phía bắc.\n\nTuy nhiên, các đợt siết chặt và trục xuất người di cư của chính quyền Mỹ khiến người tị nạn khí hậu rơi vào bế tắc khi thời tiết cực đoan dần xóa sổ sinh kế nông nghiệp truyền thống.",
+          "title_en": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+          "title_vi": "[EN-Source] Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+          "summary_en": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare.",
+          "summary_vi": "Bản tin từ The Guardian Climate: As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Delayed rains and intense drought leave fields barren in rural Guatemalan Indigenous communities.",
-            "Worsening agricultural failures drive rural inhabitants toward migration to the United States.",
-            "Heightened US border crackdowns and deportations sharply limit options for climate refugees."
+            "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The…",
+            "It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all.",
+            "The maize is just a few inches tall, and some plots are completely bare."
           ],
           "key_points_vi": [
-            "Mưa đến muộn và hạn hán kéo dài khiến đồng ruộng tại các làng bản địa Guatemala khô cằn.",
-            "Thất bát mùa màng liên tiếp thúc đẩy người dân nông thôn tìm đường di cư sang Mỹ.",
-            "Chiến dịch siết chặt và trục xuất của Mỹ khiến người tị nạn khí hậu càng thêm bế tắc."
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Climate-driven environmental collapse is intensifying humanitarian migration challenges across Central America while legal protection pathways remain constrained.",
-          "why_it_matters_vi": "Biến đổi khí hậu đang làm trầm trọng thêm khủng hoảng di cư nhân đạo khắp Trung Mỹ trong khi các hành lang pháp lý ngày một thu hẹp."
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
         },
         {
-          "id": "8ac354d3bc335477",
+          "id": "097a481bc5cf7824",
           "topic_id": "climate",
-          "rank": 4,
-          "source_name": "The Guardian Climate",
-          "source_url": "https://www.theguardian.com/stage/2026/nov/27/play-12-year-old-ecojustice-influencer-wins-shakespeares-globe-prize",
-          "image_url": "https://i.guim.co.uk/img/media/4005a8fccd7c69783a6b39d0d6acba275a9432d2/515_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=505de04e70c3ad1f5c1e2536bc99aeea",
-          "published_at": "2026-11-27T15:30:14+00:00",
+          "rank": 7,
+          "source_name": "Carbon Brief",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCN2N4NjdKT3JhbGMzNUdsVTJseVREb2xlT29TM3p3bXQ5VDN1T3Itbkw3RG1MVGxVZW1VOTVQQ2lBMWNsVU9TTDZhSTdFelNiSW9GcThR?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-29T02:08:03+00:00",
           "read_minutes": 1,
-          "title_en": "Climate Play 'Tiny Alarms' Wins Shakespeare’s Globe Writing Award",
-          "title_vi": "Vở kịch về khủng hoảng khí hậu 'Tiny Alarms' đoạt giải thưởng của Shakespeare's Globe",
-          "summary_en": "Playwright Timothy X Atack has won the inaugural climate playwriting prize from Shakespeare's Globe with his work Tiny Alarms. The play features a 12-year-old ecojustice influencer who is secretly an alien tasked with warning humanity about global environmental collapse.\n\nThe narrative was inspired by creative writing workshops conducted with children, reflecting real fears among youth who expressed concerns that their generation could be among the last if urgent climate action is not taken.",
-          "summary_vi": "Nhà biên kịch Timothy X Atack đã giành giải thưởng kịch nghệ về khí hậu đầu tiên của nhà hát Shakespeare's Globe với tác phẩm Tiny Alarms. Vở kịch xoay quanh một cô bé 12 tuổi làm người có sức ảnh hưởng về công lý môi trường, thực chất là một người ngoài hành tinh mang sứ mệnh cảnh báo nhân loại về thảm họa khí hậu.\n\nTác phẩm được truyền cảm hứng từ các buổi hội thảo sáng tác cùng trẻ em, phản ánh tâm trạng lo lắng của giới trẻ khi nhiều em lo sợ thế hệ của mình có thể là thế hệ cuối cùng nếu không hành động vì môi trường.",
+          "title_en": "1.5C Archives - Page 5 of 13",
+          "title_vi": "[EN-Source] 1.5C Archives - Page 5 of 13",
+          "summary_en": "1.5C Archives - Page 5 of 13 Carbon Brief",
+          "summary_vi": "Bản tin từ Carbon Brief: 1.5C Archives - Page 5 of 13 Carbon Brief (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Play Tiny Alarms won the first climate playwriting prize presented by Shakespeare's Globe.",
-            "The story centers on a 12-year-old alien influencer warning about ecological disaster.",
-            "The script drew direct inspiration from children's anxieties about the climate crisis."
+            "1.5C Archives - Page 5 of 13 Carbon Brief"
           ],
           "key_points_vi": [
-            "Vở kịch Tiny Alarms đạt giải thưởng kịch nghệ khí hậu đầu tiên của Shakespeare's Globe.",
-            "Cốt truyện kể về một cô bé ngoài hành tinh 12 tuổi cảnh báo nhân loại về thảm họa sinh thái.",
-            "Nội dung bắt nguồn từ nỗi bất an có thật của thiếu nhi trước biến đổi khí hậu toàn cầu."
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Artistic initiatives increasingly mirror youth eco-anxiety, translating complex global climate concerns into influential public and cultural dialogues.",
-          "why_it_matters_vi": "Các sáng kiến nghệ thuật ngày càng phản ánh nỗi âu lo về sinh thái của giới trẻ, chuyển tải khủng hoảng khí hậu vào đời sống văn hóa xã hội."
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
         },
         {
           "id": "6664c6457a2bb074",
           "topic_id": "climate",
-          "rank": 5,
+          "rank": 8,
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5",
           "image_url": null,
           "published_at": "2026-11-28T17:41:00+00:00",
           "read_minutes": 1,
-          "title_en": "EU Expected to Postpone Updated Plug-in Hybrid Emissions Rules to 2030",
-          "title_vi": "EU dự kiến hoãn cập nhật tiêu chuẩn khí thải cho xe lai sạc điện đến năm 2030",
-          "summary_en": "The European Union is set to postpone the implementation of revised emissions rating rules for plug-in hybrid vehicles until 2030, according to Reuters reports. The proposed updates aimed to more accurately reflect real-world emissions produced by hybrid vehicles on roads.\n\nThe anticipated delay gives automakers additional leeway as they manage the transition toward full electrification amid shifting market pressures and regulatory negotiations.",
-          "summary_vi": "Theo Reuters, Liên minh châu Âu (EU) dự kiến sẽ hoãn áp dụng quy chuẩn đánh giá khí thải cập nhật dành cho xe hybrid sạc điện (plug-in hybrid) cho đến năm 2030. Những quy định mới này vốn nhằm phản ánh chính xác hơn mức phát thải thực tế của dòng xe lai khi lưu thông.\n\nViệc trì hoãn dự kiến sẽ tạo thêm thời gian cho các hãng sản xuất ô tô trong quá trình chuyển dịch sang xe điện hoàn toàn trước các áp lực thị trường và đàm phán chính sách.",
+          "title_en": "EU set to delay plug-in hybrid emissions rating update until 2030",
+          "title_vi": "[EN-Source] EU set to delay plug-in hybrid emissions rating update until 2030",
+          "summary_en": "EU set to delay plug-in hybrid emissions rating update until 2030 Reuters",
+          "summary_vi": "Bản tin từ Reuters: EU set to delay plug-in hybrid emissions rating update until 2030 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "EU is poised to delay updated plug-in hybrid emissions ratings until 2030.",
-            "The revised rules were designed to capture more realistic vehicle exhaust data.",
-            "The postponement grants car manufacturers extra time in their electric vehicle transition."
+            "EU set to delay plug-in hybrid emissions rating update until 2030 Reuters"
           ],
           "key_points_vi": [
-            "EU dự kiến lùi thời hạn áp dụng quy chuẩn khí thải mới cho xe hybrid sạc điện đến năm 2030.",
-            "Quy chuẩn cập nhật vốn được thiết kế để đo lường sát thực tế lượng khí thải của phương tiện.",
-            "Quyết định này mang lại thêm thời gian chuyển dịch sang xe thuần điện cho các hãng ô tô."
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Regulatory timelines for transitional automotive technology significantly shape global transportation decarbonization pathways and target deadlines.",
-          "why_it_matters_vi": "Lộ trình chính sách đối với công nghệ xe chuyển tiếp ảnh hưởng trực tiếp đến tốc độ khử carbon trong ngành giao thông vận tải toàn cầu."
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "730c32e82ebb83d8",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14VHJ1WlBjc05oY2NELUtUOU9XR1ZUMnJ4cktRdmY0X3hpNGVjYm1uTTRJOW5XUVhGM2IycDVtaXJub1E5R3gzU3hxNHkzRmF3NkJPeWJLeTBLLVQzdlBZ?oc=5",
+          "image_url": null,
+          "published_at": "2026-11-28T13:33:58+00:00",
+          "read_minutes": 1,
+          "title_en": "Climate and species traits shape changing abundance patterns in alpine plant communities in the US Rocky Mountains",
+          "title_vi": "[EN-Source] Climate and species traits shape changing abundance patterns in alpine plant communities in the US Rocky…",
+          "summary_en": "Climate and species traits shape changing abundance patterns in alpine plant communities in the US Rocky Mountains Nature",
+          "summary_vi": "Bản tin từ Nature: Climate and species traits shape changing abundance patterns in alpine plant communities in the US Rocky Mountains Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Climate and species traits shape changing abundance patterns in alpine plant communities in the US Rocky Mountains Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
         },
         {
           "id": "6e80b27858210c94",
           "topic_id": "climate",
-          "rank": 6,
+          "rank": 10,
           "source_name": "Inside Climate News",
           "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlIzS1dlcFM4aXFvMWYzNjUzWXNIdFdhdS1CMFlHZ1ZqLWhTWlJnUjJLYVoxQWlSUU9YR0Y4Q3ZvZG90UDNsRnk5a29BMGdUVE1RbWpnZG50UFpTTWI1T3N6My04a1FmeFV5YngyM20taV93QnVBUUNBOHhVZ05DcnpOSWI?oc=5",
           "image_url": null,
           "published_at": "2026-11-28T10:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Hawaiian Birds Face Extinction as Avian Malaria Shifts to Higher Elevations",
-          "title_vi": "Nhiều loài chim Hawaii đối mặt nguy cơ tuyệt chủng do sốt rét chim lan lên rừng cao",
-          "summary_en": "Native bird species in Hawaii are facing acute extinction risks as mosquitoes carrying avian malaria expand into higher forest elevations. Historically, cooler temperatures at high altitudes protected these vulnerable species by preventing mosquito survival.\n\nAs warming temperatures eliminate natural thermal barriers, mosquito populations are invading the last remaining sanctuaries of endangered endemic bird species across the islands.",
-          "summary_vi": "Các loài chim bản địa tại quần đảo Hawaii đang đối diện nguy cơ tuyệt chủng nghiêm trọng khi muỗi mang mầm bệnh sốt rét chim mở rộng địa bàn lên các khu rừng vùng cao. Trước đây, khí hậu lạnh ở độ cao lớn đã bảo vệ các loài chim do muỗi không thể tồn tại.\n\nKhi nhiệt độ ấm lên xóa bỏ rào cản tự nhiên này, các quần thể muỗi đang xâm nhập vào nơi trú ẩn cuối cùng của những loài chim đặc hữu quý hiếm trên khắp hòn đảo.",
+          "title_en": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
+          "title_vi": "[EN-Source] Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
+          "summary_en": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Mosquitoes transmitting avian malaria are invading higher forest habitats in Hawaii.",
-            "Endangered native bird populations face imminent extinction as thermal sanctuaries disappear.",
-            "Rising temperatures are removing the cool-climate barriers that long protected isolated species."
+            "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests Inside Climate News"
           ],
           "key_points_vi": [
-            "Muỗi mang ký sinh trùng sốt rét chim đang xâm nhập các khu rừng trên núi cao ở Hawaii.",
-            "Các loài chim đặc hữu đứng trước nguy cơ biến mất khi vùng trú ẩn an toàn bị thu hẹp.",
-            "Nhiệt độ tăng cao phá vỡ rào cản nhiệt độ lạnh từng bảo vệ hệ sinh thái chim bản địa."
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Climate-driven disease range expansions threaten irreversible biodiversity loss among fragile, isolated island ecosystems.",
-          "why_it_matters_vi": "Sự mở rộng địa bàn của dịch bệnh do biến đổi khí hậu đe dọa gây mất đa dạng sinh học không thể phục hồi tại các hệ sinh thái đảo biệt lập."
-        },
-        {
-          "id": "cea473037fcd3ebe",
-          "topic_id": "climate",
-          "rank": 7,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3BjV3dvM2xLTm5rTGRLa0wxaUtWVXRSaE4zaUhYMTVObTAzTVgxM3lGb2pjUTNGWW40NnZvMEdjZkM3MmVtOUJaNVZSNmFFS3RfekRScVZmRThBX285cDFmVUNWZUFIREwxRGVvZmgzTi1idERMZzdmTnBtWW5jSjQ1T2F0RERMbGpHN0NFS3ljZU5sMXVvbC1sXzA1MDB5ZEtycA?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-27T16:27:44+00:00",
-          "read_minutes": 1,
-          "title_en": "UK Steel Sector Urges Changes to 'Unequal' EU Carbon Emissions Rules",
-          "title_vi": "Ngành thép Anh kêu gọi điều chỉnh cơ chế khí thải 'bất bình đẳng' của EU",
-          "summary_en": "The United Kingdom's steel industry is calling for urgent adjustments to what it describes as an 'unequal' emissions framework with the European Union, according to Reuters. Industry representatives argue that current carbon border policies and trade rules disadvantage domestic producers.\n\nThe push highlights friction between heavy manufacturing sectors and differing regional carbon pricing regimes as countries accelerate climate policies.",
-          "summary_vi": "Ngành sản xuất thép tại Vương quốc Anh đang kêu gọi sửa đổi khẩn cấp quy chế phát thải mà họ cho là 'bất bình đẳng' với Liên minh châu Âu (EU), theo đưa tin từ Reuters. Đại diện ngành lập luận rằng chính sách biên giới carbon và luật thương mại hiện hành gây bất lợi cho doanh nghiệp trong nước.\n\nĐộng thái này nêu bật những mâu thuẫn giữa các ngành công nghiệp nặng và các cơ chế định giá carbon khác nhau giữa các quốc gia khi theo đuổi mục tiêu khí hậu.",
-          "key_points_en": [
-            "UK steel industry demands revisions to emissions trade agreements with the EU.",
-            "Producers cite competitive disadvantages stemming from asymmetric carbon regulations.",
-            "Tensions highlight disputes over cross-border industrial decarbonization policies."
-          ],
-          "key_points_vi": [
-            "Ngành thép Anh yêu cầu sửa đổi các quy chế thương mại khí thải bất cân xứng với EU.",
-            "Các nhà sản xuất phản đối rào cản bất lợi nảy sinh từ quy định carbon không đồng đều.",
-            "Vấn đề làm nổi bật tranh cãi quanh các chính sách khử carbon xuyên biên giới của khối công nghiệp."
-          ],
-          "why_it_matters_en": "Uneven carbon compliance frameworks between major trading partners risk sparking industrial trade disputes while attempting to decarbonize heavy industry.",
-          "why_it_matters_vi": "Sự thiếu đồng bộ trong cơ chế kiểm soát carbon giữa các đối tác thương mại lớn dễ làm phát sinh tranh chấp kinh tế trong nỗ lực xanh hóa công nghiệp nặng."
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
         }
       ]
     },
@@ -623,269 +760,257 @@
       "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
       "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
       "accent_hex": "#DC2626",
-      "overview_en": "Global conflict hotspots escalated as Myanmar military strikes killed dozens, Houthis attacked Saudi Arabia, and a tanker caught fire near the Strait of Hormuz. Meanwhile, Ukrainian President Zelenskyy rejected peace terms that would burden Ukraine financially.",
-      "overview_vi": "Các điểm nóng xung đột toàn cầu gia tăng khi quân đội Myanmar không kích gây nhiều thương vong, lực lượng Houthi tấn công Ả Rập Xê Út và một tàu dầu bốc cháy gần eo biển Hormuz. Trong khi đó, Tổng thống Ukraine Zelenskyy bác bỏ đề xuất hòa bình ép Ukraine gánh chi phí chiến tranh.",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
       "article_count": 10,
       "articles": [
         {
-          "id": "25ef423e630077cd",
+          "id": "4172976d648f64ea",
           "topic_id": "conflict",
           "rank": 1,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
-          "published_at": "2026-11-29T03:03:48+00:00",
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+          "published_at": "2026-11-29T23:19:35+00:00",
           "read_minutes": 1,
-          "title_en": "Zelenskyy Rejects Peace Deal Forcing Ukraine to Pay for War",
-          "title_vi": "Tổng Thống Zelenskyy Bác Bỏ Đề Xuất Hòa Bình Ép Ukraine Chịu Chi Phí Chiến Tranh",
-          "summary_en": "Ukrainian President Volodymyr Zelenskyy has stated that Kyiv is prepared for a ceasefire along current front lines to allow for peace talks. However, he firmly rejected a US-mediated proposal that would require Ukraine to pay for Russia's war. Speaking to media, Zelenskyy emphasized that any peace agreement must remain fair and not impose unjust economic burdens on Ukraine. The statement highlights ongoing diplomatic friction regarding potential terms for ending the conflict.",
-          "summary_vi": "Tổng thống Ukraine Volodymyr Zelenskyy tuyên bố Kiev sẵn sàng thực hiện lệnh ngừng bắn theo đường tuyến hiện tại để tiến hành đàm phán hòa bình. Tuy nhiên, ông kiên quyết bác bỏ đề xuất do Mỹ làm trung gian mà trong đó yêu cầu Ukraine phải gánh chịu chi phí cho cuộc chiến của Nga. Phát biểu trước truyền thông, ông Zelenskyy nhấn mạnh rằng mọi thỏa thuận hòa bình phải đảm bảo tính công bằng và không gây thêm gánh nặng tài chính bất công cho Ukraine.",
+          "title_en": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+          "title_vi": "[EN-Source] North Korean barbecue boom points to cash influx from war and cyber-crime",
+          "summary_en": "North Korean state media covered the opening of a new barbecue restaurant in the southwestern Sariwon city in October If state media is anything to go by, there's a lot more grilled meat to go around in North Korea. More than a dozen swanky restaurants serving bulgogi - which in North Korea refers to barbecue - have opened since September, according to the Rodong Sinmun, the official newspaper of the hermitic regime. Photos show palatial dining halls filled with tables of spotless grills.",
+          "summary_vi": "Bản tin từ BBC World News: North Korean state media covered the opening of a new barbecue restaurant in the southwestern Sariwon city in October If state media is anything to go by, there's a lot more grilled meat to go around in North Korea. More than a dozen swanky restaurants serving bulgogi - which in North Korea refers to barbecue - have opened since September, according to the Rodong Sinmun, the official newspaper of the hermitic regime. Photos show palatial dining halls filled with tables of spotless grills. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Zelenskyy expressed readiness for a ceasefire along current front lines to facilitate peace talks.",
-            "He firmly rejected a US-mediated proposal that makes Ukraine pay for the war's costs.",
-            "Ukraine demands fair diplomatic terms rather than accepting financial penalties for Russian aggression."
+            "North Korean state media covered the opening of a new barbecue restaurant in the southwestern Sariwon city in October If state media is anything to…",
+            "More than a dozen swanky restaurants serving bulgogi - which in North Korea refers to barbecue - have opened since September, according to the…",
+            "Photos show palatial dining halls filled with tables of spotless grills."
           ],
           "key_points_vi": [
-            "Zelenskyy tuyên bố sẵn sàng ngừng bắn theo tuyến đầu hiện tại để tạo điều kiện đàm phán.",
-            "Ông kiên quyết bác bỏ đề xuất trung gian của Mỹ buộc Ukraine gánh chịu chi phí chiến tranh.",
-            "Ukraine yêu cầu các điều khoản ngoại giao công bằng thay vì gánh gánh nặng tài chính."
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "The stance underscores Ukraine's refusal to accept peace terms that undermine its sovereignty or economic future.",
-          "why_it_matters_vi": "Lập trường này khẳng định Ukraine từ chối chấp nhận các điều khoản hòa bình làm tổn hại chủ quyền hoặc tương lai kinh tế."
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
         },
         {
-          "id": "ab37ada147d9af8d",
+          "id": "23347d8020f887d9",
           "topic_id": "conflict",
           "rank": 2,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-28T22:43:55+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440",
+          "published_at": "2026-11-30T02:04:11+00:00",
           "read_minutes": 1,
-          "title_en": "Saudi Arabia Intercepts Houthi Missiles Targeting Riyadh Airport and Energy Sites",
-          "title_vi": "Ả Rập Xê Út Chặn Tên Lửa Houthi Nhắm Vào Sân Bay Riyadh Và Các Cơ Sở Năng Lượng",
-          "summary_en": "Saudi Arabia has intercepted incoming missiles launched by Houthi forces targeting key infrastructure across the country. The Houthis claimed responsibility for strikes aimed at Riyadh's airport and critical energy facilities. The escalation comes amid persistent regional instability in the Arabian Peninsula. Saudi air defense systems successfully neutralized the threat, preventing immediate catastrophic damage to essential infrastructure.",
-          "summary_vi": "Ả Rập Xê Út đã đánh chặn các tên lửa do lực lượng Houthi phóng nhắm vào các hạ tầng quan trọng trên khắp đất nước. Lực lượng Houthi lên tiếng nhận trách nhiệm về các cuộc tấn công hướng vào sân bay Riyadh và các cơ sở năng lượng then chốt. Sự leo thang này diễn ra trong bối cảnh tình hình an ninh khu vực Bán đảo Ả Rập tiếp tục diễn biến phức tạp. Các hệ thống phòng không của Ả Rập Xê Út đã vô hiệu hóa mối đe dọa.",
+          "title_en": "Israel to seek death penalty for Palestinian in first case under new law",
+          "title_vi": "[EN-Source] Israel to seek death penalty for Palestinian in first case under new law",
+          "summary_en": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law. Israeli military prosecutors have said they will seek the death penalty for a Palestinian prisoner, the first case under an amended law. The military said on Sunday it had told the family of Netanel Shukrun, an Israeli settler killed in the occupied West Bank in September, of its intention to indict his alleged killer, Qadri Samara, under the amended law.",
+          "summary_vi": "Bản tin từ Al Jazeera: Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law. Israeli military prosecutors have said they will seek the death penalty for a Palestinian prisoner, the first case under an amended law. The military said on Sunday it had told the family of Netanel Shukrun, an Israeli settler killed in the occupied West Bank in September, of its intention to indict his alleged killer, Qadri Samara, under the amended law. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Saudi air defenses intercepted missiles targeting Riyadh airport and key energy sites.",
-            "Houthi forces claimed responsibility for launching the multi-target missile attacks.",
-            "The incident highlights ongoing cross-border security threats linked to the conflict."
+            "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+            "Israeli military prosecutors have said they will seek the death penalty for a Palestinian prisoner, the first case under an amended law.",
+            "The military said on Sunday it had told the family of Netanel Shukrun, an Israeli settler killed in the occupied West Bank in September, of its…"
           ],
           "key_points_vi": [
-            "Phòng không Ả Rập Xê Út đánh chặn tên lửa nhắm vào sân bay Riyadh và cơ sở năng lượng.",
-            "Lực lượng Houthi tuyên bố nhận trách nhiệm về các đợt tấn công tên lửa này.",
-            "Sự việc phản ánh mối đe dọa an ninh xuyên biên giới kéo dài trong khu vực."
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Attacks on major airports and energy assets threaten regional stability and global energy transport networks.",
-          "why_it_matters_vi": "Các cuộc tấn công vào sân bay lớn và cơ sở năng lượng đe dọa trực tiếp đến ổn định khu vực và an ninh năng lượng toàn cầu."
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "08915604877af5ff",
+          "id": "874e6e280068a852",
           "topic_id": "conflict",
           "rank": 3,
           "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
-          "published_at": "2026-11-29T00:00:47+00:00",
+          "source_url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ca27af0f0-1795990139.jpg?resize=1920%2C1440",
+          "published_at": "2026-11-30T00:47:55+00:00",
           "read_minutes": 1,
-          "title_en": "Oil Tanker Catches Fire in Strait of Hormuz After Hitting Naval Mine",
-          "title_vi": "Tàu Chở Dầu Bốc Cháy Tại Eo Biển Hormuz Sau Khi Trúng Thủy Lôi",
-          "summary_en": "Iran's navy reported that an oil tanker caught fire after striking a naval mine east of the strategic Strait of Hormuz. The maritime incident occurred as fighting and regional instability continue in nearby areas. Emergency responses were initiated as authorities assessed the situation in the vital shipping lane. The incident underscores escalating maritime hazards in one of the world's most critical oil transit chokepoints.",
-          "summary_vi": "Hải quân Iran cho biết một tàu chở dầu đã bốc cháy sau khi va phải thủy lôi ở phía đông eo biển chiến lược Hormuz. Sự cố hàng hải này diễn ra giữa lúc giao tranh và bất ổn khu vực tiếp tục bùng phát ở các khu vực lân cận. Các biện pháp ứng phó khẩn cấp đã được triển khai khi cơ quan chức năng đánh giá tình hình trên tuyến đường biển huyết mạch. Sự việc làm nổi bật mối đe dọa an ninh hàng hải gia tăng.",
+          "title_en": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+          "title_vi": "[EN-Source] Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+          "summary_en": "Hundreds wave flags and banners as they storm Bago’s streets, accusing the ICJ’s ruling of being anti-Buddhist. Hundreds of nationalists in Myanmar have protested against the United Nations’ top court ruling that the state committed genocide against the Rohingya minority. Activists led by Buddhist monks in saffron robes marched through the streets of Myanmar’s south-central city of Bago on Sunday, waving flags, placards and banners, accusing the International Court of Justice (ICJ) ruling of being anti-Buddhist.",
+          "summary_vi": "Bản tin từ Al Jazeera: Hundreds wave flags and banners as they storm Bago’s streets, accusing the ICJ’s ruling of being anti-Buddhist. Hundreds of nationalists in Myanmar have protested against the United Nations’ top court ruling that the state committed genocide against the Rohingya minority. Activists led by Buddhist monks in saffron robes marched through the streets of Myanmar’s south-central city of Bago on Sunday, waving flags, placards and banners, accusing the International Court of Justice (ICJ) ruling of being anti-Buddhist. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "An oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
-            "Iranian naval authorities confirmed the maritime explosion and emergency response.",
-            "The incident highlights growing threats to commercial shipping lanes in the Gulf."
+            "Hundreds wave flags and banners as they storm Bago’s streets, accusing the ICJ’s ruling of being anti-Buddhist.",
+            "Hundreds of nationalists in Myanmar have protested against the United Nations’ top court ruling that the state committed genocide against the…",
+            "Activists led by Buddhist monks in saffron robes marched through the streets of Myanmar’s south-central city of Bago on Sunday, waving flags…"
           ],
           "key_points_vi": [
-            "Tàu chở dầu bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz.",
-            "Hải quân Iran đã xác nhận vụ nổ hàng hải và các biện pháp ứng phó khẩn cấp.",
-            "Sự việc nhấn mạnh rủi ro ngày càng tăng đối với các tuyến hàng hải thương mại qua Vùng Vịnh."
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Security disruptions in the Strait of Hormuz directly imperil global energy markets and international shipping supply chains.",
-          "why_it_matters_vi": "Sự cố an ninh tại eo biển Hormuz đe dọa trực tiếp đến thị trường năng lượng toàn cầu và chuỗi cung ứng hàng hải quốc tế."
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "e66f680fc70e89af",
+          "id": "41dc27f03478b3ed",
           "topic_id": "conflict",
           "rank": 4,
-          "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-          "published_at": "2026-11-28T16:53:20+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2025/05/AFP__20250520__47DP4T3__v1__HighRes__IsraelPalestinianConflict-1747733659.jpg?resize=1920%2C1440",
+          "published_at": "2026-11-30T00:02:34+00:00",
           "read_minutes": 1,
-          "title_en": "Myanmar Military Air Strikes Kill Dozens at Wedding Venue and School",
-          "title_vi": "Quân Đội Myanmar Không Kích Khiến Hàng Chục Người Thiệt Mạng Tại Đám Cưới Và Trường Học",
-          "summary_en": "Military air strikes in Myanmar have killed dozens of civilians across the country, hitting a wedding venue in southern Shan state and a school in the central Magway region. Rescuers confirmed at least 21 dead and 35 injured at the wedding site in Moe Bye village. Additionally, at least 20 civilians, including students and teachers, died in the school strike in In Yon village. Myanmar's opposition government condemned the escalations targeting non-combatants.",
-          "summary_vi": "Các cuộc không kích của quân đội Myanmar đã làm hàng chục dân thường thiệt mạng trên khắp đất nước, đánh trúng một địa điểm tổ chức đám cưới ở bang Shan và một trường học ở vùng Magway. Lực lượng cứu hộ xác nhận ít nhất 21 người chết và 35 người bị thương tại đám cưới ở làng Moe Bye. Bên cạnh đó, ít nhất 20 dân thường, bao gồm học sinh và giáo viên, đã tử vong trong đợt không kích vào trường học tại làng In Yon.",
+          "title_en": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+          "title_vi": "[EN-Source] Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+          "summary_en": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory. Israel has approved the entry of an “initial pilot” of the US-backed International Stabilization Force (ISF) into Gaza, “with one mission: disarming Hamas”. In a post on X, the Israeli Foreign Ministry said the cabinet decided on the multinational peacekeeping force on Sunday.",
+          "summary_vi": "Bản tin từ Al Jazeera: Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory. Israel has approved the entry of an “initial pilot” of the US-backed International Stabilization Force (ISF) into Gaza, “with one mission: disarming Hamas”. In a post on X, the Israeli Foreign Ministry said the cabinet decided on the multinational peacekeeping force on Sunday. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Air strikes hit a wedding venue in Shan state, killing at least 21 people and injuring 35.",
-            "A separate strike on a school in Magway region killed at least 20 civilians, including students.",
-            "The civilian casualties highlight the devastating violent impact of Myanmar's ongoing conflict."
+            "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+            "Israel has approved the entry of an “initial pilot” of the US-backed International Stabilization Force (ISF) into Gaza, “with one mission: disarming…",
+            "In a post on X, the Israeli Foreign Ministry said the cabinet decided on the multinational peacekeeping force on Sunday."
           ],
           "key_points_vi": [
-            "Không kích trúng đám cưới ở bang Shan làm ít nhất 21 người chết và 35 người bị thương.",
-            "Vụ không kích trường học tại Magway làm ít nhất 20 dân thường, gồm học sinh, tử vong.",
-            "Thương vong dân sự phản ánh tác động tàn khốc của cuộc xung đột kéo dài tại Myanmar."
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "The deadly attacks on civilian infrastructure exacerbate the humanitarian crisis and draw international condemnation.",
-          "why_it_matters_vi": "Các cuộc tấn công đẫm máu vào cơ sở dân sự làm trầm trọng thêm khủng hoảng nhân đạo và gia tăng sự lên án từ quốc tế."
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "43120a49380824fa",
+          "id": "87ef93ab42ad7546",
           "topic_id": "conflict",
           "rank": 5,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-28T23:27:00+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-25T143502Z_1861734672_RC20VOA6OO4H_RTRMADP_3_IRAN-CRISIS-1796007945.jpg?resize=1920%2C1440",
+          "published_at": "2026-11-30T00:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Iran Used Starlink Satellite Network in Attacks on US Forces, Report Says",
-          "title_vi": "Báo Cáo Cho Biết Iran Sử Dụng Mạng Tinh Vân Starlink Trong Các Cuộc Tấn Công Lực Lượng Mỹ",
-          "summary_en": "Iran utilized SpaceX's Starlink satellite internet technology to execute attacks targeting US forces in the region, according to a report by the Washington Post. The findings raise severe security concerns over commercial satellite technology being repurposed in military conflicts. US officials are examining how unauthorized access was obtained.",
-          "summary_vi": "Theo báo cáo từ Washington Post, Iran đã sử dụng công nghệ internet vệ tinh Starlink của SpaceX để thực hiện các cuộc tấn công nhắm vào lực lượng Mỹ trong khu vực. Phát hiện này dấy lên lo ngại an ninh nghiêm trọng về việc công nghệ vệ tinh thương mại bị lạm dụng cho mục đích quân sự. Các quan chức Mỹ đang điều tra cách thức Iran truy cập dịch vụ này.",
+          "title_en": "Iran war live: Tehran says no progress in US talks; ISF to enter Gaza",
+          "title_vi": "[EN-Source] Iran war live: Tehran says no progress in US talks; ISF to enter Gaza",
+          "summary_en": "Araghchi says ‘no new development’ in indirect talks with the US, as IRGC claims three more tankers have hit mines in Strait of Hormuz.",
+          "summary_vi": "Bản tin từ Al Jazeera: Araghchi says ‘no new development’ in indirect talks with the US, as IRGC claims three more tankers have hit mines in Strait of Hormuz. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Iran reportedly accessed Starlink satellite internet to target US military forces.",
-            "The Washington Post revealed the deployment of commercial tech in conflict operations.",
-            "US authorities are reviewing security measures to prevent dual-use tech exploitation."
+            "Araghchi says ‘no new development’ in indirect talks with the US, as IRGC claims three more tankers have hit mines in Strait of Hormuz."
           ],
           "key_points_vi": [
-            "Iran bị báo cáo sử dụng internet vệ tinh Starlink để tấn công lực lượng quân sự Mỹ.",
-            "Báo Washington Post tiết lộ việc sử dụng công nghệ thương mại trong tác chiến xung đột.",
-            "Chính quyền Mỹ đang rà soát an ninh để ngăn chặn việc lợi dụng công nghệ lưỡng dụng."
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "The misuse of commercial satellite networks in warfare presents novel strategic and regulatory challenges for global defense.",
-          "why_it_matters_vi": "Việc lạm dụng mạng vệ tinh thương mại trong xung đột đặt ra những thách thức chiến lược và pháp lý mới cho an ninh toàn cầu."
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "d2abf56179a9e91b",
+          "id": "d8394b76118bf844",
           "topic_id": "conflict",
           "rank": 6,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-03.02.58-1795921477.png?resize=1200%2C675",
-          "published_at": "2026-11-29T03:07:13+00:00",
-          "read_minutes": 1,
-          "title_en": "Netanyahu Offers Power-Sharing Govt to Eisenkot Amid Political Crisis",
-          "title_vi": "Netanyahu Đề Xuất Chính Phủ Luân Phiên Với Eisenkot Giữa Khủng Hoảng Chính Trị",
-          "summary_en": "Israel's caretaker Prime Minister Benjamin Netanyahu has proposed a last-minute rotational government deal with rival Gadi Eisenkot as he fights for his political survival. The proposal faces stiff resistance from potential coalition partners ahead of scheduled talks between Netanyahu and Eisenkot. The political maneuvering comes amidst intense wartime pressures.",
-          "summary_vi": "Thủ tướng tạm quyền Israel Benjamin Netanyahu đã đưa ra đề xuất phút chót về việc chia sẻ quyền lực luân phiên với đối thủ Gadi Eisenkot nhằm cứu vãn vị thế chính trị của mình. Đề xuất này đang gặp phải sự phản đối gay gắt từ các đối tác liên minh tiềm năng trước cuộc gặp giữa hai nhà lãnh đạo. Động thái chính trị diễn ra trong bối cảnh áp lực thời chiến leo thang.",
-          "key_points_en": [
-            "Netanyahu proposed sharing the premiership with Gadi Eisenkot to maintain power.",
-            "Widespread opposition from potential coalition partners threatens the proposed deal.",
-            "The offer reflects acute domestic political instability in Israel during war."
-          ],
-          "key_points_vi": [
-            "Netanyahu đề xuất chia sẻ ghế thủ tướng với Gadi Eisenkot để duy trì quyền lực.",
-            "Sự phản đối từ các đối tác liên minh đe dọa tính khả thi của thỏa thuận này.",
-            "Đề xuất phản ánh sự bất ổn chính trị nội bộ sâu sắc tại Israel trong thời chiến."
-          ],
-          "why_it_matters_en": "Israel's political uncertainty directly impacts its wartime governance, military decision-making, and coalition stability.",
-          "why_it_matters_vi": "Sự bất ổn chính trị tại Israel ảnh hưởng trực tiếp đến việc điều hành thời chiến, quyết định quân sự và sự ổn định của chính phủ."
-        },
-        {
-          "id": "ebc95315ec46755c",
-          "topic_id": "conflict",
-          "rank": 7,
           "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
-          "published_at": "2026-11-28T23:14:55+00:00",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+          "published_at": "2026-11-29T14:09:46+00:00",
           "read_minutes": 1,
-          "title_en": "ICC Trial of Ex-Philippines President Duterte to Begin Over Drug War",
-          "title_vi": "Tòa Án ICC Chuẩn Bị Xét Xử Cựu Tổng Thống Philippines Duterte Về Chiến Dịch Ma Túy",
-          "summary_en": "The International Criminal Court is opening the trial of former Philippine President Rodrigo Duterte for crimes against humanity stemming from his violent anti-drug campaign. The trial revives painful memories for families of thousands killed during the crackdown. While supporters dispute ICC jurisdiction, victims' families hope the proceedings bring long-awaited accountability.",
-          "summary_vi": "Tòa án Hình sự Quốc tế (ICC) chuẩn bị mở phiên tòa xét xử cựu Tổng thống Philippines Rodrigo Duterte về các tội ác chống lại loài người trong chiến dịch chống ma túy tàn khốc của ông. Phiên tòa khơi lại ký ức đau buồn cho gia đình hàng nghìn nạn nhân thiệt mạng trong đợt trấn áp. Dù những người ủng hộ tranh cãi về thẩm quyền ICC, gia đình nạn nhân hy vọng công lý được thực thi.",
+          "title_en": "Switzerland votes to ease strict arms export rules",
+          "title_vi": "[EN-Source] Switzerland votes to ease strict arms export rules",
+          "summary_en": "Supporters of the campaign say the arms industry is at risk if restrictions are not eased Voters in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country. Supporters of the reform - which would allow sales to 36 Western countries even when they are at war - said it was vital to keep Switzerland's arms industry competitive. Opponents argued it would undermine the country's neutrality.",
+          "summary_vi": "Bản tin từ BBC World News: Supporters of the campaign say the arms industry is at risk if restrictions are not eased Voters in Switzerland have accepted a proposal to ease strict arms export rules in the traditionally neutral country. Supporters of the reform - which would allow sales to 36 Western countries even when they are at war - said it was vital to keep Switzerland's arms industry competitive. Opponents argued it would undermine the country's neutrality. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "The ICC opens the trial of Rodrigo Duterte for crimes against humanity in his drug war.",
-            "Thousands of deaths during the crackdown form the core of international charges.",
-            "Victims' families seek accountability while supporters object to foreign court jurisdiction."
+            "Supporters of the campaign say the arms industry is at risk if restrictions are not eased Voters in Switzerland have accepted a proposal to ease…",
+            "Supporters of the reform - which would allow sales to 36 Western countries even when they are at war - said it was vital to keep Switzerland's arms…",
+            "Opponents argued it would undermine the country's neutrality."
           ],
           "key_points_vi": [
-            "ICC mở phiên tòa xét xử Rodrigo Duterte vì tội ác chống lại loài người trong cuộc chiến chống ma túy.",
-            "Hàng nghìn người chết trong chiến dịch trấn áp là trọng tâm của các cáo buộc quốc tế.",
-            "Gia đình nạn nhân tìm kiếm công lý trong khi người ủng hộ phản đối thẩm quyền tòa án ngoại quốc."
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "The trial sets an important international precedent for holding former heads of state accountable for human rights abuses.",
-          "why_it_matters_vi": "Phiên tòa tạo tiền lệ quốc tế quan trọng trong việc quy trách nhiệm cho các cựu nguyên thủ quốc gia về vi phạm quyền con người."
-        },
-        {
-          "id": "d2808aab10cc8557",
-          "topic_id": "conflict",
-          "rank": 8,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2024/03/AP18113333388430-1710657748.jpg?resize=1920%2C1440",
-          "published_at": "2026-11-29T00:49:29+00:00",
-          "read_minutes": 1,
-          "title_en": "US Seeks to Rebuild Influence in Sahel Region Amid Russian and Chinese Growth",
-          "title_vi": "Mỹ Tìm Cách Khôi Phục Ảnh Hưởng Tại Vùng Sahel Trước Sự Gia Tăng Của Nga Và Trung Quốc",
-          "summary_en": "The United States is actively seeking to rebuild diplomatic ties with military-led governments in West Africa's Sahel region, following its military withdrawal from Niger less than two years ago. US official Nick Checker visited Mali, Burkina Faso, and Niger to initiate re-engagement. The strategic pivot comes as Russia expands security partnerships and China increases economic presence in the region.",
-          "summary_vi": "Mỹ đang tích cực tìm cách khôi phục quan hệ ngoại giao với các chính phủ quân sự tại vùng Sahel thuộc Tây Phi, sau khi rút quân khỏi Niger gần hai năm trước. Quan chức Bộ Ngoại giao Mỹ Nick Checker đã đến thăm Mali, Burkina Faso và Niger để khởi động lại tiến trình đối thoại. Động thái chiến lược này diễn ra khi Nga mở rộng hợp tác an ninh và Trung Quốc gia tăng hiện diện kinh tế.",
-          "key_points_en": [
-            "US diplomatic outreach targets Mali, Burkina Faso, and Niger following military coups.",
-            "Washington aims to counter growing Russian security influence and Chinese economic ties.",
-            "The move marks a policy shift toward military regimes in West Africa's Sahel."
-          ],
-          "key_points_vi": [
-            "Ngoại giao Mỹ tiếp cận Mali, Burkina Faso và Niger sau các cuộc đảo chính quân sự.",
-            "Washington nỗ lực đối kháng ảnh hưởng an ninh của Nga và kinh tế của Trung Quốc.",
-            "Động thái đánh dấu sự thay đổi chính sách đối với các chính quyền quân sự ở Sahel."
-          ],
-          "why_it_matters_en": "Re-engaging Sahel nations is crucial for Western counter-terrorism strategies and geopolitical balance in Africa.",
-          "why_it_matters_vi": "Việc tái kết nối với các quốc gia Sahel là yếu tố then chốt cho chiến lược chống khủng bố và cân bằng địa chính trị tại Châu Phi."
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
         },
         {
           "id": "76a18160baf8c0e6",
           "topic_id": "conflict",
-          "rank": 9,
+          "rank": 7,
           "source_name": "BBC World News",
           "source_url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
           "published_at": "2026-11-28T20:57:51+00:00",
           "read_minutes": 1,
-          "title_en": "Costa Rica Bars UN Special Rapporteur Francesca Albanese From Entry",
-          "title_vi": "Costa Rica Cấm Báo Cáo Viên Đặc Biệt LHQ Francesca Albanese Nhập Cảnh",
-          "summary_en": "Costa Rica has barred UN Special Rapporteur for the Occupied Palestinian Territories Francesca Albanese from entering the country, citing alleged connections to terrorist acts. Albanese strongly denied the allegations, receiving an honorary doctorate via video link from San Jose airport where she spent two nights. UN High Commissioner Volker Turk expressed deep concern over the decision.",
-          "summary_vi": "Costa Rica đã cấm Báo cáo viên Đặc biệt LHQ về Lãnh thổ Palestine bị chiếm đóng, bà Francesca Albanese, nhập cảnh với lý do cáo buộc liên quan đến các hành vi khủng bố. Bà Albanese kiên quyết bác bỏ các cáo buộc và phải nhận bằng tiến sĩ danh dự qua video từ sân bay San Jose. Cao ủy Nhân quyền LHQ Volker Turk bày tỏ quan ngại sâu sắc trước quyết định này.",
+          "title_en": "Costa Rica bars UN Special Rapporteur from entering country for award",
+          "title_vi": "[EN-Source] Costa Rica bars UN Special Rapporteur from entering country for award",
+          "summary_en": "Francesca Albanese received her honorary doctorate degree via video-link while sitting on the airport floor Human rights groups have criticised Costa Rica's decision to ban a prominent UN expert from entering the country to collect an honorary doctorate. Francesca Albanese, who serves as the UN's Special Rapporteur for the Occupied Palestinian Territories, says she spent two nights sleeping at the international airport in San JosÃ© after she was barred on Thursday night. Immigration authorities said Albanese was denied entry because of alleged \"links to terrorist acts\", something the Italian lawyer has strenuously denied.",
+          "summary_vi": "Bản tin từ BBC World News: Francesca Albanese received her honorary doctorate degree via video-link while sitting on the airport floor Human rights groups have criticised Costa Rica's decision to ban a prominent UN expert from entering the country to collect an honorary doctorate. Francesca Albanese, who serves as the UN's Special Rapporteur for the Occupied Palestinian Territories, says she spent two nights sleeping at the international airport in San JosÃ© after she was barred on Thursday night. Immigration authorities said Albanese was denied entry because of alleged \"links to terrorist acts\", something the Italian lawyer has strenuously denied. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Costa Rica denied entry to UN rapporteur Francesca Albanese over disputed security allegations.",
-            "Albanese spent two nights at San Jose airport and denied all claims of terrorist links.",
-            "UN Human Rights Chief Volker Turk raised deep concerns regarding the diplomatic ban."
+            "Francesca Albanese received her honorary doctorate degree via video-link while sitting on the airport floor Human rights groups have criticised…",
+            "Francesca Albanese, who serves as the UN's Special Rapporteur for the Occupied Palestinian Territories, says she spent two nights sleeping at the…",
+            "Immigration authorities said Albanese was denied entry because of alleged \"links to terrorist acts\", something the Italian lawyer has strenuously…"
           ],
           "key_points_vi": [
-            "Costa Rica từ chối cho Báo cáo viên LHQ Francesca Albanese nhập cảnh vì cáo buộc an ninh.",
-            "Bà Albanese ở hai đêm tại sân bay San Jose và bác bỏ mọi cáo buộc liên quan khủng bố.",
-            "Cao ủy Nhân quyền LHQ Volker Turk bày tỏ quan ngại sâu sắc về lệnh cấm ngoại giao này."
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "The restriction highlights growing international diplomatic polarization surrounding UN mandates on Palestinian territories.",
-          "why_it_matters_vi": "Hạn chế này phản ánh sự phân cực ngoại giao quốc tế ngày càng tăng xung quanh sứ mệnh của LHQ tại các lãnh thổ Palestine."
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
         },
         {
-          "id": "836bdb67c004dea2",
+          "id": "c8229295b326eb9e",
           "topic_id": "conflict",
-          "rank": 10,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-28T19:34:42+00:00",
+          "rank": 8,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+          "published_at": "2026-11-29T02:17:31+00:00",
           "read_minutes": 1,
-          "title_en": "Iranian Rial Plunges to Record Low Near 3 Million Per Dollar Under Sanctions",
-          "title_vi": "Đồng Rial Của Iran Giảm Xuống Mức Thấp Kỷ Lục Gần 3 Triệu Rial Đổi 1 USD Do Trừng Phạt",
-          "summary_en": "The Iranian rial has plummeted to a new record low of nearly 3 million per US dollar, driven by relentless inflation and tightening international sanctions. The currency depreciation reflects severe economic strain on Iran amidst heightened geopolitical isolation and prolonged regional conflicts. Financial pressure continues to affect local market stability.",
-          "summary_vi": "Đồng rial của Iran đã lao dốc xuống mức thấp kỷ lục mới, áp sát mốc 3 triệu rial đổi 1 đô la Mỹ, do lạm phát gia tăng và các biện pháp trừng phạt quốc tế thắt chặt. Sự mất giá của đồng tiền phản ánh áp lực kinh tế nghiêm trọng lên Iran trong bối cảnh bị cô lập địa chính trị và xung đột khu vực kéo dài. Tình trạng kiệt quệ tài chính tiếp tục tác động đến thị trường nội địa.",
+          "title_en": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "title_vi": "[EN-Source] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "summary_en": "Watch: Taipei mayor says re-election shows \"silent majority\" want stability Taiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday. Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the ruling party's Puma Shen, a former activist under sanctions by Beijing. But Shen said the outcome was still a \"victory for democracy\", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds.",
+          "summary_vi": "Bản tin từ BBC World News: Watch: Taipei mayor says re-election shows \"silent majority\" want stability Taiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday. Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the ruling party's Puma Shen, a former activist under sanctions by Beijing. But Shen said the outcome was still a \"victory for democracy\", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "The Iranian rial dropped to near 3 million per US dollar amid high inflation.",
-            "Tightening international sanctions continue to cripple Iran's national currency value.",
-            "Economic hardship intensifies domestic strain linked to Iran's foreign conflict policy."
+            "Watch: Taipei mayor says re-election shows \"silent majority\" want stability Taiwan's main opposition party held key mayoral seats in Taipei, but…",
+            "Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the…",
+            "But Shen said the outcome was still a \"victory for democracy\", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds."
           ],
           "key_points_vi": [
-            "Đồng rial Iran rơi xuống gần 3 triệu rial đổi 1 USD trong bối cảnh lạm phát cao.",
-            "Các biện pháp trừng phạt quốc tế gia tăng tiếp tục làm suy yếu giá trị đồng nội tệ.",
-            "Khó khăn kinh tế làm trầm trọng thêm áp lực nội bộ gắn liền với chính sách xung đột."
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Economic erosion in Iran impacts its domestic capacity to sustain regional conflicts and international operations.",
-          "why_it_matters_vi": "Tình trạng suy ngoái kinh tế tại Iran ảnh hưởng đến năng lực duy trì các cuộc xung đột khu vực và chiến dịch quốc tế của nước này."
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "775463508068ea3c",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440",
+          "published_at": "2026-11-29T21:14:23+00:00",
+          "read_minutes": 1,
+          "title_en": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+          "title_vi": "[EN-Source] ‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+          "summary_en": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue. Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post ⁠⁠⁠⁠⁠⁠⁠⁠that Iran used ⁠⁠⁠⁠⁠⁠⁠⁠its Starlink satellite internet service in retaliatory attacks against United States forces. In a social media post on Sunday, SpaceX described the report as “patently false”.",
+          "summary_vi": "Bản tin từ Al Jazeera: The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue. Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post ⁠⁠⁠⁠⁠⁠⁠⁠that Iran used ⁠⁠⁠⁠⁠⁠⁠⁠its Starlink satellite internet service in retaliatory attacks against United States forces. In a social media post on Sunday, SpaceX described the report as “patently false”. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+            "Former PM says Israel smuggled Starlink internet systems into Iran Elon Musk’s aerospace company SpaceX has rejected a report in The Washington Post…",
+            "In a social media post on Sunday, SpaceX described the report as “patently false”."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "211cd7d0924b84ed",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3695-1795962517.jpg?resize=1920%2C1440",
+          "published_at": "2026-11-29T19:34:45+00:00",
+          "read_minutes": 1,
+          "title_en": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+          "title_vi": "[EN-Source] Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+          "summary_en": "Human rights groups call Noack’s arrest a step towards justice for hundreds of Ixil Maya genocide victims. Guatemalan authorities have arrested a 73-year-old retired army colonel who is accused of involvement in the deaths and forced disappearances of hundreds of Indigenous people in 1982, during the country’s civil war. On Saturday, two human rights groups — the Association for Justice and Reconciliation (AJR), alongside the Human Rights Office of the Archdiocese of Guatemala (ODHAG) — announced that Otto Guillermo Eduardo Noack Sierra had been taken into custody while entering the country on Friday.",
+          "summary_vi": "Bản tin từ Al Jazeera: Human rights groups call Noack’s arrest a step towards justice for hundreds of Ixil Maya genocide victims. Guatemalan authorities have arrested a 73-year-old retired army colonel who is accused of involvement in the deaths and forced disappearances of hundreds of Indigenous people in 1982, during the country’s civil war. On Saturday, two human rights groups — the Association for Justice and Reconciliation (AJR), alongside the Human Rights Office of the Archdiocese of Guatemala (ODHAG) — announced that Otto Guillermo Eduardo Noack Sierra had been taken into custody while entering the country on Friday. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Human rights groups call Noack’s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+            "Guatemalan authorities have arrested a 73-year-old retired army colonel who is accused of involvement in the deaths and forced disappearances of…",
+            "On Saturday, two human rights groups — the Association for Justice and Reconciliation (AJR), alongside the Human Rights Office of the Archdiocese of…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         }
       ]
     }
