@@ -1,11 +1,11 @@
 {
   "latest_date": "2026-12-04",
-  "updated_at": "2026-12-03T21:53:53.544807+00:00",
+  "updated_at": "2026-12-04T11:20:58.359279+00:00",
   "editions": [
     {
       "date": "2026-12-04",
-      "generated_at": "2026-12-03T21:53:53.544807+00:00",
-      "total_articles": 29,
+      "generated_at": "2026-12-04T11:20:58.359279+00:00",
+      "total_articles": 37,
       "path": "archive/2026-12-04.json"
     },
     {
