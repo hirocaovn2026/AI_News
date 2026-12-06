@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T03:56:18.127823+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:35:47.731986+00:00",
   "max_articles_per_topic": 10,
-  "total_articles": 36,
+  "total_articles": 34,
   "topics": [
     {
       "id": "ai",
@@ -12,243 +12,269 @@
       "description_en": "Frontier models, AI research, chips, and global regulation.",
       "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
       "accent_hex": "#2563EB",
-      "overview_en": "Nvidia faces intense pressure as CEO Jensen Huang endures Capitol Hill scrutiny, delayed financial filings, and market selloffs, while broader AI commercialization advances with surging revenues and biotech expansion.",
-      "overview_vi": "Nvidia đối mặt áp lực lớn khi CEO Jensen Huang bị điều trần tại quốc hội, hoãn nộp báo cáo tài chính và cổ phiếu lao dốc, giữa bối cảnh thương mại hóa AI vẫn bùng nổ doanh thu và mở rộng sang công nghệ sinh học.",
-      "article_count": 9,
+      "overview_en": "Today's tech developments focus on major cybersecurity vulnerabilities uncovered by AI models at OpenAI and Anthropic, alongside increasing regulatory pressure and investor scrutiny surrounding Nvidia.",
+      "overview_vi": "Tiêu điểm công nghệ hôm nay xoay quanh các lỗ hổng mật mã bảo mật do AI của OpenAI và Anthropic phát hiện, cùng với áp lực điều trần và sự giám sát gia tăng nhắm vào Nvidia.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "3c659db291874743",
+          "id": "1e8f1884286b64b2",
           "topic_id": "ai",
           "rank": 1,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-05T03:05:29+00:00",
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-12-05T19:49:32+00:00",
           "read_minutes": 1,
-          "title_en": "Nvidia Delays 10-Q Filing and Admits Management Lapses Amid Scrutiny",
-          "title_vi": "Nvidia hoãn nộp báo cáo quý 10-Q và thừa nhận sai sót quản lý",
-          "summary_en": "Nvidia has officially delayed its quarterly 10-Q filing with the Securities and Exchange Commission, citing internal reviews into executive matters. In a new regulatory filing, the semiconductor giant admitted to management shortcomings while scrutiny around Chief Executive Officer Jensen Huang continues to intensify. The missed deadline comes at a precarious moment for the chipmaker, which sits at the center of the global artificial intelligence boom. Investors and market analysts are closely watching the fallout as internal investigations into leadership conduct proceed.",
-          "summary_vi": "Nvidia đã chính thức hoãn nộp báo cáo định kỳ 10-Q lên Ủy ban Giao dịch và Chứng khoán Mỹ do đang tiến hành đánh giá nội bộ. Trong hồ sơ pháp lý mới, tập đoàn bán dẫn này thừa nhận những thiếu sót trong quản lý giữa lúc các cuộc điều tra nhắm vào CEO Jensen Huang ngày càng căng thẳng. Việc lỡ hạn nộp diễn ra vào thời điểm nhạy cảm đối với nhà sản xuất chip số một thế giới. Giới đầu tư và các nhà phân tích Phố Wall đang theo dõi sát sao tiến trình điều tra nội bộ liên quan đến ban điều hành.",
+          "title_en": "OpenAI and Anthropic Uncover Flaws in Internet Cryptography",
+          "title_vi": "OpenAI và Anthropic phát hiện lỗ hổng trong hệ thống mật mã Internet",
+          "summary_en": "OpenAI and Anthropic released a joint statement revealing they have independently identified weaknesses in current internet cryptography systems. The flaws are baked directly into the mathematics underlying modern cryptographic protocols.\n\nBoth companies disclosed the issues to the US government and backed federal calls to accelerate the adoption of post-quantum cryptography to prevent future security attacks.",
+          "summary_vi": "OpenAI và Anthropic đã đưa ra tuyên bố chung tiết lộ việc phát hiện các điểm yếu trong các hệ thống mật mã bảo vệ Internet hiện nay. Các lỗ hổng này bắt nguồn trực tiếp từ nền tảng toán học của hệ thống mật mã.\n\nCả hai công ty đã báo cáo vấn đề cho chính phủ Hoa Kỳ và ủng hộ lời kêu gọi đẩy nhanh việc chuyển sang mật mã hậu lượng tử nhằm ngăn chặn các nguy cơ tấn công an ninh mạng.",
           "key_points_en": [
-            "Nvidia missed the official SEC deadline to submit its quarterly 10-Q report.",
-            "The company acknowledged internal management failings in its regulatory submission.",
-            "Scrutiny over CEO Jensen Huang's affairs remains ongoing."
+            "OpenAI and Anthropic independently identified fundamental flaws in standard internet cryptography.",
+            "The companies immediately reported their findings directly to the US government.",
+            "Both AI leaders are urging accelerated adoption of post-quantum cryptographic standards."
           ],
           "key_points_vi": [
-            "Nvidia lỡ hạn chót nộp báo cáo tài chính quý 10-Q cho cơ quan quản lý SEC.",
-            "Công ty công khai thừa nhận sai sót trong quản trị điều hành nội bộ.",
-            "Các cuộc điều tra liên quan đến CEO Jensen Huang vẫn đang tiếp diễn."
+            "OpenAI và Anthropic độc lập phát hiện các lỗ hổng toán học cốt lõi trong mật mã Internet.",
+            "Các công ty đã lập tức báo cáo phát hiện này cho chính phủ Hoa Kỳ.",
+            "Hai công ty kêu gọi đẩy nhanh việc áp dụng các tiêu chuẩn mật mã hậu lượng tử."
           ],
-          "why_it_matters_en": "Regulatory delays and governance concerns at the world's leading AI chip provider threaten to disrupt broader technology market sentiment.",
-          "why_it_matters_vi": "Việc trì hoãn hồ sơ pháp lý và bất ổn quản trị tại tập đoàn chip AI lớn nhất thế giới có thể gây rung lắc mạnh đến toàn thị trường công nghệ."
+          "why_it_matters_en": "Advanced AI capabilities discovering mathematical weaknesses in core encryption raises urgency for global cybersecurity infrastructure to upgrade.",
+          "why_it_matters_vi": "Việc AI phát hiện lỗ hổng trong mã hóa cốt lõi tạo áp lực cấp bách buộc hạ tầng an ninh mạng toàn cầu phải nâng cấp lên chuẩn hậu lượng tử."
         },
         {
-          "id": "3039779962026e92",
+          "id": "f2c2f1a7938836e2",
           "topic_id": "ai",
           "rank": 2,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB?oc=5",
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5",
           "image_url": null,
-          "published_at": "2026-12-05T00:31:22+00:00",
+          "published_at": "2026-12-05T13:50:37+00:00",
           "read_minutes": 1,
-          "title_en": "Nvidia CEO Jensen Huang Stated 'I Don't Recall' Over 200 Times in Grilling",
-          "title_vi": "CEO Nvidia trả lời không nhớ hơn 200 lần trong phiên chất vấn kín",
-          "summary_en": "Nvidia Chief Executive Jensen Huang repeatedly told congressional lawmakers that he did not know or could not recall key details during a private interview, using the phrase over 200 times. The intense questioning formed part of a two-day bipartisan congressional review into the company's practices and leadership decisions. While the defensive stance offered legal protection, it left numerous critical questions unanswered and drew sharp criticism from frustrated committee members across the aisle.",
-          "summary_vi": "Giám đốc điều hành Nvidia Jensen Huang đã liên tục trả lời rằng ông không biết hoặc không thể nhớ các chi tiết quan trọng trong buổi phỏng vấn kín với quốc hội, lặp lại điều này hơn 200 lần. Buổi thẩm vấn căng thẳng này nằm trong khuôn khổ đợt rà soát lưỡng đảng kéo dài hai ngày về các hoạt động của công ty. Dù chiến lược phòng thủ này đem lại vỏ bọc pháp lý an toàn, nó khiến nhiều câu hỏi then chốt bị bỏ ngỏ và làm dấy lên sự bất bình gay gắt từ các nghị sĩ.",
+          "title_en": "Transcripts Show Nvidia CEO Told Lawmakers He Could Not Recall Megaspeed Details",
+          "title_vi": "Biên bản cho thấy CEO Nvidia điều trần không nhớ chi tiết về Megaspeed",
+          "summary_en": "Closed-hearing transcripts reveal Nvidia CEO Jensen Huang told House lawmakers he could not recall key details regarding Megaspeed during congressional questioning.\n\nThe testimony left numerous questions unanswered, raising fresh anxieties for investors and lawmakers monitoring Nvidia's market influence and regulatory compliance.",
+          "summary_vi": "Biên bản phiên điều trần kín tiết lộ CEO Nvidia Jensen Huang đã trả lời các nhà lập pháp Hạ viện rằng ông không thể nhớ các chi tiết then chốt liên quan đến Megaspeed.\n\nLời điều trần này để lại nhiều câu hỏi chưa có lời đáp, làm gia tăng sự lo ngại cho các nhà đầu tư và cơ quan quản lý đang theo dõi ảnh hưởng thị trường của Nvidia.",
           "key_points_en": [
-            "Jensen Huang answered he did not know or could not recall more than 200 times.",
-            "The responses occurred during a private interview before congressional committees.",
-            "Lawmakers were left frustrated by the lack of clear answers to key inquiries."
+            "Transcripts from a closed congressional hearing reveal Jensen Huang could not recall key Megaspeed details.",
+            "Lawmakers were left with numerous unanswered questions following the session.",
+            "The scrutiny highlights mounting regulatory oversight over Nvidia's business dealings."
           ],
           "key_points_vi": [
-            "CEO Jensen Huang trả lời không biết hoặc không nhớ hơn 200 lần trong phiên kín.",
-            "Phiên điều trần kéo dài hai ngày trước các ủy ban quốc hội Mỹ.",
-            "Nhiều nhà lập pháp bất bình vì không nhận được câu trả lời thỏa đáng."
+            "Biên bản điều trần kín tiết lộ ông Jensen Huang không nhớ chi tiết về Megaspeed.",
+            "Nhiều câu hỏi của các nhà lập pháp vẫn chưa được làm rõ sau buổi làm việc.",
+            "Sự việc phản ánh sự giám sát pháp lý ngày càng chặt chẽ đối với các hoạt động của Nvidia."
           ],
-          "why_it_matters_en": "Evasive congressional testimony risks escalating government oversight and punitive regulatory action against key Big Tech leaders.",
-          "why_it_matters_vi": "Thái độ né tránh trước quốc hội có thể khiến chính phủ Mỹ siết chặt thanh tra và áp dụng biện pháp quản lý nghiêm khắc hơn với các lãnh đạo công nghệ."
+          "why_it_matters_en": "Congressional pressure on Nvidia highlights growing US political scrutiny over the dominant hardware provider powering the global AI sector.",
+          "why_it_matters_vi": "Áp lực từ Quốc hội Mỹ đối với Nvidia cho thấy sự giám sát chính trị ngày càng lớn đối với nhà cung cấp phần cứng thống trị kỷ nguyên AI."
         },
         {
-          "id": "3339c25e2c3b3815",
+          "id": "0b6556e5ee9fd5f6",
           "topic_id": "ai",
           "rank": 3,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
-          "published_at": "2026-12-04T18:45:03+00:00",
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-05T20:57:40+00:00",
           "read_minutes": 1,
-          "title_en": "Trump Expresses Support for Jensen Huang Following Senate Hearings",
-          "title_vi": "Tổng thống Trump lên tiếng ủng hộ CEO Jensen Huang sau phiên điều trần",
-          "summary_en": "President Donald Trump announced backing for embattled Nvidia Chief Executive Jensen Huang after the executive completed two grueling days of questioning before the Senate Banking Committee. Trump stated to reporters that he viewed the CEO as an ally on the same team and believed nothing criminal had occurred. The supportive remarks came despite Trump's earlier statement that Republican lawmakers should proceed however they felt comfortable regarding the ongoing investigation.",
-          "summary_vi": "Tổng thống Donald Trump đã bày tỏ sự ủng hộ dành cho CEO Jensen Huang của Nvidia sau khi vị lãnh đạo này hoàn tất hai ngày thẩm vấn trước Ủy ban Ngân hàng Thượng viện. Ông Trump tuyên bố với báo giới rằng ông và CEO Nvidia cùng chung một chiến tuyến, đồng thời nhận định không có hành vi phạm tội nào. Động thái hậu thuẫn này xuất hiện dù trước đó ông từng phát biểu rằng các nghị sĩ Đảng Cộng hòa có thể tùy ý điều tra theo ý muốn.",
+          "title_en": "Nvidia 10-Q Filing Delay Adds to Investor Anxiety Post-Hearing",
+          "title_vi": "Nvidia hoãn nộp báo cáo 10-Q khiến nhà đầu tư thêm lo ngại sau điều trần",
+          "summary_en": "A delay in Nvidia's quarterly 10-Q filing has heightened investor anxiety following the scrutinized congressional testimony of CEO Jensen Huang.\n\nThe regulatory filing delay comes at a sensitive moment for the chipmaker as financial markets react to political and market pressures.",
+          "summary_vi": "Việc Nvidia trì hoãn nộp báo cáo tài chính quý 10-Q đã làm gia tăng lo ngại của giới đầu tư sau phiên điều trần trước quốc hội của CEO Jensen Huang.\n\nSự chậm trễ này diễn ra vào thời điểm nhạy cảm đối với nhà sản xuất chip khi thị trường tài chính đang phản ứng trước các áp lực pháp lý.",
           "key_points_en": [
-            "President Donald Trump said he and Nvidia's CEO are 'on the same team.'",
-            "Trump stated he believed there was 'nothing criminal' revealed in the hearings.",
-            "The endorsement follows Huang's two-day grilling by the Senate Banking Committee."
+            "Nvidia delayed its 10-Q quarterly regulatory filing.",
+            "The move adds to market anxiety surrounding CEO Jensen Huang's testimony.",
+            "Investors are closely watching the chipmaker amid heightened scrutiny."
           ],
           "key_points_vi": [
-            "Tổng thống Trump tuyên bố ông và CEO Nvidia thuộc cùng một đội ngũ.",
-            "Ông Trump nhận định không có hành vi tội phạm nào được phát hiện trong phiên điều trần.",
-            "Lời ủng hộ được đưa ra sau khi ông Huang trải qua hai ngày thẩm vấn tại Thượng viện."
+            "Nvidia trì hoãn nộp hồ sơ tài chính định kỳ 10-Q.",
+            "Động thái này làm gia tăng sự bất an của thị trường sau phiên điều trần của CEO.",
+            "Các nhà đầu tư đang theo dõi chặt chẽ Nvidia trong bối cảnh chịu nhiều áp lực."
           ],
-          "why_it_matters_en": "White House political backing could soften potential federal enforcement actions against Nvidia and stabilize investor confidence.",
-          "why_it_matters_vi": "Sự hậu thuẫn chính trị từ Nhà Trắng có thể làm giảm bớt nguy cơ bị xử phạt pháp lý nặng nề đối với Nvidia và trấn an tâm lý giới đầu tư."
+          "why_it_matters_en": "Financial filing delays combined with congressional inquiries can shake market confidence in the tech sector's leading AI hardware maker.",
+          "why_it_matters_vi": "Việc hoãn nộp báo cáo tài chính kết hợp với các cuộc điều tra từ quốc hội có thể làm lung lay niềm tin thị trường vào trụ cột phần cứng AI hàng đầu."
         },
         {
-          "id": "087f177be5dc4a65",
+          "id": "ce1417e082443b8c",
           "topic_id": "ai",
           "rank": 4,
-          "source_name": "CNBC",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeENGQUp5R2JrQUFTXzZPbWo1TnNUbVZfWGFIb1NEaVBpNHR3cE9BVGQ1T3hsZUNuNkM2aUcyczJkU2FmNGgyQ2lHcHhOREFfQzRwbk5wQTM3YWVtQ0I5Q3FrR0syLWVYaTgxYThfeVZTanNDc1RLSHBXVmVGSnJTZ2RnYzJOTWdSQ3hnbnpNT2xSUdIBlwFBVV95cUxOekctVW1rTnhPaDZ0S1RGRExseE5RbjQ1N3BiMGRoNzVnMWZzQnRmcV9EREN0TDBERTExNmFmWFR0UkIzbXdXT1IyYk5aR2RqMWZIOG8zTVg1NDB5YzFXSlUxcmxUc2lTLS1wTmVoOXcyRTluRkNZUWJuV3VnR1NyanpiSEI5bXhOb0tiZkRUc2t1QmRoQXB3?oc=5",
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfbkdfeVBPSVljZEhkd2YxbUxvTTRRcjIwMnNzemxvbloxOEhROUgxWTNrbVp5SkFRMUtyNi1sdk5hcmlrQ3JBaXFPajkzVGtBRWxXY0g2VWZvUGlvQTZr?oc=5",
           "image_url": null,
-          "published_at": "2026-12-04T22:15:23+00:00",
+          "published_at": "2026-12-05T18:14:42+00:00",
           "read_minutes": 1,
-          "title_en": "House Intelligence Committee Sets Classified Hearing for Jensen Huang",
-          "title_vi": "Ủy ban Tình báo Hạ viện triệu tập CEO Nvidia điều trần kín ngày 10/12",
-          "summary_en": "Nvidia Chief Executive Jensen Huang is scheduled to appear before the House Intelligence Committee for a closed-door classified hearing on December 10, according to committee announcements. The closed setting underscores national security dimensions surrounding high-end semiconductor hardware, global technology supply chains, and export limitations. The upcoming testimony adds another layer of governmental scrutiny onto Nvidia as lawmakers explore sensitive geopolitical implications tied to advanced artificial intelligence computing.",
-          "summary_vi": "Giám đốc điều hành Nvidia Jensen Huang dự kiến sẽ ra điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ vào ngày 10 tháng 12 theo thông báo chính thức. Việc phiên điều trần được xếp loại mật cho thấy mức độ liên quan mật thiết đến an ninh quốc gia của các dòng chip xử lý cao cấp và chuỗi cung ứng công nghệ toàn cầu. Buổi làm việc này làm tăng thêm áp lực giám sát từ chính phủ Mỹ đối với Nvidia xung quanh những yếu tố địa chính trị phức tạp của AI.",
+          "title_en": "OpenAI Claims Mathematical Breakthrough on Poincaré Conjecture",
+          "title_vi": "OpenAI tuyên bố bước đột phá toán học mới với giả thuyết Poincaré",
+          "summary_en": "OpenAI has claimed another significant breakthrough in mathematics as artificial intelligence was applied to tackle aspects of the famous Poincaré conjecture.\n\nThe milestone signals the growing role of advanced machine learning models in solving intricate, foundational theoretical problems beyond everyday generative text tasks.",
+          "summary_vi": "OpenAI đã công bố một bước đột phá toán học quan trọng khác khi trí tuệ nhân tạo được ứng dụng để giải quyết các khía cạnh của giả thuyết Poincaré nổi tiếng.\n\nCột mốc này cho thấy vai trò ngày càng tăng của các mô hình học máy tiên tiến trong việc giải quyết các bài toán lý thuyết phức tạp thay vì chỉ xử lý văn bản thông thường.",
           "key_points_en": [
-            "Jensen Huang will testify before the House Intelligence Committee on Dec. 10.",
-            "The hearing will be conducted behind closed doors due to classified matters.",
-            "National security and advanced computing capabilities remain central concerns."
+            "OpenAI announced a major AI-assisted breakthrough related to the Poincaré conjecture.",
+            "The achievement reflects AI's expanding problem-solving power in theoretical mathematics.",
+            "Research in foundational sciences is increasingly being augmented by AI models."
           ],
           "key_points_vi": [
-            "CEO Jensen Huang sẽ ra điều trần trước Ủy ban Tình báo Hạ viện vào ngày 10/12.",
-            "Phiên làm việc được tổ chức kín nhằm phục vụ các nội dung tuyệt mật.",
-            "An ninh quốc gia và năng lực điện toán tiên tiến là các vấn đề trọng tâm."
+            "OpenAI tuyên bố đột phá toán học mới liên quan đến giả thuyết Poincaré.",
+            "Thành tựu này phản ánh năng lực giải quyết vấn đề toán học lý thuyết ngày càng tăng của AI.",
+            "Nghiên cứu khoa học cơ bản đang ngày càng được hỗ trợ mạnh mẽ bởi các mô hình AI."
           ],
-          "why_it_matters_en": "Classified intelligence scrutiny highlights how semiconductor manufacturing has become a critical frontline issue in global national security.",
-          "why_it_matters_vi": "Phiên điều trần tình báo tuyệt mật phản ánh việc sản xuất chip bán dẫn hiện là mặt trận xung yếu gắn liền với an ninh quốc gia toàn cầu."
+          "why_it_matters_en": "Demonstrating AI mastery over complex theoretical mathematics validates the potential of frontier models for pure scientific discovery.",
+          "why_it_matters_vi": "Việc AI chinh phục các bài toán lý thuyết phức tạp khẳng định tiềm năng to lớn của các mô hình tiên tiến trong việc thúc đẩy khám phá khoa học thuần túy."
         },
         {
-          "id": "846bcd5962e827fb",
+          "id": "c240a33fe4ed1ce4",
           "topic_id": "ai",
           "rank": 5,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
           "image_url": null,
-          "published_at": "2026-12-04T21:53:00+00:00",
+          "published_at": "2026-12-05T14:34:28+00:00",
           "read_minutes": 1,
-          "title_en": "Nvidia Plunge Triggers Broader AI Selloff, Wiping Out Wall Street Gains",
-          "title_vi": "Cổ phiếu Nvidia lao dốc kéo tụt nhóm AI, xóa sạch đà tăng Phố Wall",
-          "summary_en": "Wall Street suffered sharp weekly losses as steep declines in Nvidia and other prominent artificial intelligence stocks erased all weekly market advances. Investor sentiment soured rapidly following revelations of regulatory reporting delays and persistent congressional pressure on AI leadership. The tech-heavy retreat demonstrates the outsized influence mega-cap semiconductor companies hold over broader financial indices during turbulent trading periods.",
-          "summary_vi": "Thị trường Phố Wall ghi nhận đợt giảm điểm mạnh khi sự sụt dốc của Nvidia và nhóm cổ phiếu trí tuệ nhân tạo đã xóa sạch toàn bộ mức tăng đạt được trong tuần. Tâm lý nhà đầu tư xấu đi nhanh chóng sau thông tin Nvidia chậm nộp báo cáo tài chính và áp lực điều trần liên tục từ quốc hội Mỹ. Sự thoái lui của nhóm công nghệ cho thấy tầm ảnh hưởng chi phối của các tập đoàn bán dẫn đối với toàn bộ thị trường tài chính.",
+          "title_en": "Google and Mozilla Move to Drop Encryption Standard After NSA Warning",
+          "title_vi": "Google và Mozilla loại bỏ tiêu chuẩn mã hóa sau cảnh báo từ NSA",
+          "summary_en": "Tech giants Google and Mozilla are taking steps to abandon a widely used cryptographic standard following security guidance issued by the National Security Agency.\n\nThe coordinated shift reflects mounting urgency across major web platforms to preemptively defend against potential cryptographic attacks and technological obsolescence.",
+          "summary_vi": "Các tập đoàn công nghệ Google và Mozilla đang chuẩn bị loại bỏ một tiêu chuẩn mật mã được sử dụng rộng rãi theo sau cảnh báo từ Cơ quan An ninh Quốc gia Mỹ (NSA).\n\nĐộng thái phối hợp này phản ánh sự cấp bách trên các nền tảng web nhằm chủ động phòng ngừa các cuộc tấn công giải mã và sự lỗi thời của công nghệ bảo mật.",
           "key_points_en": [
-            "Nvidia and peer AI stocks suffered sharp drops during market trading.",
-            "The tech selloff completely erased Wall Street's cumulative weekly gains.",
-            "Investor anxiety over governance and regulatory risks triggered the decline."
+            "Google and Mozilla are phasing out a widely deployed cryptographic standard.",
+            "The decision follows security warnings issued by the NSA.",
+            "Major web infrastructure providers are tightening security against evolving threats."
           ],
           "key_points_vi": [
-            "Cổ phiếu Nvidia và các công ty AI sụt giảm nghiêm trọng trong các phiên giao dịch.",
-            "Làn sóng bán tháo đã xóa sạch hoàn toàn mức tăng điểm tuần qua của Phố Wall.",
-            "Tâm lý lo ngại về rủi ro pháp lý và quản trị đã châm ngòi cho sự sụt giảm."
+            "Google và Mozilla đang tiến hành loại bỏ một tiêu chuẩn mật mã phổ biến.",
+            "Quyết định này được đưa ra sau các cảnh báo an ninh từ cơ quan NSA.",
+            "Các nhà cung cấp hạ tầng web đang khẩn trương gia cố bảo mật trước các mối đe dọa mới."
           ],
-          "why_it_matters_en": "Widespread market reliance on AI valuations means operational and legal troubles at top chipmakers directly impact global financial stability.",
-          "why_it_matters_vi": "Sự phụ thuộc của thị trường vào nhóm AI khiến mọi rắc rối pháp lý tại các hãng chip đầu ngành đều có thể đe dọa sự ổn định tài chính toàn cầu."
+          "why_it_matters_en": "Coordinated deprecation of legacy encryption by browser leaders directly protects billions of internet users worldwide against emerging cyber vulnerabilities.",
+          "why_it_matters_vi": "Hành động loại bỏ chuẩn mã hóa cũ của các nhà phát triển trình duyệt lớn giúp bảo vệ hàng tỷ người dùng Internet toàn cầu trước nguy cơ bị giải mã."
         },
         {
-          "id": "1fb2cea5cbc6154e",
+          "id": "bb20c64aa6efe5a6",
           "topic_id": "ai",
           "rank": 6,
           "source_name": "TechCrunch",
-          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2ZKVTBSM2ktcm9rYm1mQlV2YjJ6Z1hKR015d3RtNHV5MjUzX3lfRTB2SWxKMkRyMTR2Yld3U0FhLWZvWFExeHhDZkllNFlvUlZBUlp1ZjJWWVUyVkxONTY2V1VFTUtNSElSM1BsTUhld2lSTzJkS1JwUmpFT0w4WXljS1JtcG8tNUYtRnBfWFhnTnZLSURMM2hwMzJPcnp5Q0VqWXV3OHo?oc=5",
           "image_url": null,
-          "published_at": "2026-12-05T00:14:47+00:00",
+          "published_at": "2026-12-05T18:51:03+00:00",
           "read_minutes": 1,
-          "title_en": "OpenAI Annualized Revenue Reportedly Reaches $50 Billion",
-          "title_vi": "Doanh thu thường niên quy năm của OpenAI chạm mốc 50 tỷ USD",
-          "summary_en": "OpenAI has reportedly seen its annualized revenue hover near the 50 billion dollar threshold, highlighting historic commercial monetization across generative AI tools and enterprise partnerships. The massive figure reflects accelerating adoption of advanced machine learning models by commercial clients and consumers worldwide. Despite headwinds facing hardware providers, software-driven generative AI deployments continue to demonstrate robust monetization momentum.",
-          "summary_vi": "Doanh thu thường niên quy năm của OpenAI được cho là đã tiệm cận mốc 50 tỷ USD, phản ánh năng lực thương mại hóa lịch sử của các công cụ AI tạo sinh và quan hệ đối tác doanh nghiệp. Con số khổng lồ này cho thấy sự mở rộng áp dụng nhanh chóng của các mô hình học máy trên toàn thế giới. Bất chấp những thách thức mà nhóm phần cứng đang đối mặt, các giải pháp AI tạo sinh phần mềm vẫn chứng minh đà tăng trưởng doanh thu vượt bậc.",
+          "title_en": "YouTube Cuts Fully AI-Generated Music From Subscription Payouts",
+          "title_vi": "YouTube dừng trả tiền gói thuê bao cho các bản nhạc hoàn toàn bằng AI",
+          "summary_en": "YouTube announced it is cutting off fully AI-generated tracks from receiving payouts from its subscription service pools.\n\nThe policy shift aims to protect human musicians and balance royalty distributions on the streaming platform as AI content floods digital media libraries.",
+          "summary_vi": "YouTube thông báo sẽ ngừng chi trả doanh thu từ gói thuê bao người dùng cho các bài hát được tạo ra hoàn toàn bằng trí tuệ nhân tạo.\n\nSự thay đổi chính sách này nhằm bảo vệ các nghệ sĩ và cân bằng nguồn phân bổ tiền bản quyền trên nền tảng trong bối cảnh âm nhạc AI xuất hiện ngày một nhiều.",
           "key_points_en": [
-            "OpenAI's annualized revenue reportedly hovers around $50 billion.",
-            "The figure signals rapid enterprise adoption of commercial AI services.",
-            "Generative AI demand remains strong despite market turbulence elsewhere."
+            "YouTube is barring completely AI-generated tracks from subscription revenue pools.",
+            "The decision addresses concerns over automated content saturating streaming platforms.",
+            "The rule reshapes financial incentives for purely synthetic digital media."
           ],
           "key_points_vi": [
-            "Doanh thu quy năm của OpenAI được báo cáo dao động quanh mức 50 tỷ USD.",
-            "Con số này phản ánh tốc độ ứng dụng mạnh mẽ các dịch vụ AI trong doanh nghiệp.",
-            "Nhu cầu AI tạo sinh vẫn vững vàng bất chấp biến động ở các mảng thị trường khác."
+            "YouTube ngừng chia sẻ doanh thu gói thuê bao cho nhạc tạo hoàn toàn bằng AI.",
+            "Quyết định giải quyết lo ngại về việc nội dung tự động tràn lan trên nền tảng phát trực tuyến.",
+            "Quy định mới làm thay đổi cơ chế kiếm tiền từ các sản phẩm truyền thông tổng hợp."
           ],
-          "why_it_matters_en": "Achieving unprecedented revenue scale proves that enterprise AI investment is translating into massive, viable commercial business models.",
-          "why_it_matters_vi": "Đạt quy mô doanh thu kỷ lục chứng minh rằng các khoản đầu tư cho AI của doanh nghiệp đang chuyển hóa thành những mô hình kinh doanh vô cùng giá trị."
+          "why_it_matters_en": "This policy sets an important industry benchmark for how digital media platforms compensate human artists versus AI-generated creations.",
+          "why_it_matters_vi": "Chính sách này tạo ra tiền lệ quan trọng trong ngành về cách các nền tảng trực tuyến phân định thù lao giữa nghệ sĩ con người và tác phẩm AI."
+        },
+        {
+          "id": "050069c6c947d11e",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+          "published_at": "2026-12-05T15:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Odyssey CEO Advocates Video-Trained World Models for Robotics",
+          "title_vi": "CEO Odyssey đề xuất mô hình thế giới huấn luyện từ video cho robot",
+          "summary_en": "Oliver Cameron, CEO of AI startup Odyssey and a former autonomous driving executive, argued that traditional robotics development approaches have been fundamentally flawed.\n\nSpeaking at AWS re:Invent, Cameron stated that training AI world models directly on video represents the proper path to effectively control robots and mechanical devices in the real world.",
+          "summary_vi": "Oliver Cameron, CEO công ty AI Odyssey và cựu lãnh đạo mảng xe tự hành, cho rằng các phương pháp chế tạo robot truyền thống từ trước đến nay đã đi chệch hướng.\n\nPhát biểu tại hội nghị AWS re:Invent, ông khẳng định việc huấn luyện các mô hình thế giới bằng video là giải pháp đúng đắn để điều khiển robot và thiết bị cơ học ngoài đời thực.",
+          "key_points_en": [
+            "Odyssey CEO Oliver Cameron critiqued traditional robotics and autonomous driving development.",
+            "Odyssey builds AI world models trained on video to operate real-world machines.",
+            "The approach aims to replace conventional control systems with spatial video intelligence."
+          ],
+          "key_points_vi": [
+            "CEO Odyssey cho rằng cách tiếp cận robot và xe tự hành trước đây có nhiều hạn chế.",
+            "Odyssey đang xây dựng các mô hình thế giới huấn luyện từ video để vận hành máy móc.",
+            "Giải pháp này hướng tới việc dùng trí tuệ hình ảnh không gian để điều khiển thiết bị."
+          ],
+          "why_it_matters_en": "Shifting robotics toward video-trained world models could accelerate physical AI automation and reshape the development of embodied intelligent systems.",
+          "why_it_matters_vi": "Việc chuyển đổi sang mô hình thế giới từ video có thể đẩy nhanh tự động hóa AI thể nghiệm và định hình lại tương lai chế tạo robot thực tế."
+        },
+        {
+          "id": "a4909ba64b77c1c5",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
+          "published_at": "2026-12-05T22:46:47+00:00",
+          "read_minutes": 1,
+          "title_en": "Brooklyn Arts Venue Faces Backlash After Hosting Palantir Holiday Party",
+          "title_vi": "Trung tâm nghệ thuật tại Brooklyn bị phản đối vì tổ chức tiệc cho Palantir",
+          "summary_en": "Pioneer Works, a non-profit cultural venue in Red Hook, Brooklyn, issued an apology after facing intense backlash for hosting a holiday party for defense-tech firm Palantir.\n\nThe venue acknowledged Palantir's mission was misaligned with its own, but the fallout led to artist protests, an arrest, and the cancellation of its Press Play festival.",
+          "summary_vi": "Pioneer Works, trung tâm nghệ thuật phi lợi nhuận tại Red Hook, Brooklyn, đã phải lên tiếng xin lỗi sau khi chịu phản ứng dữ dội vì tổ chức tiệc cuối năm cho công ty công nghệ Palantir.\n\nCơ sở này thừa nhận sứ mệnh của Palantir không phù hợp với mình, song sự việc đã dẫn đến làn sóng phản đối từ các nghệ sĩ, một vụ bắt giữ và việc hủy bỏ lễ hội Press Play.",
+          "key_points_en": [
+            "Pioneer Works apologized for hosting a private holiday gathering for Palantir.",
+            "The venue stated Palantir's mission did not align with its organizational values.",
+            "Backlash caused artist boycotts and the cancellation of an arts festival."
+          ],
+          "key_points_vi": [
+            "Pioneer Works xin lỗi vì tổ chức tiệc cuối năm cho công ty công nghệ Palantir.",
+            "Địa điểm này thừa nhận mục tiêu của Palantir không đồng điệu với giá trị của họ.",
+            "Sự việc dẫn đến làn sóng tẩy chay từ nghệ sĩ và việc hủy bỏ một lễ hội nghệ thuật."
+          ],
+          "why_it_matters_en": "The controversy highlights continuing cultural tensions between community institutions and tech defense contractors deeply involved in surveillance and government work.",
+          "why_it_matters_vi": "Vụ việc làm nổi bật mâu thuẫn văn hóa ngày càng tăng giữa các tổ chức cộng đồng và các nhà thầu công nghệ quốc phòng tham gia vào giám sát dữ liệu."
         },
         {
           "id": "26ee2ef8ec45b47a",
           "topic_id": "ai",
-          "rank": 7,
+          "rank": 9,
           "source_name": "AP News",
           "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
           "image_url": null,
           "published_at": "2026-12-05T03:18:00+00:00",
           "read_minutes": 1,
-          "title_en": "Trump Promotes Arizona AI Boom and Job Growth Amid Tech Scrutiny",
-          "title_vi": "Tổng thống Trump nhấn mạnh việc làm từ AI tại Arizona giữa tâm bão Nvidia",
-          "summary_en": "President Donald Trump highlighted expanding job creation tied to the artificial intelligence boom during a visit to Arizona, seeking to emphasize domestic economic advantages of computing infrastructure. The remarks arrived immediately after a difficult week of negative headlines and regulatory disputes for Nvidia and other chipmakers. The administration stressed domestic workforce development and manufacturing investment as core national priorities amid shifting tech headwinds.",
-          "summary_vi": "Tổng thống Donald Trump đã nhấn mạnh sự phát triển việc làm gắn liền với làn sóng bùng nổ trí tuệ nhân tạo trong chuyến thăm Arizona, nhằm khẳng định lợi ích kinh tế mà hạ tầng điện toán mang lại. Những phát biểu này diễn ra ngay sau một tuần đầy sóng gió với hàng loạt thông tin tiêu cực liên quan đến Nvidia. Chính quyền Mỹ tập trung nêu bật sự phát triển lực lượng lao động nội địa và sản xuất công nghệ cao như một ưu tiên quốc gia hàng đầu.",
+          "title_en": "Trump Highlights AI Job Growth in Arizona Amid Industry Headwinds",
+          "title_vi": "Ông Trump nhấn mạnh việc làm từ làn sóng AI tại Arizona",
+          "summary_en": "Donald Trump highlighted employment growth tied to the artificial intelligence boom during remarks in Arizona, pointing to expanding tech sector investments.\n\nThe appearance followed a challenging week of political and financial headlines for leading chipmaker Nvidia, highlighting the political significance of AI infrastructure projects.",
+          "summary_vi": "Ông Donald Trump đã nhấn mạnh sự gia tăng việc làm gắn liền với làn sóng trí tuệ nhân tạo trong chuyến thăm Arizona, chỉ ra các khoản đầu tư mở rộng trong lĩnh vực công nghệ.\n\nPhát biểu này diễn ra sau một tuần đầy sóng gió đối với nhà sản xuất chip Nvidia, cho thấy tầm quan trọng chính trị của các dự án hạ tầng AI.",
           "key_points_en": [
-            "Trump highlighted AI-driven employment opportunities during an Arizona appearance.",
-            "The event followed consecutive days of bruising news headlines for Nvidia.",
-            "The speech emphasized domestic economic growth fueled by technology investments."
+            "Donald Trump pointed to AI-driven job creation during a visit to Arizona.",
+            "The comments came after a week of intense scrutiny and headwinds for Nvidia.",
+            "AI infrastructure investment continues to be a central political talking point."
           ],
           "key_points_vi": [
-            "Ông Trump nhấn mạnh cơ hội việc làm từ AI trong chuyến công du tại Arizona.",
-            "Sự kiện diễn ra sau một tuần đầy tin tức bất lợi đối với hãng chip Nvidia.",
-            "Bài phát biểu tập trung vào tăng trưởng kinh tế nội địa nhờ đầu tư công nghệ cao."
+            "Ông Donald Trump nhấn mạnh việc làm do AI tạo ra trong chuyến thăm Arizona.",
+            "Tuyên bố diễn ra sau một tuần đầy khó khăn và áp lực pháp lý bủa vây Nvidia.",
+            "Đầu tư hạ tầng AI tiếp tục là chủ đề trọng tâm trong các thông điệp kinh tế chính trị."
           ],
-          "why_it_matters_en": "Political leaders are leveraging AI job creation to maintain public support for domestic tech expansion despite corporate controversies.",
-          "why_it_matters_vi": "Giới chính khách đang tận dụng việc làm từ AI để duy trì sự ủng hộ của công chúng đối với công nghệ nội địa bất chấp tranh cãi thương mại."
+          "why_it_matters_en": "Political focus on domestic AI job creation emphasizes the geopolitical and economic stakes tied to maintaining leadership in advanced computing infrastructure.",
+          "why_it_matters_vi": "Sự chú ý của giới chính trị vào việc làm từ AI cho thấy tầm quan trọng chiến lược và kinh tế của việc duy trì vị thế dẫn đầu hạ tầng tính toán."
         },
         {
-          "id": "564bd247a402559a",
+          "id": "ddd365b84aab41d2",
           "topic_id": "ai",
-          "rank": 8,
+          "rank": 10,
           "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
-          "published_at": "2026-12-04T10:00:00+00:00",
+          "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
+          "published_at": "2026-12-04T13:10:00+00:00",
           "read_minutes": 1,
-          "title_en": "Anthropic Pushes Into Pharmaceuticals as AI Reshapes Drug Discovery",
-          "title_vi": "Anthropic mở rộng sang y dược khi AI cách mạng hóa nghiên cứu thuốc",
-          "summary_en": "Frontier AI developer Anthropic is aggressively expanding into the pharmaceutical industry, hiring specialized biologists and acquiring biotechnology companies to accelerate drug development. Chief Executive Dario Amodei has claimed artificial intelligence could transform major health conditions such as Alzheimer's disease and cardiovascular illnesses into relics of the past within a decade. The aggressive strategy aims to generate cheaper, highly effective therapeutics while challenging established pharmaceutical workflows.",
-          "summary_vi": "Hãng phát triển AI Anthropic đang đẩy mạnh mở rộng sang lĩnh vực dược phẩm bằng việc chiêu mộ các nhà sinh học và thâu tóm các công ty công nghệ sinh học nhằm tăng tốc điều chế thuốc. Giám đốc điều hành Dario Amodei khẳng định AI có thể biến các căn bệnh nguy hiểm như Alzheimer hay tim mạch thành quá khứ trong vòng chưa đầy một thập kỷ. Chiến lược này hướng tới việc tạo ra các phương pháp điều trị nhanh hơn với chi phí thấp hơn.",
+          "title_en": "Global Race Accelerates for Air-Breathing Satellites in Very Low Orbit",
+          "title_vi": "Cuộc đua toàn cầu chế tạo vệ tinh hút khí quyển ở quỹ đạo cực thấp",
+          "summary_en": "An international technology race is accelerating to deploy satellites into very low Earth orbit using innovative air-breathing electric engines that ingest thin atmospheric gas for propulsion.\n\nWhile DARPA is developing systems to counteract atmospheric drag, international competitors across Europe, India, and China are concurrently vying to launch the first operational systems.",
+          "summary_vi": "Cuộc đua công nghệ quốc tế đang tăng tốc nhằm triển khai các vệ tinh ở quỹ đạo Trái Đất cực thấp, ứng dụng động cơ điện hút khí quyển để làm lực đẩy.\n\nTrong khi cơ quan DARPA của Mỹ phát triển các hệ thống để khắc phục lực cản khí quyển, các đối thủ tại châu Âu, Ấn Độ và Trung Quốc cũng đang cạnh tranh để phóng vệ tinh đầu tiên.",
           "key_points_en": [
-            "Anthropic is recruiting biological researchers and buying biotech startups.",
-            "CEO Dario Amodei predicts AI could conquer major chronic diseases in under a decade.",
-            "The lab seeks to reinvent pharmaceutical discovery through deep neural networks."
+            "Nations are competing to operate satellites in very low Earth orbit using atmospheric drag solutions.",
+            "DARPA is developing an air-breathing electric engine to sustain low-altitude orbits.",
+            "Europe, India, and China are actively competing to launch similar satellite platforms."
           ],
           "key_points_vi": [
-            "Anthropic tích cực tuyển dụng nhà sinh học và thâu tóm các công ty công nghệ sinh học.",
-            "CEO Dario Amodei dự đoán AI có thể xóa sổ nhiều căn bệnh nan y trong một thập kỷ.",
-            "Công ty đặt mục tiêu tái định hình quy trình nghiên cứu dược phẩm truyền thống."
+            "Các quốc gia đang chạy đua vận hành vệ tinh ở quỹ đạo Trái Đất cực thấp.",
+            "DARPA đang phát triển động cơ điện hút không khí mỏng để duy trì quỹ đạo vệ tinh.",
+            "Châu Âu, Ấn Độ và Trung Quốc cũng đang tích cực tham gia vào cuộc cạnh tranh này."
           ],
-          "why_it_matters_en": "The convergence of advanced frontier AI and biotechnology could drastically compress drug discovery timelines and disrupt global healthcare.",
-          "why_it_matters_vi": "Sự kết hợp giữa AI tiên tiến và công nghệ sinh học có thể rút ngắn đáng kể thời gian tìm ra thuốc mới, tạo bước ngoặt cho y tế toàn cầu."
-        },
-        {
-          "id": "7ef0a0f5f7b78c4b",
-          "topic_id": "ai",
-          "rank": 9,
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
-          "published_at": "2026-12-04T10:00:00+00:00",
-          "read_minutes": 1,
-          "title_en": "Global Race Accelerates for Air-Breathing Engines in Very Low Earth Orbit",
-          "title_vi": "Cuộc đua toàn cầu chế tạo động cơ hút khí cho vệ tinh quỹ đạo siêu thấp",
-          "summary_en": "An international technology competition is intensifying to master very low Earth orbit using innovative air-breathing electric propulsion systems. Operating between 100 and 400 kilometers above the surface, these specialized spacecraft harvest atmospheric gases to counter severe drag and maintain orbit without burning up. Teams from the United States DARPA program, Europe, India, and China are all vying to deploy viable operational satellites in this uncrowded orbital realm.",
-          "summary_vi": "Cuộc đua công nghệ quốc tế đang trở nên quyết liệt nhằm làm chủ quỹ đạo Trái Đất siêu thấp bằng hệ thống động cơ đẩy điện hút khí tiên tiến. Hoạt động ở độ cao từ 100 đến 400 km, loại vệ tinh mới này sử dụng chính bầu khí quyển loãng làm lực đẩy để chống lại lực cản và duy trì quỹ đạo. Các kỹ sư từ DARPA của Mỹ, châu Âu, Ấn Độ và Trung Quốc đều đang chạy đua để phóng những vệ tinh vận hành thương mại đầu tiên.",
-          "key_points_en": [
-            "Engineers are developing air-breathing engines to survive very low Earth orbit.",
-            "Satellites in VLEO offer sharper imaging and faster data communications.",
-            "DARPA faces competitive development programs from Europe, India, and China."
-          ],
-          "key_points_vi": [
-            "Các kỹ sư đang chế tạo động cơ hút khí để hoạt động ở quỹ đạo Trái Đất siêu thấp.",
-            "Vệ tinh tại khu vực này cung cấp hình ảnh sắc nét hơn và kết nối mạng nhanh hơn.",
-            "Chương trình của DARPA đối mặt với sự cạnh tranh gay gắt từ châu Âu, Ấn Độ và Trung Quốc."
-          ],
-          "why_it_matters_en": "Sustained very low Earth orbit operations will unlock superior imaging, high-speed connectivity, and strategic aerospace advantages.",
-          "why_it_matters_vi": "Việc duy trì vệ tinh tại quỹ đạo siêu thấp sẽ mở khóa khả năng chụp ảnh sắc nét, truyền dữ liệu tốc độ cao và vị thế chiến lược trong không gian."
+          "why_it_matters_en": "Operating in very low Earth orbit allows faster telecommunications and higher-resolution imaging, marking a strategic frontier for space technology.",
+          "why_it_matters_vi": "Vận hành vệ tinh ở quỹ đạo cực thấp mang lại khả năng truyền thông nhanh hơn và ảnh chụp độ phân giải cao hơn, mở ra mặt trận chiến lược trong công nghệ vũ trụ."
         }
       ]
     },
@@ -259,191 +285,113 @@
       "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
       "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
       "accent_hex": "#7C3AED",
-      "overview_en": "Today's space developments focus on lunar exploration milestones, from Artemis crew vehicle inspections and Italian partnership plans to commercial lunar lander reviews, alongside ongoing Mars rover operations.",
-      "overview_vi": "Các diễn biến không gian hôm nay tập trung vào các cột mốc thám hiểm Mặt Trăng, từ công tác kiểm tra tàu Orion của phi hành đoàn Artemis và hợp tác căn cứ với Ý, đến tàu đổ bộ thương mại và hoạt động thám hiểm Sao Hỏa.",
-      "article_count": 7,
+      "overview_en": "Today's space science updates highlight critical national security orbital launches, new insights into exoplanet habitability, and reflections on foundational deep-space exploration milestones.",
+      "overview_vi": "Các điểm tin khoa học vũ trụ hôm nay tập trung vào đợt phóng vệ tinh quỹ đạo mới, hiểu biết mới về khí quyển ngoại hành tinh và nhìn lại cột mốc quan trọng trong thám hiểm không gian.",
+      "article_count": 4,
       "articles": [
         {
-          "id": "5662d75a15971a2a",
+          "id": "34d50c8ae84fde77",
           "topic_id": "space",
           "rank": 1,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
-          "published_at": "2026-12-04T17:19:39+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+          "published_at": "2026-12-06T02:37:57+00:00",
           "read_minutes": 1,
-          "title_en": "Artemis III Astronauts Inspect Orion Capsule Ahead of Crucial Orbital Test Mission",
-          "title_vi": "Phi hành đoàn Artemis III kiểm tra tàu Orion chuẩn bị cho nhiệm vụ thử nghiệm quỹ đạo",
-          "summary_en": "NASA and European Space Agency astronauts assigned to the Artemis III mission recently inspected window panels of the Orion spacecraft. The team includes NASA astronauts Randy Bresnick, Frank Rubio, and Andre Douglas, alongside ESA astronaut Luca Parmitano.\n\nDuring Artemis III, the crew will conduct essential rendezvous and docking tests with lunar lander systems in low Earth orbit. These trials will validate critical operational capabilities required before astronauts embark on lunar surface landings during Artemis IV.",
-          "summary_vi": "Các phi hành gia thuộc NASA và Cơ quan Vũ trụ Châu Âu (ESA) tham gia sứ mệnh Artemis III vừa tiến hành kiểm tra tấm cửa sổ của tàu vũ trụ Orion. Đội bay bao gồm các phi hành gia NASA Randy Bresnick, Frank Rubio, Andre Douglas cùng phi hành gia ESA Luca Parmitano.\n\nTrong khuôn khổ sứ mệnh Artemis III, phi hành đoàn sẽ thực hiện các thử nghiệm tiếp cận và ghép nối then chốt với hệ thống đổ bộ Mặt Trăng ở quỹ đạo thấp của Trái Đất. Các thử nghiệm này sẽ hoàn thiện năng lực cần thiết trước khi đưa người hạ cánh xuống bề mặt Mặt Trăng ở nhiệm vụ Artemis IV.",
+          "title_en": "SpaceX Launches Classified NROL-132 Reconnaissance Satellites for US Spy Agency",
+          "title_vi": "SpaceX phóng loạt vệ tinh do thám mật NROL-132 cho Cơ quan Trinh sát Quốc gia Mỹ",
+          "summary_en": "A SpaceX Falcon 9 rocket successfully launched another batch of classified reconnaissance satellites for the U.S. National Reconnaissance Office from Vandenberg Space Force Base in California. The rocket lifted off from Space Launch Complex 4 East at 4 p.m. EST on December 5, 2026, propelling the classified NROL-132 mission into space.\n\nShortly after launching the spacecraft, the Falcon 9 first-stage booster landed safely on the deck of a SpaceX drone ship in the ocean. This mission is designed to expand the growing constellation of intelligence satellites in low Earth orbit, enabling more frequent surveillance of various regions across the globe.",
+          "summary_vi": "Tên lửa Falcon 9 của SpaceX vừa phóng thành công một lô vệ tinh mật mới cho Cơ quan Trinh sát Quốc gia Hoa Kỳ từ Căn cứ Lực lượng Không gian Vandenberg ở bang California. Tên lửa rời bệ phóng tại Tổ hợp phóng 4 Đông vào lúc 4 giờ chiều ngày 5 tháng 12 năm 2026 mang theo sứ mệnh NROL-132 vào quỹ đạo.\n\nSau khi thực hiện nhiệm vụ đưa tải trọng bay lên không gian, tầng thứ nhất của tên lửa Falcon 9 đã hạ cánh an toàn xuống boong tàu không người lái của SpaceX. Đợt phóng này nhằm tiếp tục mở rộng chòm vệ tinh trinh sát ngày càng lớn ở quỹ đạo tầm thấp của Trái Đất, cung cấp khả năng giám sát thường xuyên hơn trên toàn cầu.",
           "key_points_en": [
-            "Astronauts from NASA and ESA inspected window panels on the Orion spacecraft.",
-            "Artemis III will execute rendezvous and docking demonstrations with lunar landers in low Earth orbit.",
-            "The mission serves as a critical prerequisite prior to surface landings scheduled for Artemis IV."
+            "SpaceX launched the classified NROL-132 mission using a Falcon 9 rocket from Vandenberg Space Force Base.",
+            "The rocket's first stage successfully touched down on a SpaceX drone ship shortly after liftoff.",
+            "The mission expands a low Earth orbit constellation delivering frequent surveillance of global locations."
           ],
           "key_points_vi": [
-            "Các phi hành gia NASA và ESA đã kiểm tra tấm cửa sổ trên tàu vũ trụ Orion.",
-            "Artemis III sẽ thực hiện các bài diễn tập tiếp cận và ghép nối với tàu đổ bộ ở quỹ đạo thấp.",
-            "Nhiệm vụ là bước chuẩn bị then chốt trước khi hạ cánh xuống bề mặt Mặt Trăng tại sứ mệnh Artemis IV."
+            "SpaceX phóng thành công sứ mệnh mật NROL-132 bằng tên lửa Falcon 9 từ Căn cứ Không gian Vandenberg.",
+            "Tầng một của tên lửa đã hạ cánh an toàn xuống tàu không người lái của SpaceX ngay sau khi phóng.",
+            "Sứ mệnh giúp mở rộng chòm vệ tinh quỹ đạo thấp nhằm tăng tần suất giám sát các khu vực trên toàn cầu."
           ],
-          "why_it_matters_en": "Validating docking procedures in orbit ensures crew safety and spacecraft reliability for future crewed landings on the Moon.",
-          "why_it_matters_vi": "Kiểm chứng quy trình ghép nối trên quỹ đạo giúp đảm bảo an toàn và độ tin cậy cho các sứ mệnh đưa phi hành gia hạ cánh xuống Mặt Trăng."
+          "why_it_matters_en": "The launch strengthens national intelligence capabilities with an expanded low Earth orbit surveillance network.",
+          "why_it_matters_vi": "Đợt phóng giúp tăng cường mạng lưới vệ tinh do thám quỹ đạo tầm thấp phục vụ nhu cầu giám sát quốc tế."
         },
         {
-          "id": "1afb268b87837776",
+          "id": "02d11dd83be7358e",
           "topic_id": "space",
           "rank": 2,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
-          "published_at": "2026-12-04T15:22:27+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/BLFHpM3BRmb3FWrmK2CuPi-1920-80.jpg",
+          "published_at": "2026-12-05T11:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "NASA and Italy Announce Joint Update on Moon Base Architectural Plans",
-          "title_vi": "NASA và Ý chuẩn bị công bố cập nhật kế hoạch xây dựng căn cứ trên Mặt Trăng",
-          "summary_en": "NASA will join Italian Space Day hosted by the Embassy of Italy in Washington to present updates on establishing a sustained human presence on the lunar surface. The initiative highlights collaborative efforts between international space agencies and commercial partners.\n\nNASA Administrator Jared Isaacman and Italian Ambassador Marco Peronaci will deliver remarks highlighting bilateral cooperation. In addition, Moon Base program manager Carlos Garcia-Galan will present detailed updates alongside the Italian Space Agency.",
-          "summary_vi": "NASA sẽ tham dự Ngày Không gian Ý do Đại sứ quán Ý tại Washington tổ chức để chia sẻ tiến độ thiết lập sự hiện diện bền vững trên Mặt Trăng. Sáng kiến này nhấn mạnh sự phối hợp giữa các cơ quan vũ trụ quốc tế và các đối tác thương mại.\n\nLãnh đạo NASA Jared Isaacman và Đại sứ Ý Marco Peronaci sẽ phát biểu về mối quan hệ hợp tác song phương. Ngoài ra, người phụ trách chương trình Căn cứ Mặt Trăng Carlos Garcia-Galan sẽ cùng Cơ quan Vũ trụ Ý cập nhật kế hoạch chi tiết.",
+          "title_en": "Hazy Atmospheres on Distant Exoplanets Could Foster Chemistry for Alien Life",
+          "title_vi": "Khí quyển mờ đục trên các ngoại hành tinh có thể thúc đẩy sự sống phát triển",
+          "summary_en": "Astronomers have observed thousands of exoplanets beyond our solar system, but thick atmospheric haze resembling soot has long prevented telescopes from viewing surface terrain. Because studying surfaces provides crucial details regarding composition and habitability, this obscuring smog has historically frustrated planetary scientists.\n\nHowever, an international team of scientists now suggests that this atmospheric haze may not merely be an obstacle. Instead, the persistent smog could actively contribute to planetary habitability by offering essential chemical clues and potentially driving the organic chemistry necessary to support extraterrestrial life.",
+          "summary_vi": "Các nhà thiên văn học đã quan sát được hàng nghìn hành tinh ngoài hệ Mặt Trời, nhưng lớp sương mù hoặc muội than dày đặc trong khí quyển đã che khuất bề mặt của chúng. Việc không thể quan sát địa hình khiến các nhà khoa học gặp nhiều khó khăn trong việc xác định thành phần cấu tạo cũng như khả năng hỗ trợ sự sống.\n\nTuy nhiên, nghiên cứu mới từ một nhóm nhà khoa học quốc tế chỉ ra rằng lớp sương mù này có thể mang lại những manh mối quan trọng. Chúng thậm chí còn đóng góp vào khả năng sinh sống của hành tinh bằng cách thúc đẩy các phản ứng hóa học tiền đề nuôi dưỡng sự sống.",
           "key_points_en": [
-            "NASA leadership and Italy's Ambassador will outline joint lunar base initiatives in Washington.",
-            "Discussions include technical presentations by NASA and the Italian Space Agency.",
-            "The collaboration supports plans for a sustained human presence on the lunar surface."
+            "Thick atmospheric haze has long prevented astronomers from clearly observing the surfaces of distant exoplanets.",
+            "Surface observations are essential to determine the chemical composition and habitability of distant worlds.",
+            "New research reveals that the atmospheric haze itself may help fuel chemical processes that foster life."
           ],
           "key_points_vi": [
-            "Lãnh đạo NASA và Đại sứ Ý sẽ thảo luận về các sáng kiến chung xây dựng căn cứ Mặt Trăng tại Washington.",
-            "Chương trình bao gồm báo cáo kỹ thuật từ NASA và Cơ quan Vũ trụ Ý.",
-            "Hợp tác song phương hướng tới duy trì sự hiện diện lâu dài của con người trên bề mặt Mặt Trăng."
+            "Lớp sương mù dày đặc trong khí quyển bấy lâu nay cản trở việc quan sát bề mặt các hành tinh ngoài hệ Mặt Trời.",
+            "Việc nghiên cứu bề mặt rất quan trọng để xác định thành phần địa chất và khả năng hỗ trợ sự sống.",
+            "Nghiên cứu mới cho thấy chính màn sương mù này có thể góp phần thúc đẩy các phản ứng hóa học tạo ra sự sống."
           ],
-          "why_it_matters_en": "International partnerships are fundamental to sharing the technical, logistical, and financial requirements of long-term lunar infrastructure.",
-          "why_it_matters_vi": "Hợp tác quốc tế là yếu tố cốt lõi giúp san sẻ nguồn lực kỹ thuật, hậu cần và tài chính để xây dựng cơ sở hạ tầng lâu dài trên Mặt Trăng."
+          "why_it_matters_en": "The discovery transforms atmospheric haze from an observational hindrance into a potential indicator of life.",
+          "why_it_matters_vi": "Phát hiện này biến lớp sương mù khí quyển từ trở ngại quan sát thành dấu hiệu tiềm năng cho sự sống ngoài hành tinh."
         },
         {
-          "id": "79dba82fb43d907b",
+          "id": "f1056deec47d56b3",
           "topic_id": "space",
           "rank": 3,
           "source_name": "Space.com",
-          "source_url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/qsNd5bwC9LycqPx6UcgZU3-1920-80.webp",
-          "published_at": "2026-12-04T20:00:00+00:00",
+          "source_url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/BH47LZtAviugYSfdh6qvd3-1920-80.jpg",
+          "published_at": "2026-12-05T15:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Firefly Aerospace Completes Critical Design Review for 2029 Lunar South Pole Lander",
-          "title_vi": "Firefly Aerospace vượt qua đánh giá thiết kế quan trọng cho tàu đổ bộ Mặt Trăng năm 2029",
-          "summary_en": "Texas-based Firefly Aerospace has passed the critical design review for its Blue Ghost Mission 4 lunar lander. The milestone follows formal design assessments conducted alongside NASA and customer payload teams, moving the spacecraft closer to fabrication.\n\nBlue Ghost Mission 4 is scheduled to touch down at the lunar south pole in 2029 under NASA's Commercial Lunar Payload Services initiative. The mission is backed by a 176.7 million dollar contract awarded in 2025 to support scientific exploration linked to the Artemis campaign.",
-          "summary_vi": "Công ty Firefly Aerospace tại Texas đã hoàn thành kỳ đánh giá thiết kế quan trọng (CDR) cho tàu đổ bộ Blue Ghost Mission 4. Cột mốc này đạt được sau các cuộc thẩm định cùng NASA và các khách hàng gửi trọng tải, đưa tàu tiến gần hơn tới giai đoạn chế tạo.\n\nTàu Blue Ghost 4 dự kiến đáp xuống vùng cực nam Mặt Trăng vào năm 2029 theo chương trình Dịch vụ Trọng tải Mặt Trăng Thương mại (CLPS) của NASA. Sứ mệnh được hỗ trợ bởi hợp đồng trị giá 176,7 triệu USD trao năm 2025 nhằm phục vụ thám hiểm khoa học cho chiến dịch Artemis.",
+          "title_en": "Astrophysicists Continue Quest to Unravel the Enigma of Fast Radio Bursts",
+          "title_vi": "Các nhà vật lý thiên văn tiếp tục giải mã bí ẩn về chớp sóng vô tuyến",
+          "summary_en": "Fast radio bursts, or FRBs, remain among the most puzzling mysteries in modern astrophysics. These intense cosmic signals release as much energy in a single millisecond as the Sun radiates across three full days. Discovered in 2007 by astronomer Duncan Lorimer and student David Narkevic in Australian Parkes telescope archival data, they have astonished researchers ever since.\n\nWhile the universe features more energetic events like supernovae and gamma-ray bursts from dying stars or neutron-star mergers, FRBs stand apart. Scientists are still actively investigating what extreme astrophysical mechanisms can generate such enormous energy in an ultra-short burst.",
+          "summary_vi": "Chớp sóng vô tuyến (FRB) hiện là một trong những bí ẩn vật lý thiên văn lớn nhất của thời đại chúng ta. Mỗi đợt bùng phát FRB chỉ kéo dài một phần nghìn giây nhưng giải phóng lượng năng lượng tương đương với năng lượng Mặt Trời phát ra trong suốt ba ngày. Hiện tượng này được nhà thiên văn Duncan Lorimer và cộng sự phát hiện năm 2007 từ dữ liệu của kính viễn vọng Parkes tại Úc.\n\nMặc dù vũ trụ có những hiện tượng mạnh hơn như vụ nổ siêu tân tinh hay vụ nổ tia gamma từ sao chết và sáp nhập sao neutron, FRB vẫn là điều độc nhất vô nhị. Câu hỏi lớn nhất vẫn là hiện tượng nào có thể tạo ra năng lượng khổng lồ trong tích tắc như vậy.",
           "key_points_en": [
-            "Firefly Aerospace completed the critical design review for Blue Ghost Mission 4.",
-            "The spacecraft is scheduled to launch toward the moon's south pole in 2029.",
-            "The venture is financed via a $176.7 million NASA Commercial Lunar Payload Services contract."
+            "A typical fast radio burst discharges as much energy in a millisecond as our sun produces over three full days.",
+            "FRBs were first identified in 2007 from archival data collected by the Parkes radio telescope in Australia.",
+            "Scientists continue searching for the cosmic mechanism capable of generating such immense bursts of energy."
           ],
           "key_points_vi": [
-            "Firefly Aerospace đã vượt qua đánh giá thiết kế quan trọng cho tàu Blue Ghost Mission 4.",
-            "Con tàu dự kiến sẽ phóng tới vùng cực nam của Mặt Trăng vào năm 2029.",
-            "Dự án được tài trợ thông qua hợp đồng CLPS trị giá 176,7 triệu USD từ NASA."
+            "Một chớp sóng vô tuyến trung bình phát ra năng lượng trong một phần nghìn giây bằng Mặt Trời phát ra trong ba ngày.",
+            "Hiện tượng FRB lần đầu tiên được phát hiện vào năm 2007 từ dữ liệu lưu trữ của kính viễn vọng vô tuyến Parkes tại Úc.",
+            "Các nhà khoa học vẫn đang nỗ lực giải mã cơ chế vũ trụ có thể giải phóng năng lượng khổng lồ trong tích tắc."
           ],
-          "why_it_matters_en": "Commercial landers offer cost-effective platforms to deploy science instruments and scout resource-rich polar landing zones on the Moon.",
-          "why_it_matters_vi": "Các tàu đổ bộ thương mại mang lại giải pháp chi phí hiệu quả để triển khai thiết bị khoa học và khảo sát các vùng giàu tài nguyên ở cực Mặt Trăng."
+          "why_it_matters_en": "Solving the mystery of FRBs could reveal previously unknown extreme physical processes operating in our universe.",
+          "why_it_matters_vi": "Giải mã bí ẩn chớp sóng vô tuyến có thể mở ra hiểu biết hoàn toàn mới về các quá trình vật lý cực hạn trong vũ trụ."
         },
         {
-          "id": "0794573f4f62bab5",
+          "id": "af6b3af45a2e4502",
           "topic_id": "space",
           "rank": 4,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-          "image_url": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
-          "published_at": "2026-12-04T15:01:22+00:00",
-          "read_minutes": 1,
-          "title_en": "Worldwide Volunteer Network Proves Feasibility of Tracking Deep-Space Artemis Flights",
-          "title_vi": "Mạng lưới tình nguyện viên toàn cầu chứng minh khả năng theo dõi tàu không gian Artemis",
-          "summary_en": "Data evaluated from the Artemis II flight tracking campaign demonstrates that independent tracking organizations worldwide can monitor crewed spacecraft beyond low Earth orbit. The analysis highlights the viability of augmenting primary NASA ground networks with decentralized ground observers.\n\nAs space agencies pursue sustained deep-space operations and a permanent lunar presence, volunteer observations offer viable telemetry support. These external tracking assets can provide supplementary coverage and resilience as deep-space traffic increases.",
-          "summary_vi": "Dữ liệu phân tích từ chiến dịch theo dõi sứ mệnh Artemis II cho thấy các tổ chức độc lập trên thế giới có thể bám sát tàu vũ trụ có người lái bên ngoài quỹ đạo tầm thấp. Kết quả chỉ ra tiềm năng bổ trợ mạng lưới giám sát mặt đất của NASA bằng các trạm quan sát phân tán.\n\nTrong bối cảnh mở rộng các chuyến bay vào không gian sâu và hướng tới hiện diện thường trực trên Mặt Trăng, dữ liệu tình nguyện mang lại nguồn hỗ trợ viễn thám hữu ích, giúp tăng cường độ bao phủ và tính an toàn khi mật độ tàu vũ trụ tăng lên.",
-          "key_points_en": [
-            "Volunteer organizations globally succeeded in tracking crewed spacecraft beyond low Earth orbit.",
-            "Data came from monitoring efforts during the deep-space Artemis II mission.",
-            "External ground tracking networks offer valuable secondary tracking for future exploration."
-          ],
-          "key_points_vi": [
-            "Các tổ chức tình nguyện trên toàn cầu đã theo dõi thành công tàu vũ trụ có người lái ngoài quỹ đạo thấp.",
-            "Dữ liệu thu được từ chiến dịch theo dõi trong hành trình không gian sâu của Artemis II.",
-            "Mạng lưới mặt đất độc lập đem lại phương án giám sát dự phòng giá trị cho các chuyến bay tương lai."
-          ],
-          "why_it_matters_en": "Decentralized tracking helps alleviate strain on specialized deep-space communication networks as missions expand.",
-          "why_it_matters_vi": "Mạng lưới theo dõi phân tán giúp giảm tải áp lực cho các trạm viễn thông không gian sâu chuyên dụng khi số lượng nhiệm vụ ngày càng tăng."
-        },
-        {
-          "id": "853a0b17dc2de805",
-          "topic_id": "space",
-          "rank": 5,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
-          "published_at": "2026-12-05T00:20:06+00:00",
-          "read_minutes": 1,
-          "title_en": "NASA's Curiosity Rover Documents Martian Terrain After Drive on Sol 5091",
-          "title_vi": "Robot Curiosity của NASA chụp ảnh địa hình Sao Hỏa sau chuyến di chuyển ở Sol 5091",
-          "summary_en": "NASA's Curiosity Mars rover captured new twilight imagery using its Mars Descent Imager instrument following a 79-foot drive on December 2, 2026. The drive took place on Sol 5091 of the Mars Science Laboratory mission.\n\nThe downward-looking camera documented immediate surface features across a 36-inch field of view shortly after the traverse. The data assists mission scientists in examining bedrock properties and charting safe driving routes across the Martian landscape.",
-          "summary_vi": "Robot thám hiểm Curiosity của NASA vừa chụp các bức ảnh hoàng hôn mới bằng camera MARDI sau chuyến di chuyển dài 24 mét vào ngày 2 tháng 12 năm 2026. Chuyến đi diễn ra vào Sol 5091, đánh dấu ngày thứ 5.091 của sứ mệnh trên Sao Hỏa.\n\nCamera hướng xuống mặt đất đã ghi nhận đặc điểm địa hình trong phạm vi khoảng 36 inch ngay sau khi kết thúc hành trình. Dữ liệu này giúp các nhà khoa học phân tích nền đá và lập lộ trình di chuyển an toàn cho robot trên bề mặt hành tinh đỏ.",
-          "key_points_en": [
-            "Curiosity traveled 79 feet on Mars during Sol 5091 of its ongoing exploration mission.",
-            "The Mars Descent Imager captured twilight terrain imagery following the drive.",
-            "Surface pictures provide crucial data for geological analysis and navigational planning."
-          ],
-          "key_points_vi": [
-            "Curiosity đã di chuyển quãng đường 24 mét trên Sao Hỏa trong ngày thứ 5.091 của sứ mệnh.",
-            "Camera MARDI đã chụp ảnh địa hình lúc chạng vạng ngay sau khi hoàn thành lộ trình.",
-            "Hình ảnh bề mặt cung cấp dữ liệu thiết yếu phục vụ phân tích địa chất và dẫn đường an toàn."
-          ],
-          "why_it_matters_en": "Curiosity's longevity provides sustained in-situ geological records, expanding understanding of past habitability on Mars.",
-          "why_it_matters_vi": "Sự bền bỉ của Curiosity cung cấp dữ liệu địa chất thực địa liên tục, mở rộng hiểu biết về môi trường sống trong quá khứ của Sao Hỏa."
-        },
-        {
-          "id": "2bafcadaa2498984",
-          "topic_id": "space",
-          "rank": 6,
-          "source_name": "SpaceNews",
-          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHpZbUhnaXBMMGg1Mi1CSFRhRGVoZTVrY2didzdHUDdRZGN5ZTczSzZaRVVUbmdHZGpKcnFScWo1dzhlcEVwVXJfZVZjVE9CR2ltc1ppLWlyVFMxUXcyRDk3MHNjVjI5RkxZaFBzcjNXRkZQNkFXUkFHQWxndzI0WHBTWGJrejlPQzVZZE9TNUNFS29IeTRCWEx6VUpBZlJpTTZJR0QxZU03b0c5TVE?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-04T12:00:00+00:00",
-          "read_minutes": 1,
-          "title_en": "Space Industry Policy Experts Urge Phased Approvals for Mega-Constellations to Curb Orbital Debris",
-          "title_vi": "Chuyên gia khuyến nghị phê duyệt theo giai đoạn các siêu chòm vệ tinh để ngăn rác vũ trụ",
-          "summary_en": "Policy analysts are urging regulatory bodies to adopt phased licensing for proposed massive satellite constellations such as Starmind. With operators proposing networks containing hundreds of thousands to a million satellites, experts highlight severe orbital congestion concerns.\n\nThe recommendations call for mandatory, enforceable orbital debris mitigation plans before approving large-scale deployments. Staged approvals would allow regulators to assess tracking accuracy, collision avoidance capabilities, and deorbit compliance at manageable operational scales.",
-          "summary_vi": "Các nhà phân tích chính sách đang kêu gọi cơ quan quản lý áp dụng cơ chế cấp phép theo từng giai đoạn đối với các siêu chòm vệ tinh khổng lồ như Starmind. Trước đề xuất triển khai mạng lưới lên tới hàng triệu vệ tinh, giới chuyên gia bày tỏ lo ngại sâu sắc về tắc nghẽn quỹ đạo.\n\nKhuyến nghị yêu cầu bắt buộc phải có kế hoạch giảm thiểu rác vũ trụ khả thi trước khi cấp phép phóng quy mô lớn. Việc phê duyệt theo giai đoạn sẽ giúp cơ quan giám sát đánh giá độ chính xác khi theo dõi, khả năng tránh va chạm và quy trình thu hồi vệ tinh một cách an toàn.",
-          "key_points_en": [
-            "Experts recommend approving massive satellite networks like Starmind in phased stages.",
-            "Proposals for million-satellite mega-constellations raise critical orbital debris concerns.",
-            "Regulators are urged to mandate verified collision avoidance and disposal protocols."
-          ],
-          "key_points_vi": [
-            "Giới chuyên gia đề xuất phê duyệt các mạng lưới vệ tinh khổng lồ như Starmind theo từng bước.",
-            "Các kế hoạch phóng chòm vệ tinh quy mô hàng triệu chiếc đặt ra thách thức lớn về rác vũ trụ.",
-            "Cơ quan quản lý được khuyến nghị bắt buộc áp dụng giao thức tránh va chạm và xử lý vệ tinh hết hạn."
-          ],
-          "why_it_matters_en": "Unchecked expansion of low Earth orbit constellations risks catastrophic debris cascades, threatening critical global space services.",
-          "why_it_matters_vi": "Gia tăng chòm vệ tinh không kiểm soát có nguy cơ gây ra hiệu ứng va chạm dây chuyền, đe dọa các dịch vụ không gian toàn cầu."
-        },
-        {
-          "id": "5108c41f46ec40f8",
-          "topic_id": "space",
-          "rank": 7,
           "source_name": "Space.com",
-          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/yNtzTadoZyvBmqZNAduP3h-1920-80.jpg",
-          "published_at": "2026-12-04T21:44:57+00:00",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/hKcVb3g4zwyUkFRWXnz8ZL-1920-80.jpg",
+          "published_at": "2026-12-05T15:50:33+00:00",
           "read_minutes": 1,
-          "title_en": "NASA Commemorates Anniversary of Gemini 7 Flight and Historic First Orbital Rendezvous",
-          "title_vi": "NASA kỷ niệm sứ mệnh Gemini 7 và chuyến tiếp cận lịch sử đầu tiên trên quỹ đạo",
-          "summary_en": "NASA marked the anniversary of Gemini 7, launched on December 4, 1965, carrying astronauts Jim Lovell and Frank Borman on a two-week mission. The historic flight represented the fourth crewed mission of the Gemini program and evaluated long-duration human spaceflight.\n\nEleven days into the voyage, the Gemini 6A capsule crewed by Wally Schirra and Tom Stafford caught up with Gemini 7. The spacecraft successfully performed the first-ever crewed orbital rendezvous, pioneering maneuvers vital for later Apollo lunar operations.",
-          "summary_vi": "NASA kỷ niệm ngày phóng tàu Gemini 7 vào ngày 4 tháng 12 năm 1965, đưa hai phi hành gia Jim Lovell và Frank Borman lên quỹ đạo trong sứ mệnh kéo dài hai tuần. Đây là chuyến bay có người lái thứ tư của chương trình Gemini nhằm thử nghiệm khả năng thích nghi dài ngày ngoài không gian.\n\nMười một ngày sau khi phóng, tàu Gemini 6A do Wally Schirra và Tom Stafford điều khiển đã đuổi kịp Gemini 7. Hai phi thuyền đã hoàn thành xuất sắc cuộc tiếp cận trên quỹ đạo đầu tiên trong lịch sử, đặt nền tảng điều hướng cho chương trình đổ bộ Mặt Trăng Apollo.",
+          "title_en": "NASA Marks Anniversary of Orion Spacecraft's Historic 2014 Maiden Test Flight",
+          "title_vi": "NASA kỷ niệm ngày phóng chuyến bay thử nghiệm đầu tiên của tàu vũ trụ Orion",
+          "summary_en": "On December 5, 2014, NASA launched its Orion spacecraft for the very first time on Exploration Flight Test-1. Built to carry astronauts to the Moon and Mars, the uncrewed capsule launched atop a United Launch Alliance Delta IV Heavy rocket from Cape Canaveral because a rocket capable of sending crews beyond Earth orbit was not yet available.\n\nThe historic test flight lasted four and a half hours before the capsule successfully splashed down in the Pacific Ocean. The mission enabled engineers to evaluate Orion's critical components under flight conditions, including heat shield durability, parachute deployments, and onboard computer performance.",
+          "summary_vi": "Vào ngày 5 tháng 12 năm 2014, tàu vũ trụ Orion của NASA đã được phóng thử nghiệm lần đầu tiên trong sứ mệnh Exploration Flight Test-1. Con tàu được thiết kế để đưa các phi hành gia lên Mặt Trăng và Sao Hỏa. Chuyến bay không mang theo người do thời điểm đó chưa có tên lửa đủ mạnh để đưa phi hành đoàn rời khỏi quỹ đạo Trái Đất.\n\nTàu Orion được phóng bằng tên lửa Delta IV Heavy từ Mũi Canaveral và đáp xuống Thái Bình Dương sau 4 giờ rưỡi. Chuyến bay thử nghiệm này đã giúp NASA kiểm tra các bộ phận then chốt bao gồm tấm chắn nhiệt, hệ thống dù và máy tính trên tàu.",
           "key_points_en": [
-            "Gemini 7 carried Jim Lovell and Frank Borman on a two-week endurance orbital test in 1965.",
-            "Gemini 6A rendezvoused with Gemini 7, marking humanity's first crewed space rendezvous.",
-            "The navigational breakthrough demonstrated essential techniques for Apollo lunar missions."
+            "NASA launched the Orion spacecraft on its first uncrewed test flight on December 5, 2014.",
+            "The capsule was launched by a Delta IV Heavy rocket from Cape Canaveral and splashed down in the Pacific Ocean.",
+            "The mission validated vital systems including Orion's onboard computers, heat shield, and parachutes."
           ],
           "key_points_vi": [
-            "Gemini 7 đưa Jim Lovell và Frank Borman thực hiện bài thử nghiệm quỹ đạo hai tuần vào năm 1965.",
-            "Tàu Gemini 6A đã tiếp cận thành công Gemini 7, đánh dấu cuộc hội ngộ không gian có người lái đầu tiên.",
-            "Đột phá điều hướng này đã chứng minh các kỹ thuật bay sống còn cho chương trình thám hiểm Apollo."
+            "NASA đã phóng thử nghiệm tàu vũ trụ không người lái Orion lần đầu tiên vào ngày 5 tháng 12 năm 2014.",
+            "Con tàu được phóng bằng tên lửa Delta IV Heavy từ Mũi Canaveral và hạ cánh an toàn xuống Thái Bình Dương.",
+            "Sứ mệnh đã kiểm tra thành công các hệ thống quan trọng như máy tính trên tàu, tấm chắn nhiệt và hệ thống dù."
           ],
-          "why_it_matters_en": "Early orbital rendezvous techniques pioneered during the Gemini missions remain the operational bedrock for the ISS and modern lunar exploration.",
-          "why_it_matters_vi": "Các kỹ thuật tiếp cận không gian từ thời Gemini vẫn là nền tảng vận hành cốt lõi cho Trạm ISS và các sứ mệnh thám hiểm Mặt Trăng ngày nay."
+          "why_it_matters_en": "Orion serves as NASA's flagship spacecraft intended to return humans to the Moon and eventually travel to Mars.",
+          "why_it_matters_vi": "Tàu Orion là phương tiện nòng cốt của NASA nhằm đưa con người trở lại Mặt Trăng và tiến tới Sao Hỏa."
         }
       ]
     },
@@ -454,8 +402,8 @@
       "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
       "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
       "accent_hex": "#059669",
-      "overview_en": "Global climate efforts face shifting realities as an energy crisis accelerates electrification and nations rethink policy goals, while international shipping talks stall over carbon pricing.",
-      "overview_vi": "Nỗ lực khí hậu toàn cầu đang đứng trước nhiều biến động khi khủng hoảng năng lượng đẩy nhanh điện khí hóa, các nước điều chỉnh mục tiêu và đàm phán vận tải biển quốc tế bế tắc về phí phát thải.",
+      "overview_en": "Global energy disruptions are accelerating electrification despite stalled multilateral agreements, while severe weather extremes continue to batter regions from California to Nepal.",
+      "overview_vi": "Các cú sốc năng lượng toàn cầu đang thúc đẩy xu hướng điện khí hóa bất chấp đàm phán bế tắc, trong khi thời tiết cực đoan tiếp tục tàn phá nhiều nơi từ California đến Nepal.",
       "article_count": 10,
       "articles": [
         {
@@ -467,74 +415,74 @@
           "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
           "published_at": "2026-12-04T15:13:18+00:00",
           "read_minutes": 1,
-          "title_en": "IEA: Energy Shock From Hormuz Crisis Is Turbocharging Global Electrification",
-          "title_vi": "IEA: Cú sốc năng lượng từ khủng hoảng Hormuz đang thúc đẩy nhanh điện khí hóa toàn cầu",
-          "summary_en": "The International Energy Agency has stated that the ongoing Hormuz crisis has triggered the largest energy shock in history. According to IEA Executive Director Dr Fatih Birol, the disruption is turbocharging global electrification despite the recent failure of COP31 to agree on a formal electrification target of 35% by 2035.\n\nFindings in the World Energy Outlook 2026 highlight profound market uncertainty caused by the crisis. In response, numerous nations are adopting electrification as an energy security strategy while prioritizing domestic resources and resilient supply chains.",
-          "summary_vi": "Cơ quan Năng lượng Quốc tế (IEA) nhận định cuộc khủng hoảng tại eo biển Hormuz đã châm ngòi cho cú sốc năng lượng lớn nhất trong lịch sử. Theo Giám đốc điều hành Fatih Birol, biến cố này đang thúc đẩy mạnh mẽ quá trình điện khí hóa dù COP31 không thể thông qua mục tiêu điện khí hóa 35% vào năm 2035.\n\nBáo cáo Triển vọng Năng lượng Thế giới 2026 nhấn mạnh sự bất ổn sâu sắc từ cuộc khủng hoảng. Nhiều quốc gia hiện coi điện khí hóa là chiến lược an ninh năng lượng, kết hợp ưu tiên khai thác nguồn nội địa và củng cố chuỗi cung ứng.",
+          "title_en": "IEA: Historic Energy Shock Is Accelerating Global Electrification",
+          "title_vi": "IEA: Cú sốc năng lượng lịch sử đang thúc đẩy nhanh điện khí hóa toàn cầu",
+          "summary_en": "The ongoing Hormuz crisis has triggered the largest energy shock in history, according to the International Energy Agency. IEA Executive Director Dr Fatih Birol noted that this crisis is actively turbocharging electrification across the globe.\n\nThe agency's World Energy Outlook 2026 highlights deep uncertainties stemming from the turmoil. However, many countries are now rapidly adopting electrification and prioritizing domestic energy sources to bolster national security and supply chain resilience.",
+          "summary_vi": "Cơ quan Năng lượng Quốc tế (IEA) cho biết cuộc khủng hoảng Hormuz hiện tại đã gây ra cú sốc năng lượng lớn nhất trong lịch sử. Giám đốc điều hành IEA Fatih Birol nhấn mạnh rằng biến động này đang thúc đẩy mạnh mẽ quá trình điện khí hóa toàn cầu.\n\nBáo cáo Triển vọng Năng lượng Thế giới 2026 của IEA chỉ ra nhiều bất ổn sâu sắc do xung đột gây ra. Dẫu vậy, nhiều quốc gia đang tích cực đẩy mạnh điện khí hóa và ưu tiên năng lượng nội địa nhằm bảo đảm an ninh cũng như củng cố chuỗi cung ứng.",
           "key_points_en": [
             "The Hormuz crisis has caused the largest energy shock in history, according to the IEA.",
-            "Electrification is accelerating despite COP31 failing to pass a 35% target by 2035.",
-            "Countries are prioritizing domestic power and supply chain resilience for security."
+            "Electrification is accelerating despite COP31 failing to set a 35% target by 2035.",
+            "Nations are turning to domestic energy and electric power to ensure energy security."
           ],
           "key_points_vi": [
-            "IEA cho biết khủng hoảng Hormuz đã gây ra cú sốc năng lượng lớn nhất lịch sử.",
-            "Tốc độ điện khí hóa tăng mạnh dù hội nghị COP31 không thông qua mục tiêu 35% vào năm 2035.",
-            "Nhiều quốc gia tăng cường năng lượng nội địa và chuỗi cung ứng để đảm bảo an ninh."
+            "Khủng hoảng Hormuz châm ngòi cho cú sốc năng lượng lớn nhất lịch sử theo IEA.",
+            "Điện khí hóa tăng tốc dù COP31 thất bại trong việc thông qua mục tiêu 35% vào 2035.",
+            "Các nước ưu tiên nguồn điện nội địa nhằm củng cố an ninh và chuỗi cung ứng."
           ],
-          "why_it_matters_en": "Geopolitical shocks are driving clean technology adoption faster than formal international agreements as energy security takes center stage.",
-          "why_it_matters_vi": "Bất ổn địa chính trị đang thúc đẩy quá trình chuyển đổi năng lượng nhanh hơn các cam kết quốc tế do yêu cầu cấp bách về an ninh năng lượng."
+          "why_it_matters_en": "Energy security fears are driving clean technology adoption faster than international climate diplomacy.",
+          "why_it_matters_vi": "Mối lo ngại về an ninh năng lượng đang thúc đẩy chuyển đổi xanh nhanh hơn cả các thỏa thuận khí hậu quốc tế."
         },
         {
-          "id": "bdc50a803a7e59d8",
+          "id": "c9cf8b34fbe90256",
           "topic_id": "climate",
           "rank": 2,
-          "source_name": "BBC Science & Environment",
-          "source_url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-          "published_at": "2026-12-04T01:41:18+00:00",
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
+          "image_url": "https://i.guim.co.uk/img/media/d6eb81d3ac3d01f2e320639f6ccbfeefc4829f63/694_0_5730_4587/master/5730.jpg?width=140&quality=85&auto=format&fit=max&s=fcafbf1e738812b75c83f4f6f76d1a99",
+          "published_at": "2026-12-05T16:00:30+00:00",
           "read_minutes": 1,
-          "title_en": "Canada Abandons 2030 Climate Goals as Fast-Track Infrastructure Bill Passes",
-          "title_vi": "Canada từ bỏ mục tiêu khí hậu 2030 khi thông qua dự luật đẩy nhanh dự án lớn",
-          "summary_en": "Canadian Prime Minister Mark Carney announced that Canada will miss its 2030 climate targets, describing the goals as well-intentioned but ill-suited for current economic realities. Carney stressed that the country will not achieve its goals simply by banning gasoline cars or increasing consumer costs, choosing instead to focus on building a sustainable economy.\n\nThe announcement coincided with the narrow passage of a controversial legislative bill that fast-tracks major infrastructure projects such as pipelines. Environmental critics contend that this new legislation undermines essential national environmental regulations.",
-          "summary_vi": "Thủ tướng Canada Mark Carney thông báo nước này sẽ không thể đạt mục tiêu khí hậu năm 2030, cho rằng dù có thiện chí nhưng mục tiêu này không còn phù hợp với thách thức hiện nay. Ông nhấn mạnh không thể đạt kết quả chỉ bằng việc cấm xe chạy xăng hay tăng chi phí của người dân.\n\nTuyên bố này được đưa ra ngay sau khi quốc hội Canada bỏ phiếu thông qua một dự luật gây tranh cãi nhằm đẩy nhanh các dự án lớn như đường ống dẫn, động thái bị giới chỉ trích cho là làm suy yếu các quy định bảo vệ môi trường.",
+          "title_en": "California Battered by Destructive El Niño Storms and Severe Flooding",
+          "title_vi": "California hứng chịu bão lũ dữ dội và triều cường do El Niño lịch sử",
+          "summary_en": "Exceptionally warm ocean temperatures have fueled historic El Niño conditions across California. Massive waves have battered coastal residences and record high tides have severely eroded coastal cliffs in recent weeks.\n\nA powerful storm recently dumped up to 10 inches of rain in parts of southern California, causing major flooding and hazardous debris flows. Experts caution that these extreme conditions may be just a prelude to more winter storms.",
+          "summary_vi": "Nhiệt độ đại dương ấm lên bất thường đã thúc đẩy hiện tượng El Niño lịch sử trên khắp California. Sóng lớn đã đánh sập nhiều nhà ven biển và triều cường kỷ lục gây sạt lở nghiêm trọng các vách đá trong vài tuần qua.\n\nMột cơn bão dữ dội mới đây đã trút lượng mưa lên tới 10 inch tại miền nam California, gây lũ lụt lớn và lở đất. Các chuyên gia cảnh báo rằng đây có thể chỉ là sự khởi đầu cho các đợt bão khắc nghiệt tiếp theo trong mùa đông này.",
           "key_points_en": [
-            "Prime Minister Mark Carney stated Canada will not meet its 2030 emissions goals.",
-            "Canada rejects measures that raise consumer costs in favor of broader economic shift.",
-            "Controversial new legislation will fast-track major infrastructure like pipelines."
+            "Historic El Niño weather has triggered monstrous waves and severe coastal erosion.",
+            "Up to 10 inches of rain hit southern California, unleashing floods and debris flows.",
+            "Meteorologists warn that the danger and storm risks will persist over the coming months."
           ],
           "key_points_vi": [
-            "Thủ tướng Mark Carney xác nhận Canada sẽ không đạt mục tiêu cắt giảm phát thải năm 2030.",
-            "Chính phủ bác bỏ các biện pháp làm gia tăng gánh nặng chi phí lên người dân và doanh nghiệp.",
-            "Dự luật mới được thông qua sẽ rút ngắn thủ tục cho các dự án hạ tầng lớn như đường ống dẫn."
+            "El Niño lịch sử gây sóng lớn và xói mòn nghiêm trọng các bờ biển tại California.",
+            "Lượng mưa lên tới 10 inch gây ngập lụt diện rộng và sạt lở đất tại miền nam bang.",
+            "Các chuyên gia cảnh báo nguy cơ thời tiết cực đoan sẽ còn tiếp diễn trong mùa đông."
           ],
-          "why_it_matters_en": "A major developed energy producer pivoting away from near-term climate targets highlights growing political pressures over energy costs and industrial competitiveness.",
-          "why_it_matters_vi": "Việc một quốc gia phát triển hạ mục tiêu khí hậu cho thấy sức ép chính trị ngày càng lớn giữa áp lực chi phí sinh hoạt và cam kết môi trường."
+          "why_it_matters_en": "Intense El Niño patterns exacerbated by climate change threaten vital coastal infrastructure and communities.",
+          "why_it_matters_vi": "Hiện tượng El Niño ngày càng khốc liệt đe dọa cơ sở hạ tầng ven biển và sinh kế của hàng triệu người dân."
         },
         {
-          "id": "07d9d3db268791d7",
+          "id": "cf9ca5e9723269eb",
           "topic_id": "climate",
           "rank": 3,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFc0WHl0V2J3OEZES1BqZEgxZEV1djZyZkd4VHVZRzhWQVlJYjQydG1yZ1J3aTNiWnYwU1FmRlc2a0ZyVkFlQlBfT1MxYmZPM3Y3b2RTbHBsTjkxaEl1TXlLakhPSzZjUVoyLVlkaDJ2c3IwS2JPQlViaEFHTlZvSkVTRlpqSlBNazI2X2tEX2NjcXA5?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-04T18:32:00+00:00",
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9c/live/cc90bb70-ef52-11f1-a094-5fdc692f3e33.png",
+          "published_at": "2026-12-04T06:01:06+00:00",
           "read_minutes": 1,
-          "title_en": "Global Regulators Delay Agreement on Greenhouse Gas Fee for Shipping Emissions",
-          "title_vi": "Đàm phán quốc tế tiếp tục hoãn quyết định về áp phí phát thải ngành vận tải biển",
-          "summary_en": "International discussions aimed at establishing a global carbon pricing mechanism for maritime shipping have stalled without a breakthrough. Negotiators concluded their latest session without agreeing on an operational carbon fee to curb global maritime emissions.\n\nMember states remain divided over the implementation and financial terms of the proposed carbon levy. The recurring delays present a continuing setback for efforts to decarbonize commercial maritime freight.",
-          "summary_vi": "Các cuộc đàm phán quốc tế nhằm thiết lập cơ chế định giá carbon đối với ngành vận tải biển toàn cầu tiếp tục bế tắc. Phiên họp mới nhất đã khép lại mà không thể đi đến thỏa thuận chung về việc áp phí phát thải nhà kính.\n\nCác quốc gia thành viên vẫn còn nhiều bất đồng sâu sắc về cách thức thực hiện và cơ chế tài chính. Việc liên tục trì hoãn gây trở ngại lớn cho lộ trình khử carbon của một trong những ngành giao thương huyết mạch thế giới.",
+          "title_en": "Nepal Glacial Flood Death Toll Exceeds 5,300 After Catastrophic Inundation",
+          "title_vi": "Số người chết vì lũ quét băng hà tại Nepal vượt mốc 5.300 nạn nhân",
+          "summary_en": "The confirmed death toll from a devastating glacial flash flood along the Nepal-Tibet border has surpassed 5,300. Nepalese officials confirmed the grim milestone after nearly 4,000 individuals previously classified as missing were declared dead.\n\nThe catastrophe struck riverfront communities along the Trishuli river in August, destroying entire villages and farmland. More than 100 days after the deluge, thousands of displaced residents remain unable to return home.",
+          "summary_vi": "Số nạn nhân thiệt mạng do trận lũ quét băng hà thảm khốc dọc biên giới Nepal - Tây Tạng đã vượt qua 5.300 người. Nhà chức trách Nepal vừa xác nhận gần 4.000 người mất tích trước đó đã qua đời.\n\nThảm họa xảy ra vào tháng 8 dọc theo sông Trishuli, quét sạch nhiều ngôi làng và đất canh tác. Đã hơn 100 ngày trôi qua kể từ cơn lũ dữ, hàng nghìn cư dân mất nhà cửa vẫn chưa thể trở về nơi ở cũ.",
           "key_points_en": [
-            "International shipping talks concluded without an agreement on carbon pricing.",
-            "Countries have once again postponed a decision to levy global maritime emissions.",
-            "The delay stalls multilateral efforts to accelerate shipping decarbonization."
+            "Nepal confirmed nearly 4,000 missing people dead, lifting the toll past 5,300.",
+            "The devastating flood occurred in August along the Trishuli river near Tibet.",
+            "Thousands of displaced survivors remain stranded without homes 100 days later."
           ],
           "key_points_vi": [
-            "Hội nghị quốc tế kết thúc mà không đạt được thỏa thuận định giá carbon cho vận tải biển.",
-            "Các quốc gia tiếp tục trì hoãn việc áp dụng mức phí phát thải nhà kính toàn cầu.",
-            "Sự bế tắc này kéo chậm tiến trình khử carbon của mạng lưới giao thương hàng hải."
+            "Nepal xác nhận gần 4.000 người mất tích đã chết, nâng tổng số nạn nhân vượt 5.300.",
+            "Trận lũ xảy ra vào tháng 8 dọc bờ sông Trishuli giáp khu vực Tây Tạng.",
+            "Hàng nghìn người sống sót vẫn bơ vơ không nơi nương tựa sau hơn 100 ngày thảm họa."
           ],
-          "why_it_matters_en": "Shipping accounts for a significant portion of world trade emissions, and delaying market-based pricing mechanisms complicates international net-zero timetables.",
-          "why_it_matters_vi": "Vận tải biển chiếm tỷ trọng phát thải đáng kể của thương mại toàn cầu; việc hoãn áp phí carbon sẽ cản trở lộ trình trung hòa phát thải quốc tế."
+          "why_it_matters_en": "Mountain communities face mounting existential threats from glacial melting and climate-driven flash floods.",
+          "why_it_matters_vi": "Băng tan do biến đổi khí hậu đang tạo ra nguy cơ lũ quét chết người đối với các cộng đồng vùng núi cao."
         },
         {
           "id": "b9ce9dcea61e41b4",
@@ -545,22 +493,22 @@
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
           "published_at": "2026-12-04T06:28:28+00:00",
           "read_minutes": 1,
-          "title_en": "Scottish Carbon Capture Project Acorn Targets Fresh Start Under New Leadership",
-          "title_vi": "Dự án thu giữ carbon Acorn tại Scotland tìm khởi đầu mới sau khi đổi chủ",
-          "summary_en": "The new leadership of Scotland's Acorn carbon capture and storage (CCS) project aims to revitalize the long-delayed development following the closure of a major oil refinery at Grangemouth. Greek energy firm EnEarth is acquiring a 30% stake and taking over as the lead developer.\n\nEnEarth Chief Executive Nikolas Rigas announced that a final investment decision will be submitted to UK ministers by 2029. Backers argue the technology can attract new green manufacturing sectors, though several environmental groups remain opposed.",
-          "summary_vi": "Ban quản lý mới của dự án thu giữ và lưu trữ carbon (CCS) Acorn tại Scotland kỳ vọng khởi động lại tiến trình sau nhiều năm trì hoãn, trong bối cảnh một nhà máy lọc dầu lớn tại Grangemouth vừa đóng cửa. Công ty EnEarth của Hy Lạp đang mua 30% cổ phần để trở thành nhà phát triển chính.\n\nGiám đốc điều hành Nikolas Rigas cho biết quyết định đầu tư cuối cùng sẽ được đưa ra vào năm 2029. Dù các nhà ủng hộ tin rằng dự án sẽ thu hút sản xuất sạch, một số tổ chức môi trường vẫn bày tỏ sự phản đối.",
+          "title_en": "Scottish Carbon Capture Project Acorn Gets New Lead Developer",
+          "title_vi": "Dự án thu giữ carbon Acorn tại Scotland có nhà phát triển trưởng mới",
+          "summary_en": "Greek energy firm EnEarth is acquiring a 30% stake and becoming the lead developer of Scotland's Acorn carbon capture and storage project. Chief executive Nikolas Rigas aims to provide a fresh start for the initiative after years of delays.\n\nThe developers argue the project can revitalize industrial regions like Grangemouth following a major refinery closure. A final investment decision is scheduled by 2029, though the project faces pushback from some environmental groups.",
+          "summary_vi": "Công ty năng lượng EnEarth của Hy Lạp đang mua 30% cổ phần và trở thành nhà phát triển chính của dự án thu giữ carbon Acorn tại Scotland. Tổng giám đốc Nikolas Rigas cam kết mang lại khởi đầu mới sau nhiều năm dự án bị trì hoãn.\n\nNhà phát triển kỳ vọng dự án sẽ tái công nghiệp hóa khu vực Grangemouth sau khi nhà máy lọc dầu lớn đóng cửa. Quyết định đầu tư cuối cùng dự kiến đưa ra vào năm 2029 dù dự án vấp phải sự phản đối từ một số tổ chức môi trường.",
           "key_points_en": [
-            "Greek company EnEarth is taking a 30% stake and lead developer status in Acorn CCS.",
-            "A final investment decision for the Scottish carbon capture project is expected by 2029.",
-            "Backers hope to re-industrialize former refinery regions despite environmental pushback."
+            "EnEarth takes a 30% stake and lead role in Scotland's Acorn carbon capture project.",
+            "Developers target a final investment decision on the delayed initiative by 2029.",
+            "The project aims to support heavy industry, though green groups voice opposition."
           ],
           "key_points_vi": [
-            "Tập đoàn EnEarth (Hy Lạp) mua 30% cổ phần và trở thành nhà phát triển chính dự án Acorn.",
-            "Quyết định đầu tư cuối cùng cho dự án dự kiến sẽ được phê duyệt vào năm 2029.",
-            "Các bên kỳ vọng tái thiết công nghiệp sau đóng cửa nhà máy dầu dù gặp phản đối."
+            "EnEarth mua 30% cổ phần và nắm quyền điều hành dự án thu giữ carbon Acorn.",
+            "Quyết định đầu tư cuối cùng cho dự án dự kiến được đưa ra vào năm 2029.",
+            "Dự án hướng tới thu hút sản xuất sạch nhưng gặp phản đối từ các nhóm môi trường."
           ],
-          "why_it_matters_en": "Carbon capture remains a core yet contested component of industrial transition strategies for aging fossil fuel hubs in Europe.",
-          "why_it_matters_vi": "Thu giữ carbon vẫn là giải pháp cốt lõi nhưng gây nhiều tranh cãi trong chiến lược tái cơ cấu công nghiệp phát thải cao tại châu Âu."
+          "why_it_matters_en": "Carbon capture technology remains a critical yet contested pathway for decarbonizing legacy industrial regions.",
+          "why_it_matters_vi": "Công nghệ thu giữ carbon tiếp tục là giải pháp gây tranh cãi trong nỗ lực khử carbon ở các khu công nghiệp cũ."
         },
         {
           "id": "990267c96d8053e7",
@@ -571,22 +519,22 @@
           "image_url": "https://i.guim.co.uk/img/media/51bbff01c0d0050c27043680bd3a95d23f234538/92_0_5085_4069/master/5085.jpg?width=140&quality=85&auto=format&fit=max&s=310b39d905b9d82e776b9bb7f35ae7b6",
           "published_at": "2026-12-04T12:30:52+00:00",
           "read_minutes": 1,
-          "title_en": "US House Republicans Challenge Educational Climate Program for Judges",
-          "title_vi": "Nghị sĩ Cộng hòa tại Mỹ chất vấn chương trình đào tạo khoa học khí hậu cho thẩm phán",
-          "summary_en": "Republicans on the US House Judiciary Committee held a dedicated hearing to criticize an educational program designed to teach federal judges about climate attribution science. The initiative, run by the Environmental Law Institute, provides peer-reviewed scientific curricula to the judiciary.\n\nRepublican lawmakers described the program as an effort by environmentalists to influence the court system. Critics of the hearing countered that the political attacks are intended to shield oil and gas corporations from legal accountability in climate litigation.",
-          "summary_vi": "Các hạ nghị sĩ đảng Cộng hòa tại Ủy ban Tư pháp Hạ viện Mỹ đã tổ chức một phiên điều trần nhằm chỉ trích chương trình đào tạo về khoa học quy kết biến đổi khí hậu cho các thẩm phán liên bang, do Viện Luật Môi trường (ELI) tổ chức.\n\nCác nhà lập pháp Cộng hòa cáo buộc chương trình là nỗ lực của các nhà bảo vệ môi trường cánh tả nhằm gây ảnh hưởng lên tòa án. Ngược lại, nhiều nhà chỉ trích cho rằng phiên điều trần nhằm mục đích che chắn cho các công ty dầu khí trước trách nhiệm pháp lý.",
+          "title_en": "US House Republicans Scrutinize Climate Education Program for Judges",
+          "title_vi": "Phe Cộng hòa tại Hạ viện Mỹ công kích chương trình giáo dục khí hậu cho thẩm phán",
+          "summary_en": "US House Republicans have ramped up scrutiny against a judicial education initiative run by the Environmental Law Institute. The Climate Judiciary Project provides judges with a peer-reviewed curriculum on climate attribution science.\n\nDuring a House Judiciary Committee hearing, Republican lawmakers alleged the program is an attempt to sway federal courts against oil companies. Critics of the hearing counter that the attacks aim to shield fossil fuel producers from legal liability.",
+          "summary_vi": "Các nghị sĩ Cộng hòa tại Hạ viện Mỹ vừa gia tăng chỉ trích chương trình đào tạo tư pháp do Viện Luật Môi trường điều hành. Dự án này cung cấp giáo trình khoa học khí hậu đã qua bình duyệt cho các thẩm phán liên bang.\n\nTại phiên điều trần, các nhà lập pháp Cộng hòa cáo buộc chương trình cố tình gây ảnh hưởng lên tòa án nhằm chống lại các tập đoàn dầu mỏ. Ngược lại, phe chỉ trích cho rằng phiên điều trần nhằm giúp doanh nghiệp dầu mỏ trốn tránh trách nhiệm.",
           "key_points_en": [
-            "US House committee examined the Climate Judiciary Project run by an environmental institute.",
-            "Republicans alleged the curriculum attempts to improperly sway federal judges.",
-            "Critics argue the political pushback seeks to protect fossil fuel companies from lawsuits."
+            "US House Republicans held a hearing on the Climate Judiciary Project.",
+            "The project provides peer-reviewed climate attribution training to judges.",
+            "Critics argue the political attack aims to protect fossil fuel firms from lawsuits."
           ],
           "key_points_vi": [
-            "Hạ viện Mỹ mở phiên điều trần về chương trình giảng dạy khí hậu cho các thẩm phán.",
-            "Các nghị sĩ Cộng hòa cho rằng dự án này tìm cách gây ảnh hưởng trái chiều lên ngành tư pháp.",
-            "Những người phản đối nhận định hành động này nhằm bảo vệ các tập đoàn dầu mỏ khỏi bị kiện tụng."
+            "Hạ viện Mỹ mở phiên điều trần về chương trình đào tạo khoa học khí hậu cho thẩm phán.",
+            "Dự án cung cấp kiến thức khoa học đã qua kiểm duyệt cho hệ thống tòa án liên bang.",
+            "Giới quan sát nhận định phiên điều trần nhằm bao che cho các tập đoàn dầu mỏ."
           ],
-          "why_it_matters_en": "Legal battles over attribution science will dictate whether fossil fuel producers can be held financially liable for extreme weather damage in US courts.",
-          "why_it_matters_vi": "Các tranh chấp pháp lý về khoa học quy kết sẽ định đoạt khả năng các công ty nhiên liệu hóa thạch phải bồi thường thiệt hại thiên tai trước tòa án Mỹ."
+          "why_it_matters_en": "Legal attribution science is emerging as a critical battleground determining corporate liability for climate disasters.",
+          "why_it_matters_vi": "Khoa học quy kết biến đổi khí hậu đang trở thành chiến địa pháp lý quyết định trách nhiệm của các công ty năng lượng."
         },
         {
           "id": "f2b25fc31dd5835a",
@@ -597,48 +545,48 @@
           "image_url": "https://i.guim.co.uk/img/media/a6938e400b827ebe87286fa767867583205b763c/243_92_4117_3293/master/4117.jpg?width=140&quality=85&auto=format&fit=max&s=687ce7bb3130896c5c023ddfee5840cc",
           "published_at": "2026-12-04T17:33:32+00:00",
           "read_minutes": 1,
-          "title_en": "France Expels Swedish Climate Author Andreas Malm Citing Public Order Concerns",
-          "title_vi": "Pháp trục xuất học giả khí hậu Thụy Điển Andreas Malm với lý do trật tự công cộng",
-          "summary_en": "Swedish climate academic and activist Andreas Malm has been expelled from France after being detained overnight by police authorities in Paris. Malm was scheduled to speak at an academic conference before French officials ordered his deportation.\n\nFrench Interior Minister Laurent Nuñez stated that Malm was barred from entering the territory because he posed a threat to public order and French national interests. The action comes shortly after Malm was barred from entering the United Kingdom.",
-          "summary_vi": "Học giả kiêm nhà hoạt động khí hậu Thụy Điển Andreas Malm đã bị chính quyền Pháp trục xuất sau khi bị cảnh sát Paris tạm giữ qua đêm. Ông Malm dự kiến tham dự và phát biểu tại một hội thảo học thuật vào ngày thứ Sáu.\n\nBộ trưởng Nội vụ Pháp Laurent Nuñez cho biết ông Malm bị cấm nhập cảnh do có khả năng đe dọa trật tự công cộng và gây phương hại tới lợi ích của nước Pháp. Quyết định trục xuất diễn ra không lâu sau khi ông bị từ chối nhập cảnh vào Anh.",
+          "title_en": "Swedish Climate Academic Andreas Malm Expelled From France After Detention",
+          "title_vi": "Pháp trục xuất học giả khí hậu Thụy Điển Andreas Malm sau khi tạm giữ",
+          "summary_en": "Swedish climate academic and author Andreas Malm has been expelled from France after being detained overnight by Paris authorities. Malm had traveled to the French capital to speak at an academic conference.\n\nFrench Interior Minister Laurent Nuñez stated that Malm was barred from entering the country because he was likely to pose a threat to public order. The expulsion follows a similar travel ban recently imposed against Malm by the United Kingdom.",
+          "summary_vi": "Học giả kiêm nhà văn khí hậu Thụy Điển Andreas Malm đã bị trục xuất khỏi Pháp sau một đêm bị cảnh sát Paris tạm giữ. Ông Malm đến thủ đô nước Pháp để tham dự và phát biểu tại một hội nghị học thuật.\n\nBộ trưởng Nội vụ Pháp Laurent Nunez khẳng định ông Malm bị cấm nhập cảnh do có khả năng đe dọa trật tự công cộng hoặc lợi ích quốc gia. Trước đó, Vương quốc Anh cũng đã ban hành lệnh cấm nhập cảnh tương tự đối với ông.",
           "key_points_en": [
-            "Andreas Malm was detained overnight in Paris and subsequently expelled by French authorities.",
-            "The French Interior Minister cited threats to public order and national interests for the ban.",
-            "The Swedish climate activist was also recently barred from entering the United Kingdom."
+            "Andreas Malm was detained in Paris and expelled ahead of an academic conference.",
+            "French authorities cited potential threats to public order for the entry ban.",
+            "The author and activist was also recently barred from entering the United Kingdom."
           ],
           "key_points_vi": [
-            "Học giả Andreas Malm bị tạm giữ qua đêm tại Paris và nhanh chóng bị trục xuất khỏi Pháp.",
-            "Bộ trưởng Nội vụ Pháp viện dẫn nguy cơ gây rối trật tự công cộng và an ninh quốc gia.",
-            "Trước đó, nhà hoạt động khí hậu người Thụy Điển này cũng đã bị từ chối nhập cảnh vào Anh."
+            "Học giả Andreas Malm bị tạm giữ tại Paris và trục xuất trước thềm hội nghị học thuật.",
+            "Bộ Nội vụ Pháp viện dẫn lý do nguy cơ đe dọa trật tự công cộng để cấm nhập cảnh.",
+            "Nhà hoạt động môi trường này gần đây cũng bị Vương quốc Anh từ chối cho nhập cảnh."
           ],
-          "why_it_matters_en": "Border restrictions against high-profile climate thinkers highlight mounting government crackdowns on radical environmental and political activism across Europe.",
-          "why_it_matters_vi": "Việc cấm nhập cảnh các học giả khí hậu cho thấy các nước châu Âu đang gia tăng giám sát đối với các phong trào hoạt động môi trường quyết liệt."
+          "why_it_matters_en": "European crackdowns on vocal climate figures reflect rising official tensions around climate activism and protest.",
+          "why_it_matters_vi": "Các biện pháp cứng rắn của châu Âu cho thấy căng thẳng gia tăng xung quanh phong trào biểu tình khí hậu."
         },
         {
-          "id": "50def40b0f573988",
+          "id": "07d9d3db268791d7",
           "topic_id": "climate",
           "rank": 7,
-          "source_name": "BBC Science & Environment",
-          "source_url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
-          "published_at": "2026-12-04T00:56:00+00:00",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFc0WHl0V2J3OEZES1BqZEgxZEV1djZyZkd4VHVZRzhWQVlJYjQydG1yZ1J3aTNiWnYwU1FmRlc2a0ZyVkFlQlBfT1MxYmZPM3Y3b2RTbHBsTjkxaEl1TXlLakhPSzZjUVoyLVlkaDJ2c3IwS2JPQlViaEFHTlZvSkVTRlpqSlBNazI2X2tEX2NjcXA5?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-04T18:32:00+00:00",
           "read_minutes": 1,
-          "title_en": "Extreme Heat and Wildfires Set to Make 2026 One of Warmest Years on Record",
-          "title_vi": "Nắng nóng kỷ lục và cháy rừng khiến 2026 trở thành một trong những năm nóng nhất lịch sử",
-          "summary_en": "Severe storms, widespread drought, and damaging wildfires across 2026 have cemented the year as one of the most exceptional weather years in modern recorded history. While recent weeks saw brief cooling, overall temperatures have consistently tracked far above historic norms.\n\nGlobally, an unprecedented El Niño weather phenomenon has disrupted weather patterns, with forecasters anticipating ripple effects extending into 2027 as global climate indicators continue breaking records.",
-          "summary_vi": "Các đợt bão tàn phá, hạn hán kéo dài và cháy rừng trên diện rộng đã khiến năm 2026 trở thành một trong những năm có thời tiết dị thường nhất trong lịch sử hiện đại. Dù có một số đợt lạnh ngắn, nhiệt độ hầu hết các tháng đều duy trì ở mức cao kỷ lục.\n\nTrên quy mô toàn cầu, hiện tượng El Niño chưa từng có tiền lệ đã gây đảo lộn nghiêm trọng các quy luật thời tiết, và những tác động tiêu cực dự kiến sẽ còn tiếp diễn sang năm 2027.",
+          "title_en": "Nations Again Postpone Decision on Global Fee for Maritime Shipping Emissions",
+          "title_vi": "Các quốc gia tiếp tục hoãn quyết định về phí phát thải ngành hàng hải toàn cầu",
+          "summary_en": "Negotiators representing maritime nations have once again delayed a definitive decision on introducing a global levy on shipping emissions. The proposal aims to incentivize greener fuels across the international maritime sector.\n\nThe continued postponement reflects persistent divides between countries over how to price maritime carbon and distribute potential revenues. Decarbonizing maritime transport remains one of the most contentious hurdles in international climate negotiations.",
+          "summary_vi": "Các nhà đàm phán quốc tế một lần nữa trì hoãn việc đưa ra quyết định cuối cùng về việc áp phí phát thải carbon toàn cầu đối với ngành vận tải biển. Đề xuất này hướng tới khuyến khích tàu thuyền chuyển sang sử dụng nhiên liệu sạch.\n\nViệc tiếp tục trì hoãn phản ánh sự bất đồng sâu sắc giữa các quốc gia về cơ chế định giá carbon và phân bổ nguồn thu. Giảm phát thải ngành hàng hải quốc tế hiện vẫn là một trong những rào cản phức tạp nhất hiện nay.",
           "key_points_en": [
-            "A series of heatwaves, droughts, and fires makes 2026 one of the hottest years on record.",
-            "Temperatures throughout the year have remained largely well above historical averages.",
-            "An unprecedented global El Niño system is causing widespread weather disruption into 2027."
+            "Global delegates postponed action on an international shipping emissions fee.",
+            "The proposed levy is intended to accelerate decarbonization of global maritime fleets.",
+            "Nations remain divided over carbon pricing mechanisms and economic impacts."
           ],
           "key_points_vi": [
-            "Thời tiết cực đoan và cháy rừng đưa năm 2026 vào danh sách những năm nóng kỷ lục.",
-            "Mức nhiệt trong phần lớn thời gian của năm cao hơn đáng kể so với mức trung bình lịch sử.",
-            "Hiện tượng El Niño toàn cầu chưa từng thấy đang tiếp tục gây xáo trộn thời tiết tới năm 2027."
+            "Đàm phán quốc tế tiếp tục hoãn áp dụng mức phí toàn cầu đối với khí thải vận tải biển.",
+            "Đề xuất nhằm thúc đẩy các đội tàu chuyển đổi sang nhiên liệu xanh thân thiện môi trường.",
+            "Các nước vẫn bất đồng sâu sắc về cơ chế tính phí và phân bổ ngân sách thu được."
           ],
-          "why_it_matters_en": "Accelerating frequency and severity of extreme weather events underscores the compounding systemic costs of human-driven climate breakdown.",
-          "why_it_matters_vi": "Tần suất và cường độ ngày càng nghiêm trọng của thời tiết cực đoan làm nổi bật những tổn thất to lớn do biến đổi khí hậu gây ra trên phạm vi toàn cầu."
+          "why_it_matters_en": "Commercial shipping drives global trade and significant emissions, yet multilateral pricing mechanisms remain stalled.",
+          "why_it_matters_vi": "Vận tải biển tạo ra lượng phát thải khổng lồ nhưng các cơ chế định giá carbon toàn cầu vẫn chưa đạt đồng thuận."
         },
         {
           "id": "4a0c5f48247210a1",
@@ -649,74 +597,74 @@
           "image_url": null,
           "published_at": "2026-12-04T19:27:43+00:00",
           "read_minutes": 1,
-          "title_en": "UK Energy Watchdog Grants Approval for Long-Duration Renewable Storage Projects",
+          "title_en": "UK Energy Watchdog Approves Long-Duration Renewable Power Storage Projects",
           "title_vi": "Cơ quan quản lý năng lượng Anh phê duyệt các dự án lưu trữ điện tái tạo dài hạn",
-          "summary_en": "The national energy regulator in the United Kingdom has formally granted approval for new long-duration renewable power storage projects. The decision is aimed at reinforcing the domestic grid's capacity to store surplus green energy.\n\nLong-duration storage systems are considered vital for balancing intermittent generation from offshore wind and solar farms, helping provide reliable power during low-generation periods and reducing fossil fuel reliance.",
-          "summary_vi": "Cơ quan giám sát năng lượng của Vương quốc Anh đã chính thức phê chuẩn việc triển khai các dự án lưu trữ năng lượng tái tạo dài hạn mới. Quyết định này nhằm củng cố khả năng lưu giữ nguồn điện sạch dư thừa cho lưới điện quốc gia.\n\nHệ thống lưu trữ thời lượng dài được đánh giá là chìa khóa để cân bằng nguồn cung điện gió và mặt trời thường ngắt quãng, giúp đảm bảo an ninh năng lượng mà không cần phụ thuộc vào nhiên liệu hóa thạch.",
+          "summary_en": "The United Kingdom's energy regulator has officially approved new long-duration energy storage projects designed to support renewable power. The facilities aim to capture surplus electricity during peak generation periods.\n\nBy storing clean power over extended durations, these infrastructure projects are expected to enhance grid stability and reduce reliance on fossil fuel backup plants. The approval marks an important regulatory step in managing intermittent wind and solar generation.",
+          "summary_vi": "Cơ quan quản lý năng lượng Vương quốc Anh vừa chính thức phê duyệt các dự án lưu trữ năng lượng dài hạn nhằm hỗ trợ điện tái tạo. Các cơ sở này được thiết kế để tích trữ điện dư thừa trong những đợt cao điểm sản xuất.\n\nBằng việc lưu giữ năng lượng sạch trong thời gian dài, các dự án sẽ giúp ổn định lưới điện và giảm phụ thuộc vào điện khí. Đây là bước tiến quan trọng về mặt quy chuẩn nhằm giải quyết tính gián đoạn của năng lượng tái tạo.",
           "key_points_en": [
-            "The UK energy regulator approved new long-duration energy storage installations.",
-            "The facilities aim to store surplus electricity generated from renewable sources.",
-            "Long-duration storage provides crucial grid stability as wind and solar capacity expands."
+            "UK regulator greenlights long-duration storage for renewable electricity.",
+            "The projects will capture excess green power and discharge it during peak demand.",
+            "The move enhances grid resilience and decreases dependence on fossil fuels."
           ],
           "key_points_vi": [
-            "Cơ quan giám sát năng lượng Anh cấp phép cho các dự án lưu trữ điện tái tạo dài hạn.",
-            "Các cơ sở này giúp tích trữ nguồn điện dư thừa phát từ năng lượng tái tạo.",
-            "Lưu trữ dài hạn đóng vai trò then chốt giúp ổn định lưới điện khi tỷ trọng điện sạch tăng."
+            "Cơ quan năng lượng Anh phê duyệt dự án lưu trữ dài hạn phục vụ điện tái tạo.",
+            "Hệ thống giúp lưu trữ điện sạch dư thừa và phát điện khi nhu cầu tăng cao.",
+            "Giải pháp này tăng tính ổn định của lưới điện và giảm phụ thuộc nhiên liệu hóa thạch."
           ],
-          "why_it_matters_en": "Scaling long-duration power storage is an essential technological pillar for nations transitioning their power grids away from fossil backup generators.",
-          "why_it_matters_vi": "Phát triển lưu trữ điện năng quy mô lớn là giải pháp công nghệ then chốt để loại bỏ hoàn toàn các nguồn phát điện chạy bằng hóa thạch dự phòng."
+          "why_it_matters_en": "Long-duration storage is essential for integrating higher shares of variable wind and solar energy into national power grids.",
+          "why_it_matters_vi": "Lưu trữ năng lượng dài hạn là mảnh ghép then chốt để tích hợp các nguồn điện gió và mặt trời vào lưới điện."
         },
         {
-          "id": "b2b6cbfde8939e70",
+          "id": "e1410966fc45bace",
           "topic_id": "climate",
           "rank": 9,
           "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHBWNlBIYlpDR05HdFRMQVl3bE4zbndLdnJaLTIySmpZNk9Ma2xFNUNBc2JfYVpaeGl0c1l4NWlOSzVoS0lFc3BiTnFxLUx6UVc5S2xpaVRDcWZVb0JmN29vei1LdFU1Qno2MzJqWFNFZUwxcE16Z1U1OWItcjNDWl95RFhaeDVIMnZLV25fSUthVDV5R0lheGRybV94Q0RSZlhSWHM4Y2NnTGo2YlM3cHVsQ3o?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONi1hVkFiYnZYdGp1bHI0SkxLNHJ3ZEl4aUltRklIcWZGQnk0eHRTUV9MYTF3V1l6dWt3SE0wY2Q1WmZJdHFKaEVsRWNtbVkwejFadlVKRXhPZEpuc2pWcHV1aHdXYVIxWW01WnRNeENJRGVXYXpNWU9McC1xaEtNdkRURWg4dUMzRXRyZmVyOTZKOXpEOU9STmtfLUVOZXVwNVN1aFI5WWRRUDRadWRVSw?oc=5",
           "image_url": null,
-          "published_at": "2026-12-03T21:43:11+00:00",
+          "published_at": "2026-12-05T02:39:44+00:00",
           "read_minutes": 1,
-          "title_en": "UN Climate Secretariat Outlines Institutional Reforms Following COP31 Setback",
-          "title_vi": "Cơ quan khí hậu Liên Hợp Quốc công bố cải tổ sau thất bại của hội nghị COP31",
-          "summary_en": "The United Nations climate body has set out institutional reform proposals following the collapse of negotiations at the COP31 summit. The move comes as multilateral diplomacy faces increasing scrutiny over its ability to deliver enforceable agreements.\n\nThe proposed updates seek to modernize negotiating frameworks and streamline procedural mechanisms to restore faith in global climate negotiations and maintain momentum toward emissions reduction commitments.",
-          "summary_vi": "Cơ quan khí hậu của Liên Hợp Quốc vừa công bố các đề xuất cải tổ bộ máy sau sự đổ vỡ của các cuộc đàm phán tại hội nghị COP31. Động thái này xuất hiện khi năng lực đưa ra các thỏa thuận có tính ràng buộc của ngoại giao đa phương bị hoài nghi.\n\nKế hoạch cải cách nhằm làm mới các khuôn khổ đàm phán và tối ưu hóa quy trình làm việc, với kỳ vọng khôi phục niềm tin của cộng đồng quốc tế vào các cam kết cắt giảm phát thải.",
+          "title_en": "Southeastern Australia Faces High Bushfire Danger Amid Severe Heatwave",
+          "title_vi": "Đông Nam Australia đối mặt nguy cơ cháy rừng cao do đợt nắng nóng gay gắt",
+          "summary_en": "Authorities in southeastern Australia have issued warnings over severe bushfire dangers as an intense heatwave sweeps across the region. Soaring temperatures and dry conditions have sharply increased the likelihood of fast-spreading blazes.\n\nEmergency services and firefighting crews have been placed on heightened alert across vulnerable communities. Officials are urging residents to prepare emergency survival plans as dangerous fire weather conditions persist.",
+          "summary_vi": "Nhà chức trách tại đông nam Australia vừa phát cảnh báo nguy cơ cháy rừng nghiêm trọng khi một đợt nắng nóng gay gắt tràn qua khu vực. Nhiệt độ tăng vọt cùng thời tiết khô hạn khiến nguy cơ bùng phát cháy rừng tăng cao.\n\nCác lực lượng khẩn cấp và đội cứu hỏa đã được đặt trong tình trạng báo động cao tại những khu dân cư xung yếu. Giới chức kêu gọi người dân chuẩn bị sẵn kế hoạch sơ tán khẩn cấp trước điều kiện thời tiết nguy hiểm.",
           "key_points_en": [
-            "The UN climate body announced structural reforms following the collapse of COP31 talks.",
-            "The institutional changes target procedures to prevent diplomatic stalemates.",
-            "The initiative aims to rebuild confidence in multilateral climate negotiations."
+            "Southeastern Australia confronts elevated bushfire risks due to a blistering heatwave.",
+            "Parched vegetation and high temperatures heighten the threat of rapid blaze spread.",
+            "Firefighters and local residents are on high alert across vulnerable regions."
           ],
           "key_points_vi": [
-            "Cơ quan khí hậu Liên Hợp Quốc công bố cải tổ sau bế tắc tại hội nghị thượng đỉnh COP31.",
-            "Kế hoạch tập trung tháo gỡ quy trình đàm phán nhằm hạn chế nguy cơ đứt gãy thỏa thuận.",
-            "Mục tiêu là củng cố lại niềm tin vào tiến trình giải quyết biến đổi khí hậu đa phương."
+            "Đông nam Australia đối mặt rủi ro cháy rừng tăng vọt do đợt nắng nóng gay gắt.",
+            "Thảm thực vật khô nỏ và nhiệt độ cao làm gia tăng nguy cơ hỏa hoạn lan nhanh.",
+            "Lực lượng cứu hỏa và các địa phương đang duy trì tình trạng cảnh giác cao độ."
           ],
-          "why_it_matters_en": "Reforming UN negotiating procedures is crucial to preserving the credibility of international climate governance after repeated multilateral deadlocks.",
-          "why_it_matters_vi": "Cải tổ bộ máy LHQ là bước đi cấp thiết nhằm cứu vãn uy tín của cơ chế quản trị khí hậu đa phương trước những bất đồng quốc tế ngày càng sâu sắc."
+          "why_it_matters_en": "Escalating heatwaves in the southern hemisphere underscore how climate variability fuels perilous wildfire seasons.",
+          "why_it_matters_vi": "Các đợt nắng nóng kỷ lục tại Nam bán cầu cho thấy thời tiết cực đoan đang làm gia tăng mức độ rủi ro cháy rừng."
         },
         {
-          "id": "63cbcac2a9681087",
+          "id": "d911da3244bce741",
           "topic_id": "climate",
           "rank": 10,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVVST1A0Wkd4bV9XN0ZzeDVDSS1GUDFSbFpMYWY3bmNiTVI2RUhFRW4wRUtyZ2V0QXlCNGlpYnBjV2dXR2FTenVOS0x3Z2NveEpWVDYtWTNWd2VweUdQQW5SVE83RENURkNoY1R1WDF5OFc0aVB5NHZMVnNobklIVDNPZWxucGhHMWphUUJnaWozUXc3dnVXSk9YSzE5ZTVBU2pMZDBTVQ?oc=5",
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdUppNjFXR2V5REFyLTVSRDJCNWFNeGo0RUYxSjI0TlRLNGxDRmNnbXFURHcwVlNyeF9RNGQtN3MzcFVkS25CUV8zUUZsYUp3bHBLdkZLS3VJb3FhRnhubGUzWjF3cGxNZm9YVUJwSHM4M1I5aDk4UDhnX2JuNTIzNmJ1dnRzMExnTEcw?oc=5",
           "image_url": null,
-          "published_at": "2026-12-04T13:39:00+00:00",
+          "published_at": "2026-12-05T10:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Global Renewable Energy Deployment Expands Despite International Diplomatic Gridlock",
-          "title_vi": "Năng lượng tái tạo toàn cầu tiếp tục tăng trưởng bất chấp bế tắc ngoại giao",
-          "summary_en": "Worldwide deployment of renewable energy continues to accelerate rapidly, even in the wake of collapsed United Nations climate negotiations. Commercial momentum and economic viability are driving private and national clean power installations independently of international political treaties.\n\nSolar and wind capacities are expanding across major economies, demonstrating that market-driven market forces and national energy security goals are continuing to sustain green growth despite diplomatic friction.",
-          "summary_vi": "Tốc độ lắp đặt năng lượng tái tạo trên thế giới vẫn tăng trưởng mạnh mẽ, bất chấp sự bế tắc gần đây tại các cuộc đàm phán về khí hậu của Liên Hợp Quốc. Động lực kinh tế và lợi thế chi phí đang thúc đẩy các dự án điện sạch phát triển mà không phụ thuộc hoàn toàn vào hiệp ước quốc tế.\n\nQuy mô phát triển điện mặt trời và điện gió đang mở rộng tại nhiều nền kinh tế lớn, chứng minh rằng thị trường và mục tiêu an ninh năng lượng tiếp tục giữ vững đà chuyển dịch xanh.",
+          "title_en": "US Federal Agency Pauses Controversial Dam Project Bordering Zion National Park",
+          "title_vi": "Cơ quan liên bang Mỹ tạm dừng dự án đập gây tranh cãi gần Công viên Quốc gia Zion",
+          "summary_en": "A United States federal agency has officially halted a controversial dam construction project located on the periphery of Zion National Park. The decision follows substantial scrutiny regarding the project's potential environmental impacts.\n\nConservationists had warned that the proposed reservoir could disrupt fragile local ecosystems and alter critical hydrological balances in the arid region. The temporary pause provides federal regulators additional time to evaluate ecological risks.",
+          "summary_vi": "Một cơ quan liên bang Mỹ đã chính thức đình chỉ dự án xây đập gây tranh cãi nằm sát rìa Công viên Quốc gia Zion. Quyết định được đưa ra sau khi dự án vấp phải sự giám sát chặt chẽ về các tác động sinh thái tiềm ẩn.\n\nCác nhà bảo tồn từng cảnh báo hồ chứa này có thể phá vỡ hệ sinh thái nhạy cảm và làm thay đổi cân bằng thủy văn trong vùng khô hạn. Quyết định tạm dừng giúp các nhà quản lý có thêm thời gian đánh giá rủi ro môi trường.",
           "key_points_en": [
-            "Global renewable energy capacity continues to expand at a steady pace.",
-            "Deployment growth persists despite recent collapses in UN climate negotiations.",
-            "Market competitiveness and security concerns are driving power investments."
+            "Federal officials paused a contested dam proposal bordering Zion National Park.",
+            "Conservationists raised alarms over potential disruption to delicate desert hydrology.",
+            "Regulators will review ecological considerations before any further development."
           ],
           "key_points_vi": [
-            "Công suất năng lượng tái tạo trên toàn cầu tiếp tục gia tăng với nhịp độ ổn định.",
-            "Tốc độ phát triển nguồn điện sạch không bị gián đoạn bởi các bế tắc ngoại giao.",
-            "Hiệu quả kinh tế và an ninh năng lượng là động lực chính thúc đẩy nguồn vốn đầu tư."
+            "Cơ quan liên bang Mỹ tạm dừng dự án đập nước gây tranh cãi cạnh Công viên Zion.",
+            "Giới bảo tồn cảnh báo nguy cơ hủy hoại hệ sinh thái và nguồn nước khu vực khô hạn.",
+            "Cơ quan quản lý sẽ đánh giá kỹ rủi ro môi trường trước khi đưa ra quyết định mới."
           ],
-          "why_it_matters_en": "Market competitiveness is decoupling clean energy expansion from political negotiations, ensuring decarbonization continues even when multilateral diplomacy falters.",
-          "why_it_matters_vi": "Tính cạnh tranh thương mại đang giúp năng lượng tái tạo phát triển độc lập với chính trị, bảo đảm tiến trình chuyển dịch xanh không bị đình trệ hoàn toàn."
+          "why_it_matters_en": "Protecting watershed ecosystems near national parks highlights the growing clash between water infrastructure and preservation.",
+          "why_it_matters_vi": "Việc bảo vệ nguồn nước gần các vườn quốc gia phản ánh mâu thuẫn gia tăng giữa phát triển hạ tầng và bảo tồn."
         }
       ]
     },
@@ -727,269 +675,269 @@
       "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
       "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
       "accent_hex": "#DC2626",
-      "overview_en": "Escalating tensions and military incidents define the day, marked by a US fighter jet crash near the Strait of Hormuz and intense Russian air strikes across Ukraine. Meanwhile, diplomatic maneuvers continue alongside active hostilities in the Middle East and South Asia.",
-      "overview_vi": "Căng thẳng leo thang và các sự cố quân sự nổi bật hôm nay với vụ rơi tiêm kích Mỹ gần eo biển Hormuz và các đợt không kích dữ dội của Nga vào Ukraine. Trong khi đó, các nỗ lực ngoại giao vẫn tiếp diễn song hành cùng xung đột vũ trang ở Trung Đông và Nam Á.",
+      "overview_en": "Global security tensions escalate today with deadly militant attacks in Pakistan, heightened confrontations in Lebanon, and significant geopolitical assessments regarding conflicts involving Russia and China.",
+      "overview_vi": "Căng thẳng an ninh toàn cầu gia tăng hôm nay với vụ tấn công mỏ đẫm máu tại Pakistan, đối đầu leo thang ở Lebanon cùng các đánh giá địa chính trị lớn liên quan đến Nga và Trung Quốc.",
       "article_count": 10,
       "articles": [
         {
-          "id": "acf1a9fd344652b5",
+          "id": "2f484a6d8b2d1114",
           "topic_id": "conflict",
           "rank": 1,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-05T00:00:00+00:00",
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+          "published_at": "2026-12-06T03:21:21+00:00",
           "read_minutes": 1,
-          "title_en": "US F-16 Fighter Jet Crashes Near Strait of Hormuz, Pilot Rescued",
-          "title_vi": "Tiêm kích F-16 của Mỹ rơi gần eo biển Hormuz, phi công được giải cứu an toàn",
-          "summary_en": "A United States Air Force F-16 fighter jet has crashed in waters near the strategically sensitive Strait of Hormuz. Authorities confirmed that the pilot was promptly rescued and is reported to be in safe condition following the incident. Military officials have launched an investigation into the cause of the crash near Iranian airspace. The incident occurred amid broader regional friction and heightened security alerts across Middle Eastern waterways.",
-          "summary_vi": "Một máy bay chiến đấu F-16 thuộc Không quân Mỹ đã bị rơi ở khu vực gần eo biển chiến lược Hormuz. Giới chức xác nhận phi công đã được giải cứu kịp thời và hiện trong tình trạng sức khỏe tốt sau vụ việc. Các cơ quan quân sự đã mở cuộc điều tra làm rõ nguyên nhân vụ rơi máy bay gần không phận Iran. Sự cố này diễn ra trong bối cảnh tình hình an ninh khu vực Trung Đông đang vô cùng căng thẳng.",
+          "title_en": "Militant Attack on Pakistani Mine Leaves Eight Dead and Hostages Taken",
+          "title_vi": "Phiến quân tấn công mỏ khoáng sản tại Pakistan khiến 8 người thiệt mạng",
+          "summary_en": "Militants attacked the Reko Diq copper mining project in Balochistan, Pakistan, killing eight people, including an Australian and two South Africans. Fourteen others sustained injuries, and dozens were taken captive. Seven attackers were killed during a government hostage rescue operation. The Balochistan Liberation Front claimed responsibility, claiming to hold 46 hostages.",
+          "summary_vi": "Các tay súng phiến quân đã tấn công dự án khai thác đồng Reko Diq tại tỉnh Balochistan, Pakistan, khiến 8 người thiệt mạng bao gồm một người Australia và hai người Nam Phi. Vụ tấn công cũng làm 14 người bị thương và nhiều người bị bắt làm con tin. Lực lượng chính phủ đã tiêu diệt 7 kẻ tấn công trong chiến dịch giải cứu. Mặt trận Giải phóng Balochistan đã lên tiếng nhận trách nhiệm về vụ việc.",
           "key_points_en": [
-            "A US Air Force F-16 crashed near the Strait of Hormuz near Iran.",
-            "The pilot was successfully rescued and confirmed to be in good condition.",
-            "An official investigation is underway to determine the cause of the crash."
+            "Eight individuals were killed in Balochistan, including three foreign nationals.",
+            "The Balochistan Liberation Front claimed the assault and hostage-taking.",
+            "Pakistani forces killed seven militants during a hostage rescue attempt."
           ],
           "key_points_vi": [
-            "Một tiêm kích F-16 của Không quân Mỹ bị rơi gần eo biển Hormuz sát Iran.",
-            "Phi công đã được cứu hộ thành công và ở trong tình trạng an toàn.",
-            "Quân đội đang tiến hành điều tra để xác định rõ nguyên nhân tai nạn."
+            "Tám người thiệt mạng tại Balochistan, bao gồm ba công dân nước ngoài.",
+            "Mặt trận Giải phóng Balochistan nhận trách nhiệm vụ tấn công và bắt giữ con tin.",
+            "Lực lượng Pakistan đã tiêu diệt bảy phiến quân trong chiến dịch giải cứu."
           ],
-          "why_it_matters_en": "Military crashes near the vital Strait of Hormuz heighten the risk of accidental escalation between Washington and Tehran.",
-          "why_it_matters_vi": "Sự cố quân sự gần eo biển Hormuz chiến lược làm gia tăng nguy cơ leo thang căng thẳng ngoài ý muốn giữa Mỹ và Iran."
+          "why_it_matters_en": "The assault underscores rising security threats to vital international resource projects and foreign personnel in unstable regions.",
+          "why_it_matters_vi": "Vụ tấn công làm nổi bật mối đe dọa an ninh ngày càng tăng đối với các dự án khoáng sản quốc tế và chuyên gia nước ngoài tại khu vực."
         },
         {
-          "id": "4b7c031e886ac084",
+          "id": "72161a73ace3b58c",
           "topic_id": "conflict",
           "rank": 2,
           "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-          "published_at": "2026-12-03T22:21:29+00:00",
+          "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+          "published_at": "2026-12-05T21:48:29+00:00",
           "read_minutes": 1,
-          "title_en": "Russian Air Strikes Hit Kyiv Shopping Centre, Killing at Least Five",
-          "title_vi": "Nga không kích trúng trung tâm thương mại ở Kyiv, khiến ít nhất 5 người thiệt mạng",
-          "summary_en": "Russian forces launched a lethal daytime barrage targeting civilian infrastructure in Kyiv, striking a shopping centre in the Obolon district and killing at least five people. The fatal assault followed widespread attacks across Ukraine that left dozens dead. Ukrainian President Volodymyr Zelensky denounced the assault as deliberate terror designed to overwhelm air defences. The relentless salvos of jet drones and missiles caused chaos, forcing residents into underground stations.",
-          "summary_vi": "Lực lượng Nga đã tiến hành đợt không kích ban ngày vào hạ tầng dân sự ở Kyiv, đánh trúng một trung tâm mua sắm tại quận Obolon khiến ít nhất 5 người chết. Cuộc tấn công diễn ra sau các đợt bắn phá dữ dội khiến hàng chục người thương vong. Tổng thống Ukraine Volodymyr Zelensky lên án đây là hành động khủng bố nhằm làm tê liệt lưới phòng không. Đợt tấn công bằng máy bay không người lái và tên lửa khiến người dân phải lánh nạn trong ga tàu điện ngầm.",
+          "title_en": "US Military Executes 2009 Fort Hood Gunman by Firing Squad",
+          "title_vi": "Quân đội Mỹ xử bắn kẻ thực hiện vụ xả súng căn cứ Fort Hood năm 2009",
+          "summary_en": "A US military firing squad executed Nidal Hasan, the former army psychiatrist convicted of killing 13 unarmed military personnel and injuring over 30 at Fort Hood in 2009. The execution follows a long legal battle that ended after unsuccessful appeals. This marks the first execution carried out by the US military since 1961.",
+          "summary_vi": "Đội xử bắn quân sự Mỹ đã thi hành án tử hình đối với Nidal Hasan, cựu bác sĩ tâm thần quân y bị kết tội sát hại 13 quân nhân và làm bị thương hơn 30 người tại Fort Hood năm 2009. Bản án được thực thi sau một cuộc chiến pháp lý kéo dài và các kháng cáo bất thành. Đây là vụ thi hành án tử hình đầu tiên của quân đội Mỹ kể từ năm 1961.",
           "key_points_en": [
-            "A Russian strike on a Kyiv shopping centre killed at least five people.",
-            "The attack overwhelmed air defenses with jet-powered drones and missiles.",
-            "Ukrainian President Zelensky strongly condemned the deliberate strikes."
+            "Nidal Hasan was executed by firing squad for the 2009 Fort Hood mass shooting.",
+            "The attack killed 13 unarmed military members and wounded over 30 others.",
+            "This marks the first US military execution carried out in over six decades."
           ],
           "key_points_vi": [
-            "Đợt tập kích của Nga vào trung tâm thương mại ở Kyiv làm ít nhất 5 người chết.",
-            "Cuộc không kích sử dụng tên lửa và drone phản lực làm quá tải hệ thống phòng không.",
-            "Tổng thống Ukraine Volodymyr Zelensky lên án gay gắt đợt tấn công có chủ đích."
+            "Nidal Hasan bị xử bắn vì vụ xả súng hàng loạt năm 2009 tại căn cứ Fort Hood.",
+            "Vụ tấn công khiến 13 quân nhân thiệt mạng và hơn 30 người khác bị thương.",
+            "Đây là đợt thi hành án tử hình đầu tiên của quân đội Mỹ sau hơn 60 năm."
           ],
-          "why_it_matters_en": "The ongoing bombardment of urban Ukrainian centres highlights the relentless strain on air defenses and the heavy civilian toll.",
-          "why_it_matters_vi": "Các cuộc tập kích liên tiếp vào đô thị Ukraine cho thấy áp lực khổng lồ lên hệ thống phòng không và thiệt hại nặng nề cho dân thường."
+          "why_it_matters_en": "The rare military execution brings closure to one of the deadliest insider attacks on American soil in modern military history.",
+          "why_it_matters_vi": "Vụ xử bắn hiếm hoi khép lại một trong những vụ tấn công nội bộ đẫm máu nhất nhằm vào quân đội Mỹ trong lịch sử hiện đại."
         },
         {
-          "id": "5afeeadcff6e4c0e",
+          "id": "34a7a9ab2a24407d",
           "topic_id": "conflict",
           "rank": 3,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-04T23:00:32+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796523590.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-06T02:19:56+00:00",
           "read_minutes": 1,
-          "title_en": "Saudi Arabia Destroys Houthi Ballistic Missile Fired Toward Riyadh Region",
-          "title_vi": "Ả Rập Xê Út đánh chặn tên lửa đạn đạo của Houthi nhắm vào khu vực Riyadh",
-          "summary_en": "Saudi air defense forces intercepted and destroyed a ballistic missile launched by Yemen's Houthi movement aimed toward the Riyadh region. The military action successfully prevented the projectile from reaching populated civilian and government zones. This interception underscores ongoing cross-border hostilities between the Yemeni rebel group and regional powers. Air defense units in the kingdom remain on high readiness following frequent long-range missile and drone threats.",
-          "summary_vi": "Lực lượng phòng không Ả Rập Xê Út đã đánh chặn và tiêu diệt thành công một tên lửa đạn đạo do phong trào Houthi từ Yemen phóng về phía khu vực thủ đô Riyadh. Hành động quân sự kịp thời đã ngăn chặn vũ khí tiếp cận các khu dân cư. Vụ việc phản ánh các hành động quân sự xuyên biên giới vẫn tiếp diễn giữa nhóm vũ trang Yemen và các nước trong khu vực. Lực lượng phòng thủ của Riyadh tiếp tục duy trì mức cảnh giác cao.",
+          "title_en": "Clashes Erupt in Lebanon as Hezbollah Protesters Injure Over 80 Soldiers",
+          "title_vi": "Đụng độ nổ ra ở Lebanon khiến hơn 80 binh sĩ bị thương khi Hezbollah biểu tình",
+          "summary_en": "More than 80 Lebanese soldiers and security personnel were injured during violent confrontations with Hezbollah supporters in Beirut. A grenade was detonated amidst the unrest. The demonstrations erupted over the Lebanese government's decision to refer an explosives-smuggling case involving 13 individuals to the country's Judicial Council.",
+          "summary_vi": "Hơn 80 binh sĩ và nhân viên an ninh Lebanon đã bị thương trong các cuộc đụng độ bạo lực với người ủng hộ Hezbollah tại thủ đô Beirut. Một quả lựu đạn đã phát nổ trong các cuộc biểu tình. Sự việc bùng phát sau khi chính phủ Lebanon chuyển một vụ án buôn lậu chất nổ liên quan đến 13 người sang Hội đồng Tư pháp xét xử.",
           "key_points_en": [
-            "Saudi air defense intercepted a ballistic missile fired by Yemen's Houthis.",
-            "The projectile was directed at targets in the Riyadh region before destruction.",
-            "Cross-border attacks continue to threaten key Gulf population centers."
+            "Over 80 Lebanese security personnel were injured in clashes with protesters.",
+            "A grenade was detonated during demonstrations staged by Hezbollah supporters.",
+            "Protests followed government action on an explosives-smuggling prosecution."
           ],
           "key_points_vi": [
-            "Phòng không Ả Rập Xê Út bắn hạ tên lửa đạn đạo do phiến quân Houthi phóng tới.",
-            "Mục tiêu của quả tên lửa đạn đạo là hướng về khu vực thủ đô Riyadh.",
-            "Các vụ phóng tên lửa xuyên biên giới tiếp tục đe dọa an ninh vùng Vịnh."
+            "Hơn 80 quân nhân và nhân viên an ninh Lebanon bị thương trong các vụ đụng độ.",
+            "Một quả lựu đạn đã phát nổ trong cuộc biểu tình của phe ủng hộ Hezbollah.",
+            "Làn sóng phản đối bùng lên do chính phủ đưa vụ án buôn lậu chất nổ ra xét xử."
           ],
-          "why_it_matters_en": "Houthi missile attacks toward Saudi sovereign territory demonstrate the persistent risk of broader regional conflict escalation.",
-          "why_it_matters_vi": "Các vụ tấn công tên lửa của Houthi vào lãnh thổ Ả Rập Xê Út cho thấy nguy cơ leo thang xung đột khu vực vẫn luôn tiềm ẩn."
+          "why_it_matters_en": "Domestic confrontations between state forces and Hezbollah risk destabilizing Lebanon's fragile governance amid broader regional friction.",
+          "why_it_matters_vi": "Các cuộc đụng độ giữa lực lượng an ninh và Hezbollah đe dọa làm suy yếu sự ổn định mong manh của chính phủ Lebanon."
         },
         {
-          "id": "e9297263b3e25eaa",
+          "id": "ccacba8e63bbac7f",
           "topic_id": "conflict",
           "rank": 4,
           "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
           "image_url": null,
-          "published_at": "2026-12-05T01:45:44+00:00",
+          "published_at": "2026-12-06T02:08:10+00:00",
           "read_minutes": 1,
-          "title_en": "Militants Attack Barrick Gold Mine in Pakistan, Seizing Foreign Hostages",
-          "title_vi": "Phiến quân tấn công mỏ vàng Barrick ở Pakistan, bắt giữ các con tin nước ngoài",
-          "summary_en": "Armed militants executed an assault on a remote gold mine operated by Barrick Gold in Pakistan, taking several foreign workers hostage. The raid targeted critical extraction facilities situated in an unstable region of the country. Security authorities responded by deploying forces to cordon off the area and track the attackers. The hostage-taking exposes severe security vulnerabilities facing foreign direct investment and mineral extraction in turbulent territories.",
-          "summary_vi": "Các tay súng phiến quân có vũ trang đã thực hiện vụ tấn công vào một mỏ vàng do tập đoàn Barrick quản lý tại Pakistan, bắt giữ nhiều lao động nước ngoài làm con tin. Vụ đột kích nhắm trực diện vào cơ sở khai thác khoáng sản. Lực lượng an ninh sở tại đã phong tỏa khu vực để truy lùng nhóm bắt cóc. Vụ tấn công cho thấy những thách thức an ninh nghiêm trọng đối với các dự án đầu tư nước ngoài tại vùng bất ổn.",
+          "title_en": "Russia Unlikely to Consider Ukraine Peace Deal Until Spring, CIA Chief Assesses",
+          "title_vi": "Giám đốc CIA nhận định Nga khó xem xét thỏa thuận hòa bình Ukraine trước mùa xuân",
+          "summary_en": "The director of the CIA stated that Russia is unlikely to weigh any agreement to end the war in Ukraine until spring. Moscow appears poised to maintain its military posture in the interim. The assessment suggests that diplomatic momentum remains distant despite ongoing global pressure to end the conflict.",
+          "summary_vi": "Giám đốc CIA cho biết Nga khó có khả năng xem xét bất kỳ thỏa thuận nào để chấm dứt xung đột tại Ukraine trước mùa xuân tới. Moscow dường như muốn duy trì lập trường quân sự trong giai đoạn này. Đánh giá này cho thấy các nỗ lực ngoại giao vẫn chưa thể mang lại bước đột phá trong tương lai gần.",
           "key_points_en": [
-            "Militants attacked a Barrick Gold mining site in Pakistan.",
-            "Foreign workers were taken hostage during the armed raid.",
-            "Pakistani security forces are mobilizing to address the abduction crisis."
+            "The CIA chief assessed Moscow will not consider peace terms before spring.",
+            "The conflict is expected to maintain current operational dynamics in the near term.",
+            "Diplomatic prospects for a negotiated settlement remain stalled for now."
           ],
           "key_points_vi": [
-            "Phiến quân vũ trang tấn công một mỏ vàng của tập đoàn Barrick tại Pakistan.",
-            "Nhiều công nhân nước ngoài đã bị bắt làm con tin trong vụ đột kích.",
-            "Lực lượng an ninh Pakistan đang triển khai lực lượng để xử lý cuộc khủng hoảng."
+            "Giám đốc CIA đánh giá Nga sẽ không cân nhắc các điều khoản hòa bình trước mùa xuân.",
+            "Xung đột dự kiến sẽ duy trì nhịp độ hiện tại trong giai đoạn trước mắt.",
+            "Triển vọng đàm phán ngoại giao nhằm chấm dứt chiến sự tiếp tục đình trệ."
           ],
-          "why_it_matters_en": "Attacks on major foreign resource projects threaten economic stability and elevate foreign national hostage risks in volatile regions.",
-          "why_it_matters_vi": "Các vụ tấn công nhắm vào dự án khai khoáng nước ngoài đe dọa an ninh và sự an toàn của các công dân quốc tế tại điểm nóng."
+          "why_it_matters_en": "Prolonged timelines for peace negotiations signal continued devastation and sustained economic and military strain across Eastern Europe.",
+          "why_it_matters_vi": "Thời gian đàm phán kéo dài báo hiệu cuộc xung đột sẽ tiếp tục gây áp lực quân sự và kinh tế nghiêm trọng lên khu vực Đông Âu."
         },
         {
-          "id": "2cd630244f114599",
+          "id": "b198a69c9ad4d2bf",
           "topic_id": "conflict",
           "rank": 5,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-05T00:09:20+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675",
+          "published_at": "2026-12-06T02:00:38+00:00",
           "read_minutes": 1,
-          "title_en": "Iranian President Announces Readiness for Direct Dialogue with United States",
-          "title_vi": "Tổng thống Iran tuyên bố sẵn sàng đối thoại trực tiếp với Mỹ",
-          "summary_en": "The president of Iran has stated that Tehran is prepared to engage in diplomatic dialogue with the United States. The remarks signal a potential opening for diplomatic communication amid months of severe regional tensions and military friction. While no concrete negotiations have commenced, the statement reflects an inclination to reconsider diplomatic channels. International observers are monitoring whether Washington will reciprocate the willingness to engage in official talks.",
-          "summary_vi": "Tổng thống Iran vừa tuyên bố Tehran sẵn sàng tham gia đối thoại ngoại giao với phía Mỹ. Tuyên bố này phát đi tín hiệu về khả năng mở lại các kênh liên lạc sau nhiều tháng đối đầu căng thẳng tại khu vực. Dù chưa có cuộc đàm phán chính thức nào được khởi động, động thái này cho thấy nỗ lực hạ nhiệt qua con đường ngoại giao. Dư luận quốc tế đang theo dõi sát sao phản ứng từ Washington trước đề xuất này.",
+          "title_en": "Israeli Drones Drop Cigarettes on Gaza to Solicit Intelligence on Hamas",
+          "title_vi": "Máy bay không người lái Israel thả thuốc lá xuống Gaza để thu thập tin tức",
+          "summary_en": "Israeli quadcopters have been deployed across the Gaza Strip to drop cigarettes, coffee, and lighters alongside leaflets urging residents to supply information on Hamas. Severe wartime shortages have driven cigarette prices to roughly nine dollars apiece. The operation leverages scarce consumer goods to encourage human intelligence collection on the ground.",
+          "summary_vi": "Máy bay không người lái của Israel đã thả thuốc lá, cà phê và bật lửa xuống Dải Gaza kèm theo truyền đơn kêu gọi người dân cung cấp thông tin về Hamas. Tình trạng khan hiếm nghiêm trọng đã đẩy giá một điếu thuốc lên tới chín USD. Chiến thuật này tận dụng nhu cầu đối với các mặt hàng khan hiếm nhằm thu thập tin tình báo thực địa.",
           "key_points_en": [
-            "Iran's president officially stated readiness for dialogue with the US.",
-            "The overture comes amid intense military friction in the Middle East.",
-            "No official framework for new bilateral negotiations has been finalized."
+            "Israeli drones dropped scarce cigarettes and goods paired with leaflets.",
+            "Flyers urged Palestinian civilians to share intelligence regarding Hamas.",
+            "Extreme blockades and shortages have pushed individual cigarette prices up to $9."
           ],
           "key_points_vi": [
-            "Tổng thống Iran chính thức tuyên bố sẵn sàng đối thoại với Washington.",
-            "Tuyên bố được đưa ra giữa lúc căng thẳng quân sự Trung Đông đang ở mức cao.",
-            "Chưa có khuôn khổ chính thức nào cho các cuộc đàm phán song phương mới."
+            "Drone Israel thả thuốc lá và nhu yếu phẩm khan hiếm kèm theo truyền đơn.",
+            "Truyền đơn kêu gọi dân thường Palestine cung cấp thông tin về nhóm Hamas.",
+            "Tình trạng khan hiếm khiến giá mỗi điếu thuốc tại Gaza tăng vọt lên tới 9 USD."
           ],
-          "why_it_matters_en": "Renewed openness to bilateral dialogue could provide an off-ramp for escalating military tensions across the Persian Gulf.",
-          "why_it_matters_vi": "Sự sẵn sàng mở lại đối thoại song phương có thể mở ra lối thoát nhằm hạ nhiệt nguy cơ đối đầu quân sự tại vùng Vịnh."
+          "why_it_matters_en": "This psychological tactic highlights how extreme supply shortages in Gaza are being leveraged as operational tools in the ongoing conflict.",
+          "why_it_matters_vi": "Chiến thuật tâm lý này cho thấy tình trạng khan hiếm hàng hóa tại Gaza đang bị khai thác như một công cụ tác chiến."
         },
         {
-          "id": "5ce4b6f74cac39a2",
+          "id": "ea5a773ab1b4e3dc",
           "topic_id": "conflict",
           "rank": 6,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-07T073040Z_797516516_RC25YNAQ6XSR_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796429437.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-05T01:21:19+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-05T22:30:34+00:00",
           "read_minutes": 1,
-          "title_en": "Rights Group Urges Probe into Alleged Israeli Metal Looting in Gaza Rubble",
-          "title_vi": "Tổ chức nhân quyền yêu cầu điều tra nghi vấn Israel lấy kim loại vụn tại Gaza",
-          "summary_en": "Euro-Med Human Rights Monitor has demanded an urgent international investigation into suspected looting of Palestinian property by Israeli operations in Gaza. The watchdog highlighted extensive clearance of debris in Israeli-controlled zones coinciding with rising Israeli metal exports. The Geneva-based group expressed serious concern over potential illegal exploitation of civilian resources, though a direct causal link has yet to be formally proven. The allegations add to mounting international scrutiny.",
-          "summary_vi": "Tổ chức Giám sát Nhân quyền Euro-Med đã kêu gọi mở cuộc điều tra quốc tế khẩn cấp về nghi vấn lấy tài sản của người Palestine trong các hoạt động dọn dẹp tại Gaza. Nhóm chỉ ra sự trùng hợp giữa việc dọn xà bần và xuất khẩu kim loại của Israel tăng vọt. Dù mối liên hệ trực tiếp chưa được chứng minh chính thức, tổ chức bày tỏ lo ngại sâu sắc về việc khai thác tài nguyên trái phép. Sự việc làm gia tăng các tranh cãi pháp lý quốc tế.",
+          "title_en": "US Admiral Warns Chinese Weapon Test Unveils Capabilities for Space Warfare",
+          "title_vi": "Đô đốc Mỹ cảnh báo vụ thử vũ khí của Trung Quốc phơi bày nguy cơ chiến tranh vũ trụ",
+          "summary_en": "A senior United States admiral cautioned that a brazen weapons test conducted by China provides a revealing look into potential space warfare capabilities. The assessment highlights growing American concerns over offensive orbital and anti-satellite developments. Military leaders warned that counter-space technologies pose expanding challenges to defense networks.",
+          "summary_vi": "Một đô đốc cấp cao của quân đội Mỹ đã lên tiếng cảnh báo rằng vụ thử vũ khí táo bạo của Trung Quốc đã phơi bày năng lực tác chiến không gian tiềm tàng. Tuyên bố này nhấn mạnh mối lo ngại ngày càng tăng của Mỹ đối với các vũ khí quỹ đạo và chống vệ tinh. Các chỉ huy quân sự cảnh báo công nghệ vũ trụ đối kháng sẽ đe dọa hệ thống phòng thủ.",
           "key_points_en": [
-            "Euro-Med Monitor called for an inquiry into suspected metal looting in Gaza.",
-            "The group linked rubble clearance with surges in Israeli scrap metal exports.",
-            "No direct link between the clearing operations and exports is yet confirmed."
+            "A US admiral characterized an ambitious Chinese weapon test as brazen.",
+            "The test offers clear indications of advancing space warfare preparations.",
+            "US officials voiced mounting vigilance over orbital military advancements."
           ],
           "key_points_vi": [
-            "Tổ chức Euro-Med kêu gọi điều tra nghi vấn Israel trục lợi kim loại từ đống đổ nát ở Gaza.",
-            "Báo cáo liên hệ hoạt động dọn phế tích với đà tăng xuất khẩu phế liệu kim loại.",
-            "Chưa có bằng chứng trực tiếp xác nhận mối liên hệ giữa hai hoạt động này."
+            "Đô đốc Mỹ mô tả vụ thử vũ khí của Trung Quốc là hành động mang tính phô trương.",
+            "Vụ thử nghiệm bộc lộ năng lực chuẩn bị tác chiến không gian của Bắc Kinh.",
+            "Giới chức quân sự Mỹ cảnh giác cao độ trước các bước tiến trên quỹ đạo."
           ],
-          "why_it_matters_en": "Allegations of pillaging during military conflicts raise serious international legal questions regarding the treatment of occupied civilian property.",
-          "why_it_matters_vi": "Các cáo buộc trục lợi tài sản trong chiến sự đặt ra câu hỏi pháp lý quốc tế lớn về trách nhiệm bảo vệ tài sản của dân thường."
+          "why_it_matters_en": "The militarization of space represents a critical domain of superpower rivalry that could disrupt global satellite systems and strategic defense.",
+          "why_it_matters_vi": "Việc quân sự hóa không gian vũ trụ là mặt trận cạnh tranh chiến lược có thể làm gián đoạn hệ thống vệ tinh và phòng thủ toàn cầu."
         },
         {
-          "id": "d217af993f541371",
+          "id": "c63b90cc0d839219",
           "topic_id": "conflict",
           "rank": 7,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b134060eb-1796423777.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-04T23:47:16+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-06T01:22:17+00:00",
           "read_minutes": 1,
-          "title_en": "Palestinian Detainee Dies of Medical Neglect in Israeli Custody, Groups Say",
-          "title_vi": "Tù nhân Palestine tử vong do thiếu chăm sóc y tế tại trại giam Israel",
-          "summary_en": "Palestinian rights groups reported the death of 32-year-old Bassem Omeir inside Israel's Negev Prison, attributing the fatality to deliberate medical neglect after an untreated illness. Omeir had been held under administrative detention without formal charges or trial since late 2024. The Commission of Detainees and Ex-Detainees Affairs stated that nearly one hundred Palestinian prisoners have died while in Israeli custody since hostilities escalated. The incident has intensified outcry over detention conditions.",
-          "summary_vi": "Các tổ chức nhân quyền Palestine thông báo anh Bassem Omeir, 32 tuổi, đã tử vong tại nhà tù Negev của Israel do không được điều trị y tế sau khi phát bệnh. Anh Omeir bị giam giữ hành chính mà không qua xét xử kể từ cuối năm 2024. Ủy ban Quản lý Tù nhân Palestine cho biết đã có gần 100 tù nhân thiệt mạng trong các trại giam của Israel kể từ khi chiến sự nổ ra. Sự việc làm gia tăng làn sóng phản đối về điều kiện giam giữ.",
+          "title_en": "MI6 Chief Warns of AI Peril While Calling Conflict with Russia Avoidable",
+          "title_vi": "Người đứng đầu MI6 cảnh báo nguy cơ từ AI và khẳng định chiến tranh với Nga có thể tránh khỏi",
+          "summary_en": "The chief of the United Kingdom's MI6 foreign intelligence service cautioned against the perils posed by artificial intelligence in modern espionage and defense. Addressing broader security confrontations, the intelligence head stated that direct conflict between the West and Russia is not inexorable. Strategic deterrence and diplomacy remain viable tools to prevent escalation.",
+          "summary_vi": "Người đứng đầu cơ quan tình báo đối ngoại MI6 của Anh đã cảnh báo về những mối nguy hại do trí tuệ nhân tạo gây ra trong an ninh hiện đại. Đề cập đến căng thẳng địa chính trị, lãnh đạo tình báo Anh khẳng định cuộc xung đột trực tiếp với Nga không phải là điều không thể tránh khỏi nếu duy trì được nỗ lực ngăn chặn.",
           "key_points_en": [
-            "A 32-year-old Palestinian died in an Israeli detention facility.",
-            "Rights groups attribute the death to severe medical neglect while in custody.",
-            "Over 90 Palestinian detainees have died in Israeli custody during the war."
+            "MI6 head highlighted severe national security challenges linked to AI.",
+            "The UK intelligence chief asserted that war with Russia is not inevitable.",
+            "Western intelligence agencies remain focused on counter-escalation strategy."
           ],
           "key_points_vi": [
-            "Một tù nhân Palestine 32 tuổi đã tử vong trong trại giam của Israel.",
-            "Các tổ chức nhân quyền khẳng định nạn nhân chết do không được chăm sóc y tế.",
-            "Đã có hơn 90 người Palestine thiệt mạng trong các nhà tù Israel từ khi xung đột nổ ra."
+            "Người đứng đầu MI6 cảnh báo những thách thức an ninh lớn bắt nguồn từ AI.",
+            "Lãnh đạo tình báo Anh nhận định xung đột trực tiếp với Nga có thể tránh được.",
+            "Các cơ quan tình báo phương Tây tiếp tục tập trung kiểm soát leo thang."
           ],
-          "why_it_matters_en": "Deaths of untried detainees in custody increase pressure from international bodies monitoring treatment and human rights in wartime detention.",
-          "why_it_matters_vi": "Các ca tử vong của tù nhân bị giam giữ không qua xét xử làm gia tăng áp lực từ các cơ quan giám sát nhân quyền quốc tế đối với Israel."
+          "why_it_matters_en": "The remarks signal Western intelligence priorities to avert catastrophic great-power warfare while managing technological disruptions.",
+          "why_it_matters_vi": "Tuyên bố này thể hiện ưu tiên của tình báo phương Tây nhằm tránh cuộc xung đột hủy diệt giữa các cường quốc và kiểm soát công nghệ."
         },
         {
-          "id": "26b4a0462bd927b9",
+          "id": "5c258086a1dc3cb5",
           "topic_id": "conflict",
           "rank": 8,
-          "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-          "published_at": "2026-12-04T18:34:47+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b14b04f-1796517967.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-06T02:28:16+00:00",
           "read_minutes": 1,
-          "title_en": "UK and France Condemn Russian Disinformation Over Purported Leaked Call",
-          "title_vi": "Anh và Pháp lên án tin giả của Nga về cuộc điện đàm rò rỉ bịa đặt",
-          "summary_en": "The United Kingdom and France issued a joint rebuke dismissing Russian claims regarding an alleged leaked transcript between British and French leadership as crude disinformation. Moscow had used the alleged transcript to accuse the West of planning prolonged warfare. The UK and French foreign ministries called the Russian allegations a new low, firmly denying that any such conversation took place. Ambassadors were summoned to Moscow amid escalating diplomatic hostilities.",
-          "summary_vi": "Vương quốc Anh và Pháp đã ra tuyên bố chung bác bỏ các cáo buộc của Nga về bản ghi âm điện đàm bị rò rỉ giữa lãnh đạo hai nước, gọi đây là tin giả thô thiển. Moscow trước đó đã sử dụng tài liệu này để cáo buộc phương Tây muốn kéo dài cuộc chiến. Phía Anh và Pháp khẳng định cuộc gọi này hoàn toàn không có thật và chỉ trích các động thái của Điện Kremlin. Các đại sứ phương Tây đã bị Bộ Ngoại giao Nga triệu tập.",
+          "title_en": "Israeli Ultra-Orthodox Factions Debate Military Conscription Exemption Proposal",
+          "title_vi": "Các lãnh đạo Chính thống giáo Israel thảo luận đề xuất miễn nghĩa vụ quân sự",
+          "summary_en": "Leaders of Israel's ultra-Orthodox United Torah Judaism party met to deliberate a coalition framework presented by Gadi Eisenkot ahead of a government-formation deadline. The negotiations center on military service exemptions for religious students. Resolving the draft controversy is essential for securing coalition support amidst active wartime military mobilization.",
+          "summary_vi": "Các nhà lãnh đạo thuộc đảng Chính thống giáo Do Thái United Torah Judaism đã nhóm họp để thảo luận về đề xuất liên minh của ông Gadi Eisenkot trước hạn chót lập chính phủ. Trọng tâm của cuộc đàm phán xoay quanh vấn đề miễn trừ nghĩa vụ quân sự cho người Chính thống giáo, một vấn đề gây tranh cãi gay gắt trong bối cảnh xung đột vũ trang.",
           "key_points_en": [
-            "Britain and France jointly rejected a purported call transcript as fake.",
-            "Moscow had used the fabricated document to claim the West seeks endless war.",
-            "UK and French ambassadors were formally summoned by Russia's foreign ministry."
+            "Ultra-Orthodox party leaders reviewed Eisenkot's proposed governing coalition.",
+            "Discussions focused on mandatory military conscription exemptions.",
+            "Israel faces an urgent statutory deadline to conclude viable government talks."
           ],
           "key_points_vi": [
-            "Anh và Pháp đồng loạt bác bỏ bản ghi chép cuộc gọi do Nga công bố là giả mạo.",
-            "Moscow sử dụng tài liệu này để cáo buộc phương Tây âm mưu kéo dài chiến tranh.",
-            "Các đại sứ của Anh và Pháp đã bị Bộ Ngoại giao Nga triệu tập để phản đối."
+            "Các lãnh đạo Chính thống giáo xem xét đề xuất thành lập liên minh của ông Eisenkot.",
+            "Các cuộc thảo luận tập trung vào quyền miễn trừ nghĩa vụ quân sự bắt buộc.",
+            "Israel đối mặt với hạn chót sắp tới để hoàn tất việc thành lập chính phủ mới."
           ],
-          "why_it_matters_en": "The diplomatic spat underscores how information warfare and disputed intelligence are deepening the rift between Russia and European powers.",
-          "why_it_matters_vi": "Tranh cãi ngoại giao này cho thấy chiến tranh thông tin đang khoét sâu thêm rạn nứt nghiêm trọng giữa Nga và các cường quốc châu Âu."
-        },
-        {
-          "id": "3cd0c49e560a350e",
-          "topic_id": "conflict",
-          "rank": 9,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXlzRzZhRzZLMWE4d0JfTnZuTHdwT1NkY25aQlVaOV9HRGFHMHBWbnBZb0tsTTR4N2xGR2EzUF9sMFh1Y0JRX2lTMktLN1RsSGpBWU91YkdkOHBKVUptNEpMVkdOQmlCcWU5VnRqektyVnFPN2JlbFJkalExa08tcjBhbGpaRFkzNWwzMXluckVvYkJCVTB5Y3p6bE56cC02WmNoZkpMYUplRllGSUl3R3oxZFpBcUpLOHFQTDRn?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-04T20:39:26+00:00",
-          "read_minutes": 1,
-          "title_en": "Qatar's Emir and Trump Hold Discussions on Gaza and Maritime Security",
-          "title_vi": "Quốc vương Qatar và ông Trump hội đàm về Gaza và an ninh hàng hải",
-          "summary_en": "The Emir of Qatar met with US President Donald Trump to hold comprehensive discussions centered on Middle Eastern diplomacy and security. Their dialogue addressed the ongoing war in Gaza and mechanisms to preserve regional stability. The talks also focused on maintaining maritime navigation and safeguarding critical shipping lanes under threat. Both leaders reviewed diplomatic avenues to alleviate conflict hotspots across the Middle East.",
-          "summary_vi": "Quốc vương Qatar đã có cuộc thảo luận với Tổng thống Mỹ Donald Trump về tình hình ngoại giao và an ninh khu vực Trung Đông. Cuộc gặp tập trung vào diễn biến cuộc chiến tại Dải Gaza và các giải pháp nhằm vãn hồi hòa bình. Hai bên cũng bàn bạc về các biện pháp bảo đảm an toàn cho các tuyến hàng hải thương mại trước các mối đe dọa. Các nhà lãnh đạo đã rà soát những nỗ lực hạ nhiệt các điểm nóng chiến sự.",
-          "key_points_en": [
-            "Qatar's emir and Trump held talks regarding regional Middle East diplomacy.",
-            "Discussions prioritized maritime security and resolving the conflict in Gaza.",
-            "Both leaders explored diplomatic steps to reduce regional military friction."
-          ],
-          "key_points_vi": [
-            "Quốc vương Qatar và ông Trump thảo luận về nỗ lực ngoại giao ở Trung Đông.",
-            "Trọng tâm cuộc trao đổi bao gồm an ninh hàng hải và giải quyết xung đột tại Gaza.",
-            "Hai nhà lãnh đạo bàn về các giải pháp ngoại giao nhằm giảm bớt căng thẳng quân sự."
-          ],
-          "why_it_matters_en": "Diplomatic engagement between Gulf mediators and Washington remains critical for securing maritime corridors and potential ceasefire frameworks.",
-          "why_it_matters_vi": "Sự phối hợp ngoại giao giữa trung gian hòa giải Qatar và Washington là chìa khóa để bảo vệ tuyến hàng hải và tìm kiếm thỏa thuận ngừng bắn."
+          "why_it_matters_en": "Military conscription disputes threaten Israeli political stability during an ongoing multi-front conflict requiring troop mobilization.",
+          "why_it_matters_vi": "Bất đồng về nghĩa vụ quân sự đe dọa tính ổn định nội bộ của Israel trong bối cảnh nước này cần huy động lực lượng cho nhiều mặt trận."
         },
         {
           "id": "d5f6fb3e6523d081",
           "topic_id": "conflict",
-          "rank": 10,
+          "rank": 9,
           "source_name": "BBC World News",
           "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
           "published_at": "2026-12-05T03:48:08+00:00",
           "read_minutes": 1,
-          "title_en": "Ex-Trump Adviser John Bolton Sentenced to Prison Over Classified Records",
-          "title_vi": "Cựu cố vấn John Bolton nhận án 6 tháng tù vì lưu giữ trái phép tài liệu mật",
-          "summary_en": "Former US National Security Adviser John Bolton received a six-month prison sentence for unlawfully retaining classified national security information. Bolton had pleaded guilty after sending diary reflections containing top-secret intelligence to family members over unsecure personal accounts. The illicitly shared materials, covering sensitive military assessments, were subsequently breached by foreign hackers linked to Iran. Bolton expressed regret in court and previously agreed to pay millions in fines.",
-          "summary_vi": "Cựu Cố vấn An ninh Quốc gia Mỹ John Bolton đã bị kết án 6 tháng tù vì hành vi lưu giữ trái phép các tài liệu an ninh mật. Ông Bolton nhận tội sau khi gửi nhật ký công tác chứa bí mật quốc gia cho người thân qua các tài khoản cá nhân không an toàn. Các tài liệu tuyệt mật này sau đó đã bị các tin tặc có liên hệ với Iran xâm nhập. Ông Bolton bày tỏ sự hối hận tại tòa và phải nộp hàng triệu USD tiền phạt.",
+          "title_en": "Former US National Security Adviser John Bolton Imprisoned for Classified Leaks",
+          "title_vi": "Cựu Cố vấn An ninh Quốc gia Mỹ John Bolton lĩnh án tù vì làm lộ tài liệu mật",
+          "summary_en": "Former US National Security Adviser John Bolton received a six-month prison sentence alongside a $2.25 million fine for unlawfully retaining classified materials. Bolton transmitted personal reflections containing sensitive defense information to private accounts belonging to family members. The insecure accounts were subsequently targeted by Iran-linked cyber actors.",
+          "summary_vi": "Cựu Cố vấn An ninh Quốc gia Mỹ John Bolton đã bị tuyên án sáu tháng tù giam và phạt 2,25 triệu USD do lưu giữ trái phép các tài liệu mật. Ông Bolton đã gửi các ghi chép chứa thông tin tuyệt mật vào tài khoản cá nhân của vợ và con gái. Các tài khoản này sau đó đã bị các tin tặc có liên hệ với Iran tấn công.",
           "key_points_en": [
-            "John Bolton was sentenced to six months in prison for holding classified records.",
-            "Sensitive intelligence in his personal accounts was hacked by Iran-linked actors.",
-            "The former security official had previously agreed to a $2.25 million fine."
+            "John Bolton was sentenced to six months in prison and fined $2.25 million.",
+            "Top-secret information sent to non-governmental accounts was hacked by Iran.",
+            "The former national security adviser expressed regret during court proceedings."
           ],
           "key_points_vi": [
-            "Ông John Bolton bị tuyên án 6 tháng tù vì giữ trái phép tài liệu an ninh mật.",
-            "Thông tin tối mật gửi qua tài khoản cá nhân đã bị tin tặc liên hệ Iran xâm nhập.",
-            "Cựu cố vấn an ninh quốc gia trước đó đã đồng ý nộp khoản phạt 2,25 triệu USD."
+            "John Bolton bị kết án 6 tháng tù và phạt 2,25 triệu USD vì giữ trái phép tài liệu mật.",
+            "Thông tin tuyệt mật gửi qua tài khoản riêng đã bị tin tặc liên quan đến Iran tấn công.",
+            "Cựu cố vấn an ninh quốc gia bày tỏ sự ân hận sâu sắc trước tòa án."
           ],
-          "why_it_matters_en": "The case highlights serious national security vulnerabilities when high-level military and covert operational data are exposed to foreign adversaries.",
-          "why_it_matters_vi": "Vụ việc nêu bật lỗ hổng an ninh quốc gia nghiêm trọng khi dữ liệu quân sự cấp cao bị đối thủ nước ngoài khai thác."
+          "why_it_matters_en": "The sentencing demonstrates strict enforcement against senior officials mishandling strategic intelligence vulnerable to adversarial cyber intrusions.",
+          "why_it_matters_vi": "Bản án cho thấy sự cứng rắn trước việc bảo vệ bí mật quốc gia khi thông tin quốc phòng có nguy cơ bị đối phương xâm nhập mạng."
+        },
+        {
+          "id": "df1ee358fb507dd5",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-06T00:25:18+00:00",
+          "read_minutes": 1,
+          "title_en": "US Defense Chief Advocates for Major Increase in Pentagon Spending",
+          "title_vi": "Bộ trưởng Quốc phòng Mỹ thúc đẩy gia tăng mạnh mẽ ngân sách Lầu Năm Góc",
+          "summary_en": "The United States defense chief made an urgent appeal for a massive boost to Pentagon defense spending. The call comes as military strategists cite growing threats across the Pacific, Middle East, and Eastern Europe. Defense planners argue that higher funding is necessary to sustain deterrence and modern warfare readiness.",
+          "summary_vi": "Bộ trưởng Quốc phòng Mỹ đã kêu gọi gia tăng mạnh mẽ ngân sách chi tiêu quân sự cho Lầu Năm Góc. Lời kêu gọi được đưa ra trong bối cảnh các nhà hoạch định chiến lược cảnh báo về những thách thức an ninh ngày càng tăng tại Trung Đông, Thái Bình Dương và Đông Âu, đòi hỏi nguồn lực để duy trì khả năng sẵn sàng chiến đấu.",
+          "key_points_en": [
+            "The US defense chief pressed for a major expansion of the defense budget.",
+            "The request reflects rising requirements to counter simultaneous global crises.",
+            "Increased resources aim to bolster procurement, deterrent posture, and readiness."
+          ],
+          "key_points_vi": [
+            "Bộ trưởng Quốc phòng Mỹ hối thúc việc mở rộng đáng kể ngân sách quốc phòng.",
+            "Đề xuất phản ánh áp lực đối phó với nhiều cuộc khủng hoảng xảy ra đồng thời.",
+            "Nguồn lực bổ sung nhằm nâng cao năng lực răn đe và trang bị cho quân đội."
+          ],
+          "why_it_matters_en": "Shifts in American defense spending set the trajectory for global arms investments and international deterrence architectures.",
+          "why_it_matters_vi": "Sự gia tăng ngân sách quốc phòng Mỹ sẽ định hình cục diện chạy đua vũ trang và cấu trúc răn đe quân sự trên toàn thế giới."
         }
       ]
     }
