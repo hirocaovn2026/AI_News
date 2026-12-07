@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:52:17.828322+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 24,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Today's tech landscape highlights regulatory scrutiny around Nvidia, emerging NSA concerns over AI cryptography, and major platform updates from YouTube and Apple regarding AI content and agents.",
+      "overview_vi": "Bức tranh công nghệ hôm nay tập trung vào sự giám sát pháp lý quanh Nvidia, mối lo ngại của NSA về mã hóa AI, cùng các cập nhật nền tảng quan trọng từ YouTube và Apple về nội dung và tác vụ AI.",
+      "article_count": 7,
+      "articles": [
+        {
+          "id": "48243153dc673e75",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T02:45:44+00:00",
+          "read_minutes": 1,
+          "title_en": "NSA Considers Restrictions on AI-Powered Cryptography",
+          "title_vi": "NSA Cân Nhắc Giới Hạn Nghiên Cứu Mã Hóa Bằng AI",
+          "summary_en": "The US National Security Agency is weighing potential restrictions on AI-powered cryptography work. Officials are evaluating the security implications of artificial intelligence being used to break existing encryption standards or generate novel cryptographic mechanisms. The initiative aims to protect sensitive government communications while addressing rapid advancements in machine learning algorithms capable of analyzing cryptographic systems.",
+          "summary_vi": "Cơ quan An ninh Quốc gia Mỹ (NSA) đang cân nhắc áp đặt hạn chế đối với các nghiên cứu mã hóa dựa trên AI. Các quan chức đang đánh giá nguy cầu an ninh khi AI có thể được dùng để phá vỡ các chuẩn mã hóa hiện tại hoặc tạo ra giải pháp mới. Động thái này nhằm bảo vệ thông tin mật của chính phủ trước sự phát triển nhanh chóng của các thuật toán học máy.",
+          "key_points_en": [
+            "US NSA is weighing restrictions on AI-powered cryptography work.",
+            "Agency seeks to safeguard sensitive security data from AI vulnerabilities.",
+            "Effort addresses risks posed by machine learning tools in encryption."
+          ],
+          "key_points_vi": [
+            "NSA Mỹ đang cân nhắc giới hạn nghiên cứu mã hóa bằng AI.",
+            "Cơ quan muốn bảo vệ dữ liệu an ninh mật trước lỗ hổng từ AI.",
+            "Động thái nhắm tới rủi ro do học máy gây ra cho công nghệ mã hóa."
+          ],
+          "why_it_matters_en": "Government policy on AI cryptography could fundamentally transform global cybersecurity protocols.",
+          "why_it_matters_vi": "Quy định của chính phủ về mã hóa AI có thể làm thay đổi hoàn toàn các tiêu chuẩn an ninh mạng toàn cầu."
+        },
+        {
+          "id": "2db6f43972eacc53",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T02:30:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Bitcoin Rebounds Past $46,000 as AI Labs Calm Encryption Panic",
+          "title_vi": "Bitcoin Phục Hồi Vượt 46.000 USD Nhờ Các Phòng Thí Nghiệm AI Trấn An Thị Trường",
+          "summary_en": "Bitcoin has rebounded above $46,000 after major AI laboratories acted to calm market panic regarding encryption vulnerabilities. Recent concerns had mounted that breakthroughs in artificial intelligence could threaten the cryptographic foundations of digital assets. Although prices have recovered, analysts warn that choppy trading conditions are likely to continue across crypto markets.",
+          "summary_vi": "Giá Bitcoin đã phục hồi vượt mốc 46.000 USD sau khi các phòng thí nghiệm AI hàng đầu lên tiếng trấn an thị trường về nguy cơ bảo mật mã hóa. Lo ngại trước đó gia tăng khi giới đầu tư lo AI có thể phá vỡ nền tảng mã hóa của tài sản số. Dù giá phục hồi, các chuyên gia cảnh báo thị trường vẫn sẽ biến động mạnh trong thời gian tới.",
+          "key_points_en": [
+            "Bitcoin recovered past $46,000 as AI labs addressed encryption fears.",
+            "Panic stemmed from potential AI threats to crypto security protocols.",
+            "Analysts predict ongoing market volatility despite the price rebound."
+          ],
+          "key_points_vi": [
+            "Bitcoin vượt 46.000 USD sau khi các lab AI giải tỏa nỗi lo mã hóa.",
+            "Nỗi lo xuất phát từ mối đe dọa của AI đối với an toàn tiền điện tử.",
+            "Chuyên gia dự báo thị trường vẫn biến động bất chấp giá hồi phục."
+          ],
+          "why_it_matters_en": "Reassurance from AI research labs is vital for maintaining confidence in crypto market security.",
+          "why_it_matters_vi": "Sự trấn an từ các phòng lab AI đóng vai trò thiết yếu giúp củng cố niềm tin vào an toàn thị trường tiền số."
+        },
+        {
+          "id": "d8c758a0da698003",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+          "published_at": "2026-12-06T19:11:59+00:00",
+          "read_minutes": 1,
+          "title_en": "Apple Explores App Store Integration for Autonomous AI Agents",
+          "title_vi": "Apple Cân Nhắc Đưa Các Tác Vụ AI Tự Chủ Lên App Store",
+          "summary_en": "Apple is actively working to turn Siri into a fully agentic AI chatbot capable of integrating seamlessly with third-party services. Recent reports indicate Apple may go further by establishing a dedicated App Store ecosystem for AI agents, bundling external applications directly with its proprietary AI models to execute complex user tasks across iOS devices.",
+          "summary_vi": "Apple đang nỗ lực biến Siri thành trợ lý AI tự chủ có khả năng kết nối mượt mà với các dịch vụ bên thứ ba. Báo cáo mới cho thấy Apple có thể tiến xa hơn bằng cách xây dựng hệ sinh thái riêng trên App Store cho các agent AI, kết hợp ứng dụng ngoài với mô hình AI của hãng để thực hiện các tác vụ phức tạp trên iOS.",
+          "key_points_en": [
+            "Apple aims to upgrade Siri into a fully agentic AI assistant.",
+            "Company plans deeper integration with third-party digital services.",
+            "Reports indicate Apple could create a dedicated App Store section for AI."
+          ],
+          "key_points_vi": [
+            "Apple hướng tới nâng cấp Siri thành trợ lý AI tự chủ hoàn toàn.",
+            "Công ty kế hoạch tích hợp sâu hơn với dịch vụ của bên thứ ba.",
+            "Báo cáo cho thấy Apple có thể mở phần App Store riêng cho AI."
+          ],
+          "why_it_matters_en": "Establishing a platform for AI agents could revolutionize how software is distributed on mobile devices.",
+          "why_it_matters_vi": "Việc mở nền tảng cho tác vụ AI có thể cách mạng hóa cách phân phối phần mềm trên thiết bị di động."
+        },
+        {
+          "id": "d6fd2b7134c18ab3",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T02:05:01+00:00",
+          "read_minutes": 1,
+          "title_en": "Lawmakers Question Lutnick Over Oversight Amid Nvidia Investigation",
+          "title_vi": "Các Nghị Sĩ Mỹ Chất Vấn Ông Lutnick Về Trách Nhiệm Giám Sát Nvidia",
+          "summary_en": "US lawmakers are questioning Commerce Secretary nominee Howard Lutnick regarding his oversight capabilities amid ongoing controversies surrounding Nvidia. The inquiry reflects deepening congressional concerns over regulatory enforcement, export control compliance, and corporate governance in the semiconductor industry.",
+          "summary_vi": "Các nghị sĩ Mỹ đang đặt câu hỏi về năng lực giám sát của ứng viên Bộ trưởng Thương mại Howard Lutnick liên quan đến những bê bối xung quanh Nvidia. Phiên chất vấn phản ánh mối lo ngại ngày càng tăng của Quốc hội về việc thực thi quy định, tuân thủ kiểm soát xuất khẩu và quản trị doanh nghiệp bán dẫn.",
+          "key_points_en": [
+            "Lawmakers questioned Howard Lutnick regarding oversight of Nvidia.",
+            "Scrutiny comes amid ongoing investigations into the chip giant.",
+            "Congress emphasizes stricter enforcement of tech export regulations."
+          ],
+          "key_points_vi": [
+            "Các nghị sĩ chất vấn Howard Lutnick về trách nhiệm giám sát Nvidia.",
+            "Động thái diễn ra giữa lúc tập đoàn chip đang bị điều tra.",
+            "Quốc hội nhấn mạnh việc thắt chặt thực thi quy định xuất khẩu công nghệ."
+          ],
+          "why_it_matters_en": "Political oversight of semiconductor leaders directly impacts global technology supply chains.",
+          "why_it_matters_vi": "Sự giám sát chính trị đối với các công ty bán dẫn ảnh hưởng trực tiếp đến chuỗi cung ứng công nghệ toàn cầu."
+        },
+        {
+          "id": "8c5e4ae4b16df755",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-06T16:21:15+00:00",
+          "read_minutes": 1,
+          "title_en": "YouTube Demonetizes AI Music and Launches Voice Detection Tool",
+          "title_vi": "YouTube Tắt Kiếm Tiền Nhạc AI Và Ra Mắt Công Cụ Phát Hiện Giả Mạo Giọng Hát",
+          "summary_en": "YouTube has officially begun demonetizing AI-generated music across its video platforms, following similar actions by music services like Tidal and Deezer. In addition, Google is rolling out a new AI likeness detection tool designed to identify and flag unauthorized synthetic imitations of artists' singing voices.",
+          "summary_vi": "YouTube chính thức dừng kiếm tiền đối với các sản phẩm âm nhạc tạo bằng AI trên nền tảng của mình, nối gót các dịch vụ như Tidal và Deezer. Đồng thời, Google cũng ra mắt công cụ nhận diện giọng hát AI nhằm phát hiện và cảnh báo các bản sao giọng hát nghệ sĩ chưa được cấp phép.",
+          "key_points_en": [
+            "YouTube is removing monetization for AI-generated music tracks.",
+            "The policy mirrors moves by streaming platforms Tidal and Deezer.",
+            "Google introduced an AI tool to detect unauthorized vocal imitations."
+          ],
+          "key_points_vi": [
+            "YouTube ngừng cho phép kiếm tiền với các bản nhạc tạo từ AI.",
+            "Chính sách tương tự bước đi của các nền tảng Tidal và Deezer.",
+            "Google ra mắt công cụ AI phát hiện giả mạo giọng hát chưa xin phép."
+          ],
+          "why_it_matters_en": "Protecting digital voice rights sets crucial boundaries for AI content creator monetization.",
+          "why_it_matters_vi": "Bảo vệ bản quyền giọng nói kỹ thuật số sẽ thiết lập ranh giới quan trọng cho việc kiếm tiền từ nội dung AI."
+        },
+        {
+          "id": "0173e4ac7e7eafbe",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-06T20:12:30+00:00",
+          "read_minutes": 1,
+          "title_en": "AG Blanche States No Evidence of Criminality by Nvidia or Huang",
+          "title_vi": "Bộ Trưởng Tư Pháp Mỹ Tuyên Bố Chưa Có Bằng Chứng Nvidia Vi Phạm Pháp Luật",
+          "summary_en": "US Attorney General Todd Blanche announced that federal authorities have found no evidence indicating Nvidia or CEO Jensen Huang committed any crimes. However, the Attorney General noted that broader government investigations into the technology company's business practices remain active.",
+          "summary_vi": "Bộ trưởng Tư pháp Mỹ Todd Blanche tuyên bố cơ quan chức năng chưa tìm thấy bằng chứng cho thấy Nvidia hay CEO Jensen Huang vi phạm pháp luật. Mặc dù vậy, phía Bộ Tư pháp lưu ý rằng các cuộc điều tra liên quan đến hoạt động kinh doanh của công ty công nghệ này vẫn đang tiếp tục.",
+          "key_points_en": [
+            "AG Todd Blanche confirmed no evidence of crime by Nvidia or Huang.",
+            "Federal investigations into Nvidia's operations remain ongoing.",
+            "Statement follows extensive congressional hearings regarding Nvidia."
+          ],
+          "key_points_vi": [
+            "Bộ trưởng Tư pháp xác nhận chưa có bằng chứng vi phạm ở Nvidia.",
+            "Các cuộc điều tra liên bang đối với Nvidia vẫn đang tiếp diễn.",
+            "Tuyên bố đưa ra sau chuỗi phiên điều trần kéo dài tại Quốc hội."
+          ],
+          "why_it_matters_en": "Clearing initial criminal concerns helps stabilize investor sentiment around the dominant AI chip supplier.",
+          "why_it_matters_vi": "Gỡ bỏ mối lo pháp lý ban đầu giúp ổn định tâm lý nhà đầu tư đối với nhà cung cấp chip AI hàng đầu."
+        },
+        {
+          "id": "c95af1b1b4604d8d",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNei1RcEVLeDRVNjl0V1o5YWVkdERBbDZXUHF5S1Y1QWp5UW11bC1PZG9HMU5tSFNrcS1rXzlzMmVIMUhUTXd1Tlc3WndpN3VnN0hheDdHQWdCVDVIdjJpa041V2x5RmNmTnpuSEx4VFJkRHJWOG1OSTU1NEJMNW15N0FYQzZrOFV2V3BVMm9VU0NBSHJ2NnB4RDh4LVJoY0stS3ZTb3hn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-06T16:32:36+00:00",
+          "read_minutes": 1,
+          "title_en": "Pangram CEO Warns AI Detection Tools Are Not Infallible",
+          "title_vi": "CEO Pangram Cảnh Báo Công Cụ Phát Hiện AI Không Thể Chính Xác Tuyệt Đối",
+          "summary_en": "The CEO of Pangram has publicly urged users not to treat AI detection tools as infallible solutions. The chief executive highlighted technical limitations in distinguishing synthetic text from human writing, warning that overreliance on automated detectors can lead to false positives.",
+          "summary_vi": "CEO của Pangram đã công khai khuyến cáo người dùng không nên coi công cụ phát hiện AI là giải pháp chính xác tuyệt đối. Lãnh đạo doanh nghiệp nhấn mạnh những giới hạn kỹ thuật trong phân biệt văn bản AI và văn bản do người viết, đồng thời cảnh báo việc quá phụ thuộc có thể dẫn đến đánh giá sai.",
+          "key_points_en": [
+            "Pangram CEO stressed AI detection software is not 100% accurate.",
+            "Statement addresses ongoing technical limits in content verification.",
+            "Caution urged against relying solely on automated AI detectors."
+          ],
+          "key_points_vi": [
+            "CEO Pangram nhấn mạnh phần mềm phát hiện AI không chuẩn xác 100%.",
+            "Tuyên bố đề cập đến giới hạn kỹ thuật trong xác minh nội dung.",
+            "Khuyên người dùng không nên phụ thuộc hoàn toàn vào công cụ AI."
+          ],
+          "why_it_matters_en": "Acknowledging AI detector flaws is essential for fair enforcement in education and online moderation.",
+          "why_it_matters_vi": "Thừa nhận khuyết điểm của bộ lọc AI là cần thiết để đảm bảo tính công bằng trong giáo dục và kiểm duyệt."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Today's space science updates highlight landmark missions including China's Tianwen-2 asteroid sample retrieval, classified orbital deployments, and fundamental research in orbital tracking and astrophysics.",
+      "overview_vi": "Các tin tức khoa học vũ trụ hôm nay nổi bật với sứ mệnh thu thập mẫu vật tiểu hành tinh Tianwen-2 của Trung Quốc, các đợt phóng trinh sát quỹ đạo và những nghiên cứu về vật lý thiên văn.",
+      "article_count": 8,
+      "articles": [
+        {
+          "id": "813dafa0196c9ea3",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "SpaceNews",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3REcTdxT1lKekF6NEVHcV9ucEJXRXlXSHY5TVBfMnhDLUFMZF9ZdG9vQkdYdENESndIRm9wal9mMlRHY1MyYmJCN3JHYVZRVmhhSkxIVk9zbW1rWUZLNVJHLXp2SFpRR0tiVE1KUUloTkwtRC1zc0V6YXpnTS12WFVUSnRmZzlfanlSLUFR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-05T10:50:23+00:00",
+          "read_minutes": 1,
+          "title_en": "China's Tianwen-2 Mission Collects First Samples from Asteroid Kamo'oalewa",
+          "title_vi": "Sứ mệnh Tianwen-2 của Trung Quốc thu thập mẫu vật đầu tiên từ tiểu hành tinh Kamo'oalewa",
+          "summary_en": "China's Tianwen-2 spacecraft has successfully collected its first samples from the small near-Earth asteroid Kamo'oalewa. The accomplishment marks a major milestone in deep-space exploration and sample return capabilities for planetary science.\n\nResearchers aim to analyze the pristine material to unlock secrets about the origins of the Earth-Moon system and early solar system evolution. The mission continues China's expanding ambitions in planetary defense and robotic space exploration.",
+          "summary_vi": "Tàu vũ trụ Tianwen-2 của Trung Quốc đã thu thập thành công những mẫu vật đầu tiên từ tiểu hành tinh gần Trái Đất Kamo'oalewa. Thành tựu này đánh dấu một cột mốc quan trọng trong nỗ lực khám phá không gian sâu và khả năng thu thập mẫu vật hành tinh.\n\nCác nhà nghiên cứu hy vọng việc phân tích vật thể nguyên sơ này sẽ giúp giải mã nguồn gốc hệ Trái Đất - Mặt Trăng cùng sự tiến hóa của hệ Mặt Trời sơ khai. Sứ mệnh tiếp tục khẳng định tham vọng mở rộng của Trung Quốc trong lĩnh vực thám hiểm vũ trụ.",
+          "key_points_en": [
+            "Tianwen-2 gathered its first physical samples from near-Earth asteroid Kamo'oalewa.",
+            "The mission aims to study pristine material to understand early solar system formation.",
+            "It represents a significant technical achievement in China's robotic deep-space program."
+          ],
+          "key_points_vi": [
+            "Tianwen-2 thu thập thành công mẫu vật đầu tiên từ tiểu hành tinh gần Trái Đất Kamo'oalewa.",
+            "Sứ mệnh hướng tới nghiên cứu vật liệu nguyên sơ để hiểu rõ quá trình hình thành hệ Mặt Trời.",
+            "Thành tựu đánh dấu bước tiến kỹ thuật quan trọng trong chương trình thám hiểm không gian của Trung Quốc."
+          ],
+          "why_it_matters_en": "Returning asteroid samples provides rare, uncontaminated material that helps scientists trace the formation and history of our solar system.",
+          "why_it_matters_vi": "Việc thu thập mẫu vật tiểu hành tinh mang lại dữ liệu quý giá giúp các nhà khoa học giải mã lịch sử hình thành và tiến hóa của hệ Mặt Trời."
+        },
+        {
+          "id": "afc58ad6aa46fcb3",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "SpaceNews",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3pZS3h6WVRJTXVIbDBCWGpsTkJiUHZxNFdneWxKOUQyYW9RMXg0MEg4SENyRFNVT1JWT1NQRjZ5dWZHN0o4VnZKeXNMOXZFX2pHcjdhRmljeDRuUE9iclU1bXNQazhVNmJVb1dBVWd3TnFndHVsR0x0QzFnbXhHemdmMzA4RFhUaDVXVFhqVlBaVnc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-06T21:19:52+00:00",
+          "read_minutes": 1,
+          "title_en": "US Commander Confirms China Fired a Weapon from Orbit",
+          "title_vi": "Tư lệnh Mỹ xác nhận Trung Quốc đã bắn vũ khí từ quỹ đạo",
+          "summary_en": "A top U.S. Pacific commander has confirmed that China successfully fired a weapon from orbit, underscoring growing military capabilities and tensions in outer space. The statement highlights mounting concerns regarding space domain security and national defense strategies.\n\nMilitary officials and defense analysts continue to evaluate the strategic implications of orbital weapon technology. The confirmation reflects increasing competition among major spacefaring nations to protect key assets beyond Earth.",
+          "summary_vi": "Tư lệnh cấp cao thuộc Bộ tư lệnh Thái Bình Dương Mỹ đã xác nhận Trung Quốc từng bắn một loại vũ khí từ quỹ đạo, nhấn mạnh năng lực quân sự ngày càng gia tăng trên không gian. Tuyên bố này làm dấy lên những lo ngại sâu sắc về an ninh không gian và chiến lược phòng thủ quốc gia.\n\nCác quan chức quân sự và giới phân tích phòng thủ đang đánh giá tác động chiến lược của công nghệ vũ khí quỹ đạo. Sự việc cho thấy cuộc cạnh tranh gay gắt giữa các cường quốc vũ trụ nhằm bảo vệ vị thế ngoài Trái Đất.",
+          "key_points_en": [
+            "A senior U.S. commander verified that China tested an orbital weapon capability.",
+            "The reveal accentuates rising security concerns and strategic friction in space.",
+            "Defense analysts are assessing the broader security implications for orbital infrastructure."
+          ],
+          "key_points_vi": [
+            "Tư lệnh cấp cao của Mỹ xác nhận Trung Quốc đã thử nghiệm bắn vũ khí từ quỹ đạo.",
+            "Tuyên bố làm gia tăng lo ngại an ninh và căng thẳng chiến lược trên không gian.",
+            "Giới phân tích phòng thủ đang đánh giá tác động đối với cơ sở hạ tầng quỹ đạo."
+          ],
+          "why_it_matters_en": "Orbital weapon tests alter global strategic stability and intensify national security priorities in space defense.",
+          "why_it_matters_vi": "Thử nghiệm vũ khí quỹ đạo làm thay đổi sự ổn định chiến lược toàn cầu và thúc đẩy các ưu tiên an ninh quốc phòng trên không gian."
+        },
+        {
+          "id": "0c75ea6d6fbcf1ea",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+          "published_at": "2026-12-06T02:37:57+00:00",
+          "read_minutes": 1,
+          "title_en": "SpaceX Launches Classified Reconnaissance Satellites for US NRO",
+          "title_vi": "SpaceX phóng các vệ tinh trinh sát mật cho Cơ quan Trinh sát Quốc gia Mỹ",
+          "summary_en": "SpaceX launched a Falcon 9 rocket carrying classified satellites for the U.S. National Reconnaissance Office from Vandenberg Space Force Base in California. The NROL-132 mission aims to expand the NRO's satellite constellation for high-frequency orbital surveillance.\n\nThe operation further bolsters intelligence-gathering capacity, delivering frequent imagery and monitoring across global locations. SpaceX successfully executed the launch as part of ongoing national security space operations.",
+          "summary_vi": "SpaceX đã phóng tên lửa Falcon 9 mang theo các vệ tinh mật cho Cơ quan Trinh sát Quốc gia Mỹ (NRO) từ Căn cứ Lực lượng Không gian Vandenberg ở California. Sứ mệnh NROL-132 nhằm mở rộng chùm vệ tinh trinh sát của NRO trên quỹ đạo tầm thấp.\n\nSứ mệnh này giúp tăng cường khả năng thu thập thông tin tình báo, cung cấp gián sát thường xuyên hơn trên toàn cầu. SpaceX đã thực hiện thành công chuyến phóng như một phần của các hoạt động an ninh quốc gia.",
+          "key_points_en": [
+            "SpaceX Falcon 9 rocket deployed classified NROL-132 satellites from California.",
+            "The payload expands the NRO's low Earth orbit surveillance constellation.",
+            "The mission provides more frequent global monitoring for defense intelligence."
+          ],
+          "key_points_vi": [
+            "Tên lửa Falcon 9 của SpaceX đưa chùm vệ tinh mật NROL-132 lên quỹ đạo từ California.",
+            "Tải trọng giúp mở rộng chùm vệ tinh trinh sát quỹ đạo tầm thấp của NRO.",
+            "Sứ mệnh tăng cường tần suất giám sát toàn cầu phục vụ tình báo quốc phòng."
+          ],
+          "why_it_matters_en": "The deployment strengthens space-based intelligence architecture, ensuring near-real-time surveillance for national defense.",
+          "why_it_matters_vi": "Việc triển khai gia tăng năng lực tình báo không gian, đảm bảo khả năng giám sát quỹ đạo phục vụ an ninh quốc phòng."
+        },
+        {
+          "id": "84c0d5a138db4a47",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+          "published_at": "2026-12-06T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Highlights Data and Sounds of Solar Wind Captured by Parker Probe",
+          "title_vi": "NASA công bố dữ liệu âm thanh gió Mặt Trời từ tàu thăm dò Parker",
+          "summary_en": "NASA's Astronomy Picture of the Day features data and physical sound representations recorded near the Sun by the Parker Solar Probe. Because space does not transmit sound effectively, the audio is derived from particle impacts and dynamic magnetic field data.\n\nThese unique measurements help heliophysicists better understand how the solar wind is accelerated and how space weather influences the solar system. Parker's close solar passes continue to yield breakthrough empirical insights.",
+          "summary_vi": "Chuyên mục Ảnh Thiên văn trong Ngày của NASA đã giới thiệu dữ liệu và âm thanh mô phỏng gió Mặt Trời do tàu Parker ghi nhận. Do môi trường chân không không truyền âm thanh hiệu quả, đoạn âm thanh được chuyển đổi từ dữ liệu va chạm hạt và biến thiên từ trường.\n\nCác phép đo độc đáo này giúp các nhà vật lý mặt trời hiểu rõ hơn về cơ chế gia tốc của gió Mặt Trời và ảnh hưởng của thời tiết vũ trụ. Những vòng bay cận cảnh của Parker tiếp tục mang lại nhiều phát hiện quan trọng.",
+          "key_points_en": [
+            "NASA published audio converted from Parker Solar Probe magnetic field and particle data.",
+            "The solar wind consists of high-speed charged particles streaming outward from the Sun.",
+            "Data from near-Sun passes enhances understanding of space weather mechanisms."
+          ],
+          "key_points_vi": [
+            "NASA công bố âm thanh chuyển đổi từ dữ liệu từ trường và hạt của tàu Parker.",
+            "Gió Mặt Trời gồm dòng hạt mang điện tích di chuyển với tốc độ cao từ Mặt Trời.",
+            "Dữ liệu từ tàu Parker giúp làm sáng tỏ các cơ chế hoạt động của thời tiết vũ trụ."
+          ],
+          "why_it_matters_en": "Converting particle and field measurements into audio provides novel analytical perspectives on solar wind dynamic behavior.",
+          "why_it_matters_vi": "Việc chuyển đổi dữ liệu hạt và từ trường thành âm thanh mang lại góc nhìn phân tích mới về hành vi động học của gió Mặt Trời."
+        },
+        {
+          "id": "a922ba3871abecb9",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/B7hCh33mRC43LZBWJcduvd-1920-80.jpg",
+          "published_at": "2026-12-06T11:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Astrophysics Explores the Black Hole Information Loss Paradox",
+          "title_vi": "Vật lý thiên văn tìm lời giải cho nghịch lý mất thông tin lỗ đen",
+          "summary_en": "Theoretical physicists continue to grapple with the black hole information paradox, questioning whether physical information entering a black hole is permanently destroyed or slowly leaked out. While general relativity implies total isolation, quantum mechanics dictates that quantum information must be preserved.\n\nResolving this fundamental paradox remains one of the greatest challenges in modern theoretical physics. Unifying quantum theory with general relativity could pave the way toward a complete theory of quantum gravity.",
+          "summary_vi": "Các nhà vật lý lý thuyết tiếp tục nghiên cứu nghịch lý thông tin lỗ đen, tranh luận xem liệu thông tin rơi vào lỗ đen có bị phá hủy vĩnh viễn hay rò rỉ dần ra ngoài. Trong khi thuyết tương đối tổng quát chỉ ra sự cô lập hoàn toàn, cơ học lượng tử lại đòi hỏi thông tin phải được bảo toàn.\n\nGiải quyết nghịch lý cơ bản này là một trong những thách thức lớn nhất của vật lý hiện đại. Việc hợp nhất cơ học lượng tử với thuyết tương đối có thể mở đường cho lý thuyết hấp dẫn lượng tử toàn diện.",
+          "key_points_en": [
+            "The black hole paradox contrasts general relativity with quantum information conservation.",
+            "Physicists debate whether information inside black holes is destroyed or gradually released.",
+            "Solving the puzzle is seen as a key milestone toward developing quantum gravity."
+          ],
+          "key_points_vi": [
+            "Nghịch lý lỗ đen đặt ra sự mâu thuẫn giữa thuyết tương đối và cơ học lượng tử.",
+            "Giới vật lý tranh luận liệu thông tin rơi vào lỗ đen có bị mất đi hoàn toàn hay không.",
+            "Lời giải cho nghịch lý này là bước tiến quan trọng hướng tới lý thuyết hấp dẫn lượng tử."
+          ],
+          "why_it_matters_en": "Bridging quantum mechanics and gravity through black hole research could revolutionize our fundamental understanding of universe physics.",
+          "why_it_matters_vi": "Giải mã nghịch lý lỗ đen có thể tạo ra bước ngoặt đột phá trong việc hợp nhất hai trụ cột của vật lý hiện đại."
+        },
+        {
+          "id": "7e7df2723793bcae",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+          "published_at": "2026-12-05T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Highlights MESSENGER Spacecraft's Full Mapping of Mercury",
+          "title_vi": "NASA tái hiện hình ảnh sao Thủy từ sứ mệnh thăm dò MESSENGER",
+          "summary_en": "NASA highlighted archival observations from the MESSENGER spacecraft, which successfully imaged almost the entire surface of Mercury during its first solar day in orbit starting April 2011. A single solar day on Mercury lasts approximately 176 Earth days.\n\nThe mission produced high-resolution global maps of the innermost planet, uncovering intricate geological formations and surface cratering. The historical milestone fundamentally transformed scientific understanding of Mercury's planetary evolution.",
+          "summary_vi": "NASA đã điểm lại những quan sát lịch sử từ tàu vũ trụ MESSENGER, vốn đã chụp ảnh gần như toàn bộ bề mặt sao Thủy trong ngày Mặt Trời đầu tiên trên quỹ đạo bắt đầu từ tháng 4 năm 2011. Một ngày Mặt Trời trên sao Thủy kéo dài khoảng 176 ngày Trái Đất.\n\nSứ mệnh đã tạo ra các bản đồ toàn cầu độ phân giải cao, hé lộ địa chất phức tạp và các hố va chạm trên sao Thủy. Thành tựu này đã thay đổi căn bản hiểu biết khoa học về sự tiến hóa của hành tinh gần Mặt Trời nhất.",
+          "key_points_en": [
+            "MESSENGER mapped almost the entire surface of Mercury during its first local solar day.",
+            "One solar day on Mercury is equivalent to about 176 Earth days.",
+            "The spacecraft's imagery provided unprecedented insights into Mercury's geology."
+          ],
+          "key_points_vi": [
+            "Tàu MESSENGER đã lập bản đồ gần như toàn bộ bề mặt sao Thủy trong một ngày Mặt Trời.",
+            "Một ngày Mặt Trời trên sao Thủy kéo dài tương đương khoảng 176 ngày Trái Đất.",
+            "Hình ảnh từ tàu vũ trụ mang lại những hiểu biết chưa từng có về địa chất sao Thủy."
+          ],
+          "why_it_matters_en": "Global mapping of Mercury provides essential benchmark data for comparing planetary formation across the inner solar system.",
+          "why_it_matters_vi": "Bản đồ toàn cầu của sao Thủy cung cấp dữ liệu nền tảng quan trọng để nghiên cứu sự hình thành các hành tinh đá."
+        },
+        {
+          "id": "6bdf910ae50bfb1c",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdFFKbUx4TWE2SW9UbDB6OUd6MXlwU2JYMFdEYWlRbUlMYnlRSEthcFJJUVhhay0wZ096bjR4LUdlcWI2ZjJ0QTJkaWRhS3RjaDJ6eG9jUWRWM2tHTGt3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-06T08:24:13+00:00",
+          "read_minutes": 1,
+          "title_en": "New Method Reduces Orbit Prediction Errors for Satellite Tracking",
+          "title_vi": "Phương pháp mới giúp giảm sai số dự đoán quỹ đạo vệ tinh",
+          "summary_en": "Research published in Nature demonstrates that applying state-conditioned residual transfer to the standard TLE/SGP4 orbital model significantly reduces satellite orbit estimation errors. Precise orbital tracking is crucial as Earth's orbit becomes increasingly congested with active satellites and space debris.\n\nThe novel mathematical approach refines positional forecasting without requiring massive overhaul of existing legacy tracking systems. Improving prediction accuracy enhances space domain awareness and reduces collisions.",
+          "summary_vi": "Nghiên cứu công bố trên tạp chí Nature cho thấy việc áp dụng phương pháp chuyển giao số dư điều kiện trạng thái vào mô hình quỹ đạo TLE/SGP4 giúp giảm đáng kể sai số dự đoán quỹ đạo vệ tinh. Việc theo dõi chính xác là vô cùng cấp thiết trong bối cảnh quỹ đạo Trái Đất ngày càng dày đặc.\n\nPhương pháp toán học mới giúp cải thiện độ chính xác dự báo vị trí mà không cần thay thế hệ thống theo dõi hiện có. Việc nâng cao độ chính xác dự đoán giúp tăng cường an toàn quỹ đạo và ngăn ngừa va chạm.",
+          "key_points_en": [
+            "New residual transfer technique reduces calculation errors in TLE/SGP4 satellite orbits.",
+            "Improved tracking accuracy helps manage increasingly congested Earth orbital regimes.",
+            "The research was published in Nature to enhance space situational awareness."
+          ],
+          "key_points_vi": [
+            "Kỹ thuật mới giúp giảm đáng kể sai số tính toán quỹ đạo vệ tinh theo mô hình TLE/SGP4.",
+            "Độ chính xác được cải thiện hỗ trợ quản lý quỹ đạo Trái Đất ngày càng đông đúc.",
+            "Nghiên cứu đăng trên Nature góp phần nâng cao an toàn và quản lý không gian quỹ đạo."
+          ],
+          "why_it_matters_en": "Enhancing satellite orbit predictions helps protect critical space assets and prevents catastrophic orbital collisions.",
+          "why_it_matters_vi": "Nâng cao độ chính xác dự đoán quỹ đạo giúp bảo vệ các tài sản không gian quan trọng và phòng ngừa nguy cơ va chạm."
+        },
+        {
+          "id": "c75d44bc031aab9b",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/wzJPVDUxKAtPVHtcFsK5of-1920-80.jpg",
+          "published_at": "2026-12-06T14:07:22+00:00",
+          "read_minutes": 1,
+          "title_en": "On This Day in Space: Construction of International Space Station Began in 1998",
+          "title_vi": "Ngày này năm xưa: Bắt đầu xây dựng Trạm Vũ trụ Quốc tế năm 1998",
+          "summary_en": "On December 6, 1998, astronauts aboard Space Shuttle Endeavour mission STS-88 officially commenced construction of the International Space Station. The crew used the shuttle's robotic arm to connect the U.S. Unity Node to Russia's Zarya module in orbit.\n\nThis historic docking connected the first two orbital components of the laboratory, launching an unprecedented era of international space cooperation. The ISS has since served as a continuous human outpost and scientific research laboratory.",
+          "summary_vi": "Vào ngày 6 tháng 12 năm 1998, các phi hành gia trên tàu thoi Endeavour thuộc sứ mệnh STS-88 đã chính thức bắt đầu xây dựng Trạm Vũ trụ Quốc tế (ISS). Phi hành đoàn đã dùng cánh tay robot để kết nối mô-đun Unity của Mỹ với mô-đun Zarya của Nga trên quỹ đạo.\n\nViệc ghép nối lịch sử này đã gắn kết hai thành phần đầu tiên của phòng thí nghiệm quỹ đạo, mở ra kỷ nguyên hợp tác không gian quốc tế chưa từng có. Trạm ISS từ đó đã trở thành trung tâm nghiên cứu khoa học liên tục của con người.",
+          "key_points_en": [
+            "Astronauts on STS-88 joined the US Unity Node with Russia's Zarya module in Dec 1998.",
+            "The mating of Unity and Zarya marked the physical beginning of ISS orbital assembly.",
+            "The achievement inaugurated decades of continuous international scientific collaboration."
+          ],
+          "key_points_vi": [
+            "Các phi hành gia sứ mệnh STS-88 đã ghép nối mô-đun Unity của Mỹ với Zarya của Nga.",
+            "Sự kiện đánh dấu việc bắt đầu lắp ráp Trạm Vũ trụ Quốc tế ISS trên quỹ đạo năm 1998.",
+            "Thành tựu mở ra nhiều thập kỷ hợp tác nghiên cứu khoa học không gian quốc tế."
+          ],
+          "why_it_matters_en": "The assembly of the ISS laid the groundwork for modern long-duration human spaceflight and global scientific collaboration.",
+          "why_it_matters_vi": "Việc xây dựng trạm ISS đã đặt nền móng cho các chuyến bay vũ trụ dài ngày của con người và sự hợp tác quốc tế."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Today's climate developments highlight the intensifying toll of extreme weather events, from devastating glacial flash floods in Nepal to destructive storms and coastal erosion fueled by El Niño in California.",
+      "overview_vi": "Các diễn biến khí hậu hôm nay làm nổi bật tác động tàn khốc của thời tiết cực đoan, từ lũ quét băng hà tàn phá tại Nepal cho đến bão lũ và sạt lở bờ biển do El Niño gây ra tại California.",
+      "article_count": 2,
+      "articles": [
+        {
+          "id": "c9cf8b34fbe90256",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
+          "image_url": "https://i.guim.co.uk/img/media/d6eb81d3ac3d01f2e320639f6ccbfeefc4829f63/694_0_5730_4587/master/5730.jpg?width=140&quality=85&auto=format&fit=max&s=fcafbf1e738812b75c83f4f6f76d1a99",
+          "published_at": "2026-12-05T16:00:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Historic El Niño Triggers Severe Storms and Coastal Destruction Across California",
+          "title_vi": "Hiện tượng El Niño lịch sử gây bão lũ nghiêm trọng tàn phá bờ biển California",
+          "summary_en": "California is currently experiencing the full force of a historic El Niño event, bringing monstrous waves, record-high tides, and severe coastal erosion driven by exceptionally warm ocean waters. Experts caution that the destructive storms and heavy flooding witnessed recently may only be an opening chapter of what lies ahead over the coming months. A recent powerful storm dropped up to 10 inches of rain across parts of southern California, triggering major flooding and dangerous debris flows. Coastal communities have faced battered beachside homes and eroding cliffs, prompting warnings that the state's coastline will be fundamentally altered after this winter season.",
+          "summary_vi": "Bang California đang phải hứng chịu toàn bộ tác động từ hiện tượng El Niño lịch sử, kéo theo những đợt sóng khổng lồ, triều cường kỷ lục và xói mòn bờ biển nghiêm trọng do nhiệt độ đại dương ấm lên bất thường. Các chuyên gia cảnh báo rằng những cơn bão dữ dội và lũ lụt vừa qua mới chỉ là sự khởi đầu cho các đợt thiên tai trong vài tháng tới. Một cơn bão mạnh gần đây đã trút lượng mưa lên tới 10 inch tại nhiều khu vực thuộc miền nam California, gây ra tình trạng ngập lụt nghiêm trọng và các dòng bùn đất nguy hiểm. Nhà cửa ven biển bị sóng lớn đánh phá và vách đá sụp đổ, khiến giới quan sát cảnh báo rằng đường bờ biển của bang sẽ bị biến đổi sâu sắc sau mùa đông này.",
+          "key_points_en": [
+            "Exceptionally warm ocean temperatures linked to El Niño have generated monstrous waves and record high tides.",
+            "A single severe storm dumped up to 10 inches of rain on southern California, causing flooding and debris flows.",
+            "Experts warn that the recent destruction is likely just a prelude to further severe weather this winter."
+          ],
+          "key_points_vi": [
+            "Nhiệt độ đại dương ấm bất thường từ El Niño đã tạo ra những đợt sóng khổng lồ và triều cường kỷ lục.",
+            "Cơn bão mạnh đã trút tới 10 inch nước mưa xuống miền nam California, gây ngập lụt diện rộng và sạt lở bùn đất.",
+            "Các chuyên gia cảnh báo các đợt thiên tai vừa qua có thể chỉ là sự khởi đầu cho mùa đông khắc nghiệt sắp tới."
+          ],
+          "why_it_matters_en": "Historic El Niño patterns accelerate coastal erosion and extreme rainfall events, highlighting the increasing vulnerability of coastal communities to ocean warming.",
+          "why_it_matters_vi": "Hiện tượng El Niño lịch sử đang đẩy nhanh xói mòn bờ biển và mưa bão cực đoan, cho thấy tình trạng dễ bị tổn thương ngày càng lớn của các cộng đồng ven biển trước đại dương ấm lên."
+        },
+        {
+          "id": "8e583cbb720d0ec9",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/05/nepal-survivor-tsunami-lost-home-livelihood",
+          "image_url": "https://i.guim.co.uk/img/media/2c259254a30fb19f83a2ce542cc8e8f938bf3e94/1295_378_4000_3202/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=5d15e0a2bf4c986c24518798261d159d",
+          "published_at": "2026-12-05T09:39:53+00:00",
+          "read_minutes": 2,
+          "title_en": "Glacial Flash Flood Devastates Farmland and Livelihoods in Kashitar, Nepal",
+          "title_vi": "Lũ quét băng hà tàn phá hoa màu và sinh kế tại Kashitar, Nepal",
+          "summary_en": "In the village of Kashitar, Nepal, residents are struggling to recover three months after a devastating glacial flash flood swept away homes and agricultural land. The catastrophic event, partly driven by the intensifying climate crisis, resulted in deaths among local villagers and destroyed the essential farmland that families relied on for food and livelihood. Survivors like 60-year-old Devaki Dahal have been left in severe distress, having lost relatives, property, and their means of sustenance in what was described as a flood without rain. In response to the crisis, Care International has introduced a three-year recovery initiative to assist affected residents in rebuilding their lives and regaining self-sufficiency.",
+          "summary_vi": "Tại ngôi làng Kashitar thuộc Nepal, người dân đang chật vật tái thiết cuộc sống sau ba tháng kể từ khi một trận lũ quét băng hà tàn phá nhà cửa và đất canh tác. Thảm họa kinh hoàng này, vốn một phần do cuộc khủng hoảng khí hậu thúc đẩy, đã cướp đi sinh mạng của người thân và hàng xóm, đồng thời xóa sổ diện tích đất nông nghiệp nuôi sống cộng đồng. Những người sống sót như bà Devaki Dahal, 60 tuổi, rơi vào cảnh hoang mang tột độ khi mất trắng nhà cửa, tài sản và nguồn thức ăn trong trận lũ tựa như sóng thần dù trời không mưa. Trước tình hình đó, tổ chức Care International đã triển khai kế hoạch hỗ trợ ba năm nhằm giúp các nạn nhân dần tự chủ và khôi phục sinh kế.",
+          "key_points_en": [
+            "A sudden glacial flash flood devastated homes and vital farmland in the village of Kashitar, Nepal.",
+            "The disaster, linked in part to the climate crisis, claimed the lives of local residents and erased entire family livelihoods.",
+            "Care International has initiated a three-year support plan to help affected villagers rebuild and regain self-sufficiency."
+          ],
+          "key_points_vi": [
+            "Trận lũ quét băng hà bất ngờ đã tàn phá nhà cửa và đất canh tác thiết yếu tại làng Kashitar, Nepal.",
+            "Thảm họa liên quan một phần đến biến đổi khí hậu đã cướp đi sinh mạng của người dân và xóa sổ sinh kế gia đình.",
+            "Tổ chức Care International đã phát động kế hoạch 3 năm nhằm hỗ trợ các nạn nhân khôi phục cuộc sống và tự chủ."
+          ],
+          "why_it_matters_en": "Glacial outburst floods are escalating due to climate change, presenting acute survival threats to vulnerable mountain communities reliant on local agriculture.",
+          "why_it_matters_vi": "Hiện tượng lũ quét do vỡ hồ băng đang gia tăng do biến đổi khí hậu, đe dọa trực tiếp sự tồn vong của các cộng đồng vùng núi phụ thuộc vào sản xuất nông nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Escalating regional conflicts and military tensions dominate the day, from drone strikes in Saudi Arabia and friendly fire incidents in the Gulf to major geopolitical shifts in Israel and Ukraine.",
+      "overview_vi": "Các căng thẳng quân sự và xung đột khu vực tiếp tục leo thang, từ vụ tập kích bằng drone tại Ả Rập Xê Út, sự cố bắn nhầm ở Vùng Vịnh cho đến những chuyển dịch địa chính trị lớn tại Israel và Ukraine.",
+      "article_count": 7,
+      "articles": [
+        {
+          "id": "cdac3487d9969779",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T03:43:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Houthi Drone Strikes Iconic Faisaliah Tower in Riyadh",
+          "title_vi": "Tòa tháp Faisaliah biểu tượng tại Riyadh trúng drone của lực lượng Houthi",
+          "summary_en": "Riyadh's prominent architectural landmark, the iconic Faisaliah Tower, was hit by an unmanned aerial vehicle in an attack launched by the Houthi movement. The direct strike highlights ongoing security threats confronting Saudi Arabia amidst persistent regional hostilities. Emergency and defense authorities responded promptly following the incident in the Saudi capital. The development marks a severe security breach targeting strategic urban infrastructure deep inside Saudi territory.",
+          "summary_vi": "Tòa tháp biểu tượng Faisaliah tại thủ đô Riyadh của Ả Rập Xê Út vừa bị tấn công bởi một thiết bị bay không người lái trong đợt tập kích của lực lượng Houthi. Vụ tấn công trực diện cho thấy mối đe dọa an ninh dai dẳng đối với vương quốc này giữa lúc xung đột khu vực chưa hạ nhiệt. Lực lượng cứu hộ và quốc phòng đã khẩn trương ứng phó sau sự việc tại thủ đô Riyadh. Vụ tập kích là hồi chuông cảnh báo về an ninh đối với hạ tầng trọng yếu sâu trong nội địa Ả Rập Xê Út.",
+          "key_points_en": [
+            "The iconic Faisaliah Tower in Riyadh was struck in an aerial drone assault.",
+            "Yemen's Houthi movement carried out the targeted strike.",
+            "The incident marks an escalation targeting prominent infrastructure deep in Saudi Arabia."
+          ],
+          "key_points_vi": [
+            "Tòa tháp biểu tượng Faisaliah tại thủ đô Riyadh bị tập kích bởi máy bay không người lái.",
+            "Phong trào Houthi tại Yemen đã thực hiện vụ tấn công có chủ đích này.",
+            "Sự việc đánh dấu bước leo thang mới nhắm vào các công trình mang tính biểu tượng ở Ả Rập Xê Út."
+          ],
+          "why_it_matters_en": "Strikes on high-profile infrastructure in Riyadh demonstrate the extended reach of Houthi weaponry and the vulnerability of regional commercial hubs.",
+          "why_it_matters_vi": "Các vụ tập kích vào hạ tầng tại Riyadh cho thấy tầm bắn mở rộng của vũ khí Houthi và nguy cơ đối với các trung tâm kinh tế lớn ở Trung Đông."
+        },
+        {
+          "id": "18a181df37841ac7",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+          "published_at": "2026-12-07T00:45:21+00:00",
+          "read_minutes": 1,
+          "title_en": "US F-16 Downed Near Hormuz in Friendly Fire Incident",
+          "title_vi": "Chiến đấu cơ F-16 của Mỹ bị bắn rơi gần eo biển Hormuz do hỏa lực đồng minh",
+          "summary_en": "A US F-16 fighter jet crashed near the strategic Strait of Hormuz after being mistakenly targeted by another American aircraft. US Central Command confirmed the pilot safely ejected due to incorrect targeting and was subsequently rescued in good condition by a drone boat. Pentagon spokesperson Sean Parnell noted the military now designates such events as incorrect targeting rather than friendly fire. The unintentional engagement occurred amid high operational tensions in the surrounding waters.",
+          "summary_vi": "Một tiêm kích F-16 của Mỹ đã rơi gần eo biển Hormuz sau khi bị bắn nhầm bởi một máy bay khác của quân đội Mỹ. Bộ Chỉ huy Trung tâm Mỹ xác nhận phi công đã bung dù thoát hiểm an toàn và được xuồng cứu nạn không người lái vớt lên trong tình trạng sức khỏe tốt. Người phát ngôn Lầu Năm Góc Sean Parnell cho biết quân đội hiện sử dụng thuật ngữ mục tiêu sai thay vì bắn nhầm hỏa lực đồng minh. Sự cố xảy ra trong bối cảnh các chiến dịch đang diễn ra căng thẳng trên vùng biển này.",
+          "key_points_en": [
+            "An American F-16 jet was brought down near the Strait of Hormuz by another US aircraft.",
+            "Centcom reported the pilot ejected safely and was rescued by an uncrewed boat.",
+            "The Pentagon clarified the event is officially classified as incorrect targeting."
+          ],
+          "key_points_vi": [
+            "Một máy bay F-16 của Mỹ bị bắn rơi gần eo biển Hormuz do máy bay Mỹ khác nhắm sai mục tiêu.",
+            "Centcom cho biết phi công đã thoát hiểm an toàn và được xuồng không người lái cứu hộ.",
+            "Lầu Năm Góc làm rõ sự cố được phân loại chính thức là nhắm nhầm mục tiêu."
+          ],
+          "why_it_matters_en": "The accidental downing underscores severe operational hazards and identification challenges facing US forces in contested Middle Eastern airspace.",
+          "why_it_matters_vi": "Sự cố bắn nhầm làm nổi bật những rủi ro tác chiến nghiêm trọng và thách thức nhận diện mục tiêu của quân đội Mỹ tại vùng trời Trung Đông."
+        },
+        {
+          "id": "29704abd74ac3ab6",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-07T00:40:11+00:00",
+          "read_minutes": 1,
+          "title_en": "US Military Kills Two in Caribbean Boat Strike Operation",
+          "title_vi": "Quân đội Mỹ tiêu diệt hai người trong đòn không kích tàu ở biển Caribe",
+          "summary_en": "The US military carried out a lethal kinetic strike against an alleged drug-trafficking boat in the Caribbean Sea, killing two individuals aboard. US Southern Command confirmed that Joint Task Force Western Hemisphere executed the action along known narco-trafficking sea routes based on intelligence. The operation forms part of an ongoing military campaign that began in September 2025 under Donald Trump. The overall death toll from these maritime strikes has now surpassed 250 individuals.",
+          "summary_vi": "Quân đội Mỹ vừa thực hiện cuộc tấn công sát thương nhắm vào một tàu cao tốc bị nghi vận chuyển ma túy tại biển Caribe, khiến hai người thiệt mạng. Bộ Chỉ huy miền Nam của Mỹ xác nhận Lực lượng Đặc nhiệm Bán cầu Tây đã tiến hành chiến dịch dọc theo các tuyến đường buôn lậu đã xác minh. Hoạt động này nằm trong chiến dịch quân sự trên biển được phát động từ tháng 9 năm 2025 dưới thời ông Donald Trump. Tổng số người thiệt mạng trong chuỗi đòn đánh trên biển này hiện đã vượt quá 250 người.",
+          "key_points_en": [
+            "US Southern Command executed a lethal kinetic strike against a vessel in the Caribbean.",
+            "Two people were killed aboard the alleged drug-smuggling go-fast boat.",
+            "Over 250 people have died in the boat-strike campaign launched in September 2025."
+          ],
+          "key_points_vi": [
+            "Bộ Chỉ huy miền Nam Mỹ đã tiến hành cuộc không kích tiêu diệt tàu trên vùng biển Caribe.",
+            "Hai người trên chiếc tàu cao tốc bị nghi buôn lậu ma túy đã thiệt mạng tại chỗ.",
+            "Hơn 250 người đã thiệt mạng kể từ khi chiến dịch đánh tàu này được triển khai vào tháng 9 năm 2025."
+          ],
+          "why_it_matters_en": "The continuing lethal operations in the Caribbean mark an aggressive military approach to counter-narcotics enforcement with mounting casualties.",
+          "why_it_matters_vi": "Các chiến dịch tấn công sát thương liên tiếp ở Caribe phản ánh biện pháp quân sự hóa mạnh mẽ trong phòng chống ma túy, đi kèm số thương vong ngày càng tăng."
+        },
+        {
+          "id": "812249d98b269b42",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T02:59:15+00:00",
+          "read_minutes": 1,
+          "title_en": "Ukraine's Zelenskiy Urges Washington to Shift Russia Tactics",
+          "title_vi": "Tổng thống Ukraine Zelenskiy kêu gọi Mỹ thay đổi chiến thuật với Nga",
+          "summary_en": "Ukrainian President Volodymyr Zelenskiy has formally urged the United States government to adapt and change its tactical approach toward Russia. The appeal comes at a pivotal juncture in the conflict as front lines remain intensely contested across eastern and southern regions. Kyiv continues to lobby international partners for more decisive strategic decisions and advanced defense capabilities. Zelenskiy emphasized that countering Moscow requires timely shifts in overall Western posture and security aid.",
+          "summary_vi": "Tổng thống Ukraine Volodymyr Zelenskiy vừa lên tiếng kêu gọi chính phủ Mỹ điều chỉnh và thay đổi chiến thuật đối phó với Nga. Lời kêu gọi được đưa ra trong giai đoạn then chốt của cuộc xung đột khi các chiến tuyến phía đông và phía nam vẫn giao tranh ác liệt. Chính quyền Kyiv tiếp tục vận động các đối tác quốc tế đưa ra những quyết sách chiến lược quyết liệt hơn và tăng viện trợ phòng thủ. Ông Zelenskiy nhấn mạnh việc kiềm chế Moscow đòi hỏi phương Tây phải kịp thời thay đổi cách tiếp cận.",
+          "key_points_en": [
+            "Zelenskiy urged the US administration to revise its tactical approach to Russia.",
+            "The appeal reflects pressing operational necessities along contested battlefields.",
+            "Ukraine continues pressing international allies for stronger strategic backing."
+          ],
+          "key_points_vi": [
+            "Tổng thống Zelenskiy kêu gọi chính quyền Mỹ thay đổi chiến thuật đối phó với Nga.",
+            "Đề xuất phản ánh nhu cầu tác chiến cấp bách trên các chiến trường đang diễn ra giao tranh.",
+            "Ukraine tiếp tục thúc đẩy các đồng minh quốc tế đưa ra những biện pháp hỗ trợ quyết liệt hơn."
+          ],
+          "why_it_matters_en": "Strategic shifts from Washington are vital for Ukraine's military capabilities and could redefine the trajectory of the ongoing war with Moscow.",
+          "why_it_matters_vi": "Sự thay đổi chiến thuật từ Washington có ý nghĩa sống còn đối với năng lực tác chiến của Ukraine và định hình cục diện cuộc chiến với Nga."
+        },
+        {
+          "id": "320ae48ca0670d63",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T03:17:43+00:00",
+          "read_minutes": 1,
+          "title_en": "China Showcases Advanced Stealth Fighters and Drones",
+          "title_vi": "Trung Quốc trình diễn chiến đấu cơ tàng hình và drone trước mắt phái đoàn Mỹ",
+          "summary_en": "China put its latest stealth fighter jets and cutting-edge military drones on prominent display during the country's largest air show. The extensive military hardware exhibition took place in the presence of observing United States military officers. The showcase highlights Beijing's rapid aviation development and domestic defense technology modernization efforts. Observers viewed the demonstration as a clear presentation of high-end deterrence and aerospace advancement.",
+          "summary_vi": "Trung Quốc đã phô diễn các mẫu tiêm kích tàng hình tối tân cùng dàn máy bay không người lái hiện đại tại triển lãm hàng không lớn nhất cả nước. Sự kiện trình diễn khí tài quân sự quy mô lớn này diễn ra trước sự chứng kiến của các sĩ quan quân đội Mỹ có mặt tại hiện trường. Màn triển lãm làm nổi bật bước phát triển nhanh chóng của ngành hàng không quân sự và công nghệ quốc phòng Trung Quốc. Giới quan sát nhận định đây là màn phô diễn sức mạnh răn đe và năng lực phòng không hiện đại.",
+          "key_points_en": [
+            "China exhibited advanced stealth fighters and combat drones at its premier air show.",
+            "US military officers were among international personnel observing the event.",
+            "The display underlines Beijing's accelerating aerospace and defense capabilities."
+          ],
+          "key_points_vi": [
+            "Trung Quốc phô diễn các chiến đấu cơ tàng hình và drone tác chiến tại triển lãm hàng không lớn nhất.",
+            "Các sĩ quan quân sự Mỹ đã trực tiếp theo dõi sự kiện phô diễn khí tài này.",
+            "Cuộc trình diễn khẳng định bước tiến vượt bậc của Bắc Kinh trong lĩnh vực công nghệ hàng không và quốc phòng."
+          ],
+          "why_it_matters_en": "The public presentation of stealth and unmanned systems demonstrates China's narrowing technological gap with Western air forces.",
+          "why_it_matters_vi": "Việc công khai phô diễn các khí tài tàng hình và không người lái phản ánh nỗ lực thu hẹp khoảng cách công nghệ của Trung Quốc với các lực lượng không quân phương Tây."
+        },
+        {
+          "id": "76d5d9d7e968f9fb",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T02:31:38+00:00",
+          "read_minutes": 1,
+          "title_en": "Israel's Eisenkot Prepares New Government to Replace Netanyahu",
+          "title_vi": "Cựu Tổng tham mưu trưởng Eisenkot tuyên bố lập chính phủ mới tại Israel",
+          "summary_en": "Yashar party leader Gadi Eisenkot announced the formation of a prospective government aimed at unseating long-serving Prime Minister Benjamin Netanyahu. The proposed administration must secure approval through a confidence vote in the Israeli parliament, the Knesset. The political reorganization occurs amid relentless military conflict across the region and internal political polarization. If successful, the move will bring an end to Netanyahu's historic tenure during a critical war period.",
+          "summary_vi": "Lãnh đạo đảng Yashar, ông Gadi Eisenkot, đã thông báo thành lập một chính phủ mới nhằm thay thế Thủ tướng nắm quyền lâu năm Benjamin Netanyahu. Chính phủ dự kiến này sẽ phải vượt qua cuộc bỏ phiếu tín nhiệm tại Quốc hội Israel (Knesset) trước khi chính thức tiếp quản quyền lực. Sự biến động chính trị diễn ra giữa lúc xung đột quân sự vẫn đang căng thẳng trong khu vực cùng sự phân cực nội bộ sâu sắc. Nếu được phê chuẩn, diễn biến này sẽ chấm dứt nhiệm kỳ kéo dài của ông Netanyahu.",
+          "key_points_en": [
+            "Gadi Eisenkot announced the formation of a government coalition to unseat Netanyahu.",
+            "The proposed cabinet must win a crucial vote of confidence in the Knesset.",
+            "The political transition unfolds amid severe wartime strains and regional conflict."
+          ],
+          "key_points_vi": [
+            "Ông Gadi Eisenkot thông báo thành lập chính phủ liên minh mới nhằm thay thế ông Netanyahu.",
+            "Chính phủ mới cần vượt qua cuộc bỏ phiếu tín nhiệm quan trọng tại Quốc hội Knesset.",
+            "Sự chuyển giao quyền lực diễn ra giữa bối cảnh đất nước đang trải qua áp lực thời chiến và xung đột."
+          ],
+          "why_it_matters_en": "A change of leadership in Israel could profoundly reshape Israeli military operations, war strategies, and future diplomatic negotiations across the Middle East.",
+          "why_it_matters_vi": "Sự thay đổi lãnh đạo tại Israel có thể định hình lại chiến lược quân sự, cách thức điều hành chiến tranh và triển vọng đàm phán ngoại giao ở Trung Đông."
+        },
+        {
+          "id": "e20c879f277a6ba2",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796611227.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-07T02:42:51+00:00",
+          "read_minutes": 1,
+          "title_en": "American Aid Worker Held by Israel Amid Embassy Dispute",
+          "title_vi": "Nhân viên cứu trợ Mỹ bị Israel giữ nhiều giờ gây tranh cãi ngoại giao",
+          "summary_en": "American Catholic aid worker Lex Pouliot was detained by Israeli authorities for seven hours while traveling toward Bethlehem. Her family sought urgent intervention from the US Embassy, but officials initially stated there was no record of the distress calls. The dispute intensified after Pouliot made telephone logs public, refuting statements made by US Ambassador Mike Huckabee. The incident highlights rising friction and civil oversight challenges for humanitarian personnel operating in the territory.",
+          "summary_vi": "Nữ nhân viên cứu trợ Công giáo người Mỹ Lex Pouliot đã bị chính quyền Israel tạm giữ trong suốt bảy giờ khi đang trên đường tới Bethlehem. Gia đình cô đã liên hệ khẩn cấp với Đại sứ quán Mỹ để xin trợ giúp nhưng ban đầu cơ quan này tuyên bố không ghi nhận cuộc gọi nào. Sự việc gây căng thẳng khi Pouliot công bố bằng chứng lịch sử cuộc gọi, phản bác lại tuyên bố của Đại sứ Mỹ Mike Huckabee. Sự cố làm nổi bật những khó khăn và bất cập mà các nhân viên nhân đạo gặp phải tại khu vực.",
+          "key_points_en": [
+            "Catholic aid worker Lex Pouliot was held by Israeli authorities for seven hours.",
+            "The US Embassy initially claimed to have no record of emergency calls from her family.",
+            "Pouliot released phone records confirming calls were made to American diplomats."
+          ],
+          "key_points_vi": [
+            "Nhân viên cứu trợ Lex Pouliot bị lực lượng chức năng Israel giữ trong bảy giờ.",
+            "Đại sứ quán Mỹ ban đầu khẳng định không có biên bản lưu về các cuộc gọi cầu cứu từ gia đình.",
+            "Pouliot đã công khai bằng chứng cuộc gọi để bác bỏ các tuyên bố từ phía cơ quan ngoại giao."
+          ],
+          "why_it_matters_en": "The dispute exposes vulnerabilities facing foreign humanitarian workers in conflict zones and friction within US diplomatic response systems.",
+          "why_it_matters_vi": "Vụ việc phơi bày những rủi ro của nhân viên nhân đạo nước ngoài tại vùng xung đột và sự thiếu đồng bộ trong công tác bảo hộ công dân của cơ quan đại diện."
+        }
+      ]
+    }
+  ]
+}
