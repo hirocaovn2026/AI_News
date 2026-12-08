@@ -1,0 +1,739 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:56:14.235798+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 27,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "3601b1d7f32c4903",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+          "published_at": "2026-12-07T18:28:21+00:00",
+          "read_minutes": 1,
+          "title_en": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "title_vi": "[EN-Source] AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
+          "summary_vi": "Bản tin từ MIT Technology Review: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+            "To get stories like this in your inbox first, sign up here .",
+            "Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "4edc772937de9857",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T06:51:22+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+          "title_vi": "[EN-Source] Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+          "summary_en": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Reuters",
+          "summary_vi": "Bản tin từ Reuters: Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "d4e704a232c24533",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T06:51:19+00:00",
+          "read_minutes": 1,
+          "title_en": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+          "title_vi": "[EN-Source] Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+          "summary_en": "Asian shares gain with central banks in focus; oil, Aussie dollar fall Reuters",
+          "summary_vi": "Bản tin từ Reuters: Asian shares gain with central banks in focus; oil, Aussie dollar fall Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Asian shares gain with central banks in focus; oil, Aussie dollar fall Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "18c4ecc6c6ebc7fb",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T05:28:42+00:00",
+          "read_minutes": 1,
+          "title_en": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+          "title_vi": "[EN-Source] US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+          "summary_en": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' Reuters",
+          "summary_vi": "Bản tin từ Reuters: US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "4312de6d8a482808",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T05:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+          "title_vi": "[EN-Source] Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+          "summary_en": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower AP News",
+          "summary_vi": "Bản tin từ AP News: Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "c3ed7465274dcfe0",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnBURlZKSXUxSEpUazhQWmFTTEZnMkVUdlIwUlEzU0FnVVRyRUlpeHhTSC01M1hBS1FHdkh3dktwMHQ5eGU0MW5GWkJCY1BWSE9WbUwyeVNxaF9jQUlLUjZKN3JFSTB6QnJSR0VTVUsxRXZFbGhFUGhJUWkzZWVQdjM1Rjc5dDRMOUdLS0hGRkVxdTVCaTN0TXlqaXRhQ19qaFE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T04:43:52+00:00",
+          "read_minutes": 1,
+          "title_en": "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space",
+          "title_vi": "[EN-Source] Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space",
+          "summary_en": "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space CNBC",
+          "summary_vi": "Bản tin từ CNBC: Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "bd75d76523dd220b",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
+          "published_at": "2026-12-07T13:10:00+00:00",
+          "read_minutes": 2,
+          "title_en": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "title_vi": "[EN-Source] The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "summary_en": "OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” Pachocki now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster.",
+          "summary_vi": "Bản tin từ MIT Technology Review: OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” Pachocki now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki…",
+            "“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week.",
+            "“I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "e17b89d64f67a4bb",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T03:46:54+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+          "title_vi": "[EN-Source] Nvidia directors mull further delay in filing earnings report, Semafor says",
+          "summary_en": "Nvidia directors mull further delay in filing earnings report, Semafor says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Nvidia directors mull further delay in filing earnings report, Semafor says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nvidia directors mull further delay in filing earnings report, Semafor says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "3694b9aebf9bb903",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T02:50:00+00:00",
+          "read_minutes": 1,
+          "title_en": "China’s November import growth hit five-year high, outpacing exports for second month",
+          "title_vi": "[EN-Source] China’s November import growth hit five-year high, outpacing exports for second month",
+          "summary_en": "China’s November import growth hit five-year high, outpacing exports for second month CNBC",
+          "summary_vi": "Bản tin từ CNBC: China’s November import growth hit five-year high, outpacing exports for second month CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "China’s November import growth hit five-year high, outpacing exports for second month CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "d6801ba5df6997b5",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
+          "published_at": "2026-12-07T11:21:08+00:00",
+          "read_minutes": 2,
+          "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "title_vi": "[EN-Source] OpenAI’s chief scientist: “We must establish a stopping point”",
+          "summary_en": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years.",
+          "summary_vi": "Bản tin từ MIT Technology Review: Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before .",
+            "“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.",
+            "“I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "NASA unveils breathtaking first science images from the Nancy Grace Roman Space Telescope, showcasing unprecedented cosmic details and stellar formations.",
+      "overview_vi": "NASA công bố những hình ảnh khoa học đầu tiên tuyệt đẹp từ Kính viễn vọng Không gian Nancy Grace Roman, hé lộ chi tiết vũ trụ chưa từng có.",
+      "article_count": 3,
+      "articles": [
+        {
+          "id": "1849b5f271c5673c",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
+          "published_at": "2026-12-07T23:12:16+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA’s Roman Space Telescope First Images Revealed",
+          "title_vi": "Công bố những hình ảnh đầu tiên của Kính viễn vọng Roman",
+          "summary_en": "NASA has revealed the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union annual meeting in San Francisco. Administrator Jared Isaacman presented a billion-pixel image of the Carina Nebula, demonstrating the telescope's capability to capture massive and detailed celestial scenes in the Milky Way. The mission aims to explore how planets, stars, and galaxies form by observing billions of cosmic objects.\n\nThe stunning inaugural photos have deeply moved astronomers and showcased the instrument's immense potential. Senior project scientist Julie McEnery expressed her awe, noting how the breathtaking views reveal the true beauty of the universe.",
+          "summary_vi": "NASA vừa công bố những hình ảnh đầu tiên từ Kính viễn vọng Không gian Nancy Grace Roman tại hội nghị thường niên của Liênم hội Địa vật lý Hoa Kỳ ở San Francisco. Quản trị viên Jared Isaacman đã trình bày bức ảnh tỷ điểm ảnh của Tinh vân Carina, minh họa khả năng chụp các khung cảnh thiên hà lớn và chi tiết trong Ngân Hà. Sứ mệnh này nhằm khám phá cách các hành tinh, ngôi sao và thiên hà hình thành thông qua việc quan sát hàng tỷ vật thể.\n\nNhững bức ảnh đầu tiên đầy kinh ngạc đã khiến nhiều nhà thiên văn học xúc động và làm nổi bật tiềm năng to lớn của thiết bị. Nhà khoa học dự án cấp cao Julie McEnery bày tỏ sự kinh ngạc, lưu ý rằng khung cảnh tuyệt đẹp cho thấy vẻ đẹp thực sự của vũ trụ.",
+          "key_points_en": [
+            "First images from the Roman Space Telescope revealed at the AGU meeting.",
+            "A billion-pixel image of the Carina Nebula highlights vast detail.",
+            "Mission aims to study the formation of planets, stars, and galaxies."
+          ],
+          "key_points_vi": [
+            "Hình ảnh đầu tiên của Kính viễn vọng Roman được hé lộ tại hội nghị AGU.",
+            "Bức ảnh tỷ điểm ảnh của Tinh vân Carina làm nổi bật chi tiết bao la.",
+            "Sứ mệnh nhằm nghiên cứu quá trình hình thành hành tinh, sao và thiên hà."
+          ],
+          "why_it_matters_en": "These initial images mark a major milestone in modern astronomy, opening new windows into our understanding of cosmic evolution.",
+          "why_it_matters_vi": "Những hình ảnh ban đầu này đánh dấu cột mốc quan trọng trong thiên văn học hiện đại, mở ra những hiểu biết mới về sự tiến hóa vũ trụ."
+        },
+        {
+          "id": "0d272c8259c8b1d0",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/h4yUQzw7Ys5cZ7xY8jfvpS-1920-80.jpg",
+          "published_at": "2026-12-07T22:09:30+00:00",
+          "read_minutes": 1,
+          "title_en": "On this day in space: NASA launches Apollo 17 moon mission",
+          "title_vi": "Kỷ niệm sứ mệnh Apollo 17 bay lên mặt trăng của NASA",
+          "summary_en": "On December 7, 1972, NASA launched the Apollo 17 mission, marking the last crewed flight to the moon of the 20th century. Astronauts Gene Cernan, Ronald Evans, and Harrison Schmitt lifted off from Kennedy Space Center aboard a giant Saturn V rocket. This historical event featured the only nighttime launch of the Apollo program.\n\nThe crew spent three days exploring the lunar surface before returning safely to Earth. To this day, Apollo 17 remains the final human mission to land on the moon, leaving a lasting legacy in space exploration history.",
+          "summary_vi": "Vào ngày 7 tháng 12 năm 1972, NASA đã phóng sứ mệnh Apollo 17, đánh dấu chuyến bay có người lái cuối cùng lên mặt trăng trong thế kỷ 20. Các phi hành gia Gene Cernan, Ronald Evans và Harrison Schmitt đã rời bệ phóng tại Trung tâm Vũ trụ Kennedy trên tên lửa Saturn V khổng lồ. Sự kiện lịch sử này cũng là lần phóng ban đêm duy nhất trong chương trình Apollo.\n\nPhi hành đoàn đã dành ba ngày khám phá bề mặt mặt trăng trước khi trở về Trái Đất an toàn. Cho đến nay, Apollo 17 vẫn là sứ mệnh cuối cùng của con người đặt chân lên mặt trăng, để lại di sản sâu đậm trong lịch sử thám hiểm không gian.",
+          "key_points_en": [
+            "Apollo 17 launched on December 7, 1972, as the final 20th-century lunar flight.",
+            "It featured the only nighttime launch of the historic Apollo program.",
+            "No humans have returned to the lunar surface since this mission."
+          ],
+          "key_points_vi": [
+            "Apollo 17 phóng vào ngày 7/12/1972 là chuyến bay mặt trăng cuối cùng thế kỷ 20.",
+            "Đây là lần phóng ban đêm duy nhất trong chương trình Apollo lịch sử.",
+            "Chưa có con người nào đặt chân lại mặt trăng kể từ sứ mệnh này."
+          ],
+          "why_it_matters_en": "Apollo 17 represents the pinnacle and conclusion of 20th-century crewed lunar exploration, a threshold humanity has yet to cross again.",
+          "why_it_matters_vi": "Apollo 17 đại diện cho đỉnh cao và kết thúc của công cuộc thám hiểm mặt trăng có người lái thế kỷ 20 mà nhân loại chưa lặp lại."
+        },
+        {
+          "id": "b8e636a0eda2d407",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TUlJKZnlYYjFmZzhTd01xWGY4YktsMHNVM0xodlZSSFRJZ2U3TVRpWGw5em9GbzNGVk05OWNNQ3A2bzVFLU9MejlOOVNvVm5oTnlucU5rNm1BeWI4dkZZ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T22:49:39+00:00",
+          "read_minutes": 1,
+          "title_en": "No recent long-lived habitable states on Venus due to spin-climate",
+          "title_vi": "Không có trạng thái ôn hòa lâu dài trên Kim Tinh do tương tác khí hậu",
+          "summary_en": "New research published in Nature indicates that Venus lacked recent long-lived habitable states due to complex spin-climate interactions. The study sheds light on the planet's atmospheric and geological history, explaining why conditions diverged so drastically from Earth.\n\nUnderstanding Venusian climate dynamics helps planetary scientists evaluate the habitability potential of rocky exoplanets. The findings challenge previous theories regarding the planet's evolutionary timeline and past surface conditions.",
+          "summary_vi": "Nghiên cứu mới công bố trên tạp chí Nature chỉ ra rằng Kim Tinh không có các trạng thái ôn hòa kéo dài gần đây do tương tác giữa vòng quay và khí hậu phức tạp. Nghiên cứu làm sáng tỏ lịch sử khí quyển và địa chất của hành tinh, giải thích tại sao điều kiện lại khác biệt mạnh mẽ so với Trái Đất.\n\nHiểu biết về động lực học khí hậu của Kim Tinh giúp các nhà khoa học hành tinh đánh giá tiềm năng sinh sống của các ngoại hành tinh đá. Phát hiện này thách thức các lý thuyết trước đây về mốc thời gian tiến hóa và điều kiện bề mặt trong quá khứ của hành tinh.",
+          "key_points_en": [
+            "Study published in Nature examines Venusian spin-climate interactions.",
+            "Research suggests absence of recent long-lived habitable states on Venus.",
+            "Findings provide insight into planetary habitability and evolution."
+          ],
+          "key_points_vi": [
+            "Nghiên cứu trên Nature kiểm tra tương tác vòng quay và khí hậu của Kim Tinh.",
+            "Nghiên cứu cho thấy Kim Tinh thiếu các trạng thái có thể sống lâu dài.",
+            "Phát hiện cung cấp cái nhìn sâu sắc về tính có thể sinh sống và tiến hóa."
+          ],
+          "why_it_matters_en": "This research is crucial for understanding why Earth and Venus took such divergent paths, guiding the search for habitable worlds.",
+          "why_it_matters_vi": "Nghiên cứu này rất quan trọng để hiểu lý do Trái Đất và Kim Tinh rẽ hướng khác nhau, định hướng việc tìm kiếm các thế giới có sự sống."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Recent global climate developments highlight pressing challenges, from severe risks to tropical atolls and home flooding in England to strategic energy policy shifts and international UN water talks.",
+      "overview_vi": "Các diễn biến khí hậu toàn cầu gần đây nêu bật những thách thức cấp bách, từ rủi ro nghiêm trọng đối với các đảo san hô và ngập lụt nhà ở tại Anh cho đến các thay đổi chính sách năng lượng và hội đàm về nước của Liên hợp quốc.",
+      "article_count": 7,
+      "articles": [
+        {
+          "id": "413d3d2e3785c305",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+          "published_at": "2026-12-07T20:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "At least one-third of tropical atoll land to become unsafe by 2100 due to sea level rise",
+          "title_vi": "Ít nhất một phần ba đất trên các đảo san hô nhiệt đới sẽ không còn an toàn vào năm 2100 do nước biển dâng",
+          "summary_en": "More than one-third of currently safe land on tropical atolls could be flooded or permanently inundated by the end of the century, even under stringent emissions cuts. New research published in PNAS examines how sea level rise and wave-driven flooding will impact small-island nations.",
+          "summary_vi": "Hơn một phần ba diện tích đất hiện tại an toàn trên các đảo san hô nhiệt đới có thể bị ngập lụt hoặc chìm vĩnh viễn vào cuối thế kỷ này, ngay cả khi cắt giảm phát thải nghiêm ngặt. Nghiên cứu mới công bố trên PNAS xem xét tác động của nước biển dâng đối với các quốc đảo nhỏ.",
+          "key_points_en": [
+            "New PNAS research evaluates risks to over 150 atolls.",
+            "One-third of safe land faces permanent inundation by 2100.",
+            "Even optimistic low-emissions scenarios see widespread impacts by 2050."
+          ],
+          "key_points_vi": [
+            "Nghiên cứu mới trên PNAS đánh giá rủi ro đối với hơn 150 đảo san hô.",
+            "Một phần ba đất an toàn đối mặt với nguy cơ chìm vĩnh viễn vào năm 2100.",
+            "Kịch bản phát thải thấp vẫn chứng kiến tác động rộng khắp vào năm 2050."
+          ],
+          "why_it_matters_en": "It highlights the existential threat rising sea levels pose to vulnerable low-lying island nations globally.",
+          "why_it_matters_vi": "Điều này nhấn mạnh mối đe dọa hiện hữu mà tình trạng nước biển dâng gây ra cho các quốc đảo thấp dễ bị tổn thương."
+        },
+        {
+          "id": "0e6f3fc3ecf0df0d",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+          "image_url": "https://i.guim.co.uk/img/media/34846a527e00c1c1340fd64978269d8ea99f15c9/0_0_5411_4329/master/5411.jpg?width=140&quality=85&auto=format&fit=max&s=445d0416206b5033a501eeb829cafd7a",
+          "published_at": "2026-12-08T00:01:44+00:00",
+          "read_minutes": 1,
+          "title_en": "UK government failing to protect homes from chronic flooding, green groups warn",
+          "title_vi": "Chính phủ Anh thất bại trong việc bảo vệ nhà dân khỏi tình trạng ngập lụt mãn tính, các nhóm xanh cảnh báo",
+          "summary_en": "Green groups claim the government is failing to protect households from chronic flooding following the publication of England's new climate-resilience plan. Projections show one in four properties will be vulnerable by 2050 as extreme weather worsens.",
+          "summary_vi": "Các nhóm bảo vệ môi trường cho rằng chính phủ không bảo vệ được các hộ gia đình khỏi tình trạng ngập lụt mãn tính sau khi công bố kế hoạch thích ứng khí hậu mới của Anh. Dự báo cho thấy một trong bốn bất động sản sẽ dễ bị tổn thương vào năm 2050.",
+          "key_points_en": [
+            "New climate resilience plan published for England.",
+            "Over 6 million properties currently face flood and coastal erosion risks.",
+            "Vulnerable properties are projected to rise to 8 million by 2050."
+          ],
+          "key_points_vi": [
+            "Kế hoạch thích ứng khí hậu mới được công bố cho nước Anh.",
+            "Hơn 6 triệu tài sản hiện đối mặt với nguy cơ ngập lụt và xói mòn bờ biển.",
+            "Số tài sản dễ bị tổn thương dự kiến tăng lên 8 triệu vào năm 2050."
+          ],
+          "why_it_matters_en": "It demonstrates the growing domestic vulnerability of major economies to accelerating climate-driven extreme weather.",
+          "why_it_matters_vi": "Nó thể hiện tính dễ bị tổn thương trong nước ngày càng tăng của các nền kinh tế lớn trước thời tiết cực đoan do khí hậu."
+        },
+        {
+          "id": "59eb456341a29698",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+          "published_at": "2026-12-07T17:30:00+00:00",
+          "read_minutes": 1,
+          "title_en": "IPCC reaches severe compromise on partial 2027 budget to avoid financial precipice",
+          "title_vi": "IPCC đạt được thỏa hiệp nghiêm ngặt về một phần ngân sách năm 2027 để tránh vực thẳm tài chính",
+          "summary_en": "The Intergovernmental Panel on Climate Change has agreed on a partial budget for 2027 in a severe compromise to avoid a financial precipice. The UN climate body resumed talks online following an earlier stalemate in Addis Ababa.",
+          "summary_vi": "Ủy ban Liên Chính phủ về Biến đổi Khí hậu đã nhất trí về một phần ngân sách cho năm 2027 trong một thỏa hiệp nghiêm ngặt để tránh vực thẳm tài chính. Cơ quan khí hậu của LHQ đã nối lại đàm phán trực tuyến sau bế tắc trước đó ở Addis Ababa.",
+          "key_points_en": [
+            "IPCC agrees on a partial budget for 2027.",
+            "Chair Prof Jim Skea calls the move a severe compromise.",
+            "Online talks resolved a previous stalemate from Addis Ababa."
+          ],
+          "key_points_vi": [
+            "IPCC thống nhất về một phần ngân sách cho năm 2027.",
+            "Chủ tịch Jim Skea gọi động thái này là một sự thỏa hiệp nghiêm ngặt.",
+            "Các cuộc đàm phán trực tuyến đã giải quyết bế tắc trước đó từ Addis Ababa."
+          ],
+          "why_it_matters_en": "Financial strains on the UN's premier climate science body threaten the timeline and scope of critical global assessments.",
+          "why_it_matters_vi": "Áp lực tài chính đối với cơ quan khoa học khí hậu hàng đầu của LHQ đe dọa tiến độ và phạm vi của các đánh giá toàn cầu quan trọng."
+        },
+        {
+          "id": "0d5bb506a5bb66d9",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJpSFAxa1ktSGR4SV8tYkhYUGJzSkZQdnRGRjNZckc1WTZERmstR0RLOTdSeGc4cGRITWxIQ2VoS1dMTGJtbWQtWjVhbjFScm8tT3d5ZHV0S1lSOFI1M2xmWEFyaG9LNk5tVmRkN2o4amFTQUlRd3FSSEhORVVISEkwcm5DUWh1ZlprbW44bTJfQlhRakZtOFJfaEcyMkhmYU9WWlVENmdfTWRXMk1FbGM5czA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T22:47:28+00:00",
+          "read_minutes": 1,
+          "title_en": "Pentagon moves forward on 33 wind farm agreements previously held up",
+          "title_vi": "Lầu Năm Góc tiếp tục thực hiện 33 thỏa thuận trang trại gió từng bị đình trệ",
+          "summary_en": "The Pentagon is advancing 33 wind farm agreements that had previously been held up. This regulatory shift marks an important progression for renewable energy infrastructure initiatives.",
+          "summary_vi": "Lầu Năm Góc đang thúc đẩy 33 thỏa thuận trang trại gió trước đây bị đình trệ. Sự thay đổi quy định này đánh dấu một tiến triển quan trọng đối với các sáng kiến cơ sở hạ tầng năng lượng tái tạo.",
+          "key_points_en": [
+            "Pentagon unblocks 33 wind energy agreements.",
+            "Previous delays had stalled renewable infrastructure projects.",
+            "Decision supports ongoing clean energy expansion."
+          ],
+          "key_points_vi": [
+            "Lầu Năm Góc mở phong tỏa 33 thỏa thuận năng lượng gió.",
+            "Các chậm trễ trước đó đã làm đình trệ dự án hạ tầng tái tạo.",
+            "Quyết định hỗ trợ việc mở rộng năng lượng sạch đang diễn ra."
+          ],
+          "why_it_matters_en": "Unlocking delayed wind energy projects helps accelerate national clean energy transitions and capacity building.",
+          "why_it_matters_vi": "Việc giải quyết các dự án năng lượng gió bị chậm trễ giúp đẩy nhanh quá trình chuyển đổi năng lượng sạch quốc gia."
+        },
+        {
+          "id": "0185e4ee4283b378",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVrUzZMVzFhY2ZNb0I0VEVKZ0U3ZzgxYU5ETjhlNVIxWEhQQlhKUUN6cHJoV2c1c01wQWJsdlpKdUpUNkQtVERXN0hfeVlfMVkxbTBPbUNVaW91ZUtpaUp1M0xrTEt1SEpyeXFtNXhUaXl4VFN4b1JXRDRFcnNwSGpkMXRmb1Y0Wml6UnRXc2VQc0JrLVJ5LVNpZmJDQmZ6VThiQlRKSWt6VjNBNzFHRkMtbXEwc2M?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T20:26:14+00:00",
+          "read_minutes": 1,
+          "title_en": "UN water talks seek new momentum following climate summit divisions",
+          "title_vi": "Hội đàm về nước của Liên hợp quốc tìm kiếm động lực mới sau những chia rẽ tại hội nghị thượng đỉnh khí hậu",
+          "summary_en": "United Nations water talks are working to build renewed momentum after divisions surfaced during recent climate summits. Delegates are focusing on collaborative water security strategies amid compounding environmental pressures.",
+          "summary_vi": "Các cuộc đàm phán về nước của Liên hợp quốc đang nỗ lực tạo dựng lại động lực sau khi những chia rẽ xuất hiện tại các hội nghị thượng đỉnh khí hậu gần đây. Các đại biểu đang tập trung vào chiến lược an ninh nguồn nước hợp tác.",
+          "key_points_en": [
+            "UN water talks aim to overcome recent summit divisions.",
+            "Focus centers on global water security cooperation.",
+            "Discussions address escalating climate and environmental pressures."
+          ],
+          "key_points_vi": [
+            "Hội đàm nước của LHQ nhằm vượt qua các chia rẽ tại hội nghị thượng đỉnh.",
+            "Trọng tâm xoay quanh hợp tác an ninh nguồn nước toàn cầu.",
+            "Các cuộc thảo luận giải quyết áp lực môi trường và khí hậu gia tăng."
+          ],
+          "why_it_matters_en": "Water management remains a crucial frontline in adapting to global climate change and preventing resource conflicts.",
+          "why_it_matters_vi": "Quản lý nguồn nước vẫn là tuyến đầu quan trọng trong thích ứng với biến đổi khí hậu toàn cầu và ngăn ngừa xung đột tài nguyên."
+        },
+        {
+          "id": "5a9bb6617110a405",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEUzQjcwMlBYSC1UU1RBeFNQT0xFcktwS1Job25SZGY2NmE0UkVia2FUSFRXcmJDd1JQT1QxWUxRWDRlV3hOU2tqdnNpOWZkU2UzYnFYMEYzYzlWOUxzMGNQdVd6QktveEFOSUZhUUFkQU9pamYtelVjUDJJSXI1VlI0Ry1zS3FXWW15dFBIb01pUnNWaW9qZlZ5ZXV5WDRVOEtDQy1QNGZwMHdwbEd1R3UyTTlTaTlrRFJhSl9oaXhSS2VS?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-07T18:24:10+00:00",
+          "read_minutes": 1,
+          "title_en": "French Alps 2030 targets lowest emissions in recent Winter Games history",
+          "title_vi": "Thế vận hội Mùa đông Alps thuộc Pháp 2030 đặt mục tiêu phát thải thấp nhất trong lịch sử gần đây",
+          "summary_en": "Organizers for the French Alps 2030 Winter Games are targeting the lowest carbon emissions in recent Olympic history. The initiative emphasizes sustainable planning and reduced environmental impact for major international sporting events.",
+          "summary_vi": "Ban tổ chức Thế vận hội Mùa đông Alps thuộc Pháp 2030 đang đặt mục tiêu mức phát thải carbon thấp nhất trong lịch sử Olympic gần đây. Sáng kiến này nhấn mạnh kế hoạch bền vững và giảm thiểu tác động môi trường cho các sự kiện thể thao lớn.",
+          "key_points_en": [
+            "French Alps 2030 sets ambitious low-emission targets.",
+            "Aims for the lowest footprint in recent Winter Games history.",
+            "Highlights sustainability in major international sports."
+          ],
+          "key_points_vi": [
+            "Alps thuộc Pháp 2030 đặt mục tiêu phát thải thấp đầy tham vọng.",
+            "Hướng tới mức dấu chân carbon thấp nhất lịch sử Thế vận hội Mùa đông.",
+            "Làm nổi bật tính bền vững trong các sự kiện thể thao quốc tế lớn."
+          ],
+          "why_it_matters_en": "It sets a benchmark for integrating strict environmental standards and decarbonization into mega-sporting events.",
+          "why_it_matters_vi": "Nó thiết lập chuẩn mực cho việc tích hợp các tiêu chuẩn môi trường nghiêm ngặt và khử carbon vào các sự kiện thể thao lớn."
+        },
+        {
+          "id": "93c0dac3b1a94674",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
+          "published_at": "2026-12-07T06:16:18+00:00",
+          "read_minutes": 1,
+          "title_en": "Endangered curlews achieve record fledging year in UK despite extreme summer weather",
+          "title_vi": "Chim câm thảo có nguy cơ tuyệt chủng đạt kỷ lục năm sinh sản tại Anh bất chấp thời tiết mùa hè khắc nghiệt",
+          "summary_en": "A record number of endangered curlews have successfully fledged across the Upper Thames region despite extreme summer heat. Conservation efforts by local farmers and wildlife groups have helped reverse decades of population decline.",
+          "summary_vi": "Số lượng kỷ lục chim câm thảo đang có nguy cơ tuyệt chủng đã bay chuyền thành công trên khắp vùng Upper Thames bất chấp cái nóng mùa hè khắc nghiệt. Nỗ lực bảo tồn của nông dân và nhóm động vật hoang dã đã giúp đảo ngược sự suy giảm.",
+          "key_points_en": [
+            "At least 24 young curlews took flight in 2026.",
+            "Represents the highest number since the project started seven years ago.",
+            "Collaborative farming and conservation work drove the recovery."
+          ],
+          "key_points_vi": [
+            "Ít nhất 24 cá thể chim câm thảo non đã cất cánh bay vào năm 2026.",
+            "Đại diện cho số lượng cao nhất kể từ khi dự án bắt đầu bảy năm trước.",
+            "Hoạt động canh tác và bảo tồn hợp tác đã thúc đẩy sự phục hồi."
+          ],
+          "why_it_matters_en": "It offers a rare conservation success story amid broader biodiversity pressures driven by changing climate conditions.",
+          "why_it_matters_vi": "Nó mang lại một câu chuyện bảo tồn thành công hiếm hoi giữa các áp lực đa dạng sinh học rộng lớn hơn do biến đổi khí hậu."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Global military and political updates feature looming US government shutdown threats impacting European defense commitments, major regional leadership transitions in Israel and Syria, and intensifying cross-border tensions.",
+      "overview_vi": "Các cập nhật quân sự và chính trị toàn cầu nổi bật với mối đe dọa đóng cửa chính phủ Mỹ ảnh hưởng đến cam kết quốc phòng châu Âu, các chuyển giao lãnh đạo tại Israel và Syria, cùng căng thẳng biên giới gia tăng.",
+      "article_count": 7,
+      "articles": [
+        {
+          "id": "ef3cd5d6c28ea182",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+          "published_at": "2026-12-08T08:04:14+00:00",
+          "read_minutes": 1,
+          "title_en": "Pentagon prepares European troop pullout and Ukraine aid freeze over US shutdown",
+          "title_vi": "Lầu Năm Góc chuẩn bị rút quân khỏi châu Âu và dừng viện trợ Ukraine nếu Mỹ đóng cửa",
+          "summary_en": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down. The move aims to pressure lawmakers to reach an agreement on a funding bill by the December 11 deadline to avert a shutdown.\n\nThe drafted directive states that these measures are necessary due to insufficient funding during a government shutdown and are required to meet top US defence priorities. This follows President Donald Trump's threats to remove foreign-stationed troops and cut foreign aid if funding agreements fail.",
+          "summary_vi": "Bộ trưởng Quốc phòng Mỹ Pete Hegseth đã soạn thảo một chỉ thị nhằm chấm dứt hỗ trợ cho Ukraine và rút quân khỏi các nước châu Âu nếu chính phủ Mỹ đóng cửa. Động thái này nhằm gây áp lực để các nhà lập pháp đạt thỏa thuận ngân sách trước hạn chót ngày 11 tháng 12 nhằm tránh đóng cửa.\n\nChỉ thị dự thảo nêu rõ các biện pháp này là cần thiết do không đủ kinh phí trong thời điểm chính phủ đóng cửa nhằm đáp ứng các ưu tiên quốc phòng hàng đầu của Mỹ. Động thái diễn ra sau khi Tổng thống Donald Trump đe dọa rút quân đồn trú nước ngoài và cắt giảm viện trợ nếu không đạt thỏa thuận.",
+          "key_points_en": [
+            "Directive drafted by US Defence Secretary Hegseth over potential shutdown.",
+            "Aims to pressure Congress ahead of the December 11 funding deadline.",
+            "Follows President Trump's warnings regarding foreign troops and aid cuts."
+          ],
+          "key_points_vi": [
+            "Chỉ thị do Bộ trưởng Quốc phòng Hegseth soạn thảo về nguy cơ đóng cửa.",
+            "Nhằm gây áp lực lên Quốc hội trước hạn chót ngân sách ngày 11 tháng 12.",
+            "Tiếp nối cảnh báo của Tổng thống Trump về quân đội nước ngoài và viện trợ."
+          ],
+          "why_it_matters_en": "A US government shutdown could abruptly disrupt European security and halt crucial military aid to Ukraine.",
+          "why_it_matters_vi": "Việc chính phủ Mỹ đóng cửa có thể làm gián đoạn đột ngột an ninh châu Âu và chấm dứt viện trợ quân sự quan trọng cho Ukraine."
+        },
+        {
+          "id": "b62b871e2f01bca8",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8206/live/784a94b0-f25d-11f1-96a0-edd3735fea89.jpg",
+          "published_at": "2026-12-08T05:53:15+00:00",
+          "read_minutes": 1,
+          "title_en": "Two years after Assad's fall, Syria reflects on fragile recovery and realism",
+          "title_vi": "Hai năm sau khi chế độ Assad sụp đổ, Syria đối mặt với thực tế và phục hồi mong manh",
+          "summary_en": "Two years after the fall of dictator Bashar al-Assad, life in Syria has shifted from early optimism to a harsh realism. In places like Jobar on the outskirts of Damascus, once a heavy front line, damaged buildings remain as stark reminders of the civil war devastation.\n\nWhile guns have fallen silent and a new generation is growing up without the immediate sounds of combat, residents are largely rebuilding on their own. The daily struggles highlight the difficult path ahead for stability and infrastructure restoration across the country.",
+          "summary_vi": "Hai năm sau sự sụp đổ của nhà độc tài Bashar al-Assad, cuộc sống tại Syria đã chuyển từ sự lạc quan ban đầu sang thực tế khắc nghiệt. Tại những nơi như Jobar ở ngoại ô Damascus, từng là chiến tuyến ác liệt, các tòa nhà hư hại vẫn là lời nhắc nhở về sự tàn phá của nội chiến.\n\nDù súng đạn đã im tiếng và một thế hệ mới lớn lên không còn tiếng vang chiến đấu, người dân phần lớn vẫn phải tự xây dựng lại mọi thứ. Những chật vật hàng ngày làm nổi bật con đường khó khăn phía trước để tái thiết hạ tầng và ổn định.",
+          "key_points_en": [
+            "Marks two years since the deposition of dictator Bashar al-Assad.",
+            "Damaged areas like Jobar show ongoing remnants of severe civil war devastation.",
+            "Syrians are largely left to rebuild their lives and communities independently."
+          ],
+          "key_points_vi": [
+            "Đánh dấu hai năm kể từ khi nhà độc tài Bashar al-Assad bị lật đổ.",
+            "Các khu vực hư hại như Jobar vẫn mang dấu tích tàn phá nặng nề của nội chiến.",
+            "Người dân Syria phần lớn phải tự xây dựng lại cuộc sống và cộng đồng của mình."
+          ],
+          "why_it_matters_en": "The long-term stability and reconstruction of post-Assad Syria remain critical for Middle Eastern geopolitical balance.",
+          "why_it_matters_vi": "Sự ổn định lâu dài và công cuộc tái thiết của Syria hậu Assad vẫn đóng vai trò quan trọng đối với cân bằng địa chính trị Trung Đông."
+        },
+        {
+          "id": "cebbc16553981bd5",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/8_12_Afghanistan_Pakistan-air-strike-killed-three-soldiers_WIDE-THUMB-1796716823.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-08T08:00:47+00:00",
+          "read_minutes": 1,
+          "title_en": "Afghanistan reports three soldiers killed in Pakistani airstrike in Nimroz",
+          "title_vi": "Afghanistan thông báo ba binh sĩ thiệt mạng trong không kích của Pakistan tại Nimroz",
+          "summary_en": "A Pakistani airstrike targeting a four-storey building in Afghanistan's Nimroz province resulted in the deaths of at least three soldiers, according to Kabul. The attack occurred amidst ongoing border tensions between the two nations.\n\nBorder relations have remained severely strained and heightened following deadly clashes that took place in February. The latest strike risks further escalation in an already volatile frontier region.",
+          "summary_vi": "Một cuộc không kích của Pakistan nhắm vào tòa nhà bốn tầng tại tỉnh Nimroz của Afghanistan đã khiến ít nhất ba binh sĩ thiệt mạng, theo thông tin từ Kabul. Cuộc tấn công diễn ra trong bối cảnh căng thẳng biên giới giữa hai quốc gia vẫn tiếp diễn.\n\nQuan hệ biên giới tiếp tục căng thẳng gay gắt kể từ sau các cuộc đụng chết người hồi tháng Hai. Cuộc không kích mới nhất có nguy cơ làm leo thang thêm tình hình ở khu vực biên giới vốn đã bất ổn.",
+          "key_points_en": [
+            "Airstrike hit a four-storey building in Afghanistan's Nimroz province.",
+            "Kabul confirms at least three soldiers were killed in the operation.",
+            "Highlights persistent border volatility following deadly February clashes."
+          ],
+          "key_points_vi": [
+            "Không kích trúng tòa nhà 4 tầng tại tỉnh Nimroz của Afghanistan.",
+            "Kabul xác nhận có ít nhất ba binh sĩ thiệt mạng trong chiến dịch.",
+            "Nổi bật sự bất ổn biên giới kéo dài từ sau các cuộc đụng độ chết người tháng Hai."
+          ],
+          "why_it_matters_en": "Escalating military friction between Afghanistan and Pakistan threatens wider regional security in South Asia.",
+          "why_it_matters_vi": "Xích mích quân sự leo thang giữa Afghanistan và Pakistan đe dọa an ninh khu vực rộng lớn hơn tại Nam Á."
+        },
+        {
+          "id": "721d898988fce6ee",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796716205.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-08T07:50:11+00:00",
+          "read_minutes": 1,
+          "title_en": "Police repel hospital assault by gunmen attempting to free Brazilian crime boss",
+          "title_vi": "Cảnh sát đẩy lùi vụ tấn công bệnh viện nhằm giải cứu trùm tội phạm Brazil",
+          "summary_en": "Dozens of gunmen stormed a hospital in Bolivia in a violent bid to rescue Engri Junior de Almeida Maia, a suspected Brazilian crime boss held under police guard. Local security forces successfully repelled the raid.\n\nDuring the exchange of gunfire and subsequent security operations, two security guards sustained injuries. The brazen attempt highlights ongoing transnational organized crime challenges in the region.",
+          "summary_vi": "Hàng chục tay súng đã đột nhập vào một bệnh viện ở Bolivia nhằm giải cứu Engri Junior de Almeida Maia, một nghi phạm trùm tội phạm người Brazil đang bị cảnh sát canh giữ. Lực lượng an ninh địa phương đã đẩy lùi thành công vụ tấn công.\n\nTrong quá trình đấu súng và các hoạt động an ninh tiếp theo, hai nhân viên bảo vệ đã bị thương. Nỗ lực táo tợn này nhấn mạnh những thách thức từ tội phạm có tổ chức xuyên quốc gia trong khu vực.",
+          "key_points_en": [
+            "Dozens of gunmen attacked a Bolivian hospital to free a Brazilian crime boss.",
+            "Suspect Engri Junior de Almeida Maia was being held under strict police guard.",
+            "Police successfully repelled the raid, leaving two security guards injured."
+          ],
+          "key_points_vi": [
+            "Hàng chục tay súng tấn công bệnh viện Bolivia để giải cứu trùm tội phạm Brazil.",
+            "Nghi phạm Engri Junior de Almeida Maia đang bị cảnh sát canh gác nghiêm ngặt.",
+            "Cảnh sát đã đẩy lùi thành công vụ tấn công, khiến hai bảo vệ bị thương."
+          ],
+          "why_it_matters_en": "Transnational cartels and crime syndicates continue to test law enforcement limits across South American borders.",
+          "why_it_matters_vi": "Các tập đoàn tội phạm xuyên quốc gia tiếp tục thách thức giới hạn của cơ quan thực thi pháp luật qua các biên giới Nam Mỹ."
+        },
+        {
+          "id": "d39ca33f49040cea",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b179f7298-1796710258.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-08T07:28:35+00:00",
+          "read_minutes": 1,
+          "title_en": "Eisenkot moves to form new Israeli government as Netanyahu era faces exit",
+          "title_vi": "Eisenkot tiến hành lập chính phủ Israel mới khi kỷ hạn của Netanyahu đối mặt chấm dứt",
+          "summary_en": "Gadi Eisenkot, leader of the Yashar party, announced he has formed a new government, moving closer to ending Prime Minister Benjamin Netanyahu's prolonged hold on power. However, the proposed four-party minority government still requires a crucial parliamentary majority vote.\n\nThe political transition raises questions about whether a new administration will alter domestic policies, settler actions in Palestinian areas, or address the severe humanitarian conditions in Gaza. Far-right factions continue to present hurdles for the incoming leadership.",
+          "summary_vi": "Gadi Eisenkot, lãnh đạo đảng Yashar, thông báo đã thành lập một chính phủ mới, tiến gần hơn đến việc chấm dứt thời gian nắm quyền kéo dài của Thủ tướng Benjamin Netanyahu. Tuy nhiên, chính phủ thiểu số bốn đảng đề xuất vẫn cần một cuộc bỏ phiếu đa số quốc hội quan trọng.\n\nSự chuyển giao chính trị đặt ra câu hỏi liệu chính quyền mới có thay đổi chính sách trong nước, hành động của người định cư tại vùng đất Palestine, hay giải quyết các điều kiện nhân đạo tại Gaza. Các phe cực hữu tiếp tục tạo ra rào cản cho ban lãnh đạo sắp tới.",
+          "key_points_en": [
+            "Gadi Eisenkot announced the formation of a new four-party minority government.",
+            "The move challenges long-standing Prime Minister Benjamin Netanyahu's power.",
+            "A crucial Knesset confidence vote remains required before taking office."
+          ],
+          "key_points_vi": [
+            "Gadi Eisenkot thông báo thành lập chính phủ thiểu số bốn đảng mới.",
+            "Động thái thách thức quyền lực lâu năm của Thủ tướng Benjamin Netanyahu.",
+            "Cuộc bỏ phiếu tín nhiệm quan trọng tại Quốc hội Knesset vẫn còn ở phía trước."
+          ],
+          "why_it_matters_en": "A shift in Israeli leadership could significantly alter domestic political dynamics and regional policies in the Middle East.",
+          "why_it_matters_vi": "Sự thay đổi lãnh đạo tại Israel có thể làm thay đổi đáng kể động lực chính trị trong nước và các chính sách khu vực ở Trung Đông."
+        },
+        {
+          "id": "72ee7e4284c3842e",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-04T052550Z_382744733_RC2R4HA939I2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-TRUMP-1796712226_43bf46-1796712286.jpg?resize=1200%2C630&quality=80",
+          "published_at": "2026-12-08T06:46:53+00:00",
+          "read_minutes": 1,
+          "title_en": "WHO reports surging water contamination and disease in conflict-hit Gaza",
+          "title_vi": "WHO báo cáo ô nhiễm nước và dịch bệnh gia tăng tại dải Gaza bị chiến tranh tàn phá",
+          "summary_en": "A year into the ongoing Gaza conflict, water infrastructure destruction has driven a dramatic rise in contamination and waterborne illnesses. World Health Organization testing revealed that water contamination nearly tripled between January and August.\n\nAs treatment plants lose power and pumping stations are bombed, families are forced to rely on unsafe wells and water trucks. Consequently, reported diarrhea cases among children have nearly doubled, underscoring water systems as a major casualty of modern warfare.",
+          "summary_vi": "Một năm sau xung đột tại Gaza, sự tàn phá cơ sở hạ tầng nước đã thúc đẩy tình trạng ô nhiễm và bệnh truyền qua đường nước gia tăng mạnh mẽ. Xét nghiệm của Tổ chức Y tế Thế giới cho thấy ô nhiễm nước đã tăng gần gấp ba từ tháng Giêng đến tháng Tám.\n\nKhi các nhà máy xử lý mất điện và trạm bơm bị đánh bom, các gia đình buộc phải dựa vào giếng không an toàn và xe chở nước. Hậu quả là các ca tiêu chảy được báo cáo ở trẻ em đã tăng gần gấp đôi, nhấn mạnh hệ thống nước là nạn nhân chính của chiến tranh hiện đại.",
+          "key_points_en": [
+            "WHO testing shows water contamination in Gaza nearly tripled from January to August.",
+            "Bombing and power losses at water facilities force reliance on unsafe sources.",
+            "Reported diarrhoea cases among children have nearly doubled amid crisis."
+          ],
+          "key_points_vi": [
+            "Xét nghiệm WHO cho thấy ô nhiễm nước tại Gaza tăng gần gấp ba từ tháng 1 đến tháng 8.",
+            "Bom đạn và mất điện các cơ sở nước buộc người dân dùng nguồn không an toàn.",
+            "Các ca tiêu chảy ở trẻ em tăng gần gấp đôi giữa lúc khủng hoảng."
+          ],
+          "why_it_matters_en": "Targeting or destroying essential water infrastructure in conflict zones triggers severe public health catastrophes.",
+          "why_it_matters_vi": "Việc tấn công hoặc phá hủy hạ tầng nước thiết yếu trong các vùng xung đột gây ra thảm họa y tế cộng đồng nghiêm trọng."
+        },
+        {
+          "id": "c3709df1a91cb83e",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-08T05:57:20+00:00",
+          "read_minutes": 1,
+          "title_en": "Indonesian military evacuates over 3,600 people from riot-hit Papua city",
+          "title_vi": "Quân đội Indonesia sơ tán hơn 3.600 người khỏi thành phố Papua bạo loạn",
+          "summary_en": "The Indonesian military has evacuated more than 3,600 individuals from a riot-hit city in the Papua region following severe civil unrest. Security forces moved in to secure the area and protect residents from escalating violence.\n\nThe large-scale evacuation reflects the gravity of the local security situation. Authorities are working to restore order and stabilize the conflict-affected urban center.",
+          "summary_vi": "Quân đội Indonesia đã sơ tán hơn 3.600 người khỏi một thành phố bạo loạn tại vùng Papua sau các bất ổn dân sự nghiêm trọng. Lực lượng an ninh đã triển khai để bảo vệ khu vực và bảo vệ người dân trước tình trạng bạo lực leo thang.\n\nCuộc sơ tán quy mô lớn phản ánh mức độ nghiêm trọng của tình hình an ninh địa phương. Các nhà chức trách đang nỗ lực khôi phục trật tự và ổn định trung tâm đô thị chịu ảnh hưởng bởi xung đột.",
+          "key_points_en": [
+            "Over 3,600 people evacuated by the military from a Papua city.",
+            "Action taken following severe civil riots and escalating local violence.",
+            "Authorities are striving to restore order and secure the affected region."
+          ],
+          "key_points_vi": [
+            "Hơn 3.600 người được quân đội sơ tán khỏi một thành phố ở Papua.",
+            "Hành động diễn ra sau các cuộc bạo động dân sự nghiêm trọng và bạo lực leo thang.",
+            "Chính quyền đang nỗ lực khôi phục trật tự và bảo vệ khu vực bị ảnh hưởng."
+          ],
+          "why_it_matters_en": "Civil unrest and security operations in Papua highlight ongoing internal stability challenges for Indonesian authorities.",
+          "why_it_matters_vi": "Bất ổn dân sự và các hoạt động an ninh tại Papua làm nổi bật thách thức ổn định nội bộ đối với nhà chức trách Indonesia."
+        }
+      ]
+    }
+  ]
+}
