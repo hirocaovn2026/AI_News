@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:50:52.557416+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "00e5335dc81fd7b6",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T05:06:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+          "title_vi": "[EN-Source] Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+          "summary_en": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations AP News",
+          "summary_vi": "Bản tin từ AP News: Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "e256dbe04c7941a8",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T02:42:51+00:00",
+          "read_minutes": 1,
+          "title_en": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent",
+          "title_vi": "[EN-Source] 'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent",
+          "summary_en": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters",
+          "summary_vi": "Bản tin từ Reuters: 'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "e075dc8c0e368b9c",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+          "published_at": "2026-12-12T19:13:02+00:00",
+          "read_minutes": 1,
+          "title_en": "Researchers derailed AI cyberattacks with video games",
+          "title_vi": "[EN-Source] Researchers derailed AI cyberattacks with video games",
+          "summary_en": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
+            "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "14c0e247ad927aaf",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T01:00:07+00:00",
+          "read_minutes": 1,
+          "title_en": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens",
+          "title_vi": "[EN-Source] More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens",
+          "summary_en": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens Reuters",
+          "summary_vi": "Bản tin từ Reuters: More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "More than just a game?",
+            "Ukrainian brings defence of Kyiv's skies to computer screens Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "ec02bd9c10fc868d",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-12T17:24:57+00:00",
+          "read_minutes": 1,
+          "title_en": "OpenAI’s new water and power numbers are missing the big picture",
+          "title_vi": "[EN-Source] OpenAI’s new water and power numbers are missing the big picture",
+          "summary_en": "The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities.",
+            "The company says a single ChatGPT query uses a drop of water, but this per-prompt math is hiding the real strain on communities.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "f4f33ed7f3bb04e8",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1czV0xkRFI1TURjOC1qZnk3OWZSNGRKVURTWDNNTG44ODQ4Qy1PTTBiREZZZGx1d2NwMTdFN3VUZHBRalZZdTdWV2hMSzctci1DUDJxU0d5QXlGaVZWQzkyUlFXZ29pdm5DWDhlemphQXJtWTF6THBFel83b3R0ZUl0TEh2cVNqS2gyV0t5anpETkpTTGk3cko3NVhYVncwbldvek1RWmJfOTQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T22:10:44+00:00",
+          "read_minutes": 1,
+          "title_en": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "title_vi": "[EN-Source] Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "summary_en": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party TechCrunch",
+          "summary_vi": "Bản tin từ TechCrunch: Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party TechCrunch (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party TechCrunch"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: TechCrunch",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by TechCrunch under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ TechCrunch."
+        },
+        {
+          "id": "fff7b9d6ee8703c4",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHpCYkxpT19IeXNySjNXa0owOGk5alJKUzN4NXZTcVZxd1NPcmplMXRsczY0OEdlOHRHMzFKY3oxWkhJVmNGRXdFclgyTkY4Z0pXUjA3VGhFNGh2d1JSRkpSMHI4cEJOS2dIdjZ6Sm9USGdkRy00NWFWWEF0TjBGb0xVU1FhWUdmR3NZdXJtWjNWRmlkVjhTMmlxUTVFVHdKdVE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T20:50:56+00:00",
+          "read_minutes": 1,
+          "title_en": "Google may have paused its work with data labeling startup Mercor",
+          "title_vi": "[EN-Source] Google may have paused its work with data labeling startup Mercor",
+          "summary_en": "Google may have paused its work with data labeling startup Mercor TechCrunch",
+          "summary_vi": "Bản tin từ TechCrunch: Google may have paused its work with data labeling startup Mercor TechCrunch (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Google may have paused its work with data labeling startup Mercor TechCrunch"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: TechCrunch",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by TechCrunch under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ TechCrunch."
+        },
+        {
+          "id": "3dad3bb3ef57453e",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVkwbGdkcUZ1cDdaYTNCbWlGQTFvWkd3eVFOU3k1QkNNand6MzNQY0hWalRHUzZfd1Zhd3QtUnQxeXZXNDRIUmtUNGNLR1JYeVoyYjllREFuVDdUcjBpdDNaQXdwZFNENENKTUNwWHV1ZmNaQlcxMWtucWNnSTQtWnVwSF9DQlpuQ3FzbjJySWZfTzYzdVo1RUwxMDRyZnNQVFdTMtIBqgFBVV95cUxPSURRa294Rl9yM1lYTlp4MXZsUnY2R0FTaXRmeVBYV01XVV96cGpZR0kwc0NDWU13NzVDTVE0anJzTHhGaHFsN2FCQlh6aExDMHd5Q2R0M1I5cFlCQlBZRXZGcmtLT1ZPazVhRFlSQ3Q0bjQxMVJLcnFrZ05CWmxVZDJiWlpEa2hnZkRsZ25XUFY1Q2NKMnJ0cGRlclAyTlNrS0E2dWNDNFhIUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T20:42:19+00:00",
+          "read_minutes": 1,
+          "title_en": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+          "title_vi": "[EN-Source] Social Security Administration cuts off some computer connections from states amid cyberattacks",
+          "summary_en": "Social Security Administration cuts off some computer connections from states amid cyberattacks CNBC",
+          "summary_vi": "Bản tin từ CNBC: Social Security Administration cuts off some computer connections from states amid cyberattacks CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Social Security Administration cuts off some computer connections from states amid cyberattacks CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "b70998eff3e18af2",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T20:28:14+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "title_vi": "[EN-Source] Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "summary_en": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit CNBC",
+          "summary_vi": "Bản tin từ CNBC: Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "30303ba5d648fc90",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200",
+          "published_at": "2026-12-12T12:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "AI fan films have none of their low-budget predecessors’ human charm",
+          "title_vi": "[EN-Source] AI fan films have none of their low-budget predecessors’ human charm",
+          "summary_en": "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies.",
+            "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "700217deee9aa2ce",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
+          "published_at": "2026-12-13T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "title_vi": "[EN-Source] APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "summary_en": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over MAGIC Telescopes Explanation: What’s crashing into Earth’s atmosphere?",
+          "summary_vi": "Bản tin từ NASA Breaking News: APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over MAGIC Telescopes Explanation: What’s crashing into Earth’s atmosphere? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Geminid Meteors over MAGIC Telescopes Explanation: What’s crashing into Earth’s atmosphere?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "dfa933fcb5185b23",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T07:29:47+00:00",
+          "read_minutes": 1,
+          "title_en": "Associated Press News: Breaking News | Latest News Today",
+          "title_vi": "[EN-Source] Associated Press News: Breaking News | Latest News Today",
+          "summary_en": "Associated Press News: Breaking News | Latest News Today AP News",
+          "summary_vi": "Bản tin từ AP News: Associated Press News: Breaking News | Latest News Today AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Associated Press News: Breaking News | Latest News Today AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
+        },
+        {
+          "id": "2b66034a56b02aa2",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Hc1htSUVBTWNTc3k2VzZqYWVyLVlXSVNvRElLX19MdllXcFhUZXY5X3RLQWhBdm03YmNhTmdxY01wZVY1OUtLNjlpME5ZV21vbjYyakxfYkV6aXc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T06:34:05+00:00",
+          "read_minutes": 1,
+          "title_en": "Serbia explosion: What we know about deadly blast at Prva Iska factory in Barič",
+          "title_vi": "[EN-Source] Serbia explosion: What we know about deadly blast at Prva Iska factory in Barič",
+          "summary_en": "Serbia explosion: What we know about deadly blast at Prva Iska factory in Barič BBC",
+          "summary_vi": "Bản tin từ BBC: Serbia explosion: What we know about deadly blast at Prva Iska factory in Barič BBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Serbia explosion: What we know about deadly blast at Prva Iska factory in Barič BBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ BBC."
+        },
+        {
+          "id": "8827536f91081a06",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T02:09:38+00:00",
+          "read_minutes": 1,
+          "title_en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "title_vi": "[EN-Source] Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "summary_en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC",
+          "summary_vi": "Bản tin từ BBC: Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ BBC."
+        },
+        {
+          "id": "0f2c109901759741",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/H9ZGKVmJaz7t2j5j5oU2oJ-1920-80.jpg",
+          "published_at": "2026-12-12T15:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+          "title_vi": "[EN-Source] Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+          "summary_en": "The Geminid meteor shower, the most reliable and prolific of all the annual meteor displays, will peak overnight Dec. It is a display even worth braving the cold of a mid-December night. Of course, one would hope for favorable sky conditions for viewing these \"shooting stars,\" but across the contiguous U.S., it appears that clear skies this year will only be about a 50-50 proposition.",
+          "summary_vi": "Bản tin từ Space.com: The Geminid meteor shower, the most reliable and prolific of all the annual meteor displays, will peak overnight Dec. It is a display even worth braving the cold of a mid-December night. Of course, one would hope for favorable sky conditions for viewing these \"shooting stars,\" but across the contiguous U.S., it appears that clear skies this year will only be about a 50-50 proposition. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The Geminid meteor shower, the most reliable and prolific of all the annual meteor displays, will peak overnight Dec.",
+            "It is a display even worth braving the cold of a mid-December night.",
+            "Of course, one would hope for favorable sky conditions for viewing these \"shooting stars,\" but across the contiguous U.S."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "9488f1a181d966c4",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/HbB5UVX3dwtGidFgx4oJpm-1920-80.jpg",
+          "published_at": "2026-12-12T14:28:24+00:00",
+          "read_minutes": 1,
+          "title_en": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+          "title_vi": "[EN-Source] On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+          "summary_en": "12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff would occur a day later on Dec. NASA launched Pioneer 8 on a Thor-Delta rocket from Launch Complex 17B at Cape Canaveral, Florida.",
+          "summary_vi": "Bản tin từ Space.com: 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff would occur a day later on Dec. NASA launched Pioneer 8 on a Thor-Delta rocket from Launch Complex 17B at Cape Canaveral, Florida. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun.",
+            "Liftoff would occur a day later on Dec.",
+            "NASA launched Pioneer 8 on a Thor-Delta rocket from Launch Complex 17B at Cape Canaveral, Florida."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "7a6c704aceea0d86",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+          "published_at": "2026-12-12T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "title_vi": "[EN-Source] APOD: 2026 December 12 – Phaethon’s Brood",
+          "summary_en": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower .",
+          "summary_vi": "Bản tin từ NASA Breaking News: APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Phaethon’s Brood Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "eb25e214567c0a1b",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/gjP5RDdRuctD9QMHivtxAL-1920-80.png",
+          "published_at": "2026-12-12T13:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
+          "title_vi": "[EN-Source] Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
+          "summary_en": "The wonders of our universe never cease to amaze. Recently, that's been clear in the striking images arriving from the next-generation Nancy Grace Roman Space Telescope . To further add to the unfolding cosmic mysteries, a new NOVA documentary titled \"Universe in Motion\" focuses on the Vera C.",
+          "summary_vi": "Bản tin từ Space.com: The wonders of our universe never cease to amaze. Recently, that's been clear in the striking images arriving from the next-generation Nancy Grace Roman Space Telescope . To further add to the unfolding cosmic mysteries, a new NOVA documentary titled \"Universe in Motion\" focuses on the Vera C. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The wonders of our universe never cease to amaze.",
+            "Recently, that's been clear in the striking images arriving from the next-generation Nancy Grace Roman Space Telescope .",
+            "To further add to the unfolding cosmic mysteries, a new NOVA documentary titled \"Universe in Motion\" focuses on the Vera C."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "6b386494088cf908",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "SpaceNews",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83eFFxekZ6ZXF0UW92VmxmR0JQN3NCblVpMHdtekpLX1dsZGxyNzJOZzRwR2R3YWhKbTRicGkzaG1tam5JSTRnaTBsQ0MtNGhQZnhZdDhOY3FmWFRfYnRUdC1LQ2J6OURtWGJ5T0FiaWtnUUpf?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T21:59:05+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA and Northrop to develop SLS kick stage",
+          "title_vi": "[EN-Source] NASA and Northrop to develop SLS kick stage",
+          "summary_en": "NASA and Northrop to develop SLS kick stage SpaceNews",
+          "summary_vi": "Bản tin từ SpaceNews: NASA and Northrop to develop SLS kick stage SpaceNews (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "NASA and Northrop to develop SLS kick stage SpaceNews"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: SpaceNews",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by SpaceNews under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ SpaceNews."
+        },
+        {
+          "id": "7c0a4e517b285dd3",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Reuters Connect",
+          "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NQWN5UjVfQWQybnBNZWxSMG1jVzFrek5KenlQOVNqeHNhazRwYXZkakVfX2hWdG1CTUh4djRTbU1ibkk?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T21:51:42+00:00",
+          "read_minutes": 1,
+          "title_en": "Latest Live News Photos & Videos",
+          "title_vi": "[EN-Source] Latest Live News Photos & Videos",
+          "summary_en": "Latest Live News Photos & Videos Reuters Connect",
+          "summary_vi": "Bản tin từ Reuters Connect: Latest Live News Photos & Videos Reuters Connect (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Latest Live News Photos & Videos Reuters Connect"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters Connect",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters Connect under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters Connect."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "c4f44384fa21c6d5",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+          "image_url": "https://i.guim.co.uk/img/media/6c03f3dad9f5238a7fdb4c91eef831ad2dd43e18/7_0_6293_5034/master/6293.jpg?width=140&quality=85&auto=format&fit=max&s=8772d6a37b78678482fa73d7107e7793",
+          "published_at": "2026-12-13T06:00:05+00:00",
+          "read_minutes": 1,
+          "title_en": "The four key items in Andy Burnham’s bulging in-tray",
+          "title_vi": "[EN-Source] The four key items in Andy Burnham’s bulging in-tray",
+          "summary_en": "The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list The run-up to Christmas is always stressful, with too much to do and too little time to do it in. Spare a thought then, for Andy Burnham – whose to-do list is looking increasingly unwieldy in the lead-up to his vaunted 10-year plan, which is due next week. So what are the most pressing files in the prime minister’s in-tray?",
+          "summary_vi": "Bản tin từ The Guardian Climate: The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list The run-up to Christmas is always stressful, with too much to do and too little time to do it in. Spare a thought then, for Andy Burnham – whose to-do list is looking increasingly unwieldy in the lead-up to his vaunted 10-year plan, which is due next week. So what are the most pressing files in the prime minister’s in-tray? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list The run-up to Christmas is always stressful…",
+            "Spare a thought then, for Andy Burnham – whose to-do list is looking increasingly unwieldy in the lead-up to his vaunted 10-year plan, which is due…",
+            "So what are the most pressing files in the prime minister’s in-tray?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "bc0d32beff4b070a",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+          "image_url": "https://i.guim.co.uk/img/media/49a342801990dad753997f6f0bd419bd7b290c84/32_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=b7c6fabc9119f46cd59700643b30cf48",
+          "published_at": "2026-12-13T01:13:28+00:00",
+          "read_minutes": 1,
+          "title_en": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+          "title_vi": "[EN-Source] Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+          "summary_en": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat – and worse to come on Monday for most of New South Wales. Temperatures were expected to be between 6C and 15C above average across heatwave-affected areas, the Bureau of Meteorology said.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email , free app or daily news podcast The second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat – and worse to come on Monday for most of New South Wales. Temperatures were expected to be between 6C and 15C above average across heatwave-affected areas, the Bureau of Meteorology said. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet…",
+            "Temperatures were expected to be between 6C and 15C above average across heatwave-affected areas, the Bureau of Meteorology said."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "063a74e4e3833ba3",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GcnM4UjZBS0NjRWVRV3hIeWpTOGprSmpqeWg1Y2Jpa2l1VDRzQVpzaVlSWXM3N3VvTzdSTGdyVEpQZEpYbkFGbFBfZm5iREkxNk9WRW1XREloUFlpTVNF?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T02:57:10+00:00",
+          "read_minutes": 1,
+          "title_en": "Evaluating the household emission reduction effect of green e-commerce-related pilot policies based on double machine…",
+          "title_vi": "[EN-Source] Evaluating the household emission reduction effect of green e-commerce-related pilot policies based on…",
+          "summary_en": "Evaluating the household emission reduction effect of green e-commerce-related pilot policies based on double machine learning Nature",
+          "summary_vi": "Bản tin từ Nature: Evaluating the household emission reduction effect of green e-commerce-related pilot policies based on double machine learning Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Evaluating the household emission reduction effect of green e-commerce-related pilot policies based on double machine learning Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "1e4afa30e61ec3b7",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+          "image_url": "https://i.guim.co.uk/img/media/63b624ce7aa955b7d15c9c859ae75360a7b12fc6/655_0_4226_3381/master/4226.jpg?width=140&quality=85&auto=format&fit=max&s=78dfc2d6135fb136fc0b118044792ef0",
+          "published_at": "2026-12-12T09:00:31+00:00",
+          "read_minutes": 1,
+          "title_en": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+          "title_vi": "[EN-Source] Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+          "summary_en": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video. Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video. Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the…",
+            "Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "5393dfc84448ffd6",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+          "image_url": "https://i.guim.co.uk/img/media/3db67b9b1943ff8b752181b8b1bbfc74f13a07ea/0_321_1772_1418/master/1772.jpg?width=140&quality=85&auto=format&fit=max&s=2fe6a71845eee1d4f9c7f101777a240d",
+          "published_at": "2026-12-12T08:45:39+00:00",
+          "read_minutes": 1,
+          "title_en": "The Guardian charity telethon 2026: speak to our journalists and donate",
+          "title_vi": "[EN-Source] The Guardian charity telethon 2026: speak to our journalists and donate",
+          "summary_en": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal . Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner?",
+          "summary_vi": "Bản tin từ The Guardian Climate: Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal . Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The…",
+            "Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee?",
+            "Editing the Guardian and the future of the media with Katharine Viner?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "ef12b91f8b2627bd",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tR2hzUGROTXBtY090Vkd6c3FqTWU0UF8wTHpESnNXVHdreEtRZ1k1X1NCNG01ZGJVcC1CUFpObmJURl9Id3hYcjVkelVyQm1rLWlLUjJ5WjRheGsxZzZV?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T13:56:11+00:00",
+          "read_minutes": 1,
+          "title_en": "Energy, carbon footprint, productivity and profitability of rainfed crops under long-term organic and integrated…",
+          "title_vi": "[EN-Source] Energy, carbon footprint, productivity and profitability of rainfed crops under long-term organic and…",
+          "summary_en": "Energy, carbon footprint, productivity and profitability of rainfed crops under long-term organic and integrated production systems in semi-arid regions Nature",
+          "summary_vi": "Bản tin từ Nature: Energy, carbon footprint, productivity and profitability of rainfed crops under long-term organic and integrated production systems in semi-arid regions Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Energy, carbon footprint, productivity and profitability of rainfed crops under long-term organic and integrated production systems in semi-arid…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "3f62549442324fea",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pOHJzU3pqbl95a3Z4cHJ6YjJWUEYyMjl4OTkyc2ozS3Fna0dNVV9zaWdqUU1qc3RjTFh5RzlvOU0tNUlkUkJYRF82YVI5cWpJUjlON1BlcHZndy1aNVRr?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T17:46:53+00:00",
+          "read_minutes": 1,
+          "title_en": "Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China",
+          "title_vi": "[EN-Source] Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China",
+          "summary_en": "Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China Nature",
+          "summary_vi": "Bản tin từ Nature: Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "1f87b13393c6ae96",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85XzlpRm5tQXRmMF9oRVZsSGJxZFdzVFNkZUthclptTGp5MlZhZTlyUUlyYUVRSm84MXdYWFBsLXNPSHVpWHoyNDRBWHBOYmNCQ0Q2bVhScTNFdzBoMEZJQzRlck1KV2t6WmNmNDlrbjh1QQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T14:16:14+00:00",
+          "read_minutes": 1,
+          "title_en": "Environment & Health - Page 144 of 145",
+          "title_vi": "[EN-Source] Environment & Health - Page 144 of 145",
+          "summary_en": "Environment & Health - Page 144 of 145 Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: Environment & Health - Page 144 of 145 Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Environment & Health - Page 144 of 145 Inside Climate News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        },
+        {
+          "id": "6306e194a0454461",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tVm93aTVJcndBU09YZGhuNXYyQmtiU1hFdVctVXBaR2ZlSkduU0FCZ2lGRHZicVdEQlNNbUE2RVlkbzUzMFlYZ0Jmc2RDckVGeUIwUm1KcG5Zbk1qM0N5VDRRaE9fZEJ4cHMtT0hwX2xlOXVhVGxCWW5sNzI?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T10:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+          "title_vi": "[EN-Source] El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+          "summary_en": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+          "summary_vi": "Bản tin từ Inside Climate News: El Niño Stoked Haze in Southeast Asia. Humans Lit the Match. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "El Niño Stoked Haze in Southeast Asia.",
+            "Humans Lit the Match."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        },
+        {
+          "id": "3b4cf0f853b502b2",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1JObGtzVlBDWERLRWlPdjRDZU5YYjdTMXRIMUwtWWI5RXhZT1B0X0RPWTE2cDVRWUtzREV1LWRzekhteEFGbldPWmVOcDJaUHVPSExKSEE3dGVxYkJxNXMtVTN0aXBrT0MyZXBHUnQzVGppSlJJUWQ4ZnRIM1l3bjFvOA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T09:55:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Story of the World’s Largest Wildlife Crossing",
+          "title_vi": "[EN-Source] The Story of the World’s Largest Wildlife Crossing",
+          "summary_en": "The Story of the World’s Largest Wildlife Crossing Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: The Story of the World’s Largest Wildlife Crossing Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The Story of the World’s Largest Wildlife Crossing Inside Climate News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "423242cf93e6a7d9",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T08:20:02+00:00",
+          "read_minutes": 1,
+          "title_en": "Tiger that escaped Indian zoo safely recaptured, minister says",
+          "title_vi": "[EN-Source] Tiger that escaped Indian zoo safely recaptured, minister says",
+          "summary_en": "Tiger that escaped Indian zoo safely recaptured, minister says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Tiger that escaped Indian zoo safely recaptured, minister says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Tiger that escaped Indian zoo safely recaptured, minister says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "ce05e5d9672cf770",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T07:40:22+00:00",
+          "read_minutes": 1,
+          "title_en": "Russia says it struck three cargo ships near Ukraine's Odesa",
+          "title_vi": "[EN-Source] Russia says it struck three cargo ships near Ukraine's Odesa",
+          "summary_en": "Russia says it struck three cargo ships near Ukraine's Odesa Reuters",
+          "summary_vi": "Bản tin từ Reuters: Russia says it struck three cargo ships near Ukraine's Odesa Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Russia says it struck three cargo ships near Ukraine's Odesa Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "e69dc2f2b428910a",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T06:43:13+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
+          "title_vi": "[EN-Source] Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
+          "summary_en": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal Reuters",
+          "summary_vi": "Bản tin từ Reuters: Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "27db45215337a87c",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-13T03:16:52+00:00",
+          "read_minutes": 1,
+          "title_en": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says",
+          "title_vi": "[EN-Source] Family of Chinese immigrant killed on New York subway has arrived in US, Trump says",
+          "summary_en": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "e7afd77cb19d5172",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644333655-1797147613.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-13T09:22:37+00:00",
+          "read_minutes": 1,
+          "title_en": "Photos: Drought and war leave Darfur struggling for survival",
+          "title_vi": "[EN-Source] Photos: Drought and war leave Darfur struggling for survival",
+          "summary_en": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence. Exhaustion hangs over Sudan’s western region of Darfur, where more than three years of war and a deepening drought have left people focused only on how to survive each day. Gunmen from multiple armed factions roam towns and villages, residents said, with militias notorious for street killings and sexual violence.",
+          "summary_vi": "Bản tin từ Al Jazeera: In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence. Exhaustion hangs over Sudan’s western region of Darfur, where more than three years of war and a deepening drought have left people focused only on how to survive each day. Gunmen from multiple armed factions roam towns and villages, residents said, with militias notorious for street killings and sexual violence. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
+            "Exhaustion hangs over Sudan’s western region of Darfur, where more than three years of war and a deepening drought have left people focused only on…",
+            "Gunmen from multiple armed factions roam towns and villages, residents said, with militias notorious for street killings and sexual violence."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "17903457ad0182e0",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-13T08:07:36+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+          "title_vi": "[EN-Source] Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+          "summary_en": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited. United States President Donald Trump says Russia’s Vladimir Putin will join the Group of 20 summit next week via video call as Ukrainian President Volodymyr Zelenskyy has expressed frustration at Kyiv’s exclusion from the meeting of world leaders. Trump is hosting the summit on Monday and Tuesday at his Trump National Doral Miami golf resort in southern Florida, where visiting leaders are expected to discuss Russia’s more than four-year war on Ukraine, international trade and energy.",
+          "summary_vi": "Bản tin từ Al Jazeera: Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited. United States President Donald Trump says Russia’s Vladimir Putin will join the Group of 20 summit next week via video call as Ukrainian President Volodymyr Zelenskyy has expressed frustration at Kyiv’s exclusion from the meeting of world leaders. Trump is hosting the summit on Monday and Tuesday at his Trump National Doral Miami golf resort in southern Florida, where visiting leaders are expected to discuss Russia’s more than four-year war on Ukraine, international trade and energy. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+            "United States President Donald Trump says Russia’s Vladimir Putin will join the Group of 20 summit next week via video call as Ukrainian President…",
+            "Trump is hosting the summit on Monday and Tuesday at his Trump National Doral Miami golf resort in southern Florida, where visiting leaders are…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "208f1588c757a0dd",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-18T101806Z_803328523_RC20VIARIBVS_RTRMADP_3_YEAR-END-2026-PHOTOS-BEST-1796716235.jpg?resize=1906%2C1080",
+          "published_at": "2026-12-13T08:05:08+00:00",
+          "read_minutes": 1,
+          "title_en": "2026: The year in pictures",
+          "title_vi": "[EN-Source] 2026: The year in pictures",
+          "summary_en": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide. From attacks by the United States and Israel on Iran to renewed devastation in Gaza and Yemen, 2026 was defined by relentless violence and escalating humanitarian crises. Air strikes levelled neighbourhoods from Kyiv and Sanaa to southern Lebanon, while bombings in Iran and settler assaults on Palestinian farmers in the occupied West Bank underscored the toll on civilians.",
+          "summary_vi": "Bản tin từ Al Jazeera: Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide. From attacks by the United States and Israel on Iran to renewed devastation in Gaza and Yemen, 2026 was defined by relentless violence and escalating humanitarian crises. Air strikes levelled neighbourhoods from Kyiv and Sanaa to southern Lebanon, while bombings in Iran and settler assaults on Palestinian farmers in the occupied West Bank underscored the toll on civilians. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
+            "From attacks by the United States and Israel on Iran to renewed devastation in Gaza and Yemen, 2026 was defined by relentless violence and…",
+            "Air strikes levelled neighbourhoods from Kyiv and Sanaa to southern Lebanon, while bombings in Iran and settler assaults on Palestinian farmers in…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "5f5c68b1c812428e",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T092923Z_1315699524_RC276PA0JEKZ_RTRMADP_3_IRAN-CRISIS-YEMEN-SAUDI-PROTEST-1797117295.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-13T06:28:21+00:00",
+          "read_minutes": 1,
+          "title_en": "What the Houthis really want",
+          "title_vi": "[EN-Source] What the Houthis really want",
+          "summary_en": "The ideology of the group reveals its endgame in the Yemen war. As the war in Yemen heats up and threatens regional peace, there are growing doubts that a political settlement is on the horizon. With the conflict approaching a potential inflection point, it is important to explore what Ansar Allah, also known as the Houthis, are really after.",
+          "summary_vi": "Bản tin từ Al Jazeera: The ideology of the group reveals its endgame in the Yemen war. As the war in Yemen heats up and threatens regional peace, there are growing doubts that a political settlement is on the horizon. With the conflict approaching a potential inflection point, it is important to explore what Ansar Allah, also known as the Houthis, are really after. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The ideology of the group reveals its endgame in the Yemen war.",
+            "As the war in Yemen heats up and threatens regional peace, there are growing doubts that a political settlement is on the horizon.",
+            "With the conflict approaching a potential inflection point, it is important to explore what Ansar Allah, also known as the Houthis, are really after."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "092efef86b306987",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
+          "published_at": "2026-12-12T22:59:55+00:00",
+          "read_minutes": 2,
+          "title_en": "500 applications and no luck: A top student's battle to find a job in China",
+          "title_vi": "[EN-Source] 500 applications and no luck: A top student's battle to find a job in China",
+          "summary_en": "Xiao Zhang applied for 500 jobs over a year - but did not land even one With a knot of anxiety in her stomach, a wad of her family's savings, and a pack of ready-to-eat sausage her mother had squeezed into her luggage, *Xiao Zhang was ready to set off on a formidable journey â a job hunt in China's capital. She had applied for more than 500 jobs over the last year but had no luck. The search began in her university dorm room in Beijing and continued from her childhood home in Acheng, part of the rustbelt on the northern frontier.",
+          "summary_vi": "Bản tin từ BBC World News: Xiao Zhang applied for 500 jobs over a year - but did not land even one With a knot of anxiety in her stomach, a wad of her family's savings, and a pack of ready-to-eat sausage her mother had squeezed into her luggage, *Xiao Zhang was ready to set off on a formidable journey â a job hunt in China's capital. She had applied for more than 500 jobs over the last year but had no luck. The search began in her university dorm room in Beijing and continued from her childhood home in Acheng, part of the rustbelt on the northern frontier. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Xiao Zhang applied for 500 jobs over a year - but did not land even one With a knot of anxiety in her stomach, a wad of her family's savings, and a…",
+            "She had applied for more than 500 jobs over the last year but had no luck.",
+            "The search began in her university dorm room in Beijing and continued from her childhood home in Acheng, part of the rustbelt on the northern…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "722300a14393db9e",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+          "published_at": "2026-12-12T12:44:39+00:00",
+          "read_minutes": 1,
+          "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "title_vi": "[EN-Source] Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "summary_en": "The baby has been transferred to a neonatal intensive care unit Doctors in Gaza say they have managed to successfully deliver a baby from his mother's womb shortly after she and her husband were killed in an Israeli air strike. A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby from 37-year-old Rawya Abu Musa, not long after she died from injuries sustained in the strike. Her husband, 38-year-old Tawfiq Abu Musa, was also killed.",
+          "summary_vi": "Bản tin từ BBC World News: The baby has been transferred to a neonatal intensive care unit Doctors in Gaza say they have managed to successfully deliver a baby from his mother's womb shortly after she and her husband were killed in an Israeli air strike. A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby from 37-year-old Rawya Abu Musa, not long after she died from injuries sustained in the strike. Her husband, 38-year-old Tawfiq Abu Musa, was also killed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The baby has been transferred to a neonatal intensive care unit Doctors in Gaza say they have managed to successfully deliver a baby from his…",
+            "A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby…",
+            "Her husband, 38-year-old Tawfiq Abu Musa, was also killed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        }
+      ]
+    }
+  ]
+}
