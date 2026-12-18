@@ -1,0 +1,1028 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:50:32.735771+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "987993cace39d549",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+          "published_at": "2026-12-17T21:56:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Congress found a guy they’re madder at than Jensen Huang",
+          "title_vi": "[EN-Source] Congress found a guy they’re madder at than Jensen Huang",
+          "summary_en": "Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.",
+            "Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "14222979ba3a3cd7",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/02/0511013_01.jpg?w=840",
+          "published_at": "2026-12-17T13:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "title_vi": "[EN-Source] The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "summary_en": "These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US.",
+          "summary_vi": "Bản tin từ MIT Technology Review: These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
+            "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve…",
+            "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "a3916eb9e0cd7908",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-17T18:53:08+00:00",
+          "read_minutes": 1,
+          "title_en": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "title_vi": "[EN-Source] People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "summary_en": "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿ Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿ Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿ Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿ Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips?",
+            "Our results were mixed but concerning.﻿ Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips?",
+            "Our results were mixed but concerning.﻿ Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "9a57d1b853a51c47",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "published_at": "2026-12-17T18:12:25+00:00",
+          "read_minutes": 1,
+          "title_en": "You can use Claude to dictate text in other apps and websites now",
+          "title_vi": "[EN-Source] You can use Claude to dictate text in other apps and websites now",
+          "summary_en": "Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿ Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
+          "summary_vi": "Bản tin từ The Verge AI: Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿ Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.",
+            "Posts from this author will be added to your daily email digest and your homepage feed.",
+            "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "0f205d26f38f148b",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T23:36:09+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+          "title_vi": "[EN-Source] Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+          "summary_en": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "e13b9ba726f7aced",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
+          "published_at": "2026-12-17T11:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Why is the world so worried about China’s control of rare earths?",
+          "title_vi": "[EN-Source] Why is the world so worried about China’s control of rare earths?",
+          "summary_en": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides overlap with the rare earth metals, a category that also includes scandium and yttrium.) While these alphabet-soup elements aren’t often headline news, they’re critical ingredients in essentially anything with a chip or a motor—think computers, cars, and wind turbines.",
+          "summary_vi": "Bản tin từ MIT Technology Review: Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides overlap with the rare earth metals, a category that also includes scandium and yttrium.) While these alphabet-soup elements aren’t often headline news, they’re critical ingredients in essentially anything with a chip or a motor—think computers, cars, and wind turbines. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to…",
+            "That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card?",
+            "(Lanthanides overlap with the rare earth metals, a category that also includes scandium and yttrium."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "ceb9cfc8482d2ef2",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T23:29:58+00:00",
+          "read_minutes": 1,
+          "title_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+          "title_vi": "[EN-Source] Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+          "summary_en": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters",
+          "summary_vi": "Bản tin từ Reuters: Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "c4731164010553dc",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+          "published_at": "2026-12-17T09:40:09+00:00",
+          "read_minutes": 1,
+          "title_en": "These 10 charts show what changed in AI in 2026",
+          "title_vi": "[EN-Source] These 10 charts show what changed in AI in 2026",
+          "summary_en": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US.",
+          "summary_vi": "Bản tin từ MIT Technology Review: It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "It’s been a crazy year for AI.",
+            "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve…",
+            "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "0665dc10adc749fa",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+          "published_at": "2026-12-17T15:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "title_vi": "[EN-Source] Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "summary_en": "Signal’s president on the danger of agents, the race to post-quantum encryption, and why people are finally fed up with Big Tech. Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Signal’s president on the danger of agents, the race to post-quantum encryption, and why people are finally fed up with Big Tech. Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Signal’s president on the danger of agents, the race to post-quantum encryption, and why people are finally fed up with Big Tech.",
+            "Posts from this author will be added to your daily email digest and your homepage feed.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "0da652120354cd33",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T21:44:20+00:00",
+          "read_minutes": 1,
+          "title_en": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+          "title_vi": "[EN-Source] Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+          "summary_en": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally Reuters",
+          "summary_vi": "Bản tin từ Reuters: Stocks surge, Nasdaq leaps more than 4% as tech powers rally Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Stocks surge, Nasdaq leaps more than 4% as tech powers rally Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "5766889fffa1046b",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
+          "published_at": "2026-12-17T23:11:51+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+          "title_vi": "[EN-Source] NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+          "summary_en": "Artist’s concept of living and working at Moon Base. Credit: NASA During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. 21, live from the agency’s Johnson Space Center in Houston.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Artist’s concept of living and working at Moon Base. Credit: NASA During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. 21, live from the agency’s Johnson Space Center in Houston. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Artist’s concept of living and working at Moon Base.",
+            "Credit: NASA During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m.",
+            "21, live from the agency’s Johnson Space Center in Houston."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "1c02696594b0374f",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
+          "published_at": "2026-12-17T22:05:52+00:00",
+          "read_minutes": 1,
+          "title_en": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "title_vi": "[EN-Source] Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "summary_en": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles NASA’s Mars rover Curiosity acquired this image of its robotic arm in action, investigating one of the light-toned flaky bedrock blocks. Curiosity captured the image using its Right Navigation Camera on Dec.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles NASA’s Mars rover Curiosity acquired this image of its robotic arm in action, investigating one of the light-toned flaky bedrock blocks. Curiosity captured the image using its Right Navigation Camera on Dec.",
+          "key_points_en": [
+            "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity?",
+            "Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio…",
+            "Curiosity captured the image using its Right Navigation Camera on Dec."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "7774fb5fb9e92bd0",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
+          "published_at": "2026-12-17T17:13:58+00:00",
+          "read_minutes": 1,
+          "title_en": "Northern Coalsack Nebula",
+          "title_vi": "[EN-Source] Northern Coalsack Nebula",
+          "summary_en": "NASA, ESA, CSA, and STScI This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.",
+          "summary_vi": "Bản tin từ NASA Breaking News: NASA, ESA, CSA, and STScI This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "NASA, ESA, CSA, and STScI This new image from the NASA/ESA Hubble Space Telescope, released Dec.",
+            "15, 2026, features a rarely seen site of star formation.",
+            "First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "30522770ede02ab5",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
+          "published_at": "2026-12-17T16:52:46+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Updates Exploration Architecture to Align with Space Policy",
+          "title_vi": "[EN-Source] NASA Updates Exploration Architecture to Align with Space Policy",
+          "summary_en": "3 Min Read NASA Updates Exploration Architecture to Align with Space Policy Artist’s illustration of three astronauts on the lunar surface. One collects geology samples; one plants and salutes the U.S. flag; one points upward to Mars.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 3 Min Read NASA Updates Exploration Architecture to Align with Space Policy Artist’s illustration of three astronauts on the lunar surface. One collects geology samples; one plants and salutes the U.S. flag; one points upward to Mars. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "3 Min Read NASA Updates Exploration Architecture to Align with Space Policy Artist’s illustration of three astronauts on the lunar surface.",
+            "One collects geology samples; one plants and salutes the U.S.",
+            "flag; one points upward to Mars."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "a098f22b6ab7e912",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg",
+          "published_at": "2026-12-18T00:04:09+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+          "title_vi": "[EN-Source] NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+          "summary_en": "Boeing's Starliner spacecraft will end its long spaceflight drought just over a month from now, if all goes to plan. NASA announced today (Dec. 17) that it's targeting Jan.",
+          "summary_vi": "Bản tin từ Space.com: Boeing's Starliner spacecraft will end its long spaceflight drought just over a month from now, if all goes to plan. NASA announced today (Dec. 17) that it's targeting Jan. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Boeing's Starliner spacecraft will end its long spaceflight drought just over a month from now, if all goes to plan.",
+            "NASA announced today (Dec.",
+            "17) that it's targeting Jan."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "032e037702ca550c",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/cHFkDSpwcRCrKRwdtzXfEE-1920-80.jpg",
+          "published_at": "2026-12-17T21:57:09+00:00",
+          "read_minutes": 1,
+          "title_en": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+          "title_vi": "[EN-Source] On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of…",
+          "summary_en": "17, 2012, NASA's twin GRAIL spacecraft crashed into the moon . GRAIL stands for Gravity Recovery And Interior Laboratory , and the mission consisted of two spacecraft named Ebb and Flow that were about the size of a washer and dryer. They orbited the moon in tandem to map the moon's gravity field.",
+          "summary_vi": "Bản tin từ Space.com: 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon . GRAIL stands for Gravity Recovery And Interior Laboratory , and the mission consisted of two spacecraft named Ebb and Flow that were about the size of a washer and dryer. They orbited the moon in tandem to map the moon's gravity field. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "17, 2012, NASA's twin GRAIL spacecraft crashed into the moon .",
+            "GRAIL stands for Gravity Recovery And Interior Laboratory , and the mission consisted of two spacecraft named Ebb and Flow that were about the size…",
+            "They orbited the moon in tandem to map the moon's gravity field."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "84a87210e3804368",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/g49TZx7jeLog7EqsgnaXTa-1920-80.jpg",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+          "title_vi": "[EN-Source] 'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+          "summary_en": "Denis Villeneuve and \" Dune \" will forever be linked after the filmmaker created one of sci-fi's most visually stunning trilogies. But before Villeneuve waved his director's paintbrush over Frank Herbert's seminal (and sandy) story , there was another filmmaker attached to the project: Peter Berg. Yes, the guy who keeps giving Mark Wahlberg work.",
+          "summary_vi": "Bản tin từ Space.com: Denis Villeneuve and \" Dune \" will forever be linked after the filmmaker created one of sci-fi's most visually stunning trilogies. But before Villeneuve waved his director's paintbrush over Frank Herbert's seminal (and sandy) story , there was another filmmaker attached to the project: Peter Berg. Yes, the guy who keeps giving Mark Wahlberg work. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Denis Villeneuve and \" Dune \" will forever be linked after the filmmaker created one of sci-fi's most visually stunning trilogies.",
+            "But before Villeneuve waved his director's paintbrush over Frank Herbert's seminal (and sandy) story , there was another filmmaker attached to the…",
+            "Yes, the guy who keeps giving Mark Wahlberg work."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "311d8cd830d8661a",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/Am4ZSGRm96HaDcSpJGLYbF-1920-80.png",
+          "published_at": "2026-12-17T20:00:00+00:00",
+          "read_minutes": 2,
+          "title_en": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+          "title_vi": "[EN-Source] This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+          "summary_en": "After watching this 11-minute sci-fi short, you might find yourself openly weeping for a furry little alien called Ditto. \"Houston, We Have a Crush\" is a new short film that asks an intriguing question: \"What would happen if a lonely alien fell in love with a visiting astronaut on a distant planet?\" That might not seem like the first question one would ask when approaching the topic of human spaceflight, but by the end of this short film, you will be wiping your eyes, desperately hopeful that an alien can one day find love. \"On Earth, you often feel like an alien,\" Omer Ben-Shachar, the film's director and co-writer, told Space, adding that he and his team wanted the short \"to feel like our world, like we were Ditto.\" Spoiler alert!",
+          "summary_vi": "Bản tin từ Space.com: After watching this 11-minute sci-fi short, you might find yourself openly weeping for a furry little alien called Ditto. \"Houston, We Have a Crush\" is a new short film that asks an intriguing question: \"What would happen if a lonely alien fell in love with a visiting astronaut on a distant planet?\" That might not seem like the first question one would ask when approaching the topic of human spaceflight, but by the end of this short film, you will be wiping your eyes, desperately hopeful that an alien can one day find love. \"On Earth, you often feel like an alien,\" Omer Ben-Shachar, the film's director and co-writer, told Space, adding that he and his team wanted the short \"to feel like our world, like we were Ditto.\" Spoiler alert!",
+          "key_points_en": [
+            "After watching this 11-minute sci-fi short, you might find yourself openly weeping for a furry little alien called Ditto.",
+            "\"Houston, We Have a Crush\" is a new short film that asks an intriguing question: \"What would happen if a lonely alien fell in love with a visiting…",
+            "\"On Earth, you often feel like an alien,\" Omer Ben-Shachar, the film's director and co-writer, told Space, adding that he and his team wanted the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "7b8dfdbc352a78e5",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHNPaXlrbWYyT0JRcnlydXJwNEFCWG1CSThHVGViZGdoSFhQWHJCYmNFZ0w1OHFnbmRCU3JkUzA5WTE2dExnenI1LUQ4cTVxMlBiZVNVNEl0Ulp0Y0dnT19ZUTJyQU9mZVN6NzI2ckF1UkRqSnVIdXJGQnlHTU1SeHJmazdtU3NYV09SS1BEci1aNFlGc0YwN015R080UWpvMlBfNlVwSWNRcXVEcHJmNnN1WmdKZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T23:41:26+00:00",
+          "read_minutes": 1,
+          "title_en": "French investment manager Ardian hit by 'major' cybersecurity incident​",
+          "title_vi": "[EN-Source] French investment manager Ardian hit by 'major' cybersecurity incident​",
+          "summary_en": "French investment manager Ardian hit by 'major' cybersecurity incident​ Reuters",
+          "summary_vi": "Bản tin từ Reuters: French investment manager Ardian hit by 'major' cybersecurity incident​ Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "French investment manager Ardian hit by 'major' cybersecurity incident​ Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "1883a3200d82c67e",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Spaceflight Now",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl96YnZoUDFWR21uUVd5NF95ZFdLV0dvd2lnZXBaRWw1Y2t2amxwaFE4VklEVUtyZFFpOHROYlFGV2xMbzAycVR3OE1DcUJOQlJleTV4RmRKTHZ5WHFfeDFac0w0czZiNmV0YW50aTZ3RXdINTB0RWd5NWZFclR6bXpEMnNuLWU5U1VuTUdOMXBTeEtUQkxFN2xMUmE5UG00WEdnNGo3M3g2VWdIcVBfZV9PTnBJbk5ua1ZUUA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T22:42:01+00:00",
+          "read_minutes": 1,
+          "title_en": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+          "title_vi": "[EN-Source] Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+          "summary_en": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite Spaceflight Now",
+          "summary_vi": "Bản tin từ Spaceflight Now: Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite Spaceflight Now (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite Spaceflight Now"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Spaceflight Now",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Spaceflight Now under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Spaceflight Now."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "4a006d6edc9a5cc1",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+          "published_at": "2026-12-17T17:56:27+00:00",
+          "read_minutes": 2,
+          "title_en": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+          "title_vi": "[EN-Source] Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+          "summary_en": "Print article Share Article Contents Expand menu Close Climate framing Energy Climate resilience Planning reforms CCS Transport Climate leadership UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change. Burnham launched “ Hope for Britain ” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas , cut public transport costs and boost “cheaper nature-based solutions”. It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the ability of environmental regulators to scrutinise new infrastructure projects.",
+          "summary_vi": "Bản tin từ Carbon Brief: Print article Share Article Contents Expand menu Close Climate framing Energy Climate resilience Planning reforms CCS Transport Climate leadership UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change. Burnham launched “ Hope for Britain ” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas , cut public transport costs and boost “cheaper nature-based solutions”. It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the ability of environmental regulators to scrutinise new infrastructure projects.",
+          "key_points_en": [
+            "Print article Share Article Contents Expand menu Close Climate framing Energy Climate resilience Planning reforms CCS Transport Climate leadership…",
+            "Burnham launched “ Hope for Britain ” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas…",
+            "It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+        },
+        {
+          "id": "c4ba8b27f7020d3f",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/commentisfree/picture/2026/dec/17/ben-jennings-andy-burnham-10-year-plan-cartoon",
+          "image_url": "https://i.guim.co.uk/img/media/ec54a07e08b603d906518c180d32fa4f63c7a601/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2587a231cad8ce84f0675538c8b6e97",
+          "published_at": "2026-12-17T18:01:21+00:00",
+          "read_minutes": 1,
+          "title_en": "Ben Jennings on Andy Burnham’s 10-year plan – cartoon",
+          "title_vi": "[EN-Source] Ben Jennings on Andy Burnham’s 10-year plan – cartoon",
+          "summary_en": "Continue reading...",
+          "summary_vi": "Bản tin từ The Guardian Climate: Continue reading... (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Ben Jennings on Andy Burnham’s 10-year plan – cartoon"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "2c2ecd9788493f6b",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T23:40:45+00:00",
+          "read_minutes": 1,
+          "title_en": "Japan solar use drops due to record wasted output, bucking global surge",
+          "title_vi": "[EN-Source] Japan solar use drops due to record wasted output, bucking global surge",
+          "summary_en": "Japan solar use drops due to record wasted output, bucking global surge Reuters",
+          "summary_vi": "Bản tin từ Reuters: Japan solar use drops due to record wasted output, bucking global surge Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Japan solar use drops due to record wasted output, bucking global surge Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "2243d3654d412eed",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlZELXloZXdGUWF4V19PWTlEWi1ESUV4WTJwZU5uRnlyeDJ0Z2oxdXR0S2RjZTh2UlE3V0FwOVI4QzJpRVpDUjl1VFcwaVN5VDA2bXFkbGN1NkJfc0J4dllzdkNZYkZuMWZGQlhveUpBVVNFakhlNTVLcmpUZkZMNEdyc2pwcWY0OVpvbDZzbWxKVHMyWXNvaF9PMThUY1JBRDZOSmdKalJtMHZfR3o2eWMyVXZXX2cxLWRVRjFzenBqX2J6U3I4?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T23:25:52+00:00",
+          "read_minutes": 1,
+          "title_en": "FERC OKs gas pipeline for major New Mexico data center without emissions review",
+          "title_vi": "[EN-Source] FERC OKs gas pipeline for major New Mexico data center without emissions review",
+          "summary_en": "FERC OKs gas pipeline for major New Mexico data center without emissions review Reuters",
+          "summary_vi": "Bản tin từ Reuters: FERC OKs gas pipeline for major New Mexico data center without emissions review Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "FERC OKs gas pipeline for major New Mexico data center without emissions review Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "2d800c906f7369de",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-17T16:38:34+00:00",
+          "read_minutes": 2,
+          "title_en": "Five countries first to receive cash from UN loss and damage climate fund",
+          "title_vi": "[EN-Source] Five countries first to receive cash from UN loss and damage climate fund",
+          "summary_en": "Jamaica will receive funding for climate mitigation after the devastation of Hurricane Melissa in 2025 Five countries have become the first to receive money to mitigate loss and damage related to climate change. The Fund for Responding to Loss and Damage (FRLD), a body established by the UN climate convention, approved requests totalling nearly $84m (Â£66m) from Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu on Thursday. Their proposals were selected from among the 119 nations that submitted to the scheme, which aims to offer redress for the destructive effects of climate change, which have disproportionately affected the global south.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: Jamaica will receive funding for climate mitigation after the devastation of Hurricane Melissa in 2025 Five countries have become the first to receive money to mitigate loss and damage related to climate change. The Fund for Responding to Loss and Damage (FRLD), a body established by the UN climate convention, approved requests totalling nearly $84m (Â£66m) from Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu on Thursday. Their proposals were selected from among the 119 nations that submitted to the scheme, which aims to offer redress for the destructive effects of climate change, which have disproportionately affected the global south. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Jamaica will receive funding for climate mitigation after the devastation of Hurricane Melissa in 2025 Five countries have become the first to…",
+            "The Fund for Responding to Loss and Damage (FRLD), a body established by the UN climate convention, approved requests totalling nearly $84m (Â£66m)…",
+            "Their proposals were selected from among the 119 nations that submitted to the scheme, which aims to offer redress for the destructive effects of…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "2dcbee03e8ed2c2f",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+          "image_url": "https://i.guim.co.uk/img/media/75b11cc35834cfa229943300dadec773fad8cc2a/1199_504_3770_3016/master/3770.jpg?width=140&quality=85&auto=format&fit=max&s=b10a3745c6d00ead4a527aae05cbaad2",
+          "published_at": "2026-12-17T09:51:20+00:00",
+          "read_minutes": 1,
+          "title_en": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+          "title_vi": "[EN-Source] Burnham to offer free travel for teenagers and bring England’s buses under public control",
+          "summary_en": "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-plan Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state. Burnham’s long-awaited 10-year plan, officially published as the Plan for Britain , would be “a chance to restore people’s belief that tomorrow can be better”, said the prime minister, as he urged the public to “get behind” a reset of the British state.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-plan Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state. Burnham’s long-awaited 10-year plan, officially published as the Plan for Britain , would be “a chance to restore people’s belief that tomorrow can be better”, said the prime minister, as he urged the public to “get behind” a reset of the British state.",
+          "key_points_en": [
+            "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-plan Andy Burnham has promised to bring…",
+            "Burnham’s long-awaited 10-year plan, officially published as the Plan for Britain , would be “a chance to restore people’s belief that tomorrow can…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "95ed1eecae1ba519",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+          "image_url": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
+          "published_at": "2026-12-17T06:45:48+00:00",
+          "read_minutes": 1,
+          "title_en": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "title_vi": "[EN-Source] Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "summary_en": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our…",
+            "Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "dde21f425116fff6",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkxzUGM2YlNCWWRVRlBPeUdvNUhyQjVYSE1McDA5MjdOOGJDbWRZZGhjajlhbi1Lc3RQUTVWNjNGXzdBa1ZSbDVTU0pka2o5aWg0enRtMHJvR05YZEFtaEdrNGpFX0ZweDdzckd6Rkd1OG9fdEk4WEhEcFdvdEtiM1F6Q2VLRXN3TW9XV1I3RXBRWWxodFlCOFVpWUQ1VldFQWlpMUxTUzBwNmdrVDRF?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T18:11:51+00:00",
+          "read_minutes": 1,
+          "title_en": "Story on KLM phasing out its loyalty programme citing climate concerns is withdrawn",
+          "title_vi": "[EN-Source] Story on KLM phasing out its loyalty programme citing climate concerns is withdrawn",
+          "summary_en": "Story on KLM phasing out its loyalty programme citing climate concerns is withdrawn Reuters",
+          "summary_vi": "Bản tin từ Reuters: Story on KLM phasing out its loyalty programme citing climate concerns is withdrawn Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Story on KLM phasing out its loyalty programme citing climate concerns is withdrawn Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "ac8c36dda5c780ff",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdk4xaTZvVWUxRmxxNFl4bjZQN0ZpSjJnaWhocEltTzlSLW9IcVY1TjFrV0x4UkRnUEllZG1YS3ZCTFRxWE1HX2phUDU3MlZzdUp6aTFQc1E4ZGw0XzQybllsUTY2Wkw1c2JiNFlHTEIyOWI4emZEY3R3UGJucnFPSjlfMG0wam1pUE1QbWUxOEhVSmFhWktPSHJqYU1XZk9nNThvSXd3a0piRjRfbDc1UjItX1k3QQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T17:11:00+00:00",
+          "read_minutes": 1,
+          "title_en": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+          "title_vi": "[EN-Source] A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+          "summary_en": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops AP News",
+          "summary_vi": "Bản tin từ AP News: A new farming solution could remove carbon dioxide from the atmosphere and boost crops AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A new farming solution could remove carbon dioxide from the atmosphere and boost crops AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ AP News."
+        },
+        {
+          "id": "b05b916a3a356dc3",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+          "image_url": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
+          "published_at": "2026-12-17T05:00:05+00:00",
+          "read_minutes": 1,
+          "title_en": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+          "title_vi": "[EN-Source] Peruvians living with flood risk begin latest climate litigation against German energy company",
+          "summary_en": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing…",
+            "Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "fe580541a50215b9",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-18T01:06:26+00:00",
+          "read_minutes": 1,
+          "title_en": "Britain's Miliband to visit Berlin for Iran talks",
+          "title_vi": "[EN-Source] Britain's Miliband to visit Berlin for Iran talks",
+          "summary_en": "Britain's Miliband to visit Berlin for Iran talks Reuters",
+          "summary_vi": "Bản tin từ Reuters: Britain's Miliband to visit Berlin for Iran talks Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Britain's Miliband to visit Berlin for Iran talks Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "35fefaa2b00267ce",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-18T00:59:16+00:00",
+          "read_minutes": 1,
+          "title_en": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+          "title_vi": "[EN-Source] EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+          "summary_en": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters",
+          "summary_vi": "Bản tin từ Reuters: EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "8badcd46aaf74fe0",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-18T00:22:44+00:00",
+          "read_minutes": 1,
+          "title_en": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+          "title_vi": "[EN-Source] Bank of Japan to raise rates to 31-year high, signal more hikes",
+          "summary_en": "Bank of Japan to raise rates to 31-year high, signal more hikes Reuters",
+          "summary_vi": "Bản tin từ Reuters: Bank of Japan to raise rates to 31-year high, signal more hikes Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Bank of Japan to raise rates to 31-year high, signal more hikes Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "df7f3c2c29558b6b",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T22:52:08+00:00",
+          "read_minutes": 1,
+          "title_en": "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated)",
+          "title_vi": "[EN-Source] PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated)",
+          "summary_en": "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) Reuters",
+          "summary_vi": "Bản tin từ Reuters: PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "e184eb673dd83d24",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+          "published_at": "2026-12-18T00:32:48+00:00",
+          "read_minutes": 1,
+          "title_en": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "title_vi": "[EN-Source] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "summary_en": "A sample of some of the organisations that have been affected by confirmed cyber attacks since November 1 Take a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November. It seems no sector is safe in what is an unprecedented global surge in hacks.",
+          "summary_vi": "Bản tin từ BBC World News: A sample of some of the organisations that have been affected by confirmed cyber attacks since November 1 Take a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November. It seems no sector is safe in what is an unprecedented global surge in hacks. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A sample of some of the organisations that have been affected by confirmed cyber attacks since November 1 Take a look at the image above.",
+            "Each logo is from an organisation that's been affected by a cyber-attack since the start of November.",
+            "It seems no sector is safe in what is an unprecedented global surge in hacks."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "807b90ba9f41b09d",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c4/live/eb11ca40-fa2d-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-18T00:17:57+00:00",
+          "read_minutes": 1,
+          "title_en": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+          "title_vi": "[EN-Source] 'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+          "summary_en": "Loretta Gaius, who lost her uncle, is now living with her family at a displacement camp in Gashishi Loretta Gaius had recently moved from Abuja to her home community of Gashishi in Nigeria's Plateau State to be closer to family as she prepared to give birth. But months after her baby was born, gunfire erupted in her village. She had heard that a neighbouring community was under attack but did not expect the violence to reach her.",
+          "summary_vi": "Bản tin từ BBC World News: Loretta Gaius, who lost her uncle, is now living with her family at a displacement camp in Gashishi Loretta Gaius had recently moved from Abuja to her home community of Gashishi in Nigeria's Plateau State to be closer to family as she prepared to give birth. But months after her baby was born, gunfire erupted in her village. She had heard that a neighbouring community was under attack but did not expect the violence to reach her. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Loretta Gaius, who lost her uncle, is now living with her family at a displacement camp in Gashishi Loretta Gaius had recently moved from Abuja to…",
+            "But months after her baby was born, gunfire erupted in her village.",
+            "She had heard that a neighbouring community was under attack but did not expect the violence to reach her."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "dc77a632c9df7027",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-17T15:55:52+00:00",
+          "read_minutes": 2,
+          "title_en": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "title_vi": "[EN-Source] Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "summary_en": "The Israeli government advanced plans for 30 homes in the new settlement of Emek Dotan (file photo) Palestinians and Israeli peace groups have condemned Israel's new government for allowing the advancement of construction plans for more than 3,000 new settler homes in the occupied West Bank. The Israeli Defence Minister, Avigdor Lieberman, welcomed steps taken by the Higher Planning Council on Wednesday, stating: \"We're committed to strengthening the settlements and will continue to work to meet the housing needs of the residents.\" Under the previous Israeli government, the pace of settlement building in the West Bank reached an historic high, with religious-nationalist ministers saying they aimed to bury the idea of a Palestinian state.",
+          "summary_vi": "Bản tin từ BBC World News: The Israeli government advanced plans for 30 homes in the new settlement of Emek Dotan (file photo) Palestinians and Israeli peace groups have condemned Israel's new government for allowing the advancement of construction plans for more than 3,000 new settler homes in the occupied West Bank. The Israeli Defence Minister, Avigdor Lieberman, welcomed steps taken by the Higher Planning Council on Wednesday, stating: \"We're committed to strengthening the settlements and will continue to work to meet the housing needs of the residents.\" Under the previous Israeli government, the pace of settlement building in the West Bank reached an historic high, with religious-nationalist ministers saying they aimed to bury the idea of a Palestinian state.",
+          "key_points_en": [
+            "The Israeli government advanced plans for 30 homes in the new settlement of Emek Dotan (file photo) Palestinians and Israeli peace groups have…",
+            "The Israeli Defence Minister, Avigdor Lieberman, welcomed steps taken by the Higher Planning Council on Wednesday, stating: \"We're committed to…",
+            "Prime Minister Gadi Eisenkot's government, which took office last week, is under pressure to change official policies in the West Bank as it tries…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "85c2aabe54682746",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/06/AFP__20260310__A2P94U8__v1__HighRes__ShotsFiredAtUsConsulateInToronto-1781193640.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-18T01:28:51+00:00",
+          "read_minutes": 1,
+          "title_en": "Canada suggests Iran link to Toronto shootings, offers few details",
+          "title_vi": "[EN-Source] Canada suggests Iran link to Toronto shootings, offers few details",
+          "summary_en": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran. The head of Canada’s spy agency has suggested Iran may have been behind a wave of shootings targeting synagogues, Jewish-owned businesses and the United States consulate in Toronto. On Wednesday, Dan Rogers, the director of the Canadian Security Intelligence Service (CSIS), remarked that the drive-by shootings “bear the hallmarks of Iranian tradecraft” as he made his annual speech on national security threats.",
+          "summary_vi": "Bản tin từ Al Jazeera: Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran. The head of Canada’s spy agency has suggested Iran may have been behind a wave of shootings targeting synagogues, Jewish-owned businesses and the United States consulate in Toronto. On Wednesday, Dan Rogers, the director of the Canadian Security Intelligence Service (CSIS), remarked that the drive-by shootings “bear the hallmarks of Iranian tradecraft” as he made his annual speech on national security threats. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+            "The head of Canada’s spy agency has suggested Iran may have been behind a wave of shootings targeting synagogues, Jewish-owned businesses and the…",
+            "On Wednesday, Dan Rogers, the director of the Canadian Security Intelligence Service (CSIS), remarked that the drive-by shootings “bear the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "4f650717deb4e972",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-18T00:07:56+00:00",
+          "read_minutes": 1,
+          "title_en": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+          "title_vi": "[EN-Source] Egypt signs agreement with Board of Peace, Gaza body for police training",
+          "summary_en": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports. The US-backed Board of Peace announced that it and the National Committee ⁠⁠for the Administration of Gaza (NCAG) have signed an agreement with Egypt to train a new police force for the Palestinian enclave. The Board of Peace said in a statement on Thursday the agreement is part of a broader effort under US President Donald Trump’s Gaza peace plan, which includes the so-called International Stabilization Force .",
+          "summary_vi": "Bản tin từ Al Jazeera: Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports. The US-backed Board of Peace announced that it and the National Committee ⁠⁠for the Administration of Gaza (NCAG) have signed an agreement with Egypt to train a new police force for the Palestinian enclave. The Board of Peace said in a statement on Thursday the agreement is part of a broader effort under US President Donald Trump’s Gaza peace plan, which includes the so-called International Stabilization Force . (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+            "The US-backed Board of Peace announced that it and the National Committee ⁠⁠for the Administration of Gaza (NCAG) have signed an agreement with…",
+            "The Board of Peace said in a statement on Thursday the agreement is part of a broader effort under US President Donald Trump’s Gaza peace plan…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "827fea7f0ec9caa7",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-18T00:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "title_vi": "[EN-Source] Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "summary_en": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+          "summary_vi": "Bản tin từ Al Jazeera: Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        }
+      ]
+    }
+  ]
+}
