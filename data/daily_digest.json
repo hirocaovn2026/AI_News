@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T01:30:12.692314+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:39:21.570737+00:00",
   "max_articles_per_topic": 10,
   "total_articles": 40,
   "topics": [
@@ -17,13 +17,13 @@
       "article_count": 10,
       "articles": [
         {
-          "id": "8043cb3541eac117",
+          "id": "757f61845f111060",
           "topic_id": "ai",
           "rank": 1,
           "source_name": "blog.google",
-          "source_url": "https://news.google.com/rss/articles/CBMikwdBVV95cUxON0hkT3ZObUJjMmxyRDFDZVplaFc4YUsyQjNzZ2w4R2tDbml0aFl1WG0yOXlUQkdrd2pFMEhoaDdweFhxLXhTcThjYllQNi1ieS1zUmNmeU1vSmtCa0hIZ1lHTnMwSG13V0J2UjFhT1UyRHNFblVyd3EwMmppcnVtQkpWdkE2ZmZuX29oVk5TLXRJYVIwNlBKVmVpenZRYjRzVjRVUUlTcDJmY2J3V3pqRXYwejdrRVh3Si1mY3RNQmxXVjgxNWQ2RUI2cnIzN2d3bUtYaWk3bVBTR2NnOGtuNDR4V01ySkxnOFVjdldKMFYzMGo0OC1OZ1ExNWd5bGdCbVZaR1cybThmZnpETmZ3VEduY296czFPa0Vuc2F4cmVmNTc5MVRhdjNsejhwYWtHYUh2aGpUNTgzWjh1X20xcTdsNE9INEZ6U050b1BoRE1lbkZ4dGdfWUFZbmp2b0w3QVNQbk9qek9PZnF0QzFJd0dyOS1LdkNhTExpY01KbTlxSWhBTXVZLUFCMXg2U251Ylg1TUV1TDFqTmdoQ21qOUxKbi1sNnRBZUNSVDEwSTdrRWQzYm5laUVicU55YS1pV3lvYkhyU1hwT1l5ejN3RW1sRE9OMUQ3NWEzSTdBNUxsTXpkY0lYcFV3VnJmLTAxR1Y5MHhEb21TSzBqaXR0dVpoVm9SRmlVbmZtS2lfSVFyM2RZbF9lNGVneVRSSHpIeE5DTG1HbWlWcXBsSG81NHJ6Qm9ZYXVFOHQySk5uY3NuNkpDS3VGcHpwazBUZTJoeE9veEsweHBNV0xsdnVRa3kyZ0FrNGc2SDNQTjhyTkt2MExHaW5kWURsWHBsNVBTbVJhZ3FYaHhMY0xvY1UxYXhRa2o1YVV2SDFUREQzZEc4OGNPbWlvQ0h3M2Z0OFNOMGc4b2pubHNSdjBmUHlWanVTQ3VhYUp2R1l2a0dLT253OGtBYUdZVURjRFc4MlJDOWhkUk4zNTFCYXFmZnFGRGNrcGtaeHpJSE5ERERLdW1Rc3l6Q1hpS21sV1BlQlBXTDBlUHBqdnlJb3B3eXZGYWxRS0tpM2k3Z3VFNlRhbjhSTTBieDlfT0VUVWpoazJLdDRqcVJOYmZGMDRPck9oVnlpdzdnN2p6WFhMRXlscTJhVmxRTHZiLTA4SE1PTVZqU2hOLU1Ec2FZR19KTWYtZlJrTEE4QXBwV1FYZ2V0MjVfd0E?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMikwdBVV95cUxOUlJJM3MtaW5ZUHpISEt3M19LTzItMXRzQ1RZUU5NUkFZaU1VU3dHSnVtMXpuc0dweGpGWUcwUXdFX1Rldk8tMlVJNHNQMmxfdTJ1LWZMQ3VLZGdaN3Q1SFNlNXNJbXdCOTN0TTE3QUgwNXB2MUdzcWU1RC1WbFI2WjdBckxJTENucjNhYko1MUJKWmQxcHNIdEVncVFlVnZIamJha3d4M283aktNWHF3NC1Fc0JkVG1DS2kyMHRkR1cteldvVjFac3BiS1pmdjJRZUt0aXM4TkVHLUNldXRCT2Q0dWtwaEZPalp3VEVwMzNVRy1qQ1NKcGlDVTFHWW5sTFNXZ2p1TWdDVWNKNzd5MUN3ZEN5UkZ1X0pfdlR0UkNSWm5PZlhFNW5uM3lYSUV3ZnR1TS12LVNQb1A2elZHS3luWXh0TlgzY05WbHl1MDhVZlEzOS1KcHNuZ2YxaHdtY3JwTEFZZmZidGNlTktIVkVTbHc1Nll4NWhfNGxGQUkyRVNQWlBoa3VQTV9jMTNMQy0yU1FRYlUtUm1rYVZjekRQWUVLYXpicnN3bUdGQ2ZnSGRQOFAtT2JCUndQZ2JyNERpOTJtRGVvaWpMZHVJUkh5M1lwcUM1QjBkNC01Q2d3cFJvNi0zbHlKV3l1MW9zQkFRakpvbVhFRGo5UC1RcVlPUmtWZ3lkR1ZRRzZ3OUdwaTM1QzVaMkZta1VYT3lCMnNvRkhhTHN2VE9sbjFzaHl5LXFEdjlua2NPTGk3bUE1cktXdWRNekJEQmtEYkxEci1neWxXbEtqOXc2NDJ1SmRnV25hNzFWUlRocmlKUzlhNTNkZjdFd3l6VjhBYTN4TDJHLUVTcUczbDJLTmdKejBCbVBlRW9ZYk9qbVh5TGV4dGtyU2VPQVZOTk9MZXdsMnRFWnQ5eER0elhCVTJmNVFqeGpfV3BLRWExcU82UGJQMWZoQWFVZHhGY1FLbHBid01ZX0pZT0JTekZOMVRaWFZFTklYN0t2Z3Rrb0NxOTBseUtVVGdmX19KM283cEtwTGlGR2MzWGFDYnRsNEtfSFpOTkJnY05TeXkzSkFWRHNBWXBsb0Rydk9sQjI5aGU0djhNVFo5ZC1GN1FpakU4a3RYa1dNeTZ2Tkg1NlZjbnhteFBONFY2WHJjbkdIcDBZbVhqSDlWdUhlbmVyU1hyaWFxVXR6TDhDUXN0eWRmUDlsWms?oc=5",
           "image_url": null,
-          "published_at": "2026-12-20T01:15:08+00:00",
+          "published_at": "2026-12-21T01:35:01+00:00",
           "read_minutes": 1,
           "title_en": "Meet the new Gemini agent, built to stay steps ahead",
           "title_vi": "[EN-Source] Meet the new Gemini agent, built to stay steps ahead",
@@ -40,137 +40,158 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ blog.google."
         },
         {
-          "id": "de34bddbef1a3a66",
+          "id": "7a8d302a84d2efec",
           "topic_id": "ai",
           "rank": 2,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE?oc=5",
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
           "image_url": null,
-          "published_at": "2026-12-20T01:05:00+00:00",
+          "published_at": "2026-12-21T01:20:00+00:00",
           "read_minutes": 1,
-          "title_en": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
-          "title_vi": "[EN-Source] Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
-          "summary_en": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth AP News",
-          "summary_vi": "Bản tin từ AP News: Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+          "title_vi": "[EN-Source] OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+          "summary_en": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding CNBC",
+          "summary_vi": "Bản tin từ CNBC: OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth AP News"
+            "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding CNBC"
           ],
           "key_points_vi": [
-            "Nguồn tin: AP News",
+            "Nguồn tin: CNBC",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by AP News under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
         },
         {
-          "id": "928d77f9895a5215",
+          "id": "ab8edf660cbd97ed",
           "topic_id": "ai",
           "rank": 3,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
           "image_url": null,
-          "published_at": "2026-12-20T00:34:00+00:00",
+          "published_at": "2026-12-21T01:06:03+00:00",
           "read_minutes": 1,
-          "title_en": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
-          "title_vi": "[EN-Source] Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
-          "summary_en": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office AP News",
-          "summary_vi": "Bản tin từ AP News: Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "title_vi": "[EN-Source] Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "summary_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office AP News"
+            "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: AP News",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by AP News under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
         },
         {
-          "id": "315cbf80c9d3069c",
+          "id": "e0b59225db3ba6f2",
           "topic_id": "ai",
           "rank": 4,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2Y3X0NoOUF3Mk8zekhEY3NaNGVzT2ltTnViOEdIdnMyYTR4Qjg3XzFnUndvVTZ4RExyY19FNjFRTk14RHF0YzlvZi1qUVAwTkZ5VEJ4YldrQm9pRXJVcDV4WTF3S2NvMXVkYllyQUVuVUVGSjJtQmdieGEwSU4ySkJjMHBpX3VhMm8tUDdtWllIdnRJaC1Val82dmkwUnVVd3lTZ2x3?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T23:14:00+00:00",
+          "published_at": "2026-12-21T01:00:31+00:00",
           "read_minutes": 1,
-          "title_en": "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head",
-          "title_vi": "[EN-Source] Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head",
-          "summary_en": "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head AP News",
-          "summary_vi": "Bản tin từ AP News: Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "title_vi": "[EN-Source] Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "summary_en": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head AP News"
+            "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: AP News",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by AP News under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
         },
         {
-          "id": "9ceb091096bcbdc6",
+          "id": "0d7d6b675b1f0866",
           "topic_id": "ai",
           "rank": 5,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblBWV20zUEZvd2pucExxQUxqNXdfSzFiNzRKeWM1WHFCaXVWTG9xUURCZ2g3WFdHQ19VQnFHTG1kbFV5M29vaXVuUTZRQUx4ekVkVDJ3WFE1MHM1TU01MmFYWV9GcFQwcHk1MTVOMmhoR1puQU1WUG55N1FZRDE3cWlpOGZLU3pzMjNtaQ?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T22:57:00+00:00",
+          "published_at": "2026-12-21T00:34:20+00:00",
           "read_minutes": 1,
-          "title_en": "A fumble, a scramble and a score: Iowa’s late twist to topple Tennessee 25-24 in CFP",
-          "title_vi": "[EN-Source] A fumble, a scramble and a score: Iowa’s late twist to topple Tennessee 25-24 in CFP",
-          "summary_en": "A fumble, a scramble and a score: Iowa’s late twist to topple Tennessee 25-24 in CFP AP News",
-          "summary_vi": "Bản tin từ AP News: A fumble, a scramble and a score: Iowa’s late twist to topple Tennessee 25-24 in CFP AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "title_vi": "[EN-Source] OpenAI halts AI experiment after agents begin pursuing own goals",
+          "summary_en": "OpenAI halts AI experiment after agents begin pursuing own goals Reuters",
+          "summary_vi": "Bản tin từ Reuters: OpenAI halts AI experiment after agents begin pursuing own goals Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "A fumble, a scramble and a score: Iowa’s late twist to topple Tennessee 25-24 in CFP AP News"
+            "OpenAI halts AI experiment after agents begin pursuing own goals Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: AP News",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by AP News under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
         },
         {
-          "id": "215d04e56a886e37",
+          "id": "cc60bc19bb17180b",
           "topic_id": "ai",
           "rank": 6,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-          "published_at": "2026-12-19T15:00:00+00:00",
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZnJ2cHdxcDJQQkZIdC1haWpBOUVWRDlhR1hYOUVoZ3dqdE1vcFpmQ20zcmRBMVpRWkIweGF2dWRFRjhicDVhYlpxeV9wNWw2QTh4OVEtTHlWVVlJeUY1RF9tOVJhdGRDMzlUM1lQMWx4bFZTSFFEcjZ6amxwSTZCNV9pUUppUm5HSnQyWThiR3hpUW50V0JBUlFvWlh0c3JXSHRWS3gxdzZOUHZTSUNWbWNpek4yRXlhMGc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T23:45:53+00:00",
           "read_minutes": 1,
-          "title_en": "The year AI got better, and the backlash got worse",
-          "title_vi": "[EN-Source] The year AI got better, and the backlash got worse",
-          "summary_en": "In 2026, the models got more capable, the companies got richer, and the public got angrier. Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed.",
-          "summary_vi": "Bản tin từ The Verge AI: In 2026, the models got more capable, the companies got richer, and the public got angrier. Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+          "title_vi": "[EN-Source] Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+          "summary_en": "Ignore death crosses and other nonsense — signs of market resilience are everywhere CNBC",
+          "summary_vi": "Bản tin từ CNBC: Ignore death crosses and other nonsense — signs of market resilience are everywhere CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "In 2026, the models got more capable, the companies got richer, and the public got angrier.",
-            "Posts from this author will be added to your daily email digest and your homepage feed.",
-            "Posts from this author will be added to your daily email digest and your homepage feed."
+            "Ignore death crosses and other nonsense — signs of market resilience are everywhere CNBC"
           ],
           "key_points_vi": [
-            "Nguồn tin: The Verge AI",
+            "Nguồn tin: CNBC",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
         },
         {
-          "id": "5a7599cae1c13d61",
+          "id": "a0a560175d08befe",
           "topic_id": "ai",
           "rank": 7,
-          "source_name": "TechCrunch",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMExueHR6SEkxbnJKeVlJWTRwei01d3FSci16TlFHN1IyX0l3NWFrdU5HeXJkQlE3WjM2aFRBZDkxVTdEUkx2Yzctc3ZOQldfeFJrY2pQc3U2MXNpTUJ1V21ta3ZyRkFFY0RQM3B2bTAwOVJGZlFLZ2VDVEZCa3AwdVhGVkh3c2NRZGpqckp3X0x5VFo4a0lEUWx1WlllZ3I3Yk85b2lKNmZaMm8?oc=5",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T21:26:42+00:00",
+          "published_at": "2026-12-20T23:01:14+00:00",
           "read_minutes": 1,
-          "title_en": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-          "title_vi": "[EN-Source] Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-          "summary_en": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban TechCrunch",
-          "summary_vi": "Bản tin từ TechCrunch: Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban TechCrunch (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+          "title_vi": "[EN-Source] Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+          "summary_en": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters",
+          "summary_vi": "Bản tin từ Reuters: Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban TechCrunch"
+            "Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "a96cdf55371e1460",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS19GZVo4ZUpNY0ZEOVpRLUFsS2VvbmdaZEx5MXRNRF9wamlBZGRGMUg1alAta0lPcDhidEQ0dGRnX09icF9Rc2MydlZyaTF4eUQ2UTF4bXZQZUdreXFGRGt1XzNKRm1xSXBpNzRoREZ6TV83ckFTYkdPcG44VGlSUzVkSlc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T21:48:42+00:00",
+          "read_minutes": 1,
+          "title_en": "‘Dune’ director says ‘there’s no AI in the film’",
+          "title_vi": "[EN-Source] ‘Dune’ director says ‘there’s no AI in the film’",
+          "summary_en": "‘Dune’ director says ‘there’s no AI in the film’ TechCrunch",
+          "summary_vi": "Bản tin từ TechCrunch: ‘Dune’ director says ‘there’s no AI in the film’ TechCrunch (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "‘Dune’ director says ‘there’s no AI in the film’ TechCrunch"
           ],
           "key_points_vi": [
             "Nguồn tin: TechCrunch",
@@ -180,45 +201,20 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ TechCrunch."
         },
         {
-          "id": "785c56a55acc3bee",
-          "topic_id": "ai",
-          "rank": 8,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-          "published_at": "2026-12-19T14:00:00+00:00",
-          "read_minutes": 1,
-          "title_en": "Of course AI can’t make GTA VI",
-          "title_vi": "[EN-Source] Of course AI can’t make GTA VI",
-          "summary_en": "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. Posts from this author will be added to your daily email digest and your homepage feed. AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences.",
-          "summary_vi": "Bản tin từ The Verge AI: AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. Posts from this author will be added to your daily email digest and your homepage feed. AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences.",
-            "Posts from this author will be added to your daily email digest and your homepage feed.",
-            "AI boosters are missing what makes great art like GTA and Nolan’s Odyssey resonate with audiences."
-          ],
-          "key_points_vi": [
-            "Nguồn tin: The Verge AI",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
-        },
-        {
-          "id": "1c34a6b6d2edf801",
+          "id": "6dcf01fd92655409",
           "topic_id": "ai",
           "rank": 9,
           "source_name": "TechCrunch",
-          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGcyZFI3ZWJRUHNmd2ctU3JWM3RmN1ZYcEdVN09xRWdIUDhrN0lGM2x3LWlxQ3VJeXhaVHNNMVZTZGVSV2xwblpCVm9wQVVQR3ZZbjhOdHlLS29rVHZNNFpWcnlrT3pxajlEc3FoYk51VHZjTnJXNTRMb3VRa2ZKZ3l3?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T20:43:28+00:00",
+          "published_at": "2026-12-20T21:05:06+00:00",
           "read_minutes": 1,
-          "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "title_vi": "[EN-Source] FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "summary_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ TechCrunch",
-          "summary_vi": "Bản tin từ TechCrunch: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ TechCrunch (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "US Senate passes new chip export controls",
+          "title_vi": "[EN-Source] US Senate passes new chip export controls",
+          "summary_en": "US Senate passes new chip export controls TechCrunch",
+          "summary_vi": "Bản tin từ TechCrunch: US Senate passes new chip export controls TechCrunch (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ TechCrunch"
+            "US Senate passes new chip export controls TechCrunch"
           ],
           "key_points_vi": [
             "Nguồn tin: TechCrunch",
@@ -228,29 +224,27 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ TechCrunch."
         },
         {
-          "id": "7016adef8b125488",
+          "id": "a7c3bc60ee00adaa",
           "topic_id": "ai",
           "rank": 10,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200",
-          "published_at": "2026-12-19T13:00:00+00:00",
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU83d2x1XzZkalE3d0NSOURvS0dUOEwyUGs4c0NLN0ZnSy1TSnVEeW9TZDRSclJOUFVtVWFnMEtIZi1mR0lMWlJmYklhcllUSGF2UVdkQTRmWXV6M0xnSGFTandLWUlOSEtBUWFJVjRzQi1iVUhDblJhb3l0V0ZRWnkyZ3rSAYoBQVVfeXFMTktybmZMdzFCaktyMXhsaFhrYlkxeUYybE1HZktVckRQWTVvMjRsVGJrVjlzNkRMR0RRcUh2SlhCTzhncmR0djhHQTNpb1B0UjRGUDdDMTQwOTJMSEVQLXpic0NqRVF5VTJJQjcxakhjbWYwcnV0Rm9PWTNIUU1zVmpZX2JrQVNHdkRn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T20:07:09+00:00",
           "read_minutes": 1,
-          "title_en": "Our favorite Installer things of 2026",
-          "title_vi": "[EN-Source] Our favorite Installer things of 2026",
-          "summary_en": "Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more. Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more. Posts from this author will be added to your daily email digest and your homepage feed.",
-          "summary_vi": "Bản tin từ The Verge AI: Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more. Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Annual defense bill fails for first time in over six decades",
+          "title_vi": "[EN-Source] Annual defense bill fails for first time in over six decades",
+          "summary_en": "Annual defense bill fails for first time in over six decades CNBC",
+          "summary_vi": "Bản tin từ CNBC: Annual defense bill fails for first time in over six decades CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more.",
-            "Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more.",
-            "Posts from this author will be added to your daily email digest and your homepage feed."
+            "Annual defense bill fails for first time in over six decades CNBC"
           ],
           "key_points_vi": [
-            "Nguồn tin: The Verge AI",
+            "Nguồn tin: CNBC",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
         }
       ]
     },
@@ -266,22 +260,22 @@
       "article_count": 10,
       "articles": [
         {
-          "id": "63c6debfc46776ed",
+          "id": "d18d7005691b75f0",
           "topic_id": "space",
           "rank": 1,
           "source_name": "Space.com",
-          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
-          "published_at": "2026-12-19T17:45:09+00:00",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/oJrgyU4S6TNr5g28LD2s7F-1920-80.jpg",
+          "published_at": "2026-12-20T21:29:41+00:00",
           "read_minutes": 1,
-          "title_en": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-          "title_vi": "[EN-Source] SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-          "summary_en": "Starship has risen to its full, towering height ahead of its planned test flight tomorrow (Dec. As these photos by Space.com's Josh Dinner show, SpaceX stacked the megarocket at Pad 2 at its Starbase site in South Texas today (Dec. 19), placing the Ship upper stage atop the Super Heavy booster with the launch tower's \"chopstick\" arms.",
-          "summary_vi": "Bản tin từ Space.com: Starship has risen to its full, towering height ahead of its planned test flight tomorrow (Dec. As these photos by Space.com's Josh Dinner show, SpaceX stacked the megarocket at Pad 2 at its Starbase site in South Texas today (Dec. 19), placing the Ship upper stage atop the Super Heavy booster with the launch tower's \"chopstick\" arms. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+          "title_vi": "[EN-Source] Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+          "summary_en": "We'll have to wait at least another day to watch SpaceX's Starship fly again. SpaceX wanted to launch the 16th test flight of Starship , the biggest and most powerful rocket ever built, this afternoon (Dec. 20) from its Starbase site in South Texas.",
+          "summary_vi": "Bản tin từ Space.com: We'll have to wait at least another day to watch SpaceX's Starship fly again. SpaceX wanted to launch the 16th test flight of Starship , the biggest and most powerful rocket ever built, this afternoon (Dec. 20) from its Starbase site in South Texas. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Starship has risen to its full, towering height ahead of its planned test flight tomorrow (Dec.",
-            "As these photos by Space.com's Josh Dinner show, SpaceX stacked the megarocket at Pad 2 at its Starbase site in South Texas today (Dec.",
-            "19), placing the Ship upper stage atop the Super Heavy booster with the launch tower's \"chopstick\" arms."
+            "We'll have to wait at least another day to watch SpaceX's Starship fly again.",
+            "SpaceX wanted to launch the 16th test flight of Starship , the biggest and most powerful rocket ever built, this afternoon (Dec.",
+            "20) from its Starbase site in South Texas."
           ],
           "key_points_vi": [
             "Nguồn tin: Space.com",
@@ -291,22 +285,22 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
         },
         {
-          "id": "7afa685bd525c9f9",
+          "id": "7a72819e1e0c4ed6",
           "topic_id": "space",
           "rank": 2,
           "source_name": "Space.com",
-          "source_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
-          "published_at": "2026-12-19T15:41:30+00:00",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/tPaQAT8s4cosyrUAsQsSJn-1920-80.jpg",
+          "published_at": "2026-12-20T15:08:16+00:00",
           "read_minutes": 1,
-          "title_en": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-          "title_vi": "[EN-Source] SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-          "summary_en": "SpaceX is counting down to launch its Starship Flight 16 mission no earlier than Sunday, Dec. EST (2100 GMT) from Starbase, Texas. Starship Flight 16 will attempt landings of its Super Heavy and Ship rocket stages, making history with the first full recovery of an orbital rocket.",
-          "summary_vi": "Bản tin từ Space.com: SpaceX is counting down to launch its Starship Flight 16 mission no earlier than Sunday, Dec. EST (2100 GMT) from Starbase, Texas. Starship Flight 16 will attempt landings of its Super Heavy and Ship rocket stages, making history with the first full recovery of an orbital rocket. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern…",
+          "title_vi": "[EN-Source] On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from…",
+          "summary_en": "20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. This astronomical observatory was the brainchild of the solar astronomer George Ellery Hale. Hale was a professor at the University of Chicago who was famous for discovering magnetic fields in sunspots .",
+          "summary_vi": "Bản tin từ Space.com: 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. This astronomical observatory was the brainchild of the solar astronomer George Ellery Hale. Hale was a professor at the University of Chicago who was famous for discovering magnetic fields in sunspots . (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "SpaceX is counting down to launch its Starship Flight 16 mission no earlier than Sunday, Dec.",
-            "EST (2100 GMT) from Starbase, Texas.",
-            "Starship Flight 16 will attempt landings of its Super Heavy and Ship rocket stages, making history with the first full recovery of an orbital rocket."
+            "20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California.",
+            "This astronomical observatory was the brainchild of the solar astronomer George Ellery Hale.",
+            "Hale was a professor at the University of Chicago who was famous for discovering magnetic fields in sunspots ."
           ],
           "key_points_vi": [
             "Nguồn tin: Space.com",
@@ -316,120 +310,20 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
         },
         {
-          "id": "4b8c8be56354d94e",
+          "id": "5587f04314247a95",
           "topic_id": "space",
           "rank": 3,
-          "source_name": "Space.com",
-          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-          "published_at": "2026-12-19T15:07:51+00:00",
-          "read_minutes": 1,
-          "title_en": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-          "title_vi": "[EN-Source] SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-          "summary_en": "SpaceX has once again given a competitor a lift to orbit. A Falcon 9 rocket launched from Florida's Cape Canaveral Space Force Station today (Dec. EST (1118 GMT), carrying 24 satellites for the broadband constellation that Amazon is building in low Earth orbit (LEO).",
-          "summary_vi": "Bản tin từ Space.com: SpaceX has once again given a competitor a lift to orbit. A Falcon 9 rocket launched from Florida's Cape Canaveral Space Force Station today (Dec. EST (1118 GMT), carrying 24 satellites for the broadband constellation that Amazon is building in low Earth orbit (LEO). (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "SpaceX has once again given a competitor a lift to orbit.",
-            "A Falcon 9 rocket launched from Florida's Cape Canaveral Space Force Station today (Dec.",
-            "EST (1118 GMT), carrying 24 satellites for the broadband constellation that Amazon is building in low Earth orbit (LEO)."
-          ],
-          "key_points_vi": [
-            "Nguồn tin: Space.com",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by Space.com under Space Science.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
-        },
-        {
-          "id": "993c99af6485a158",
-          "topic_id": "space",
-          "rank": 4,
-          "source_name": "Space.com",
-          "source_url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/34DKtUPGsreAGLAgY4upNK-1920-80.jpg",
-          "published_at": "2026-12-19T15:00:00+00:00",
-          "read_minutes": 1,
-          "title_en": "Will we ever be able to accurately predict the northern lights?",
-          "title_vi": "[EN-Source] Will we ever be able to accurately predict the northern lights?",
-          "summary_en": "Will we ever be able to predict exactly when and where the northern lights will appear? Scientists can detect enormous eruptions on the sun days before they reach Earth, yet often cannot predict how powerful the resulting geomagnetic storm will be until minutes before it arrives. Even then, predicting how intense the resulting auroral display will be, and how far from the poles it might be visible, remains a challenge The biggest obstacle isn't a lack of computing power — or artificial intelligence.",
-          "summary_vi": "Bản tin từ Space.com: Will we ever be able to predict exactly when and where the northern lights will appear? Scientists can detect enormous eruptions on the sun days before they reach Earth, yet often cannot predict how powerful the resulting geomagnetic storm will be until minutes before it arrives. Even then, predicting how intense the resulting auroral display will be, and how far from the poles it might be visible, remains a challenge The biggest obstacle isn't a lack of computing power — or artificial intelligence. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "Will we ever be able to predict exactly when and where the northern lights will appear?",
-            "Scientists can detect enormous eruptions on the sun days before they reach Earth, yet often cannot predict how powerful the resulting geomagnetic…",
-            "Even then, predicting how intense the resulting auroral display will be, and how far from the poles it might be visible, remains a challenge The…"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: Space.com",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by Space.com under Space Science.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
-        },
-        {
-          "id": "4c3292c6c1f5ae64",
-          "topic_id": "space",
-          "rank": 5,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
-          "published_at": "2026-12-19T05:05:00+00:00",
-          "read_minutes": 1,
-          "title_en": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-          "title_vi": "[EN-Source] APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-          "summary_en": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. original annotated Pinhole Panorama Solargraph Explanation: The annual drift of the Sun’s daily arc through planet Earth’s sky is captured in this remarkable fisheye solargraph.",
-          "summary_vi": "Bản tin từ NASA Breaking News: APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. original annotated Pinhole Panorama Solargraph Explanation: The annual drift of the Sun’s daily arc through planet Earth’s sky is captured in this remarkable fisheye solargraph. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy…",
-            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-            "original annotated Pinhole Panorama Solargraph Explanation: The annual drift of the Sun’s daily arc through planet Earth’s sky is captured in this…"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: NASA Breaking News",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
-        },
-        {
-          "id": "279e1868f63a5b05",
-          "topic_id": "space",
-          "rank": 6,
-          "source_name": "NASA Breaking News",
-          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
-          "published_at": "2026-12-19T03:21:02+00:00",
-          "read_minutes": 1,
-          "title_en": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-          "title_vi": "[EN-Source] Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-          "summary_en": "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against.",
-          "summary_vi": "Bản tin từ NASA Breaking News: 2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14…",
-            "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is…",
-            "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft…"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: NASA Breaking News",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
-        },
-        {
-          "id": "dfd4d6d8c37a445f",
-          "topic_id": "space",
-          "rank": 7,
           "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mazIwYVo5dHlybjN5SkJKVnh0OG12Q0t1ZThQSW1aTUswMjMtNFN6RU56ZVdaNGJuNC1GRG50YkxKdGdJaGgxYmloVnByX2xoY1hWd21zZnRzMG1P?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T20:56:29+00:00",
+          "published_at": "2026-12-21T01:06:03+00:00",
           "read_minutes": 1,
-          "title_en": "Key ally forced to resign in a blow to UK's May",
-          "title_vi": "[EN-Source] Key ally forced to resign in a blow to UK's May",
-          "summary_en": "Key ally forced to resign in a blow to UK's May Reuters",
-          "summary_vi": "Bản tin từ Reuters: Key ally forced to resign in a blow to UK's May Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "title_vi": "[EN-Source] Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "summary_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Key ally forced to resign in a blow to UK's May Reuters"
+            "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters"
           ],
           "key_points_vi": [
             "Nguồn tin: Reuters",
@@ -439,20 +333,114 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
         },
         {
-          "id": "0f1c5f6c0179a736",
+          "id": "12eed01ff883829c",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T01:00:31+00:00",
+          "read_minutes": 1,
+          "title_en": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "title_vi": "[EN-Source] Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "summary_en": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "7f925f4818b6abd1",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T00:07:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+          "title_vi": "[EN-Source] Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+          "summary_en": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense AP News",
+          "summary_vi": "Bản tin từ AP News: Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
+        },
+        {
+          "id": "9db318ea88989e7b",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/Lxg7sv58nufUeN4Bej4uPc-1920-80.jpg",
+          "published_at": "2026-12-20T14:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
+          "title_vi": "[EN-Source] After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
+          "summary_en": "Marvel's Infinity Saga still stands as one of the greatest achievements in blockbuster cinema: 21 interconnected superhero movies building up to an epic conclusion in 2019's \" Avengers: Endgame \". Yes, there were some missteps along the way — \"The Incredible Hulk\"? \"Thor: The Dark World\"?",
+          "summary_vi": "Bản tin từ Space.com: Marvel's Infinity Saga still stands as one of the greatest achievements in blockbuster cinema: 21 interconnected superhero movies building up to an epic conclusion in 2019's \" Avengers: Endgame \". Yes, there were some missteps along the way — \"The Incredible Hulk\"? \"Thor: The Dark World\"? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Marvel's Infinity Saga still stands as one of the greatest achievements in blockbuster cinema: 21 interconnected superhero movies building up to an…",
+            "Yes, there were some missteps along the way — \"The Incredible Hulk\"?",
+            "\"Thor: The Dark World\"?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "6a0651e77332ea30",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T23:54:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "title_vi": "[EN-Source] Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "summary_en": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship AP News",
+          "summary_vi": "Bản tin từ AP News: Fuel leak halts launch countdown for SpaceX’s super-sized Starship AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Fuel leak halts launch countdown for SpaceX’s super-sized Starship AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
+        },
+        {
+          "id": "570d5b8601531d01",
           "topic_id": "space",
           "rank": 8,
           "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCcl80Z0xfZ2JrT2pFejVyTVVLdDUyR0JRUjZkMnE5RFdMckxwVm84Z1F4WVI2VEdFbFZTRWtkd0tpX25QRmdKUXFIejVUNlA0N2ZoWjQzVFpaMlhP?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T20:50:39+00:00",
+          "published_at": "2026-12-20T23:01:14+00:00",
           "read_minutes": 1,
-          "title_en": "Death toll in Japan flood disaster passes 200",
-          "title_vi": "[EN-Source] Death toll in Japan flood disaster passes 200",
-          "summary_en": "Death toll in Japan flood disaster passes 200 Reuters",
-          "summary_vi": "Bản tin từ Reuters: Death toll in Japan flood disaster passes 200 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+          "title_vi": "[EN-Source] Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+          "summary_en": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters",
+          "summary_vi": "Bản tin từ Reuters: Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Death toll in Japan flood disaster passes 200 Reuters"
+            "Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters"
           ],
           "key_points_vi": [
             "Nguồn tin: Reuters",
@@ -462,50 +450,50 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
         },
         {
-          "id": "15da606d8e01225d",
+          "id": "5157233208dccdd1",
           "topic_id": "space",
           "rank": 9,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JWWRVaEJKWXR4d3BRZVlOWlF1QnRTcWJ1MjdSVEJ3eWpkWVpvZ0xFLW9XUWFHaTlRcXhzeTBjbW5RZXB0cm1kblBjcnB6dmJHMWV2WjRoWTJRUS1HOXc?oc=5",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjEybEhkakx6eDkxR19hSVFiRC1CdTJjVkhBMVFOcWJ0ZENUVDBsNzU1dmF1RXpIV29rRnRJNUtiNWdrSFVsVXZ6VGxpcVU2N1hvcV9wc3lISUhzdmZKWlFpTkI3Z3hLZ1ZhS1NWZFlPbk1NRUlwVDRPMWxFSzVBaWRfa2FZN0VXYTA1anNNUndOTkVJRGYyM0xIZkVXeWRsbzJXM0Fud3pVdVB6?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T19:32:47+00:00",
+          "published_at": "2026-12-20T22:51:00+00:00",
           "read_minutes": 1,
-          "title_en": "Space Exploration Technologies Corp (SPCX.O) | Stock Price & Latest News",
-          "title_vi": "[EN-Source] Space Exploration Technologies Corp (SPCX.O) | Stock Price & Latest News",
-          "summary_en": "Space Exploration Technologies Corp (SPCX.O) | Stock Price & Latest News Reuters",
-          "summary_vi": "Bản tin từ Reuters: Space Exploration Technologies Corp (SPCX.O) | Stock Price & Latest News Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
+          "title_vi": "[EN-Source] Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
+          "summary_en": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference AP News",
+          "summary_vi": "Bản tin từ AP News: Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Space Exploration Technologies Corp (SPCX.O) | Stock Price & Latest News Reuters"
+            "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference AP News"
           ],
           "key_points_vi": [
-            "Nguồn tin: Reuters",
+            "Nguồn tin: AP News",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Reuters under Space Science.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
         },
         {
-          "id": "8ec8af1cf8d2358d",
+          "id": "d59de8c70758943c",
           "topic_id": "space",
           "rank": 10,
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zRmJTdzN1SmdlTE5YVm1XZlRORVBuQkIwZWNQa1NiWHRydkdZenQxUFhvUC0zRzY1dVdPbWNMS2RycDRSRkFQOUZaYjNyRkpraWc0YkxRTlM?oc=5",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdTNSQjllLWR2UXo3UlhWM3Vkdk82NC1LQ1lLQWtrb0ZTMmM0OEFNQWxOX2ZSMHJ0S1FkQVlKZ1hibjRfbEZTYnZ6bVRhZUpudnJzVUlsRmRJaTBodVFtNnJhNkIwYTBnbGtldjVLZE8yUmlNbkhMLXg0dS15Y0p5Q0s0eDE4OHFxR0U4ZXZHbHFIOGNmN25selVZQmNrMlVpMGhEa1RMTQ?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T19:02:33+00:00",
+          "published_at": "2026-12-20T21:42:00+00:00",
           "read_minutes": 1,
-          "title_en": "ProShares Ultra SpaceX (SPCF.N) | Stock Price & Latest News",
-          "title_vi": "[EN-Source] ProShares Ultra SpaceX (SPCF.N) | Stock Price & Latest News",
-          "summary_en": "ProShares Ultra SpaceX (SPCF.N) | Stock Price & Latest News Reuters",
-          "summary_vi": "Bản tin từ Reuters: ProShares Ultra SpaceX (SPCF.N) | Stock Price & Latest News Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
+          "title_vi": "[EN-Source] The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
+          "summary_en": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19 AP News",
+          "summary_vi": "Bản tin từ AP News: The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19 AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "ProShares Ultra SpaceX (SPCF.N) | Stock Price & Latest News Reuters"
+            "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19 AP News"
           ],
           "key_points_vi": [
-            "Nguồn tin: Reuters",
+            "Nguồn tin: AP News",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Reuters under Space Science.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
         }
       ]
     },
@@ -521,9 +509,57 @@
       "article_count": 10,
       "articles": [
         {
-          "id": "f5f73db1d2da94cf",
+          "id": "c3242bf529c9e085",
           "topic_id": "climate",
           "rank": 1,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elNVbjFEcjBJd1p3Y3otMEQ5Z2ExNWRfd3Rwanp6eXlXZS1JOWhwTlgwdC1fUDA0NERLOW5KTkxfbmI5SDFUajZ3bW9fLTVzUnZvRm1FalNFa0dXeTdR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T22:08:46+00:00",
+          "read_minutes": 1,
+          "title_en": "Physics-informed multi-task cross-attention transformer model for joint day-ahead renewable energy and load demand…",
+          "title_vi": "[EN-Source] Physics-informed multi-task cross-attention transformer model for joint day-ahead renewable energy and…",
+          "summary_en": "Physics-informed multi-task cross-attention transformer model for joint day-ahead renewable energy and load demand forecasting in microgrids Nature",
+          "summary_vi": "Bản tin từ Nature: Physics-informed multi-task cross-attention transformer model for joint day-ahead renewable energy and load demand forecasting in microgrids Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Physics-informed multi-task cross-attention transformer model for joint day-ahead renewable energy and load demand forecasting in microgrids Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "6a10ec83463504f7",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-20T18:20:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Storm to cause 'problems with Christmas travel' in the US",
+          "title_vi": "[EN-Source] Storm to cause 'problems with Christmas travel' in the US",
+          "summary_en": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US. Storms will begin to hit the country's Deep South on Tuesday with heavy rain and wind expected across the southeast until at least Friday, Christmas day. The storms are expected to cause disruption for those travelling during the festive period.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US. Storms will begin to hit the country's Deep South on Tuesday with heavy rain and wind expected across the southeast until at least Friday, Christmas day. The storms are expected to cause disruption for those travelling during the festive period. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+            "Storms will begin to hit the country's Deep South on Tuesday with heavy rain and wind expected across the southeast until at least Friday, Christmas…",
+            "The storms are expected to cause disruption for those travelling during the festive period."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "f5f73db1d2da94cf",
+          "topic_id": "climate",
+          "rank": 3,
           "source_name": "The Guardian Climate",
           "source_url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
           "image_url": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
@@ -546,9 +582,55 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
         },
         {
+          "id": "61be92459d64c850",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1YtRjIwWnBZS3dJR2EzalROb2lwMGhkekxla1NvQldPLWd1TXRfQldTc3dNd1A1cnE4YS12NUpTRGlyLUxnT3dSTnVOODRQQzdEUXlzcnVKQVA4bTUyc21JLW9oZDFsWE90cjhWaWY4M1o2d0ZCMThWU21xbkY4NXlaTjlURWtkY3pfZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T09:55:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+          "title_vi": "[EN-Source] Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+          "summary_en": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution Inside Climate News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        },
+        {
+          "id": "976d1c3a0f723928",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDVjV2N4TmlIUFhaR29zY3VsR2Q1VlRfRlVWU1RVNDRVcVI2WlNjMmFybXM0aUJxVjhBaWNTUVNWQTRtMDFBQWtqT1NXY2lpWV9HYlA1amR4eUJwVXFXMF9rSnBuSV9TNVlkVWV6NzZ3eURwcjhmMzZ3eTZ5QVN1blVTQ3RJY0lDTGNkRWpRTUY?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T09:55:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Republish This Story",
+          "title_vi": "[EN-Source] Republish This Story",
+          "summary_en": "Republish This Story Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: Republish This Story Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Republish This Story Inside Climate News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        },
+        {
           "id": "49b348ff559aa942",
           "topic_id": "climate",
-          "rank": 2,
+          "rank": 6,
           "source_name": "BBC Science & Environment",
           "source_url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
@@ -571,44 +653,43 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
         },
         {
-          "id": "cff68291efd821a9",
+          "id": "9490ba8dff2e3b3c",
           "topic_id": "climate",
-          "rank": 3,
-          "source_name": "The Guardian Climate",
-          "source_url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "image_url": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
-          "published_at": "2026-12-19T06:49:56+00:00",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIUnk5YmtHZmFNMm1nS3hjQ1dMWHlOYjE3QUVyVmdPbGdnaFc0aF9IX3ZFWUp1amlUb1ZKYTJJak90U3prS0NLbF9xWENXTGRhLXNZLWIwbGYtanJDcVgweGc4dzF0a00?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-20T01:21:09+00:00",
           "read_minutes": 1,
-          "title_en": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "title_vi": "[EN-Source] Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "summary_en": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
-          "summary_vi": "Bản tin từ The Guardian Climate: Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "cop.n - | Stock Price & Latest News",
+          "title_vi": "[EN-Source] cop.n - | Stock Price & Latest News",
+          "summary_en": "cop.n - | Stock Price & Latest News Reuters",
+          "summary_vi": "Bản tin từ Reuters: cop.n - | Stock Price & Latest News Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru…",
-            "The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and…"
+            "cop.n - | Stock Price & Latest News Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: The Guardian Climate",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
         },
         {
-          "id": "66355a8ff976904e",
+          "id": "7f4eee518dff2b50",
           "topic_id": "climate",
-          "rank": 4,
+          "rank": 8,
           "source_name": "Nature",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yZzBUY19YTVZMMGFENTM5dkI4N2ZSOHlyLWxUbjdOQnVyZWN3QzJRdERqZ1gwcHhoOFFxUzhFSjFwa2lYSE1sdm9ZVkNuaWdFZ3JXQXJTX2ZUb2VueWc4?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Lcy1Ybm1zaXBNZFZFaHFUS21OdzUxSWdNSU4ySUhWeU01eXAybjVoUloyTGRqajlSaVU5SXg5cGhZUHZ3LXZKdlRKaGhXTWNIOVk3U0FWbVVreWdpUlBNMzdQZVBIN2V6aDNv?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T17:40:28+00:00",
+          "published_at": "2026-12-20T00:53:29+00:00",
           "read_minutes": 1,
-          "title_en": "Connecting adaptation pathways and the global climate change scenario framework",
-          "title_vi": "[EN-Source] Connecting adaptation pathways and the global climate change scenario framework",
-          "summary_en": "Connecting adaptation pathways and the global climate change scenario framework Nature",
-          "summary_vi": "Bản tin từ Nature: Connecting adaptation pathways and the global climate change scenario framework Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "How to submit | Marine renewable energy",
+          "title_vi": "[EN-Source] How to submit | Marine renewable energy",
+          "summary_en": "How to submit | Marine renewable energy Nature",
+          "summary_vi": "Bản tin từ Nature: How to submit | Marine renewable energy Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Connecting adaptation pathways and the global climate change scenario framework Nature"
+            "How to submit | Marine renewable energy Nature"
           ],
           "key_points_vi": [
             "Nguồn tin: Nature",
@@ -620,11 +701,11 @@
         {
           "id": "8bbd34c385319556",
           "topic_id": "climate",
-          "rank": 5,
+          "rank": 9,
           "source_name": "Nature",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9taUZpZTVCTnl0THJMSEs0NlNmUVIySWhHTExKN0hkeDJheG9OdnFoeE9yQnR4RWtrcXZ2T3R3cHlUTUd1by1qZDQyME1CaU9pSU5yb3d2RDgwT2ZrNlk4?oc=5",
           "image_url": null,
-          "published_at": "2026-12-19T12:01:28+00:00",
+          "published_at": "2026-12-19T18:46:51+00:00",
           "read_minutes": 1,
           "title_en": "Trace iron oxide (Fe₂O₃) nanoparticles in linseed methyl ester–diesel blends: engine performance, emissions, response…",
           "title_vi": "[EN-Source] Trace iron oxide (Fe₂O₃) nanoparticles in linseed methyl ester–diesel blends: engine performance…",
@@ -641,123 +722,27 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
         },
         {
-          "id": "0f274e22291c3bcd",
-          "topic_id": "climate",
-          "rank": 6,
-          "source_name": "Google News Climate",
-          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wbThSLXVXN0c3VG5ZZ0RLTGpkMjJ0cEo3aF9hMUlGVkpQZ3ZMbERKQTM1SHhKaUlHaHo5T3U1b3VoRzZIYWtrNG5UUWNUcVlsSG5CbDFEQTN6Uk13M2dxSkNYLW00ek11djJOdDBGa2M?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-19T16:54:14+00:00",
-          "read_minutes": 1,
-          "title_en": "COP.N%09 - Reuters",
-          "title_vi": "[EN-Source] COP.N%09 - Reuters",
-          "summary_en": "COP.N%09 Reuters",
-          "summary_vi": "Bản tin từ Google News Climate: COP.N%09 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "COP.N%09 - Reuters"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: Google News Climate",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by Google News Climate under Climate.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Google News Climate."
-        },
-        {
-          "id": "258294231575ea77",
-          "topic_id": "climate",
-          "rank": 7,
-          "source_name": "Carbon Brief",
-          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qM3FlMERPbV9WRHVzVlVwZVkxcVZLNzgzMTc0ZHlQWUVzZGIxTk1Pdlh2c0VxZnVnenhTSWF3ZXpodXRUNF95ZnZ0TDJxcXA2U24zUV9n?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-19T09:25:57+00:00",
-          "read_minutes": 1,
-          "title_en": "NDCs Archives - Page 3 of 3",
-          "title_vi": "[EN-Source] NDCs Archives - Page 3 of 3",
-          "summary_en": "NDCs Archives - Page 3 of 3 Carbon Brief",
-          "summary_vi": "Bản tin từ Carbon Brief: NDCs Archives - Page 3 of 3 Carbon Brief (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "NDCs Archives - Page 3 of 3 Carbon Brief"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: Carbon Brief",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
-        },
-        {
-          "id": "8d1e4b2662d7b8da",
-          "topic_id": "climate",
-          "rank": 8,
-          "source_name": "Nature",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xb3BqS2ozeUc1LXhoQVdzVm1oZ2w4M2xpWkZONy1HQUxyVEhpcVJxOE16aUE4dVlmR3Y2TEZoYTY2bTlmdVZ5R1prOUdnUER3RXdoQ2h1alJxLXJoMkxV?oc=5",
-          "image_url": null,
-          "published_at": "2026-12-19T08:46:52+00:00",
-          "read_minutes": 1,
-          "title_en": "Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable diseases",
-          "title_vi": "[EN-Source] Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable…",
-          "summary_en": "Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable diseases Nature",
-          "summary_vi": "Bản tin từ Nature: Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable diseases Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
-          "key_points_en": [
-            "Gut microbiome heat stress and metabolic health in the context of climate change and noncommunicable diseases Nature"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: Nature",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by Nature under Climate.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
-        },
-        {
-          "id": "594e763bd06130b5",
-          "topic_id": "climate",
-          "rank": 9,
-          "source_name": "The Guardian Climate",
-          "source_url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-          "image_url": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=d8f728e90a1ce70194779e8ed44ea1e0",
-          "published_at": "2026-12-18T19:00:15+00:00",
-          "read_minutes": 2,
-          "title_en": "How are forests responding to global heating? Tree ring data has encouraging results",
-          "title_vi": "[EN-Source] How are forests responding to global heating? Tree ring data has encouraging results",
-          "summary_en": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis.",
-          "summary_vi": "Bản tin từ The Guardian Climate: Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis.",
-          "key_points_en": [
-            "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of…",
-            "Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in…",
-            "Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon…"
-          ],
-          "key_points_vi": [
-            "Nguồn tin: The Guardian Climate",
-            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
-          ],
-          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
-        },
-        {
-          "id": "cedd25a5c498a0a6",
+          "id": "a79bba19da53f1e1",
           "topic_id": "climate",
           "rank": 10,
-          "source_name": "Carbon Brief",
-          "source_url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
-          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
-          "published_at": "2026-12-18T12:10:52+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42empkUnRsYlc5dkVLYm9iUElIM1FscWwybHpjNm4xUlB2Q25ienphNGZQUnh5ejdFcEx2YzlFZFQyVnd5UERPalUycFZ3MExJSDhhVnBSVDM4ZlA5QzlDdzhyR0VQdGJnckRvTTR0MA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-19T20:35:29+00:00",
           "read_minutes": 1,
-          "title_en": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-          "title_vi": "[EN-Source] What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-          "summary_en": "Print article Share The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The country submitted a new UN climate pledge – called a “ nationally determined contribution ”, or NDC – during COP31 in November. Most countries have by now submitted a 2035 NDC, almost two years after the near-universally missed UN deadline .",
-          "summary_vi": "Bản tin từ Carbon Brief: Print article Share The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The country submitted a new UN climate pledge – called a “ nationally determined contribution ”, or NDC – during COP31 in November. Most countries have by now submitted a 2035 NDC, almost two years after the near-universally missed UN deadline . (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Solar Thin Films Inc (SLTZ.PK) | Stock Price & Latest News",
+          "title_vi": "[EN-Source] Solar Thin Films Inc (SLTZ.PK) | Stock Price & Latest News",
+          "summary_en": "Solar Thin Films Inc (SLTZ.PK) | Stock Price & Latest News Reuters",
+          "summary_vi": "Bản tin từ Reuters: Solar Thin Films Inc (SLTZ.PK) | Stock Price & Latest News Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Print article Share The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
-            "The country submitted a new UN climate pledge – called a “ nationally determined contribution ”, or NDC – during COP31 in November.",
-            "Most countries have by now submitted a 2035 NDC, almost two years after the near-universally missed UN deadline ."
+            "Solar Thin Films Inc (SLTZ.PK) | Stock Price & Latest News Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: Carbon Brief",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
         }
       ]
     },
@@ -773,119 +758,114 @@
       "article_count": 10,
       "articles": [
         {
-          "id": "11f8140e91ea4487",
+          "id": "11b583a60548eb29",
           "topic_id": "conflict",
           "rank": 1,
-          "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-          "published_at": "2026-12-19T19:12:38+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T01:11:13+00:00",
           "read_minutes": 1,
-          "title_en": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "title_vi": "[EN-Source] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "summary_en": "US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel. The Department of State confirmed to the BBC the US would sell $7.8bn (Â£6.1bn) in weapons to four countries, including Israel. The other three are United Arab Emirates, El Salvador and Georgia, according to US media.",
-          "summary_vi": "Bản tin từ BBC World News: US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel. The Department of State confirmed to the BBC the US would sell $7.8bn (Â£6.1bn) in weapons to four countries, including Israel. The other three are United Arab Emirates, El Salvador and Georgia, according to US media. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Families prepare for worst as India coal mine rescue enters final phase",
+          "title_vi": "[EN-Source] Families prepare for worst as India coal mine rescue enters final phase",
+          "summary_en": "Families prepare for worst as India coal mine rescue enters final phase Reuters",
+          "summary_vi": "Bản tin từ Reuters: Families prepare for worst as India coal mine rescue enters final phase Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "US President Donald Trump's administration has drawn congressional criticism after announcing a multi-billion dollar weapons shipment to Israel.",
-            "The Department of State confirmed to the BBC the US would sell $7.8bn (Â£6.1bn) in weapons to four countries, including Israel.",
-            "The other three are United Arab Emirates, El Salvador and Georgia, according to US media."
+            "Families prepare for worst as India coal mine rescue enters final phase Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: BBC World News",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
         },
         {
-          "id": "60f64cac4a5d4dfa",
+          "id": "bd445a5aa1e37334",
           "topic_id": "conflict",
           "rank": 2,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?resize=1920%2C1080&quality=80",
-          "published_at": "2026-12-20T01:12:41+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T01:06:03+00:00",
           "read_minutes": 1,
-          "title_en": "Why are US servicemen leaving the military?",
-          "title_vi": "[EN-Source] Why are US servicemen leaving the military?",
-          "summary_en": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone. Al Jazeera’s Emma Withrow reveals the growing crisis of conscience within the US military.",
-          "summary_vi": "Bản tin từ Al Jazeera: A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone. Al Jazeera’s Emma Withrow reveals the growing crisis of conscience within the US military. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "title_vi": "[EN-Source] Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "summary_en": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-            "Al Jazeera’s Emma Withrow reveals the growing crisis of conscience within the US military."
+            "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: Al Jazeera",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
         },
         {
-          "id": "8641491d0a2b28a7",
+          "id": "836013f20d98248b",
           "topic_id": "conflict",
           "rank": 3,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-23.57.52-1797724754.png?resize=1200%2C675",
-          "published_at": "2026-12-20T00:04:24+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T01:00:31+00:00",
           "read_minutes": 1,
-          "title_en": "Anti-govt protests erupt in Israel",
-          "title_vi": "[EN-Source] Anti-govt protests erupt in Israel",
-          "summary_en": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv by livestream, as protests erupted calling for the downfall of the new Eisenkot government. An eight year old was among those caught up in the violence.",
-          "summary_vi": "Bản tin từ Al Jazeera: Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv by livestream, as protests erupted calling for the downfall of the new Eisenkot government. An eight year old was among those caught up in the violence. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "title_vi": "[EN-Source] Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+          "summary_en": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv by livestream, as protests erupted…",
-            "An eight year old was among those caught up in the violence."
+            "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: Al Jazeera",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
         },
         {
-          "id": "13d5a89ff8cade78",
+          "id": "88144f84603bfbb1",
           "topic_id": "conflict",
           "rank": 4,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-20T00:00:26+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T01:00:01+00:00",
           "read_minutes": 1,
-          "title_en": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-          "title_vi": "[EN-Source] Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-          "summary_en": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers in the occupied Golan Heights. Why have sanctions failed to make Iran and Russia back down?",
-          "summary_vi": "Bản tin từ Al Jazeera: Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers in the occupied Golan Heights. Why have sanctions failed to make Iran and Russia back down? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "'Dunesday' movie battle sets Hollywood record",
+          "title_vi": "[EN-Source] 'Dunesday' movie battle sets Hollywood record",
+          "summary_en": "'Dunesday' movie battle sets Hollywood record Reuters",
+          "summary_vi": "Bản tin từ Reuters: 'Dunesday' movie battle sets Hollywood record Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers in the occupied Golan Heights.",
-            "Why have sanctions failed to make Iran and Russia back down?"
+            "'Dunesday' movie battle sets Hollywood record Reuters"
           ],
           "key_points_vi": [
-            "Nguồn tin: Al Jazeera",
+            "Nguồn tin: Reuters",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
         },
         {
-          "id": "9f117fba53b5f807",
+          "id": "f3effd581446dc63",
           "topic_id": "conflict",
           "rank": 5,
           "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-          "published_at": "2026-12-19T17:22:40+00:00",
+          "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+          "published_at": "2026-12-20T22:19:15+00:00",
           "read_minutes": 1,
-          "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "title_vi": "[EN-Source] Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "summary_en": "The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine. In a statement on Saturday, President NicuÈor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula. Eighteen commercial ships have been struck in the region recently.",
-          "summary_vi": "Bản tin từ BBC World News: The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine. In a statement on Saturday, President NicuÈor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula. Eighteen commercial ships have been struck in the region recently. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "title_vi": "[EN-Source] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "summary_en": "Further strikes on a key bridge connecting Russia to occupied Crimea have \"completely halted\" rail traffic to the peninsula, Ukraine's General Staff has said. Ukrainian forces carried out a \"multi-stage\" operation overnight on the Crimean Bridge's arch and railway portion, it said in a statement. The Russian-installed head of the region said Ukraine had launched more than 200 drones and missiles in the raid.",
+          "summary_vi": "Bản tin từ BBC World News: Further strikes on a key bridge connecting Russia to occupied Crimea have \"completely halted\" rail traffic to the peninsula, Ukraine's General Staff has said. Ukrainian forces carried out a \"multi-stage\" operation overnight on the Crimean Bridge's arch and railway portion, it said in a statement. The Russian-installed head of the region said Ukraine had launched more than 200 drones and missiles in the raid. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday's drone attacks on three…",
-            "In a statement on Saturday, President NicuÈor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were…",
-            "Eighteen commercial ships have been struck in the region recently."
+            "Further strikes on a key bridge connecting Russia to occupied Crimea have \"completely halted\" rail traffic to the peninsula, Ukraine's General Staff…",
+            "Ukrainian forces carried out a \"multi-stage\" operation overnight on the Crimean Bridge's arch and railway portion, it said in a statement.",
+            "The Russian-installed head of the region said Ukraine had launched more than 200 drones and missiles in the raid."
           ],
           "key_points_vi": [
             "Nguồn tin: BBC World News",
@@ -895,22 +875,21 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
         },
         {
-          "id": "b63ecb0685579c50",
+          "id": "b077fda82ba005c5",
           "topic_id": "conflict",
           "rank": 6,
           "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26f40fa4aa-1797714959.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-19T23:46:30+00:00",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797814253.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-21T00:51:23+00:00",
           "read_minutes": 1,
-          "title_en": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-          "title_vi": "[EN-Source] Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-          "summary_en": "More than 70 also injured after security forces open fire to disperse protesters blocking highways in central Bangladesh. At least seven people have been killed and more than 60 injured, many reportedly with gunshot wounds, after Bangladeshi security ‌forces clashed with supporters of ousted Prime Minister Sheikh Hasina ‌on Saturday, according to local media. The clashes broke out in two locations in the central districts of Gopalganj, Hasina’s ancestral home, and neighbouring Madaripur, where protesters of her party, the Bangladeshi Awami League, blocked highways while expressing support for Hasina’s plan to return from India.",
-          "summary_vi": "Bản tin từ Al Jazeera: More than 70 also injured after security forces open fire to disperse protesters blocking highways in central Bangladesh. At least seven people have been killed and more than 60 injured, many reportedly with gunshot wounds, after Bangladeshi security ‌forces clashed with supporters of ousted Prime Minister Sheikh Hasina ‌on Saturday, according to local media. The clashes broke out in two locations in the central districts of Gopalganj, Hasina’s ancestral home, and neighbouring Madaripur, where protesters of her party, the Bangladeshi Awami League, blocked highways while expressing support for Hasina’s plan to return from India. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+          "title_vi": "[EN-Source] Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+          "summary_en": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years, because of Israeli attacks on Lebanon. He defended Hezbollah’s right to weapons, accusing the Lebanese state of failing to protect its territory.",
+          "summary_vi": "Bản tin từ Al Jazeera: Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years, because of Israeli attacks on Lebanon. He defended Hezbollah’s right to weapons, accusing the Lebanese state of failing to protect its territory. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "More than 70 also injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-            "At least seven people have been killed and more than 60 injured, many reportedly with gunshot wounds, after Bangladeshi security ‌forces clashed…",
-            "The clashes broke out in two locations in the central districts of Gopalganj, Hasina’s ancestral home, and neighbouring Madaripur, where protesters…"
+            "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years, because of Israeli attacks on…",
+            "He defended Hezbollah’s right to weapons, accusing the Lebanese state of failing to protect its territory."
           ],
           "key_points_vi": [
             "Nguồn tin: Al Jazeera",
@@ -920,72 +899,68 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "ef263ebe68a3b916",
+          "id": "b4a6570ff757e7c7",
           "topic_id": "conflict",
           "rank": 7,
-          "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-          "published_at": "2026-12-19T15:59:59+00:00",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349578334672-1797810176.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-21T00:00:00+00:00",
           "read_minutes": 1,
-          "title_en": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "title_vi": "[EN-Source] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "summary_en": "The explosion in Kyiv shocked Ukraine's military and political leadership Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week. Ukraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country before the blast. The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian \"trap\", the SBU said.",
-          "summary_vi": "Bản tin từ BBC World News: The explosion in Kyiv shocked Ukraine's military and political leadership Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week. Ukraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country before the blast. The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian \"trap\", the SBU said. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "title_vi": "[EN-Source] Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "summary_en": "Top diplomat’s comments come as Iranian forces said two more tankers had hit mines and caught fire in the Strait of Hormuz on Sunday.",
+          "summary_vi": "Bản tin từ Al Jazeera: Top diplomat’s comments come as Iranian forces said two more tankers had hit mines and caught fire in the Strait of Hormuz on Sunday. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "The explosion in Kyiv shocked Ukraine's military and political leadership Ukraine says it has identified the suspect of a car bomb which killed a…",
-            "Ukraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country…",
-            "The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian \"trap\", the SBU said."
+            "Top diplomat’s comments come as Iranian forces said two more tankers had hit mines and caught fire in the Strait of Hormuz on Sunday."
           ],
           "key_points_vi": [
-            "Nguồn tin: BBC World News",
+            "Nguồn tin: Al Jazeera",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "f007908fb3272b55",
+          "id": "6ccfc0d136083a75",
           "topic_id": "conflict",
           "rank": 8,
-          "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-          "published_at": "2026-12-19T13:01:23+00:00",
-          "read_minutes": 2,
-          "title_en": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "title_vi": "[EN-Source] Sydney to host William's environmental Earthshot Prize in 2027",
-          "summary_en": "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November.",
-          "summary_vi": "Bản tin từ BBC World News: Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November.",
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797810023.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-20T23:46:22+00:00",
+          "read_minutes": 1,
+          "title_en": "Students narrowly escape university fire in Hama, Syria",
+          "title_vi": "[EN-Source] Students narrowly escape university fire in Hama, Syria",
+          "summary_en": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria. Authorities say at least 20 people suffered from smoke inhalation, but thanks to the fire escape there were no deaths.",
+          "summary_vi": "Bản tin từ Al Jazeera: Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria. Authorities say at least 20 people suffered from smoke inhalation, but thanks to the fire escape there were no deaths. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Watch: Earthshot released this video announcing Australia as its next host The Australian city of Sydney has been picked to host next year's…",
-            "It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be…",
-            "The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet…"
+            "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+            "Authorities say at least 20 people suffered from smoke inhalation, but thanks to the fire escape there were no deaths."
           ],
           "key_points_vi": [
-            "Nguồn tin: BBC World News",
+            "Nguồn tin: Al Jazeera",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "a698170615c5222e",
+          "id": "e97ad169b8319994",
           "topic_id": "conflict",
           "rank": 9,
           "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-12T180253Z_460060072_RC2PZIA6MVX7_RTRMADP_3_IRAN-ECONOMY-PROTESTS-1768300088.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-19T23:44:32+00:00",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-20T23:32:15+00:00",
           "read_minutes": 1,
-          "title_en": "Iran claims the US is arming dissidents. Is it true?",
-          "title_vi": "[EN-Source] Iran claims the US is arming dissidents. Is it true?",
-          "summary_en": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month. Iran has claimed the United States is arming dissidents as the conflict between the two countries persists with no end in sight. Iran’s state broadcaster IRIB said on Friday that nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month alone.",
-          "summary_vi": "Bản tin từ Al Jazeera: Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month. Iran has claimed the United States is arming dissidents as the conflict between the two countries persists with no end in sight. Iran’s state broadcaster IRIB said on Friday that nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month alone. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "title_vi": "[EN-Source] Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "summary_en": "Lebanon’s PM reacts after shooting death at Hezbollah protest Lebanese Prime Minister Nawaf Salam has called for national unity after shots were fired at Hezbollah supporters in Beirut, killing one person. In a televised address, Salam called for those responsible to be held accountable and urged an end to bloodshed.",
+          "summary_vi": "Bản tin từ Al Jazeera: Lebanon’s PM reacts after shooting death at Hezbollah protest Lebanese Prime Minister Nawaf Salam has called for national unity after shots were fired at Hezbollah supporters in Beirut, killing one person. In a televised address, Salam called for those responsible to be held accountable and urged an end to bloodshed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-            "Iran has claimed the United States is arming dissidents as the conflict between the two countries persists with no end in sight.",
-            "Iran’s state broadcaster IRIB said on Friday that nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the…"
+            "Lebanon’s PM reacts after shooting death at Hezbollah protest Lebanese Prime Minister Nawaf Salam has called for national unity after shots were…",
+            "In a televised address, Salam called for those responsible to be held accountable and urged an end to bloodshed."
           ],
           "key_points_vi": [
             "Nguồn tin: Al Jazeera",
@@ -995,29 +970,29 @@
           "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
         },
         {
-          "id": "ffdede926124a822",
+          "id": "cb8606b3ada50805",
           "topic_id": "conflict",
           "rank": 10,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26fb329819-1797716786.jpg?resize=1920%2C1440",
-          "published_at": "2026-12-19T23:11:19+00:00",
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-20T16:23:27+00:00",
           "read_minutes": 1,
-          "title_en": "UN set for caretaker leader: Here’s what we know",
-          "title_vi": "[EN-Source] UN set for caretaker leader: Here’s what we know",
-          "summary_en": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader. The United Nations looks set to appoint a caretaker to lead the organisation, while the search continues for a new secretary-general. Members of the UN Security Council (UNSC) will meet on Monday to formalise their choice for the interim leader, and the 193-member General Assembly (UNGA) will then make the final decision, according to Panama’s UN ambassador, Eloy Alfaro de Alba.",
-          "summary_vi": "Bản tin từ Al Jazeera: Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader. The United Nations looks set to appoint a caretaker to lead the organisation, while the search continues for a new secretary-general. Members of the UN Security Council (UNSC) will meet on Monday to formalise their choice for the interim leader, and the 193-member General Assembly (UNGA) will then make the final decision, according to Panama’s UN ambassador, Eloy Alfaro de Alba. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "title_en": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "title_vi": "[EN-Source] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "summary_en": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah joined a protest in central Beirut, as a stand-off with the government intensifies. It follows the government's decision to disarm the group - as part of a deal between Lebanon and Israel, externally brokered by the US earlier this year, which Hezbollah has condemned as capitulation. For nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country.",
+          "summary_vi": "Bản tin từ BBC World News: Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah joined a protest in central Beirut, as a stand-off with the government intensifies. It follows the government's decision to disarm the group - as part of a deal between Lebanon and Israel, externally brokered by the US earlier this year, which Hezbollah has condemned as capitulation. For nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
           "key_points_en": [
-            "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-            "The United Nations looks set to appoint a caretaker to lead the organisation, while the search continues for a new secretary-general.",
-            "Members of the UN Security Council (UNSC) will meet on Monday to formalise their choice for the interim leader, and the 193-member General Assembly…"
+            "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah joined a protest in central Beirut, as a stand-off with the government…",
+            "It follows the government's decision to disarm the group - as part of a deal between Lebanon and Israel, externally brokered by the US earlier this…",
+            "For nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country."
           ],
           "key_points_vi": [
-            "Nguồn tin: Al Jazeera",
+            "Nguồn tin: BBC World News",
             "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
           ],
-          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
-          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
         }
       ]
     }
