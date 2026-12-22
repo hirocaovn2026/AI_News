@@ -1,0 +1,1023 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T09:59:57.991201+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "d5cd22e2f45adcf8",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T08:12:46+00:00",
+          "read_minutes": 1,
+          "title_en": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "title_vi": "[EN-Source] What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "summary_en": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "summary_vi": "Bản tin từ Reuters: What is OpenAI's Skydive, and how does it let ChatGPT run your computer? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "81cf36418f6b864e",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TNmpfYXR4d0hFeHdPS2lXSVZxM2FlcDE0WmRrUGRfRWJwVXcwVDZrdEJNbnFwY0N2dVF3TThzRFBPaTlTdUFXVXF5OERjQ21NblhId3BEV2JsdFF4UTVmUy1pQ2RhSF9aczFqX2U4aUPSAXZBVV95cUxNNFNlSk5MVzVlTkFyT2c0dVRLQkVLbE83ZnJxLWc1RnRQbmZaLTY0ZFBvb3NYNGMweDloOWZJQnV0dFhIcnpqeUtwSl84LTlWZEpIUHp2MzBLc0JXSGtHTFFsWXpTWTBkeGRSd1RiY0pOQndPeWxR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T07:01:26+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "title_vi": "[EN-Source] Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "summary_en": "is willing to export more chips to China, Xinhua says CNBC",
+          "summary_vi": "Bản tin từ CNBC: is willing to export more chips to China, Xinhua says CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "is willing to export more chips to China, Xinhua says CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "44382a52b47a45e9",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T06:31:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Europeans willing to trade AI performance for national control, report shows",
+          "title_vi": "[EN-Source] Europeans willing to trade AI performance for national control, report shows",
+          "summary_en": "Europeans willing to trade AI performance for national control, report shows Reuters",
+          "summary_vi": "Bản tin từ Reuters: Europeans willing to trade AI performance for national control, report shows Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Europeans willing to trade AI performance for national control, report shows Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "98b60beb260732dc",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T05:50:35+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+          "title_vi": "[EN-Source] Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+          "summary_en": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters",
+          "summary_vi": "Bản tin từ Reuters: Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "dddfdff6e75599f2",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T05:36:24+00:00",
+          "read_minutes": 1,
+          "title_en": "Morning Bid: Santa rally? Don't think he got the memo",
+          "title_vi": "[EN-Source] Morning Bid: Santa rally? Don't think he got the memo",
+          "summary_en": "Morning Bid: Santa rally? Don't think he got the memo Reuters",
+          "summary_vi": "Bản tin từ Reuters: Morning Bid: Santa rally? Don't think he got the memo Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Morning Bid: Santa rally?",
+            "Don't think he got the memo Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "47fa1a2836878aa9",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
+          "published_at": "2026-12-15T21:45:14+00:00",
+          "read_minutes": 1,
+          "title_en": "Gemini’s computer use is now free on Mac",
+          "title_vi": "[EN-Source] Gemini’s computer use is now free on Mac",
+          "summary_en": "Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿ Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+          "summary_vi": "Bản tin từ The Verge AI: Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿ Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.",
+            "Posts from this author will be added to your daily email digest and your homepage feed.",
+            "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "a569bcfed910262d",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
+          "published_at": "2026-12-15T13:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Download: Teaching robots to move and the AI clone economy",
+          "title_vi": "[EN-Source] The Download: Teaching robots to move and the AI clone economy",
+          "summary_en": "AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough.",
+          "summary_vi": "Bản tin từ MIT Technology Review: AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "AI taught robots to think.",
+            "Now they need to learn to move.",
+            "—Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are great at planning, but they fail to…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "abc96f40f69049c7",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+          "published_at": "2026-12-15T21:09:49+00:00",
+          "read_minutes": 1,
+          "title_en": "The New York Times reaches AI licensing deal with Google",
+          "title_vi": "[EN-Source] The New York Times reaches AI licensing deal with Google",
+          "summary_en": "The deal will allow Google to use the NYT’s articles across its AI features. The deal will allow Google to use the NYT’s articles across its AI features. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: The deal will allow Google to use the NYT’s articles across its AI features. The deal will allow Google to use the NYT’s articles across its AI features. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The deal will allow Google to use the NYT’s articles across its AI features.",
+            "The deal will allow Google to use the NYT’s articles across its AI features.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "d7451892000a1e3f",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T04:13:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "title_vi": "[EN-Source] Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "summary_en": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC",
+          "summary_vi": "Bản tin từ CNBC: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "8c0126bee47b3478",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-15T19:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "AI is getting smarter — and better at hiding what it’s up to",
+          "title_vi": "[EN-Source] AI is getting smarter — and better at hiding what it’s up to",
+          "summary_en": "Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor.",
+            "Researchers at METR measured how well AI agents could conceal a side task from an AI safety monitor.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "3ffa82bebb43f99e",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip",
+          "published_at": "2026-12-16T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+          "title_vi": "[EN-Source] APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+          "summary_en": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: the Baby Eagle Nebula Explanation: From Baby Eagle to baby stars!",
+          "summary_vi": "Bản tin từ NASA Breaking News: APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: the Baby Eagle Nebula Explanation: From Baby Eagle to baby stars! (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "LBN 777: the Baby Eagle Nebula Explanation: From Baby Eagle to baby stars!"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "20511942a8546996",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
+          "published_at": "2026-12-16T05:01:00+00:00",
+          "read_minutes": 2,
+          "title_en": "Aqua Satellite Eyes Punjab Fires",
+          "title_vi": "[EN-Source] Aqua Satellite Eyes Punjab Fires",
+          "summary_en": "Earth Observatory Science Earth Observatory Aqua Satellite Eyes Punjab Fires Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’s the season when many farmers in Punjab and other states rush to burn off plant “stubble” after the rice harvest as they prepare to sow winter wheat.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Earth Observatory Science Earth Observatory Aqua Satellite Eyes Punjab Fires Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’s the season when many farmers in Punjab and other states rush to burn off plant “stubble” after the rice harvest as they prepare to sow winter wheat.",
+          "key_points_en": [
+            "Earth Observatory Science Earth Observatory Aqua Satellite Eyes Punjab Fires Earth Earth Observatory Image of the Day EO Explorer Topics All Topics…",
+            "That’s the season when many farmers in Punjab and other states rush to burn off plant “stubble” after the rice harvest as they prepare to sow winter…",
+            "The practice contributes to pollution surges that can push particulate matter concentrations well above the amount considered safe, affecting…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "dda371e4e26d4b52",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg?w=1536",
+          "published_at": "2026-12-16T00:30:35+00:00",
+          "read_minutes": 1,
+          "title_en": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+          "title_vi": "[EN-Source] Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+          "summary_en": "8 Min Read Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors Recipients of the JSC Intern Impact Award pose with their awards at NASA’s Johnson Space Center on Nov. From left are interns Issa Alkhoury, Christina Moreland, Ty Hatler, and LaDonna Reid. Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 8 Min Read Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors Recipients of the JSC Intern Impact Award pose with their awards at NASA’s Johnson Space Center on Nov. From left are interns Issa Alkhoury, Christina Moreland, Ty Hatler, and LaDonna Reid. Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "8 Min Read Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors Recipients of the JSC Intern Impact Award pose with their awards at…",
+            "From left are interns Issa Alkhoury, Christina Moreland, Ty Hatler, and LaDonna Reid.",
+            "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "48542de2ecdff169",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
+          "published_at": "2026-12-15T18:21:41+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+          "title_vi": "[EN-Source] NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+          "summary_en": "A SpaceX Dragon spacecraft backs away from the International Space Station during NASA’s most recent crewed port relocation on May 2, 2024. Credit: NASA Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+          "summary_vi": "Bản tin từ NASA Breaking News: A SpaceX Dragon spacecraft backs away from the International Space Station during NASA’s most recent crewed port relocation on May 2, 2024. Credit: NASA Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A SpaceX Dragon spacecraft backs away from the International Space Station during NASA’s most recent crewed port relocation on May 2, 2024.",
+            "Credit: NASA Editor’s note: This advisory was updated on Dec.",
+            "15, 2026, to correct the number of Dragon port relocations at the International Space Station."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "8084e782fbff08f7",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T09:41:15+00:00",
+          "read_minutes": 1,
+          "title_en": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
+          "title_vi": "[EN-Source] EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
+          "summary_en": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says Reuters",
+          "summary_vi": "Bản tin từ Reuters: EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "d70edb357578344a",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWRlNEZTNng0b3ZCTm9IbWwtRE1OLWc5MVcxSnY3dVNISlFWVy1FcnlpbUdkb0N2dnJZSGpFd2gzVjJHaW4yTU5BeUVVLUdXN2M3QmstOEViU0tMRWNnUl84dkpQZGpOeUh5X2NhMldIMzhscUJqMl96cUFDRERkVHVkcU44RGRPUnVhZGo5UDBvX1loMjlxakRGLWNHRDNl?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T09:15:54+00:00",
+          "read_minutes": 1,
+          "title_en": "Britain to make all households pay 150 pounds a year for BBC",
+          "title_vi": "[EN-Source] Britain to make all households pay 150 pounds a year for BBC",
+          "summary_en": "Britain to make all households pay 150 pounds a year for BBC Reuters",
+          "summary_vi": "Bản tin từ Reuters: Britain to make all households pay 150 pounds a year for BBC Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Britain to make all households pay 150 pounds a year for BBC Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "bc5c5e2c7ecda918",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T08:12:46+00:00",
+          "read_minutes": 1,
+          "title_en": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "title_vi": "[EN-Source] What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "summary_en": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "summary_vi": "Bản tin từ Reuters: What is OpenAI's Skydive, and how does it let ChatGPT run your computer? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "6e253bd4ef89ea21",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/eUojHP2y5Qd8ycHnxj8dsh-1920-80.png",
+          "published_at": "2026-12-15T22:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+          "title_vi": "[EN-Source] A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+          "summary_en": "Mars Odyssey is dead, but the hunt for potentially habitable spots on Mars with its data lives on. The long-running NASA mission, out of fuel , was shut down this month after 25 years of service at Mars. But its archive of images is vast.",
+          "summary_vi": "Bản tin từ Space.com: Mars Odyssey is dead, but the hunt for potentially habitable spots on Mars with its data lives on. The long-running NASA mission, out of fuel , was shut down this month after 25 years of service at Mars. But its archive of images is vast. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Mars Odyssey is dead, but the hunt for potentially habitable spots on Mars with its data lives on.",
+            "The long-running NASA mission, out of fuel , was shut down this month after 25 years of service at Mars.",
+            "But its archive of images is vast."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "a1047033932c897c",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T07:04:39+00:00",
+          "read_minutes": 1,
+          "title_en": "EXCLUSIVE: Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show",
+          "title_vi": "[EN-Source] EXCLUSIVE: Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show",
+          "summary_en": "EXCLUSIVE: Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show Reuters",
+          "summary_vi": "Bản tin từ Reuters: EXCLUSIVE: Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "EXCLUSIVE: Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        },
+        {
+          "id": "50c6ccba0a9d651f",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pa1VMOU1GX1FpbFRwU21FTTgtcDlBUDBwMFkzZzIybW5TTVdpV0J2bjcxMjVqSjFQNVo5d2lnRVpOV2tQYjRDcEhWTExGNFJGWDBhT0NJQ1R0M00?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T06:21:05+00:00",
+          "read_minutes": 1,
+          "title_en": "'Deepfake' among 100 new AI terms developed for BSL users",
+          "title_vi": "[EN-Source] 'Deepfake' among 100 new AI terms developed for BSL users",
+          "summary_en": "'Deepfake' among 100 new AI terms developed for BSL users BBC",
+          "summary_vi": "Bản tin từ BBC: 'Deepfake' among 100 new AI terms developed for BSL users BBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "'Deepfake' among 100 new AI terms developed for BSL users BBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ BBC."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "7a18cf4f05083c87",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+          "image_url": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
+          "published_at": "2026-12-16T05:00:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Why Europe’s protected areas are increasingly at risk of wildfire",
+          "title_vi": "[EN-Source] Why Europe’s protected areas are increasingly at risk of wildfire",
+          "summary_en": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more…",
+            "Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire…",
+            "That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "62cdc29006fecfa6",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+          "image_url": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
+          "published_at": "2026-12-16T05:00:29+00:00",
+          "read_minutes": 1,
+          "title_en": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+          "title_vi": "[EN-Source] Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+          "summary_en": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to…",
+            "Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts .",
+            "Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "a4fe6ebfac53cf13",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/12/corsia-will-cover-86_1-658x1024.png",
+          "published_at": "2026-12-15T17:10:28+00:00",
+          "read_minutes": 1,
+          "title_en": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+          "title_vi": "[EN-Source] Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+          "summary_en": "Print article Share China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029. The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move. But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is mandatory for the majority of nations, including China.",
+          "summary_vi": "Bản tin từ Carbon Brief: Print article Share China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029. The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move. But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is mandatory for the majority of nations, including China. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Print article Share China’s aviation regulator has announced that the country will participate in global efforts to offset international flight…",
+            "The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move.",
+            "But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+        },
+        {
+          "id": "d0ea0182550f1445",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+          "image_url": "https://i.guim.co.uk/img/media/dbb7c75c69105b223bd99aa13edb870d1b657827/734_0_4840_3872/master/4840.jpg?width=140&quality=85&auto=format&fit=max&s=07e02d109e9cc25304854b9a069fbbcb",
+          "published_at": "2026-12-15T18:40:27+00:00",
+          "read_minutes": 2,
+          "title_en": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+          "title_vi": "[EN-Source] SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+          "summary_en": "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood. Scotland’s economy and transport secretary, Stephen Flynn, said proposals from the UK government to cut the proportion of EVs that car companies had to sell from 80% to 53% by 2030 were “not credible”. He said Westminster had failed to provide any justification for the proposed cut and had also failed to gain support from the UK’s devolved governments before leaking the revised target to the media.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood. Scotland’s economy and transport secretary, Stephen Flynn, said proposals from the UK government to cut the proportion of EVs that car companies had to sell from 80% to 53% by 2030 were “not credible”. He said Westminster had failed to provide any justification for the proposed cut and had also failed to gain support from the UK’s devolved governments before leaking the revised target to the media.",
+          "key_points_en": [
+            "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effect Andy Burnham’s plans to cut the UK’s electric…",
+            "Scotland’s economy and transport secretary, Stephen Flynn, said proposals from the UK government to cut the proportion of EVs that car companies had…",
+            "He said Westminster had failed to provide any justification for the proposed cut and had also failed to gain support from the UK’s devolved…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "91d6858125be8ff3",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+          "image_url": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d",
+          "published_at": "2026-12-15T17:31:49+00:00",
+          "read_minutes": 1,
+          "title_en": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+          "title_vi": "[EN-Source] Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+          "summary_en": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been…",
+            "The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "d8d54385d1283518",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeThMcDBzY0EwYVFtdmZFSTNLbDRyazR4RWhpSTBkR1ZsZmdyMDM2TzFsV0UySzRTV1NMQnZjNmNHOUlxa19OZVZpTG5qRi1PYTVSaTB5SV80MUltMHJ6YXpBVU1FNHpNZ1FOX0NubmxjN1RKT29qdXZoa1dGY3M4alRzem5BZDVqazh4WGtwR1ZoVk5QNFpzUzhGeFp2MHhlSFI5NFplX2dIbVU2SGNhdU9meE41VUhwUml6ZndacjZzZEt6SU1z?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T03:07:25+00:00",
+          "read_minutes": 1,
+          "title_en": "Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says",
+          "title_vi": "[EN-Source] Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says",
+          "summary_en": "Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says Reuters",
+          "summary_vi": "Bản tin từ Reuters: Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "d79332a1ef70c39b",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+          "published_at": "2026-12-15T14:10:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+          "title_vi": "[EN-Source] Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+          "summary_en": "Domestic transport accounted for 19% of Wales' planet-heating emissions in 2024 Wales is on course to miss legally-binding targets to cut carbon emissions, the Welsh government has confirmed. A new plan projects reductions of 50.5% in planet-heating gases by 2030, against a target of 63%. The Plaid Cymru-led Welsh government wants to reach 100% - known as net zero - by 2040, ten years sooner than the current goal for Wales and the UK.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: Domestic transport accounted for 19% of Wales' planet-heating emissions in 2024 Wales is on course to miss legally-binding targets to cut carbon emissions, the Welsh government has confirmed. A new plan projects reductions of 50.5% in planet-heating gases by 2030, against a target of 63%. The Plaid Cymru-led Welsh government wants to reach 100% - known as net zero - by 2040, ten years sooner than the current goal for Wales and the UK. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Domestic transport accounted for 19% of Wales' planet-heating emissions in 2024 Wales is on course to miss legally-binding targets to cut carbon…",
+            "A new plan projects reductions of 50.5% in planet-heating gases by 2030, against a target of 63%.",
+            "The Plaid Cymru-led Welsh government wants to reach 100% - known as net zero - by 2040, ten years sooner than the current goal for Wales and the UK."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "2c1538ab03a4bfea",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94MG14NEFEcFlMSUpYQmpTeXF2bHNSaGYyQW8yWjMwUUNGTXM3eUZ0aUdkcmFRcGhoX2Z1VDBJUkkwcmF1eHBKdWk5NDZ6TE1EWDhwQ3Y0S2loYWhld3ZR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-15T14:55:24+00:00",
+          "read_minutes": 1,
+          "title_en": "Surface warming amplified by observed diurnal cycle change in tropical deep convection",
+          "title_vi": "[EN-Source] Surface warming amplified by observed diurnal cycle change in tropical deep convection",
+          "summary_en": "Surface warming amplified by observed diurnal cycle change in tropical deep convection Nature",
+          "summary_vi": "Bản tin từ Nature: Surface warming amplified by observed diurnal cycle change in tropical deep convection Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Surface warming amplified by observed diurnal cycle change in tropical deep convection Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "2dc354c174557479",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS2w1dFVzSlhvQmZRN2RGM1dCR2dscDJJOWlwU1ZJdmNmU2ZKSWtONGpxRUE0X3NjWjZkWXRqUm9TbDZ6LXhIQUdOem5Pd1lIc1lRRW5qOEZ3bm1tcy01dHdEbGVmaGdiRnZ0MTlLQVdrRThYWnd4bnVTVlc3WFRDWndkbVhobzBVSHFNejAzYmoxZVhNSlp0LWNzbkw0ZWdUblNkYl9yQlRMd2sxVXN2OTdZQzBzM0RKb3kwd2oyUUk1cHppWTJJcU5kRi1JZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-15T14:28:37+00:00",
+          "read_minutes": 1,
+          "title_en": "Brazil's Mombak fulfills McLaren carbon credit contract early, signs new sales",
+          "title_vi": "[EN-Source] Brazil's Mombak fulfills McLaren carbon credit contract early, signs new sales",
+          "summary_en": "Brazil's Mombak fulfills McLaren carbon credit contract early, signs new sales Reuters",
+          "summary_vi": "Bản tin từ Reuters: Brazil's Mombak fulfills McLaren carbon credit contract early, signs new sales Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Brazil's Mombak fulfills McLaren carbon credit contract early, signs new sales Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "47b077677bd2d86f",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczJXc0V6bHFFSHUweWdBcWpJQThacjZPc21NU2l1OFVYaWNneXZjWXJHRFVEeUdNb3RYVkUxRXpkbVBFc0lzR19OYzBvTUctSDh6YXFoNzQwT0dFN3FZUW1hcU5nb1RoQ0hUejM3Z3BlT3lCS0h1aFBKeGw1QUdWUWxGYVQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-15T13:30:00+00:00",
+          "read_minutes": 1,
+          "title_en": "We Can Pull Off Climate Solutions",
+          "title_vi": "[EN-Source] We Can Pull Off Climate Solutions",
+          "summary_en": "We Can Pull Off Climate Solutions Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: We Can Pull Off Climate Solutions Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "We Can Pull Off Climate Solutions Inside Climate News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "c6b71684755ce712",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T09:41:15+00:00",
+          "read_minutes": 1,
+          "title_en": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
+          "title_vi": "[EN-Source] EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
+          "summary_en": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says Reuters",
+          "summary_vi": "Bản tin từ Reuters: EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "5ef2ad7e2936b577",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T08:59:43+00:00",
+          "read_minutes": 1,
+          "title_en": "US envoys arrive in Belarus for second day of major prisoner swap",
+          "title_vi": "[EN-Source] US envoys arrive in Belarus for second day of major prisoner swap",
+          "summary_en": "US envoys arrive in Belarus for second day of major prisoner swap Reuters",
+          "summary_vi": "Bản tin từ Reuters: US envoys arrive in Belarus for second day of major prisoner swap Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "US envoys arrive in Belarus for second day of major prisoner swap Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "4d36bfc95312df06",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6c/live/f1524de0-f932-11f1-a177-cdd300155b36.jpg",
+          "published_at": "2026-12-16T09:49:23+00:00",
+          "read_minutes": 2,
+          "title_en": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "title_vi": "[EN-Source] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "summary_en": "Watch: Why Trump's G20 press conference remarks matter for Ukraine US President Donald Trump has defended his relationship with Russia's Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its allies over the war in Ukraine. Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while he thought Ukraine's President Volodymyr Zelensky did not. Leaders from 20 of the world's largest economies, alongside representatives from 16 guest nations, gathered for the summit to discuss a range of issues, including trade, energy and the battle over AI.",
+          "summary_vi": "Bản tin từ BBC World News: Watch: Why Trump's G20 press conference remarks matter for Ukraine US President Donald Trump has defended his relationship with Russia's Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its allies over the war in Ukraine. Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while he thought Ukraine's President Volodymyr Zelensky did not. Leaders from 20 of the world's largest economies, alongside representatives from 16 guest nations, gathered for the summit to discuss a range of issues, including trade, energy and the battle over AI.",
+          "key_points_en": [
+            "Watch: Why Trump's G20 press conference remarks matter for Ukraine US President Donald Trump has defended his relationship with Russia's Vladimir…",
+            "Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while he thought…",
+            "Leaders from 20 of the world's largest economies, alongside representatives from 16 guest nations, gathered for the summit to discuss a range of…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "b227c6a0c84026b8",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T06:53:20+00:00",
+          "read_minutes": 1,
+          "title_en": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+          "title_vi": "[EN-Source] Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+          "summary_en": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters",
+          "summary_vi": "Bản tin từ Reuters: Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "112c6587b8aa37a7",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T06:48:43+00:00",
+          "read_minutes": 1,
+          "title_en": "War-driven LNG squeeze drives up Asian coal power even as China uses less",
+          "title_vi": "[EN-Source] War-driven LNG squeeze drives up Asian coal power even as China uses less",
+          "summary_en": "War-driven LNG squeeze drives up Asian coal power even as China uses less Reuters",
+          "summary_vi": "Bản tin từ Reuters: War-driven LNG squeeze drives up Asian coal power even as China uses less Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "War-driven LNG squeeze drives up Asian coal power even as China uses less Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "c82c399e3228755a",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b223f8128780-1797406593_210dca-1797411585.jpg?resize=1200%2C630&quality=80",
+          "published_at": "2026-12-16T09:48:44+00:00",
+          "read_minutes": 1,
+          "title_en": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "title_vi": "[EN-Source] UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "summary_en": "Prime Minister Andy Burnham has promised a ‘robust’ response to the cyberattack, allegedly carried out by Russia. Prime Minister Andy Burnham said he is “almost certain” that a cyberattack on the United Kingdom’s energy sector in June was conducted by Russia. Burnham, who attended the G20 summit of world leaders in Miami this week, told reporters the UK would respond “robustly” to the cyberattack.",
+          "summary_vi": "Bản tin từ Al Jazeera: Prime Minister Andy Burnham has promised a ‘robust’ response to the cyberattack, allegedly carried out by Russia. Prime Minister Andy Burnham said he is “almost certain” that a cyberattack on the United Kingdom’s energy sector in June was conducted by Russia. Burnham, who attended the G20 summit of world leaders in Miami this week, told reporters the UK would respond “robustly” to the cyberattack. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Prime Minister Andy Burnham has promised a ‘robust’ response to the cyberattack, allegedly carried out by Russia.",
+            "Prime Minister Andy Burnham said he is “almost certain” that a cyberattack on the United Kingdom’s energy sector in June was conducted by Russia.",
+            "Burnham, who attended the G20 summit of world leaders in Miami this week, told reporters the UK would respond “robustly” to the cyberattack."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "c6870fab3fa579f2",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-05T145939Z_1416486545_RC2QHOAOK5VJ_RTRMADP_3_IRAN-CRISIS-RUSSIA-REZAEI-1797412770.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-16T09:43:27+00:00",
+          "read_minutes": 1,
+          "title_en": "Why have sanctions failed to make Iran and Russia back down?",
+          "title_vi": "[EN-Source] Why have sanctions failed to make Iran and Russia back down?",
+          "summary_en": "The United States sanctions list keeps growing, but its targets show little sign of backing down. The number of US restrictions imposed annually nearly quadrupled between 2017 and 2024. Washington is now intensifying its economic campaign against Iran, while Tehran insists it can withstand the pressure.",
+          "summary_vi": "Bản tin từ Al Jazeera: The United States sanctions list keeps growing, but its targets show little sign of backing down. The number of US restrictions imposed annually nearly quadrupled between 2017 and 2024. Washington is now intensifying its economic campaign against Iran, while Tehran insists it can withstand the pressure. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The United States sanctions list keeps growing, but its targets show little sign of backing down.",
+            "The number of US restrictions imposed annually nearly quadrupled between 2017 and 2024.",
+            "Washington is now intensifying its economic campaign against Iran, while Tehran insists it can withstand the pressure."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "0c021589e3a820a3",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A4316-copy-1797406138.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-16T09:26:09+00:00",
+          "read_minutes": 1,
+          "title_en": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+          "title_vi": "[EN-Source] Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+          "summary_en": "Israel controls the ever-expanding ‘Yellow Line’ where hundreds of Palestinians have gone missing. Gaza City, Gaza – Mohammed Joha is waiting for the day he can return to the place where his family was killed. He wants to search through the rubble for the remains of his parents and other relatives, whom he has been unable to bury until this day.",
+          "summary_vi": "Bản tin từ Al Jazeera: Israel controls the ever-expanding ‘Yellow Line’ where hundreds of Palestinians have gone missing. Gaza City, Gaza – Mohammed Joha is waiting for the day he can return to the place where his family was killed. He wants to search through the rubble for the remains of his parents and other relatives, whom he has been unable to bury until this day. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Israel controls the ever-expanding ‘Yellow Line’ where hundreds of Palestinians have gone missing.",
+            "Gaza City, Gaza – Mohammed Joha is waiting for the day he can return to the place where his family was killed.",
+            "He wants to search through the rubble for the remains of his parents and other relatives, whom he has been unable to bury until this day."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "89d46636416d1223",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b224e4fc73c-1797410383.jpg?resize=1200%2C630",
+          "published_at": "2026-12-16T09:11:53+00:00",
+          "read_minutes": 1,
+          "title_en": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "title_vi": "[EN-Source] Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "summary_en": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days. Russia has launched deadly overnight attacks on Ukraine even as a prisoner swap that is likely to be the biggest of the nearly five-year war gets under way. At least seven people were killed in Russian missile strikes on the capital, Kyiv, officials said on Wednesday, while another two were killed in the southeastern region of Dnipropetrovsk and neighbouring Zaporizhia.",
+          "summary_vi": "Bản tin từ Al Jazeera: Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days. Russia has launched deadly overnight attacks on Ukraine even as a prisoner swap that is likely to be the biggest of the nearly five-year war gets under way. At least seven people were killed in Russian missile strikes on the capital, Kyiv, officials said on Wednesday, while another two were killed in the southeastern region of Dnipropetrovsk and neighbouring Zaporizhia. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+            "Russia has launched deadly overnight attacks on Ukraine even as a prisoner swap that is likely to be the biggest of the nearly five-year war gets…",
+            "At least seven people were killed in Russian missile strikes on the capital, Kyiv, officials said on Wednesday, while another two were killed in the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "d5ffdf1203facd3f",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/549c/live/f0b6fa10-f8f7-11f1-8fc1-71aec3919f46.jpg",
+          "published_at": "2026-12-16T02:42:29+00:00",
+          "read_minutes": 1,
+          "title_en": "Why Trump's G20 press conference remarks matter for Ukraine",
+          "title_vi": "[EN-Source] Why Trump's G20 press conference remarks matter for Ukraine",
+          "summary_en": "The US President Donald Trump gave a news conference as the final day of the G20 in Florida drew to a close. Trump was asked about the Russia-Ukraine war, and his relationship with Russian President Vladimir Putin, and the mediation process to end the conflict. The BBC's Tom Bateman breaks down what he said, and why it matters.",
+          "summary_vi": "Bản tin từ BBC World News: The US President Donald Trump gave a news conference as the final day of the G20 in Florida drew to a close. Trump was asked about the Russia-Ukraine war, and his relationship with Russian President Vladimir Putin, and the mediation process to end the conflict. The BBC's Tom Bateman breaks down what he said, and why it matters. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The US President Donald Trump gave a news conference as the final day of the G20 in Florida drew to a close.",
+            "Trump was asked about the Russia-Ukraine war, and his relationship with Russian President Vladimir Putin, and the mediation process to end the…",
+            "The BBC's Tom Bateman breaks down what he said, and why it matters."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        }
+      ]
+    }
+  ]
+}

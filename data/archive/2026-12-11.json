@@ -1,0 +1,1075 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:51:11.708318+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 39,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Today's tech developments highlight rising geopolitical scrutiny over AI hardware, safety warnings from industry leaders, and new AI integrations across smart home devices and medical applications.",
+      "overview_vi": "Tin tức công nghệ hôm nay nổi bật với sự giám sát địa chính trị gia tăng đối với phần cứng AI, các cảnh báo an toàn từ những nhà lãnh đạo ngành, cùng các ứng dụng AI mới trên thiết bị gia đình và y tế.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "b5aacb9938dc8ba1",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+          "published_at": "2026-12-10T21:28:16+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia to Retain Ownership of AI Cloud Systems to Prevent Chip Smuggling",
+          "title_vi": "Nvidia sẽ giữ quyền sở hữu các hệ thống AI đám mây để ngăn chặn buôn lậu chip",
+          "summary_en": "Nvidia CEO Jensen Huang announced a new compliance strategy ahead of a closed-door House Intelligence Committee hearing. Under the plan, Nvidia will retain ownership of computer systems supplied to regional cloud providers to prevent unauthorized hardware diversion.\n\nThe policy directly targets loopholes that allowed unauthorized reselling, such as cases involving regional cloud partners like Megaspeed. By retaining ownership, Nvidia aims to ensure cloud providers cannot sell systems they do not own.",
+          "summary_vi": "CEO Nvidia Jensen Huang thông báo chiến lược tuân thủ mới trước phiên điều trần kín của Ủy ban Tình báo Hạ viện Mỹ. Theo kế hoạch, Nvidia sẽ giữ quyền sở hữu các hệ thống máy tính cung cấp cho các nhà cung cấp đám mây khu vực nhằm ngăn chặn vi phạm chuyển giao phần cứng.\n\nChính sách này nhắm trực tiếp vào các kẽ hở cho phép bán lại trái phép, chẳng hạn như các trường hợp liên quan đến đối tác Megaspeed. Bằng cách giữ quyền sở hữu, Nvidia muốn đảm bảo các nhà cung cấp đám mây không thể bán lại hệ thống mà họ không sở hữu.",
+          "key_points_en": [
+            "Nvidia will retain ownership of AI cloud systems supplied to regional partners to stop chip smuggling.",
+            "Jensen Huang prepared testimony for a closed-door House Intelligence Committee hearing.",
+            "The policy targets compliance gaps highlighted by regional cloud providers like Megaspeed."
+          ],
+          "key_points_vi": [
+            "Nvidia sẽ giữ quyền sở hữu các hệ thống đám mây AI cung cấp cho đối tác khu vực để chặn buôn lậu chip.",
+            "Jensen Huang chuẩn bị điều trần trước phiên họp kín của Ủy ban Tình báo Hạ viện Mỹ.",
+            "Chính sách nhắm vào kẽ hở tuân thủ liên quan đến các nhà cung cấp đám mây như Megaspeed."
+          ],
+          "why_it_matters_en": "Nvidia is altering its global hardware distribution strategy to comply with strict US export controls and prevent illicit chip diversions.",
+          "why_it_matters_vi": "Nvidia đang thay đổi chiến lược phân phối phần cứng toàn cầu để tuân thủ kiểm soát xuất khẩu của Mỹ và ngăn chặn chuyển giao chip trái phép."
+        },
+        {
+          "id": "e42e73129f1195be",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T09:27:03+00:00",
+          "read_minutes": 1,
+          "title_en": "OpenAI Sets Up First Mainland China Subsidiary",
+          "title_vi": "OpenAI thành lập công ty con đầu tiên tại Trung Quốc đại lục",
+          "summary_en": "OpenAI has officially established its first subsidiary in mainland China. The strategic move marks a notable landmark in the artificial intelligence leader's ongoing global expansion efforts.\n\nWhile specific details regarding its local operational scope remain limited, establishing a physical legal entity in China highlights the company's commitment to navigating key international markets in Asia.",
+          "summary_vi": "OpenAI đã chính thức thành lập công ty con đầu tiên tại Trung Quốc đại lục. Động thái chiến lược này đánh dấu cột mốc đáng chú ý trong nỗ lực mở rộng quy mô toàn cầu của nhà phát triển AI này.\n\nDù chi tiết về phạm vi hoạt động tại địa phương vẫn chưa được công bố đầy đủ, việc hiện diện pháp lý tại Trung Quốc cho thấy cam kết của công ty trong việc tiếp cận các thị trường quốc tế trọng điểm tại Châu Á.",
+          "key_points_en": [
+            "OpenAI has established its first official subsidiary in mainland China.",
+            "The move marks a key milestone in the AI company's global expansion.",
+            "Local operational scope details remain limited amid regional market entry."
+          ],
+          "key_points_vi": [
+            "OpenAI đã thành lập công ty con chính thức đầu tiên tại Trung Quốc đại lục.",
+            "Động thái đánh dấu cột mốc quan trọng trong quá trình mở rộng toàn cầu của hãng AI.",
+            "Thông tin chi tiết về phạm vi hoạt động tại địa phương hiện vẫn chưa được hé lộ."
+          ],
+          "why_it_matters_en": "OpenAI's official entry into mainland China highlights the strategic importance of navigating complex Asian markets.",
+          "why_it_matters_vi": "Việc OpenAI chính thức bước vào Trung Quốc đại lục cho thấy tầm quan trọng chiến lược của việc tiếp cận các thị trường Châu Á phức tạp."
+        },
+        {
+          "id": "beadcda03fcaefd9",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T10:26:04+00:00",
+          "read_minutes": 1,
+          "title_en": "Anthropic Elevates Catastrophic AI Risk Rating, CEO Criticizes Tech Leaders",
+          "title_vi": "Anthropic nâng mức cảnh báo rủi ro AI thảm họa, CEO chỉ trích giới lãnh đạo công nghệ",
+          "summary_en": "AI safety startup Anthropic has officially raised its internal assessment regarding catastrophic risks posed by advanced artificial intelligence models. The adjustment underscores growing internal concerns over fast-evolving AI capabilities.\n\nAlongside the risk re-evaluation, Anthropic's Chief Executive Officer publicly criticized rival technology leaders for prioritizing rapid commercial product releases over essential safety safeguards.",
+          "summary_vi": "Công ty khởi nghiệp an toàn AI Anthropic đã chính thức nâng mức đánh giá nội bộ về rủi ro thảm họa do các mô hình trí tuệ nhân tạo tiên tiến gây ra. Sự điều chỉnh này nhấn mạnh lo ngại ngày càng tăng về năng lực AI phát triển nhanh chóng.\n\nCùng với việc đánh giá lại rủi ro, Giám đốc điều hành của Anthropic đã công khai chỉ trích các lãnh đạo công nghệ đối thủ vì ưu tiên ra mắt sản phẩm nhanh hơn là áp dụng các biện pháp an toàn.",
+          "key_points_en": [
+            "Anthropic raised its internal risk classification regarding catastrophic AI threats.",
+            "CEO criticized competing tech leaders for prioritizing fast deployment over safety.",
+            "The move highlights mounting concern over rapidly escalating model capabilities."
+          ],
+          "key_points_vi": [
+            "Anthropic nâng mức phân loại rủi ro nội bộ đối với các mối đe dọa AI thảm họa.",
+            "CEO chỉ trích các lãnh đạo công nghệ đối thủ vì ưu tiên triển khai nhanh hơn an toàn.",
+            "Động thái thể hiện lo ngại gia tăng khi năng lực của các mô hình AI leo thang nhanh chóng."
+          ],
+          "why_it_matters_en": "Rising risk assessments signal growing tension between rapid commercial AI deployment and safety governance.",
+          "why_it_matters_vi": "Việc nâng mức đánh giá rủi ro cho thấy căng thẳng ngày càng tăng giữa triển khai thương mại AI nhanh chóng và quản trị an toàn."
+        },
+        {
+          "id": "a240b971c7fbcdd5",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-12-10T19:29:32+00:00",
+          "read_minutes": 1,
+          "title_en": "Google Launches Gemini Transcribe AI Models Directly Inside App",
+          "title_vi": "Google ra mắt các mô hình AI Gemini Transcribe trực tiếp trên ứng dụng",
+          "summary_en": "Google is releasing two new AI models dedicated to audio transcription, named Gemini Transcribe 1 and Gemini Transcribe Live 1, integrated directly into the Gemini app. Gemini Transcribe 1 can process audio recordings lasting up to eight hours.\n\nThe new models deliver higher overall accuracy and permit users to input up to 1,000 custom terms. Gemini Transcribe Live 1 is engineered specifically for real-time streaming transcription tasks.",
+          "summary_vi": "Google ra mắt hai mô hình AI mới chuyên về chuyển đổi âm thanh thành văn bản có tên Gemini Transcribe 1 và Gemini Transcribe Live 1, tích hợp trực tiếp vào ứng dụng Gemini. Gemini Transcribe 1 có thể xử lý các bản ghi âm dài tới tám giờ.\n\nCác mô hình mới mang lại độ chính xác cao hơn và cho phép người dùng thêm tối đa 1.000 thuật ngữ tùy chỉnh. Trong khi đó, Gemini Transcribe Live 1 được thiết kế riêng cho tác vụ ghi âm phát trực tiếp.",
+          "key_points_en": [
+            "Google launched Gemini Transcribe 1 and Live 1 models inside the Gemini app.",
+            "Gemini Transcribe 1 can process long audio files lasting up to eight hours.",
+            "Users can add up to 1,000 custom terms for improved transcription accuracy."
+          ],
+          "key_points_vi": [
+            "Google ra mắt mô hình Gemini Transcribe 1 và Live 1 ngay trong ứng dụng Gemini.",
+            "Gemini Transcribe 1 có thể xử lý các tệp âm thanh kéo dài tới tám giờ.",
+            "Người dùng có thể thêm tới 1.000 thuật ngữ tùy chỉnh để tăng độ chính xác."
+          ],
+          "why_it_matters_en": "Native long-form and real-time audio transcription in consumer AI apps increases productivity for power users.",
+          "why_it_matters_vi": "Tính năng chuyển âm thành văn bản thời gian thực và thời lượng dài trên ứng dụng AI giúp nâng cao năng suất cho người dùng."
+        },
+        {
+          "id": "1bc018e2cfba8a4c",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+          "published_at": "2026-12-10T21:59:56+00:00",
+          "read_minutes": 1,
+          "title_en": "Apple HomeView Update Enables Third-Party AI Assistants Like ChatGPT and Claude",
+          "title_vi": "Cập nhật Apple HomeView hỗ trợ các trợ lý AI bên thứ ba như ChatGPT và Claude",
+          "summary_en": "Apple has released HomeView Software Version 27.3, marking the first major software update for its smart display. The update allows users to interact directly with third-party AI chatbots including ChatGPT, Gemini, and Claude.\n\nIn addition to integrating external conversational AI models, the new system update includes a Soundscapes application that provides soothing audio playback for home environments.",
+          "summary_vi": "Apple đã phát hành phiên bản phần mềm HomeView Version 27.3, đánh dấu bản cập nhật lớn đầu tiên cho màn hình thông minh. Bản cập nhật cho phép người dùng tương tác trực tiếp với các chatbot AI bên thứ ba bao gồm ChatGPT, Gemini và Claude.\n\nBên cạnh việc tích hợp các mô hình AI hội thoại bên ngoài, bản cập nhật hệ thống mới còn bao gồm ứng dụng Soundscapes cung cấp các âm thanh thư giãn cho gia đình.",
+          "key_points_en": [
+            "Apple released HomeView Software Version 27.3 for its smart display.",
+            "Users can now chat with third-party AI assistants like ChatGPT, Gemini, and Claude.",
+            "Update also includes the Soundscapes app for soothing audio playback."
+          ],
+          "key_points_vi": [
+            "Apple phát hành bản cập nhật phần mềm HomeView Version 27.3 cho màn hình thông minh.",
+            "Người dùng hiện có thể trò chuyện với chatbot AI bên thứ ba như ChatGPT, Gemini và Claude.",
+            "Bản cập nhật cũng bao gồm ứng dụng Soundscapes để phát âm thanh thư giãn."
+          ],
+          "why_it_matters_en": "Apple opening its hardware ecosystem to rival AI assistants reflects a multi-model shift in smart home hardware.",
+          "why_it_matters_vi": "Việc Apple mở hệ sinh thái phần cứng cho các trợ lý AI đối thủ phản ánh xu hướng đa mô hình trên thiết bị nhà thông minh."
+        },
+        {
+          "id": "09a2fd3d27729258",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
+          "published_at": "2026-12-11T09:07:13+00:00",
+          "read_minutes": 1,
+          "title_en": "Chamberlain Revises AI Data Policy After Backlash Over Home Video Training",
+          "title_vi": "Chamberlain sửa chính sách dữ liệu AI sau làn sóng phản đối về video gia đình",
+          "summary_en": "Garage door opener manufacturer Chamberlain has agreed to change its MyQ Terms of Service following user outcry. The company previously granted itself broad licensing to utilize user data, including home camera videos, for AI training purposes.\n\nUnder the updated policy effective for MyQ and Liftmaster devices, Chamberlain will explicitly ask permission before utilizing home video footage to train artificial intelligence models.",
+          "summary_vi": "Nhà sản xuất thiết bị mở cửa gara Chamberlain đã đồng ý thay đổi Điều khoản dịch vụ MyQ sau phản đối từ người dùng. Công ty trước đó tự cấp quyền rộng rãi để dùng dữ liệu người dùng, gồm video camera gia đình, cho mục đích luyện AI.\n\nTheo chính sách cập nhật áp dụng cho thiết bị MyQ và Liftmaster, Chamberlain sẽ xin phép rõ ràng trước khi sử dụng video quay tại nhà để huấn luyện mô hình AI.",
+          "key_points_en": [
+            "Chamberlain updated MyQ Terms of Service following widespread user backlash.",
+            "The company will now ask permission before training AI on home video footage.",
+            "Updated terms cover smart openers and cameras under MyQ and Liftmaster brands."
+          ],
+          "key_points_vi": [
+            "Chamberlain cập nhật Điều khoản dịch vụ MyQ sau sự phản đối rộng rãi từ người dùng.",
+            "Công ty hiện sẽ xin phép trước khi huấn luyện AI trên video ghi tại gia đình.",
+            "Điều khoản cập nhật áp dụng cho các thiết bị mở cửa và camera MyQ và Liftmaster."
+          ],
+          "why_it_matters_en": "Consumer pushback is forcing smart home hardware manufacturers to prioritize explicit user consent for AI data training.",
+          "why_it_matters_vi": "Sự phản ứng của người tiêu dùng buộc các nhà sản xuất phần cứng nhà thông minh phải xin phép rõ ràng khi dùng dữ liệu luyện AI."
+        },
+        {
+          "id": "0dab8f41c8e317c6",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "Ars Technica",
+          "source_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+          "published_at": "2026-12-10T21:02:53+00:00",
+          "read_minutes": 1,
+          "title_en": "Critical Windows Flaw NemesIIS Faces Mass Exploitation by Multiple Hacker Groups",
+          "title_vi": "Lỗ hổng Windows nghiêm trọng NemesIIS bị hàng loạt nhóm hacker khai thác",
+          "summary_en": "Dozens of cyber adversaries are actively exploiting a critical vulnerability in Microsoft Windows, tracked as CVE-2026-142748 or NemesIIS. Attackers are using the flaw to breach cloud infrastructure, steal credentials, and deploy cryptominers and malware.\n\nThe security flaw impacts Microsoft IIS ASP.NET within the .NET Framework, present in virtually all Windows versions. Microsoft patched the flaw during its monthly update cycle.",
+          "summary_vi": "Hàng loạt nhóm tin tặc đang tích cực khai thác một lỗ hổng bảo mật nghiêm trọng trên Microsoft Windows, mã hiệu CVE-2026-142748 hay NemesIIS. Kẻ tấn công dùng lỗi này để xâm nhập hạ tầng đám mây, lấy cắp thông tin và cài phần mềm độc hại.\n\nLỗi bảo mật ảnh hưởng đến Microsoft IIS ASP.NET thuộc .NET Framework, có mặt trên hầu hết phiên bản Windows. Microsoft đã tung bản vá trong đợt cập nhật hàng tháng.",
+          "key_points_en": [
+            "Critical flaw CVE-2026-142748 (NemesIIS) is under active mass exploitation.",
+            "Vulnerability affects Microsoft IIS ASP.NET across nearly all Windows versions.",
+            "Hackers are stealing credentials and deploying malware and cryptominers."
+          ],
+          "key_points_vi": [
+            "Lỗ hổng nghiêm trọng CVE-2026-142748 (NemesIIS) đang bị khai thác diện rộng.",
+            "Lỗ hổng ảnh hưởng đến Microsoft IIS ASP.NET trên hầu hết các phiên bản Windows.",
+            "Hacker đang đánh cắp thông tin đăng nhập và cài đặt phần mềm độc hại."
+          ],
+          "why_it_matters_en": "Active mass exploitation of core Windows frameworks threatens enterprise cloud environments and requires immediate patching.",
+          "why_it_matters_vi": "Khai thác diện rộng các khung hệ điều hành Windows đe dọa hạ tầng đám mây doanh nghiệp và đòi hỏi vá lỗi khẩn cấp."
+        },
+        {
+          "id": "c5e78952b7c8db81",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+          "published_at": "2026-12-11T10:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "AI Tools Rapidly Infiltrate IVF and Medical Fertility Treatments",
+          "title_vi": "Các công cụ AI thâm nhập mạnh mẽ vào thụ tinh trong ống nghiệm IVF",
+          "summary_en": "Medical professionals are increasingly adopting artificial intelligence and automation tools across reproductive health and in vitro fertilization (IVF). Applications include screening sperm, analyzing eggs, aiding fertilization, and personalizing treatments.\n\nProponents hope that AI technology will lower IVF costs and improve overall success rates, though scientists are still studying whether these automated methods consistently improve live birth outcomes.",
+          "summary_vi": "Các chuyên gia y tế đang tăng cường áp dụng trí tuệ nhân tạo và tự động hóa trong lĩnh vực sức khỏe sinh sản và thụ tinh trong ống nghiệm (IVF). Các ứng dụng bao gồm sàng lọc tinh trùng, phân tích trứng và cá nhân hóa điều trị.\n\nNhững người ủng hộ hy vọng công nghệ AI sẽ giảm chi phí và nâng cao tỷ lệ thành công của IVF, dù các nhà khoa học vẫn đang nghiên cứu xem các phương pháp tự động có cải thiện hiệu quả thực tế hay không.",
+          "key_points_en": [
+            "AI tools are being adopted in IVF to screen sperm, analyze eggs, and personalize care.",
+            "Startups are attempting to automate almost the entire IVF process.",
+            "Proponents hope AI will lower costs and increase success rates for fertility treatments."
+          ],
+          "key_points_vi": [
+            "Công cụ AI được ứng dụng trong IVF để sàng lọc tinh trùng, phân tích trứng và cá nhân hóa.",
+            "Các công ty đang nỗ lực tự động hóa gần như toàn bộ quy trình IVF.",
+            "Những người ủng hộ hy vọng AI giúp giảm chi phí và tăng tỷ lệ thành công cho điều trị hiếm muộn."
+          ],
+          "why_it_matters_en": "Integrating AI into reproductive medicine offers potential cost reductions and access improvements for specialized healthcare.",
+          "why_it_matters_vi": "Tích hợp AI vào y học sinh sản mở ra tiềm năng giảm chi phí và tăng khả năng tiếp cận dịch vụ y tế chuyên sâu."
+        },
+        {
+          "id": "e10a77fa72f6f5fc",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TklQYXBMdlZIVUUtMEs3T3hKSjJrVkxFVWo2QUlramtDWU52UmctVDlVQWx6dkF3R3FTMWlyQUhhb1Fwcy1IQ0VqY3pPN2ZPdVFJQVpQX24xWGNTZnJCdmFPSk96VVFVOV81NU9BMWJQZk15UlZF0gF8QVVfeXFMT3lkaVUweHFONVM4SlZoS3NZVVBmLWpPUmo4aHI0VWNxT3Q2dnl5MkhXUGdUdGZISFUwMHFYZmVaUDJGaWhxY016Zno0cDlCWE1lR1dGeDZ5dzlkVkJta0hVRWNRSmJCLUkzTGNRRGRzNmFtSW8wRHFBQ3dyNA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T11:34:51+00:00",
+          "read_minutes": 1,
+          "title_en": "Bill Gates Warns AI Proliferation Will Lead to Weekly Cyberattacks",
+          "title_vi": "Bill Gates cảnh báo sự phát triển AI sẽ dẫn đến các cuộc tấn công mạng hàng tuần",
+          "summary_en": "Technology pioneer Bill Gates has warned that cyberattacks will soon occur on a weekly basis as artificial intelligence technology rapidly proliferates globally.\n\nSpeaking on cybersecurity trends, Gates emphasized that while AI provides valuable capabilities, it simultaneously equips malicious actors with automated tools to target digital infrastructure and institutional defenses.",
+          "summary_vi": "Nhà sáng lập công nghệ Bill Gates đã đưa ra cảnh báo rằng các cuộc tấn công mạng sẽ sớm diễn ra hàng tuần khi công nghệ trí tuệ nhân tạo tiếp tục bùng nổ trên toàn cầu.\n\nPhát biểu về xu hướng an ninh mạng, Gates nhấn mạnh rằng dù AI mang lại năng lực hữu ích, nó cũng đồng thời cung cấp cho kẻ xấu các công cụ tự động để tấn công hạ tầng kỹ thuật số.",
+          "key_points_en": [
+            "Bill Gates predicts cyberattacks will occur weekly as AI technology proliferates.",
+            "Advanced AI tools empower cybercriminals to exploit digital infrastructure.",
+            "The warning underscores escalating cybersecurity threats in the AI era."
+          ],
+          "key_points_vi": [
+            "Bill Gates dự báo các cuộc tấn công mạng sẽ diễn ra hàng tuần khi AI phổ biến.",
+            "Công cụ AI tiên tiến tiếp sức cho tội phạm mạng khai thác hạ tầng kỹ thuật số.",
+            "Cảnh báo nhấn mạnh các mối đe dọa an ninh mạng đang leo thang trong kỷ nguyên AI."
+          ],
+          "why_it_matters_en": "Warnings from industry leaders highlight the urgent need for enhanced defensive security measures as AI tools become widespread.",
+          "why_it_matters_vi": "Cảnh báo từ các nhà lãnh đạo ngành nhấn mạnh nhu cầu cấp thiết về phòng thủ an ninh mạng khi công cụ AI ngày càng phổ biến."
+        },
+        {
+          "id": "f1839ccd6652864b",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2025/03/mittechreview_scamcompounds_final_opener2.jpg?w=840",
+          "published_at": "2026-12-10T13:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Report Re-Evaluates Landmark AI Doomsday Forecast and Future Risks",
+          "title_vi": "Báo cáo đánh giá lại dự báo thảm họa AI năm 2027 và các rủi ro tương lai",
+          "summary_en": "Researchers have re-examined the influential 'AI 2027' forecast report released by the AI Futures Project. The retrospective assesses the report's predictions regarding AI progress in coding, bioweapons, and robotics.\n\nThe original report outlines two future outcomes: a carefully managed technological utopia or an uncontrolled development race in which misaligned superintelligence poses existential risk.",
+          "summary_vi": "Các nhà nghiên cứu đã xem xét lại báo cáo dự báo 'AI 2027' do Dự án AI Futures công bố. Bản đánh giá nhìn lại các dự đoán về tiến bộ của AI trong lĩnh vực lập trình, vũ khí sinh học và robot.\n\nBáo cáo ban đầu vạch ra hai viễn cảnh tương lai: một thế giới không tưởng được quản lý cẩn thận hoặc một cuộc đua phát triển mất kiểm soát khiến siêu trí tuệ đe dọa sự tồn vong của nhân loại.",
+          "key_points_en": [
+            "Researchers reviewed the 'AI 2027' forecast report on future AI capabilities.",
+            "The report evaluated predictions spanning coding, bioweapons, and robotics.",
+            "Scenarios contrast a managed tech utopia against an unaligned AI doom outcome."
+          ],
+          "key_points_vi": [
+            "Các nhà nghiên cứu xem xét lại báo cáo dự báo 'AI 2027' về năng lực AI tương lai.",
+            "Báo cáo đánh giá các dự đoán về lập trình, vũ khí sinh học và robot.",
+            "Các kịch bản đối lập giữa một thế giới được quản lý và nguy cơ thảm họa do AI."
+          ],
+          "why_it_matters_en": "Tracking long-term AI capability forecasts helps policymakers measure actual technical progress against theoretical existential risks.",
+          "why_it_matters_vi": "Theo dõi các dự báo năng lực AI dài hạn giúp các nhà hoạch định chính sách đối chiếu tiến bộ thực tế với các rủi ro lý thuyết."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Today's space science briefing highlights breakthroughs in deep-space observational astronomy alongside major commercial satellite launch contracts. From galaxy evolution puzzles captured by space telescopes to expanding orbital launch capabilities, humanity's reach into space continues to accelerate.",
+      "overview_vi": "Bản tin khoa học vũ trụ hôm nay nổi bật với các phát hiện về thiên văn học quan sát vũ trụ sâu cùng các hợp đồng phóng vệ tinh thương mại lớn. Từ những ẩn số về sự tiến hóa thiên hà đến mở rộng năng lực phóng vệ tinh, hành trình chinh phục không gian của nhân loại đang gia tăng tốc độ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "b237874327208ac5",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/4RZsexBMCmheS8VNsdppGd-1920-80.png",
+          "published_at": "2026-12-10T22:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "ALMA and Webb Telescope Deepen Mystery of Distant 'Dead' Galaxy",
+          "title_vi": "Kính thiên văn ALMA và Webb làm sâu sắc thêm ẩn số về thiên hà 'chết' xa xôi",
+          "summary_en": "Astronomers investigating the distant galaxy RUBIES-UDS-QG-z7 have encountered a major cosmic puzzle. Discovered by the James Webb Space Telescope in 2024, the galaxy ceased star formation roughly 700 million years after the Big Bang, earning it the designation of a dead galaxy.\n\nNew follow-up observations from the Atacama Large Millimeter/submillimeter Array revealed a massive reservoir of gas inside the galaxy. Because interstellar gas is the essential building block for new stars, scientists are searching for why star formation shut down despite abundant materials.",
+          "summary_vi": "Các nhà thiên văn học khi nghiên cứu thiên hà xa xôi RUBIES-UDS-QG-z7 đã gặp phải một ẩn số vũ trụ lớn. Được kính thiên văn James Webb phát hiện vào năm 2024, thiên hà này đã ngừng hình thành sao khoảng 700 triệu năm sau Vụ Nổ Lớn, nên được coi là một thiên hà đã chết.\n\nTuy nhiên, các quan sát tiếp theo từ kính thiên văn ALMA lại phát hiện một lượng khí dồi dào bên trong thiên hà. Vì khí liên sao là nguyên liệu cốt lõi để tạo ra các ngôi sao mới, các nhà khoa học đang phải tìm hiểu lý do tại sao quá trình tạo sao lại dừng lại dù nguyên liệu vẫn còn rất nhiều.",
+          "key_points_en": [
+            "Webb discovered galaxy RUBIES-UDS-QG-z7 as it appeared 700 million years after the Big Bang.",
+            "ALMA observations revealed deep gas reservoirs despite the galaxy ceasing star formation early.",
+            "Findings challenge existing theoretical models regarding how early galaxies shut down star creation."
+          ],
+          "key_points_vi": [
+            "Kính Webb phát hiện thiên hà RUBIES-UDS-QG-z7 ở thời điểm 700 triệu năm sau Vụ Nổ Lớn.",
+            "Quan sát từ ALMA cho thấy lượng khí dồi dào dù thiên hà đã sớm ngừng tạo ra sao mới.",
+            "Phát hiện này thách thức các mô hình lý thuyết hiện tại về cách thiên hà cổ đại ngừng sinh sao."
+          ],
+          "why_it_matters_en": "Understanding why early galaxies stop forming stars despite having abundant gas helps refine models of how our universe evolved.",
+          "why_it_matters_vi": "Hiểu được lý do các thiên hà cổ đại ngừng tạo sao dù còn nhiều khí giúp hoàn thiện các mô hình về sự tiến hóa của vũ trụ."
+        },
+        {
+          "id": "b3b61795adcb89bd",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&h=1320&fit=clip",
+          "published_at": "2026-12-11T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Roman Space Telescope Captures Cosmic Violence in Galaxy Collision NGC 1316",
+          "title_vi": "Kính thiên văn Roman ghi lại va chạm thiên hà nảy lửa NGC 1316",
+          "summary_en": "NASA's Nancy Grace Roman Space Telescope has captured detailed observations of NGC 1316, a massive lenticular galaxy situated approximately 60 million light-years away in the southern constellation Fornax.\n\nAstronomers suspect this gigantic galactic structure is actively colliding with its smaller neighbor, NGC 1317. The high-resolution imagery provides unprecedented detail into cosmic collisions, offering fresh insights into how giant galaxies grow and interact through gravitational mergers.",
+          "summary_vi": "Kính thiên văn không gian Nancy Grace Roman của NASA đã ghi lại hình ảnh chi tiết về NGC 1316, một thiên hà hình thấu kính khổng lồ nằm cách Trái Đất khoảng 60 triệu năm ánh sáng trong chòm sao Thiên Lô.\n\nCác nhà thiên văn học nghi ngờ cấu trúc thiên hà khổng lồ này đang va chạm mạnh mẽ với thiên hà láng giềng nhỏ hơn là NGC 1317. Hình ảnh độ phân giải cao cung cấp chi tiết chưa từng có về các vụ va chạm vũ trụ, mang lại góc nhìn mới về sự phát triển của thiên hà.",
+          "key_points_en": [
+            "NGC 1316 is a giant lenticular galaxy located 60 million light-years away in Fornax.",
+            "Nancy Grace Roman Space Telescope captured exquisite detail of the galactic structure.",
+            "The observations help scientists study cosmic mergers between large and small galaxies."
+          ],
+          "key_points_vi": [
+            "NGC 1316 là thiên hà hình thấu kính khổng lồ cách Trái Đất 60 triệu năm ánh sáng.",
+            "Kính thiên văn Nancy Grace Roman ghi lại chi tiết sắc nét về cấu trúc thiên hà này.",
+            "Các quan sát giúp nghiên cứu hiện tượng sáp nhập và va chạm giữa các thiên hà trong vũ trụ."
+          ],
+          "why_it_matters_en": "Studying galactic mergers allows scientists to reconstruct the dynamic history of cosmic structures across billions of years.",
+          "why_it_matters_vi": "Nghiên cứu sự sáp nhập thiên hà giúp các nhà khoa học dựng lại lịch sử biến động của các cấu trúc vũ trụ qua hàng tỷ năm."
+        },
+        {
+          "id": "c48e7e729c663c3f",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/Vf2PVEcpPouviXYvB7zRqc-1920-80.jpg",
+          "published_at": "2026-12-11T11:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "How Scientists Transform Raw Data into Roman Space Telescope's 10-Billion-Pixel Imagery",
+          "title_vi": "Cách các nhà khoa học biến dữ liệu thô thành bức ảnh 10 tỷ điểm ảnh của Kính Roman",
+          "summary_en": "Processing data from NASA's Nancy Grace Roman Space Telescope involves translating vast amounts of invisible space radiation into vivid 10-billion-pixel visual images.\n\nScientists at Caltech's IPAC process incoming photons using color-translation techniques because space telescopes detect wavelengths beyond human perception. These complex processing pipelines allow astronomers and the public to visualize sprawling cosmic landscapes with exceptional clarity.",
+          "summary_vi": "Xử lý dữ liệu từ kính thiên văn Nancy Grace Roman của NASA đòi hỏi phải chuyển đổi lượng dữ liệu bức xạ không gian khổng lồ thành các bức ảnh hiển thị 10 tỷ điểm ảnh rực rỡ.\n\nCác nhà khoa học tại viện IPAC thuộc Caltech xử lý các photon thu được bằng kỹ thuật dịch mã màu vì kính thiên văn ghi nhận bước sóng vượt khả năng nhìn của con người. Quy trình xử lý phức tạp này giúp công chúng và giới khoa học quan sát hình ảnh vũ trụ sắc nét.",
+          "key_points_en": [
+            "Roman Space Telescope produces sprawling cosmic images up to 10 billion pixels in size.",
+            "Caltech scientists translate non-visible light wavelengths into clear visual photographs.",
+            "Specialized processing bridges raw photon data and scientifically accurate space imagery."
+          ],
+          "key_points_vi": [
+            "Kính thiên văn Roman tạo ra các bức ảnh vũ trụ rộng lớn lên tới 10 tỷ điểm ảnh.",
+            "Các nhà khoa học Caltech chuyển đổi các bước sóng ánh sáng vô hình thành ảnh chụp rõ nét.",
+            "Quy trình xử lý chuyên biệt giúp biến dữ liệu photon thô thành hình ảnh vũ trụ chính xác."
+          ],
+          "why_it_matters_en": "Advanced visualization techniques allow researchers and the public to analyze complex astronomical data captured beyond the visible spectrum.",
+          "why_it_matters_vi": "Kỹ thuật trực quan hóa tiên tiến giúp các nhà nghiên cứu và công chúng phân tích dữ liệu thiên văn phức tạp nằm ngoài phổ ánh sáng nhìn thấy."
+        },
+        {
+          "id": "8b5ef3efb84dcc8d",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg?w=1280",
+          "published_at": "2026-12-10T16:30:00+00:00",
+          "read_minutes": 1,
+          "title_en": "ISS Experiments Advance In-Space Manufacturing and Welding for Moon and Mars Missions",
+          "title_vi": "Thí nghiệm trên ISS thúc đẩy công nghệ chế tạo và hàn ngoài không gian cho Mặt Trăng và Sao Hỏa",
+          "summary_en": "Recent scientific payloads delivered by Northrop Grumman CRS-25 to the International Space Station focus on developing autonomous manufacturing technology for deep space missions.\n\nResearchers are using the microgravity environment to test self-assembling structures and in-space welding techniques. These technologies are crucial for constructing long-term habitats, repairing hardware, and maintaining infrastructure on lunar and Martian surfaces.",
+          "summary_vi": "Các thiết bị nghiên cứu mới được chuyển lên Trạm Vũ trụ Quốc tế qua chuyến bay Northrop Grumman CRS-25 đang tập trung phát triển công nghệ sản xuất tự động cho các sứ mệnh vũ trụ sâu.\n\nCác nhà nghiên cứu tận dụng môi trường vi trọng lực để thử nghiệm các cấu trúc tự lắp ráp và kỹ thuật hàn ngoài không gian. Những công nghệ này đóng vai trò then chốt trong việc xây dựng trạm trú ngụ và sửa chữa thiết bị trên Mặt Trăng và Sao Hỏa.",
+          "key_points_en": [
+            "Northrop Grumman CRS-25 delivered hardware tests for space infrastructure to the ISS.",
+            "Experiments test self-assembling materials and specialized welding outside Earth's gravity.",
+            "Technologies support long-term human survival and infrastructure on the Moon and Mars."
+          ],
+          "key_points_vi": [
+            "Chuyến bay CRS-25 của Northrop Grumman mang các thử nghiệm hạ tầng không gian lên ISS.",
+            "Các thí nghiệm kiểm tra vật liệu tự lắp ráp và kỹ thuật hàn ngoài môi trường trọng lực Trái Đất.",
+            "Công nghệ này hỗ trợ duy trì sự sống dài hạn và hạ tầng trên Mặt Trăng cũng như Sao Hỏa."
+          ],
+          "why_it_matters_en": "Developing automated space-manufacturing tools is essential for establishing sustainable human settlements beyond Earth.",
+          "why_it_matters_vi": "Phát triển công nghệ chế tạo tự động ngoài không gian là yếu tố thiết yếu để thiết lập các khu định cư bền vững của con người ngoài Trái Đất."
+        },
+        {
+          "id": "ad535fbfb941f823",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&h=1152&fit=clip",
+          "published_at": "2026-12-10T22:55:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Over 1,000 Volunteers Co-Author NASA Peer-Reviewed Scientific Research Papers",
+          "title_vi": "Hơn 1.000 tình nguyện viên đồng tác giả các bài báo khoa học của NASA",
+          "summary_en": "NASA announced that over 1,000 citizen science volunteers have co-authored peer-reviewed research papers alongside professional project scientists, with 30 volunteers serving as lead authors.\n\nVolunteers contributed across diverse fields, including discovering comets, brown dwarfs, and gamma-ray bursts in space telescope data. Others monitored atmospheric phenomena, mapped exoplanets using backyard telescopes, and recorded ionospheric disruptions with amateur radios.",
+          "summary_vi": "NASA thông báo có hơn 1.000 tình nguyện viên khoa học công dân đã đồng tác giả các nghiên cứu được phản biện cùng với các nhà khoa học chuyên nghiệp, trong đó 30 người là tác giả chính.\n\nCác tình nguyện viên đã đóng góp trong nhiều lĩnh vực như phát hiện sao chổi, sao lùn nâu và bùng nổ tia gamma từ dữ liệu kính thiên văn. Những người khác dùng kính thiên văn cá nhân quan sát ngoại hành tinh và thiết bị vô tuyến nghiên cứu tầng điện di.",
+          "key_points_en": [
+            "More than 1,000 NASA volunteers have co-authored peer-reviewed scientific papers.",
+            "Thirty citizen scientists achieved primary authorship on published space studies.",
+            "Contributions include identifying comets, brown dwarfs, and analyzing Earth's ionosphere."
+          ],
+          "key_points_vi": [
+            "Hơn 1.000 tình nguyện viên của NASA đã đồng tác giả các bài báo khoa học được kiểm duyệt.",
+            "30 nhà khoa học công dân đã đứng tên là tác giả chính trong các nghiên cứu công bố.",
+            "Các đóng góp bao gồm phát hiện sao chổi, sao lùn nâu và phân tích tầng điện di Trái Đất."
+          ],
+          "why_it_matters_en": "Public participation accelerates scientific discovery by sifting through massive astronomical and environmental datasets.",
+          "why_it_matters_vi": "Sự tham gia của cộng đồng giúp đẩy nhanh các phát hiện khoa học thông qua việc xử lý các tập dữ liệu thiên văn và môi trường khổng lồ."
+        },
+        {
+          "id": "b0c76921c8eea423",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/sffkFhsSvZteVyVhHrKG77-1920-80.jpg",
+          "published_at": "2026-12-10T21:46:26+00:00",
+          "read_minutes": 1,
+          "title_en": "SpaceX Plans 10,000 Annual Starship Launches Without Disrupting Commercial Air Travel",
+          "title_vi": "SpaceX lên kế hoạch 10.000 chuyến phóng Starship mỗi năm mà không ảnh hưởng hàng không",
+          "summary_en": "SpaceX aims to fly its fully reusable Starship rocket at least 30 times daily by 2030, totaling over 10,000 launches per year.\n\nTo prevent massive disruptions to commercial flight paths caused by airspace closures, SpaceX is collaborating with aviation authorities to streamline launch window closures. The company aims to make rocket departures and arrivals as seamless as routine commercial aircraft operations.",
+          "summary_vi": "SpaceX mục tiêu vận hành tên lửa Starship có thể tái sử dụng hoàn toàn ít nhất 30 lần mỗi ngày vào năm 2030, đạt tổng cộng hơn 10.000 chuyến phóng mỗi năm.\n\nĐể tránh gây gián đoạn đường bay thương mại do đóng cửa vùng phát sóng, SpaceX đang hợp tác với các cơ quan quản lý hàng không nhằm thu hẹp thời gian và phạm vi phong tỏa. Mục tiêu là giúp việc cất và hạ cánh của tên lửa diễn ra nhịp nhàng như máy bay thương mại.",
+          "key_points_en": [
+            "SpaceX targets over 10,000 Starship orbital launches per year by 2030.",
+            "Frequent launches require reducing the time and geographic footprint of airspace closures.",
+            "The company aims to match launch operations with routine commercial aviation handling."
+          ],
+          "key_points_vi": [
+            "SpaceX hướng tới hơn 10.000 chuyến phóng Starship lên quỹ đạo mỗi năm vào năm 2030.",
+            "Tần suất phóng cao đòi hỏi giảm thời gian và khu vực phong tỏa vùng trời.",
+            "Công ty mục tiêu đưa hoạt động phóng tên lửa vận hành nhịp nhàng như hàng không thương mại."
+          ],
+          "why_it_matters_en": "Achieving daily mega-rocket flights is essential for high-volume space logistics, lunar bases, and Mars settlement plans.",
+          "why_it_matters_vi": "Việc đạt được tần suất phóng tên lửa khổng lồ hàng ngày là chìa khóa cho hậu cần không gian quy mô lớn và các kế hoạch định cư Mặt Trăng, Sao Hỏa."
+        },
+        {
+          "id": "f402a53ef383310b",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Spaceflight Now",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlBhTWc0dVR5SFJVUWlibERRNTZqOVh4bnV1cVVlYmx4UHNSS25GNHljaUNCd2pPSUJZODBBTFZiR2lRdHVZVDJaazF5cFYtTGQzTHlGbGhXd0liOThwdlBOVEJlSHhuS19EV0lrWE5iWUx6V25obmZZenp6d01jblpuSDVnQ1dPbFd6VndZel9wWnNFOXhrZ3ZESll4ZzVYZ2Q5NklQam5VV1BKbFZUbXYzdw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T02:14:53+00:00",
+          "read_minutes": 1,
+          "title_en": "Amazon Secures at Least 70 Launches on Relativity Space's Unflown Terran R Rocket",
+          "title_vi": "Amazon đặt cọc ít nhất 70 chuyến phóng trên tên lửa Terran R của Relativity Space",
+          "summary_en": "Amazon has secured a major launch agreement for at least 70 missions aboard Relativity Space's heavy-lift Terran R rocket, despite the vehicle not yet having flown.\n\nThe commercial agreement aims to deploy satellites for Amazon's growing orbital internet constellation project. This contract represents a massive endorsement for Relativity's 3D-printed rocket technology and expands options within the commercial launch market.",
+          "summary_vi": "Amazon đã đạt được thỏa thuận phóng lớn với ít nhất 70 sứ mệnh trên tên lửa hạng nặng Terran R của Relativity Space, mặc dù dòng tên lửa này vẫn chưa thực hiện chuyến bay nào.\n\nThỏa thuận thương mại này nhằm triển khai các vệ tinh cho dự án mạng internet vệ tinh của Amazon. Thỏa thuận đại diện cho sự ủng hộ mạnh mẽ dành cho công nghệ tên lửa in 3D của Relativity và mở rộng lựa chọn trên thị trường phóng thương mại.",
+          "key_points_en": [
+            "Amazon signs deal for at least 70 launches using Relativity Space's Terran R rocket.",
+            "Terran R is a heavy-lift rocket that has not yet conducted its maiden orbital flight.",
+            "The launch capacity will support the deployment of Amazon's satellite constellation."
+          ],
+          "key_points_vi": [
+            "Amazon ký hợp đồng ít nhất 70 chuyến phóng bằng tên lửa Terran R của Relativity Space.",
+            "Terran R là dòng tên lửa hạng nặng hiện vẫn chưa thực hiện chuyến bay thử nghiệm đầu tiên.",
+            "Năng lực phóng này sẽ hỗ trợ triển khai chòm sao vệ tinh internet của Amazon."
+          ],
+          "why_it_matters_en": "Large commercial satellite constellation contracts provide financial backing for next-generation private rocket developers.",
+          "why_it_matters_vi": "Các hợp đồng chòm sao vệ tinh thương mại lớn cung cấp nguồn tài chính quan trọng cho những nhà phát triển tên lửa tư nhân thế hệ mới."
+        },
+        {
+          "id": "ed3f2481f9e656c1",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T08:28:19+00:00",
+          "read_minutes": 1,
+          "title_en": "Finland's ICEYE Accelerates Effort to Build European Alternative to SpaceX",
+          "title_vi": "ICEYE của Phần Lan đẩy nhanh nỗ lực xây dựng đối trọng Châu Âu với SpaceX",
+          "summary_en": "Finnish satellite company ICEYE is accelerating its initiative to build a sovereign European space and launch alternative to Elon Musk's SpaceX.\n\nThe company is expanding its radar satellite capabilities and regional partnerships to strengthen Europe's independent access to orbital infrastructure. This strategic initiative reflects growing European determination to reduce reliance on foreign commercial space providers.",
+          "summary_vi": "Công ty vệ tinh ICEYE của Phần Lan đang đẩy nhanh sáng kiến xây dựng hạ tầng không gian và phương án phóng độc lập của Châu Âu nhằm cạnh tranh với SpaceX của Elon Musk.\n\nCông ty đang mở rộng năng lực vệ tinh ra-đa và các hợp tác trong khu vực để tăng cường khả năng tự chủ của Châu Âu trong truy cập không gian. Sáng kiến chiến lược này thể hiện nỗ lực của Châu Âu nhằm giảm phụ thuộc vào các nhà cung cấp ngoài khu vực.",
+          "key_points_en": [
+            "Finnish space firm ICEYE expands push for independent European satellite infrastructure.",
+            "Effort seeks to establish a competitive regional alternative to SpaceX's dominant dominance.",
+            "Reflects European strategic focus on achieving space autonomy and infrastructure security."
+          ],
+          "key_points_vi": [
+            "Công ty ICEYE của Phần Lan đẩy mạnh xây dựng hạ tầng vệ tinh độc lập cho Châu Âu.",
+            "Nỗ lực nhằm tạo ra phương án cạnh tranh khu vực với sự thống trị của SpaceX.",
+            "Phản ánh chiến lược của Châu Âu trong việc tự chủ không gian và bảo mật hạ tầng."
+          ],
+          "why_it_matters_en": "Establishing European space sovereignty ensures independent earth observation and satellite connectivity capabilities.",
+          "why_it_matters_vi": "Việc xây dựng sự tự chủ không gian cho Châu Âu đảm bảo năng lực quan sát Trái Đất và kết nối vệ tinh độc lập."
+        },
+        {
+          "id": "6dc11b76591b2c94",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "SpaceNews",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHQzTjNOaVBhQVMwR2tiTXZSWm91MGVlR2Ftb0lVTkRDdjd1RHdtYjV6cXVSeDYzYU9zakhKWWJDdGlmZVhZRHJheG13SlhsaXJiY1ZDVGFfbkJiLXdmUWZxYWJ4TVlRYlJhZ09nc0t1RG5UMkFhMVM2aWk0cXNUVg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-10T23:14:27+00:00",
+          "read_minutes": 1,
+          "title_en": "Arianespace Finalizes 22-Launch Deal for Europe's IRIS² Constellation",
+          "title_vi": "Arianespace hoàn tất thỏa thuận 22 chuyến phóng cho chòm sao vệ tinh IRIS²",
+          "summary_en": "European launch service provider Arianespace is finalizing a massive contract to perform 22 rocket launches for the EU's IRIS² satellite constellation project.\n\nThe IRIS² constellation is designed to provide secure, resilient communication links across Europe for government and civilian infrastructure. This deal secures crucial operational flight manifests for Europe's main orbital launch service provider.",
+          "summary_vi": "Nhà cung cấp dịch vụ phóng Arianespace của Châu Âu đang hoàn tất hợp đồng lớn để thực hiện 22 chuyến phóng tên lửa cho dự án chòm sao vệ tinh IRIS² của Liên minh Châu Âu.\n\nChòm sao IRIS² được thiết kế để cung cấp các kết nối truyền thông bảo mật, đáng tin cậy khắp Châu Âu cho hạ tầng chính phủ và dân sự. Thỏa thuận này đảm bảo lịch phóng quan trọng cho nhà cung cấp dịch vụ phóng chính của Châu Âu.",
+          "key_points_en": [
+            "Arianespace is finalizing a deal for 22 launches supporting Europe's IRIS² program.",
+            "IRIS² will deliver secure satellite communications for European governance and security.",
+            "The contract strengthens operational utilization of European launch infrastructure."
+          ],
+          "key_points_vi": [
+            "Arianespace hoàn tất thỏa thuận 22 chuyến phóng hỗ trợ chương trình IRIS² của Châu Âu.",
+            "IRIS² sẽ cung cấp truyền thông vệ tinh bảo mật cho quản trị và an ninh Châu Âu.",
+            "Hợp đồng củng cố việc khai thác hạ tầng phóng không gian của Châu Âu."
+          ],
+          "why_it_matters_en": "Securing sovereign European launch contracts for IRIS² strengthens the region's defense and secure communications infrastructure.",
+          "why_it_matters_vi": "Việc đảm bảo các hợp đồng phóng tự chủ cho IRIS² giúp củng cố hạ tầng an ninh và truyền thông bảo mật của Châu Âu."
+        },
+        {
+          "id": "efa7845a4871747c",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "SpaceNews",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVhhYnFvZ3FhOWtMTXJzaGhZYkZvc3kxSmdjNkFHMjl0X2RDWXl4WGtVNWZCVFhnelBfNHhTNm0zSGJycEZFTmh4SkU0d1M4Q01FRjNfVkFCVjBrbTlaMmJYYlZFV1RmSktCR2UtV3NuZXlkVG5SSjBIU2ZGVTh5RUt6aWxuQjJ0dGpvT3puZDNXaTNTTUEtTFVNbjlJWTZ5bWc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T00:45:17+00:00",
+          "read_minutes": 1,
+          "title_en": "Lockheed Martin to Test Missile-Defense Technology on Rocket Lab Vehicle",
+          "title_vi": "Lockheed Martin thử nghiệm công nghệ phòng thủ tên lửa trên tên lửa của Rocket Lab",
+          "summary_en": "Lockheed Martin has partnered with small-satellite launch provider Rocket Lab to flight-test a new missile-defense kill vehicle concept.\n\nThe test mission will evaluate the interceptor vehicle's performance in operational orbital conditions using Rocket Lab's launch infrastructure. This collaboration highlights how defense contractors are increasingly leveraging commercial launch services for rapid technology demonstration.",
+          "summary_vi": "Lockheed Martin đã hợp tác với nhà cung cấp dịch vụ phóng vệ tinh nhỏ Rocket Lab để thử nghiệm thiết bị đánh chặn phòng thủ tên lửa thế hệ mới trên không gian.\n\nSứ mệnh thử nghiệm sẽ đánh giá hiệu suất của thiết bị trong điều kiện môi trường quỹ đạo thực tế thông qua hạ tầng của Rocket Lab. Hợp tác này thể hiện xu hướng các tập đoàn quốc phòng tận dụng dịch vụ phóng thương mại để thử nghiệm công nghệ nhanh chóng.",
+          "key_points_en": [
+            "Lockheed Martin will test a new missile-defense kill vehicle aboard Rocket Lab's launch system.",
+            "The mission validates interceptor flight dynamics and control in space conditions.",
+            "Demonstrates defense industry integration with agile commercial launch providers."
+          ],
+          "key_points_vi": [
+            "Lockheed Martin thử nghiệm thiết bị đánh chặn phòng thủ tên lửa mới trên tên lửa Rocket Lab.",
+            "Sứ mệnh đánh giá động lực học và khả năng điều khiển thiết bị đánh chặn trong không gian.",
+            "Thể hiện sự kết hợp giữa công nghiệp quốc phòng và các nhà cung cấp phóng thương mại."
+          ],
+          "why_it_matters_en": "Using commercial launch services for missile defense research enables faster prototyping and testing of orbital security systems.",
+          "why_it_matters_vi": "Sử dụng dịch vụ phóng thương mại cho nghiên cứu phòng thủ tên lửa giúp tăng tốc thử nghiệm các hệ thống an ninh quỹ đạo."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Alarming global climate forecasts and land degradation reports highlight worsening environmental crises, driving policy reforms and severe agricultural impacts worldwide.",
+      "overview_vi": "Các dự báo khí hậu toàn cầu đáng báo động và báo cáo suy thoái đất đai phản ánh khủng hoảng môi trường gia tăng, thúc đẩy cải cách chính sách và ảnh hưởng nặng nề đến nông nghiệp.",
+      "article_count": 9,
+      "articles": [
+        {
+          "id": "12aa70890505ec19",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
+          "published_at": "2026-12-10T00:31:09+00:00",
+          "read_minutes": 1,
+          "title_en": "Met Office Predicts 2027 Virtually Certain to Be World's Hottest Year",
+          "title_vi": "Met Office Dự Báo Năm 2027 Gần Như Chắc Chắn Sẽ Nóng Nhất Lịch Sử",
+          "summary_en": "Climate scientists at the UK Met Office forecast that 2027 is virtually certain to become the hottest year on record. Global temperatures are expected to reach between 1.58C and 1.82C above pre-industrial levels, exceeding the previous record set in 2024 by a significant margin. The primary driver remains human-induced climate change from burning fossil fuels, reinforced by a powerful El Nino event. Researchers expressed shock at the magnitude of the projected temperature surge.",
+          "summary_vi": "Các nhà khoa học khí hậu tại Met Office dự báo năm 2027 gần như chắc chắn sẽ trở thành năm nóng nhất trong lịch sử. Nhiệt độ toàn cầu dự kiến sẽ cao hơn 1,58C đến 1,82C so với thời kỳ tiền công nghiệp, vượt xa kỷ lục năm 2024. Nguyên nhân chính vẫn là biến đổi khí hậu do con người gây ra từ việc đốt nhiên liệu hóa thạch, kết hợp với hiện tượng El Nino mạnh mẽ. Các nhà nghiên cứu bày tỏ sự kinh ngạc trước mức tăng nhiệt độ dự báo này.",
+          "key_points_en": [
+            "2027 is forecast to reach 1.58C to 1.82C above pre-industrial averages.",
+            "The projected increase significantly surpasses the previous record set in 2024.",
+            "Human-caused greenhouse emissions and a strong El Nino drive the surge."
+          ],
+          "key_points_vi": [
+            "Năm 2027 dự báo sẽ cao hơn 1,58C đến 1,82C so với trung bình thời tiền công nghiệp.",
+            "Mức tăng dự báo vượt xa kỷ lục trước đó được ghi nhận vào năm 2024.",
+            "Khí thải nhà kính do con người và El Nino mạnh là nguyên nhân chính."
+          ],
+          "why_it_matters_en": "A massive leap in global temperatures risks accelerating extreme weather events and crossing critical ecological tipping points worldwide.",
+          "why_it_matters_vi": "Mức tăng nhiệt độ toàn cầu vượt bậc nguy cơ làm trầm trọng thêm các thiên tai và vượt qua các ngưỡng sinh thái tới hạn."
+        },
+        {
+          "id": "bc4b9ef81731791b",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+          "published_at": "2026-12-10T06:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "UN Land Report Warns of Accelerating Global Degradation and Severe Economic Costs",
+          "title_vi": "Báo Cáo LHQ Cảnh Báo Suy Thoái Đất Toàn Cầu Gia Tăng Và Thiệt hại Kinh Tế Lớn",
+          "summary_en": "A new UN report reveals that global land degradation and desertification pose a grave and immediate threat to humanity and nature. Degraded land area is now expanding by at least 100 million hectares annually due to climate change, unsustainable agriculture, wildfires, and land conversion. The economic impact is devastating, with land degradation and drought costing the global economy an estimated $878 billion every year and causing the loss of trillions of food calories annually.",
+          "summary_vi": "Báo cáo mới của Liên Hợp Quốc tiết lộ sự suy thoái đất và hoang mạc hóa toàn cầu đang đe dọa nghiêm trọng đến con người và tự nhiên. Diện tích đất bị suy thoái đang mở rộng ít nhất 100 triệu ha mỗi năm do biến đổi khí hậu, nông nghiệp không bền vững và cháy rừng. Tác động kinh tế rất nghiêm trọng, khi suy thoái đất và hạn hán gây thiệt hại khoảng 878 tỷ USD mỗi năm cho nền kinh tế toàn cầu và làm thất thoát hàng nghìn tỷ calo thực phẩm.",
+          "key_points_en": [
+            "Degraded land area is expanding by at least 100 million hectares each year.",
+            "Land degradation and drought cost the global economy around $878 billion annually.",
+            "Climate change, land conversion, and wildfires drive the worsening crisis."
+          ],
+          "key_points_vi": [
+            "Diện tích đất suy thoái mở rộng ít nhất 100 triệu ha mỗi năm.",
+            "Suy thoái đất và hạn hán gây thiệt hại khoảng 878 tỷ USD cho kinh tế toàn cầu hàng năm.",
+            "Biến đổi khí hậu, chuyển đổi mục đích sử dụng đất và cháy rừng là nguyên nhân chính."
+          ],
+          "why_it_matters_en": "Rapid land loss undermines global food security and economic stability while accelerating biodiversity collapse.",
+          "why_it_matters_vi": "Sự suy giảm diện tích đất nhanh chóng đe dọa an ninh lương thực và ổn định kinh tế toàn cầu đồng thời đẩy nhanh suy giảm đa dạng sinh học."
+        },
+        {
+          "id": "f8a217a4cbe45a9f",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+          "image_url": "https://i.guim.co.uk/img/media/a91b19bbcb32b3c9f0d0ea719fedd044ec1d0f7b/329_0_3288_2631/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=915db1673b952ea02afe61d040444624",
+          "published_at": "2026-12-10T13:53:57+00:00",
+          "read_minutes": 1,
+          "title_en": "UK Suffers Worst Harvest on Record Following Extreme Heat and Drought",
+          "title_vi": "Vương Quốc Anh Hứng Chịu Vụ Thu Hoạch Tồi Tệ Nhất Lịch Sử Do Nắng Nóng Vùng Hạn Hán",
+          "summary_en": "The UK has experienced its worst agricultural harvest since records began, caused by record-breaking summer heat and drought. Analysis by the Energy and Climate Intelligence Unit shows that total financial losses have reached up to £322 million. The extreme climate conditions killed crops and rendered several farming operations economically unviable. Alarmingly, four of the five worst UK harvests on record have occurred since 2020.",
+          "summary_vi": "Vương quốc Anh vừa trải qua vụ thu hoạch nông nghiệp tồi tệ nhất kể từ khi bắt đầu ghi nhận dữ liệu, do đợt nắng nóng kỷ lục và hạn hán mùa hè gây ra. Phân tích của ECIU cho thấy tổng thiệt hại tài chính lên tới 322 triệu bảng Anh. Thời tiết khắc nghiệt đã làm chết cây trồng và khiến nhiều trang trại không thể duy trì hoạt động kinh tế. Đáng lo ngại là 4 trong số 5 vụ thu hoạch tồi tệ nhất lịch sử Anh đều diễn ra từ năm 2020 đến nay.",
+          "key_points_en": [
+            "The UK suffered its worst harvest on record due to extreme summer heat and drought.",
+            "Total losses to British farming reached up to £322 million.",
+            "Four of the five worst harvests in UK history have occurred since 2020."
+          ],
+          "key_points_vi": [
+            "Anh trải qua vụ thu hoạch tồi tệ nhất lịch sử do nắng nóng và hạn hán kỷ lục.",
+            "Tổng thiệt hại đối với ngành nông nghiệp Anh lên tới 322 triệu bảng.",
+            "Bốn trong số năm vụ thu hoạch tồi tệ nhất lịch sử Anh diễn ra từ năm 2020."
+          ],
+          "why_it_matters_en": "Severe harvest failures underline how accelerating climate impacts threaten domestic food production and agricultural economies.",
+          "why_it_matters_vi": "Tình trạng mất mùa nghiêm trọng phản ánh tác động khí hậu đang đe dọa sản xuất lương thực và nền kinh tế nông nghiệp nội địa."
+        },
+        {
+          "id": "d7b186e8674f0062",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+          "image_url": "https://i.guim.co.uk/img/media/073a26f4d240114dfb88b67c7f39e78caf0335a3/437_0_6574_5260/master/6574.jpg?width=140&quality=85&auto=format&fit=max&s=57c3870234012c69670a701d501316e1",
+          "published_at": "2026-12-10T08:00:22+00:00",
+          "read_minutes": 1,
+          "title_en": "UN Report Detects Growing Levels of Microplastics and Chemical Pollutants in Food",
+          "title_vi": "Báo Cáo LHQ Phát Hiện Vi Nhựa Và Hóa Chất Độc hại Trong Thực Phẩm",
+          "summary_en": "A report by the UN Food and Agriculture Organization warns that tiny plastic fragments and permanent chemical pollutants are increasingly contaminating the food supply chain. Toxic contaminants including microplastics, forever chemicals, and trace metals from phone batteries enter through polluted soil and water. Crops and livestock absorb these hazardous substances, which ultimately accumulate in seafood and everyday food products consumed by humans.",
+          "summary_vi": "Báo cáo từ Tổ chức Lương thực và Nông nghiệp LHQ cảnh báo các mảnh vi nhựa và hóa chất vĩnh cửu đang ngày càng xâm nhập mạnh vào chuỗi cung ứng thực phẩm. Các chất ô nhiễm bao gồm vi nhựa, hóa chất vĩnh cửu và kim loại từ pin điện thoại thâm nhập qua đất và nguồn nước bị ô nhiễm. Cây trồng và vật nuôi hấp thụ các chất độc hại này, cuối cùng tích tụ trong hải sản và thực phẩm tiêu dùng hàng ngày.",
+          "key_points_en": [
+            "Microplastics and forever chemicals are increasingly detected in global food supplies.",
+            "Pollutants enter the food chain via contaminated agricultural soil and water.",
+            "Hazardous substances accumulate in livestock, crops, and seafood consumed by humans."
+          ],
+          "key_points_vi": [
+            "Vi nhựa và hóa chất vĩnh cửu ngày càng gia tăng trong chuỗi cung ứng thực phẩm.",
+            "Chất ô nhiễm thâm nhập vào chuỗi thực phẩm qua đất và nước nông nghiệp bị ô nhiễm.",
+            "Các chất độc hại tích tụ trong gia súc, cây trồng và hải sản mà con người tiêu thụ."
+          ],
+          "why_it_matters_en": "Escalating environmental pollution directly threatens human health and long-term global food safety.",
+          "why_it_matters_vi": "Ô nhiễm môi trường gia tăng đang đe dọa trực tiếp đến sức khỏe con người và an toàn thực phẩm toàn cầu."
+        },
+        {
+          "id": "8bbf256dea93c3a7",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
+          "published_at": "2026-12-10T00:27:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Super El Nino Triggers Unprecedented Global Weather Extremes and Scientist Concerns",
+          "title_vi": "Siêu El Nino Gây Ra Thời Tiết Khắc Nghiệt Chưa Từng Có Khiến Giới Khoa Học Lo Ngại",
+          "summary_en": "Scientists are warning that the current super El Nino event is among the strongest ever recorded, bringing unprecedented climate risks across the globe. The natural weather phenomenon is producing severe heatwaves, droughts, and flooding in multiple regions. Experts describe the intensity of this year's event as mind-blowing, raising fundamental questions about how human-caused warming is magnifying oceanic weather cycles.",
+          "summary_vi": "Các nhà khoa học cảnh báo rằng hiện tượng siêu El Nino hiện tại là một trong những đợt mạnh nhất từng ghi nhận, mang lại rủi ro khí hậu chưa từng có trên toàn cầu. Hiện tượng thời tiết tự nhiên này đang gây ra các đợt nắng nóng, hạn hán và lũ lụt nghiêm trọng ở nhiều khu vực. Giới chuyên gia mô tả cường độ El Nino năm nay là cực kỳ đáng kinh ngạc, đặt ra nhiều câu hỏi về sự tác động của biến đổi khí hậu do con người.",
+          "key_points_en": [
+            "The current El Nino is one of the strongest recorded in decades or centuries.",
+            "Extreme weather including droughts and floods is worsening across continents.",
+            "Climate scientists express alarm over how global warming amplifies El Nino intensity."
+          ],
+          "key_points_vi": [
+            "El Nino hiện tại là một trong những đợt mạnh nhất trong nhiều thập kỷ qua.",
+            "Thời tiết khắc nghiệt như hạn hán và lũ lụt đang gia tăng trên nhiều châu lục.",
+            "Các nhà khoa học lo ngại biến đổi khí hậu đang khuếch đại cường độ của El Nino."
+          ],
+          "why_it_matters_en": "Supercharged climate phenomena heighten risks of multi-regional natural disasters and economic disruptions.",
+          "why_it_matters_vi": "Các hiện tượng khí hậu cực đoan làm gia tăng nguy cơ thiên tai đa khu vực và gây gián đoạn kinh tế nghiêm trọng."
+        },
+        {
+          "id": "a70994e6ecf85138",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
+          "image_url": "https://i.guim.co.uk/img/media/21de464f93d52e0849f89903e2654d235e1cae07/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=10828a27dcd47183a690b3a27f9f1f4c",
+          "published_at": "2026-12-10T14:00:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Sub-Surface Kelvin Wave Escalates Coastal Flood Risk for California",
+          "title_vi": "Sóng Kelvin Ngầm Làm Tăng Nguy Cơ Lũ Lụt Và Sạt Lở Bờ Biển California",
+          "summary_en": "A massive sub-surface pulse of warm water known as a coastally trapped Kelvin wave is creeping northward along the Pacific coast toward California. Combined with El Nino and seasonal king tides, the wave threatens coastal communities with severe flooding, erosion, and storm surges. Experts warn this coming pulse could cause heightened damage following earlier coastal storm impacts.",
+          "summary_vi": "Một luồng nước ấm ngầm khổng lồ gọi là sóng Kelvin đang di chuyển về phía bắc dọc theo bờ biển Thái Bình Dương tiến về California. Kết hợp với El Nino và triều cường, sóng Kelvin đe dọa các cộng đồng ven biển bằng nguy cơ lũ lụt, sạt lở và triều cường bão nghiêm trọng. Các chuyên gia cảnh báo đợt sóng này có thể gây thiệt hại nặng nề hơn sau chuỗi bão ven biển gần đây.",
+          "key_points_en": [
+            "A coastally trapped Kelvin wave is bringing warm water northward to California.",
+            "Convergence with El Nino and king tides increases coastal flooding and erosion risks.",
+            "Experts warn of severe storm surge impacts on beachside communities."
+          ],
+          "key_points_vi": [
+            "Sóng Kelvin ngầm mang nước ấm di chuyển về phía bắc hướng tới California.",
+            "Sự kết hợp với El Nino và triều cường làm tăng rủi ro lũ lụt và sạt lở ven biển.",
+            "Các chuyên gia cảnh báo nguy cơ triều cường bão gây thiệt hại lớn cho vùng ven biển."
+          ],
+          "why_it_matters_en": "Coastal infrastructure and ecosystems face compounding risks from overlapping oceanic and atmospheric weather hazards.",
+          "why_it_matters_vi": "Cơ sở hạ tầng và hệ sinh thái ven biển đối mặt rủi ro kép từ sự kết hợp của các thiên tai đại dương và khí quyển."
+        },
+        {
+          "id": "93e34a524da57439",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkR6aUNUYTByTGRzWGJMczRmME80TjRwdEMwU3BVN0lnTzJZVUR1a0ctY1hEZnlKYkY4RnBETGxYTGJfNUc2TTVtZTR3TEdrbV91aUVscDJmODFiRmxZT25qcjI1U0J3YTVGM0Z1NUV1bXE2WFRzRHhwYTNVWTlfcXdfcTFhUWlMaUpEdjgyNE9rcUxsQ1puNmw5dDE3ZTJEZmhSQ2s5RExhQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-10T08:54:03+00:00",
+          "read_minutes": 1,
+          "title_en": "Tunisia Faces 40% Drop in Olive Oil Output Amid Severe Heat and Drought",
+          "title_vi": "Tunisia Đối Mặt Mức Giảm 40% Sản Lượng Dầu Ô Liu Do Nắng Nóng Và Hạn Hán",
+          "summary_en": "Extreme temperatures and prolonged drought conditions threaten to reduce Tunisia's olive oil production by 40 percent. The North African nation relies heavily on olive oil for agricultural exports and rural livelihoods. Worsening climate conditions in the Mediterranean region continue to severely impair agricultural yields and threaten local farming economies.",
+          "summary_vi": "Nhiệt độ khắc nghiệt và tình trạng hạn hán kéo dài đang đe dọa làm giảm 40% sản lượng dầu ô liu của Tunisia. Quốc gia Bắc Phi này phụ thuộc lớn vào xuất khẩu dầu ô liu và sinh kế của nông dân địa phương. Điều kiện khí hậu ngày càng tồi tệ ở khu vực Địa Trung Hải tiếp tục ảnh hưởng nghiêm trọng đến năng suất nông nghiệp.",
+          "key_points_en": [
+            "Tunisia's olive oil output is projected to decline by 40% due to extreme heat.",
+            "Prolonged Mediterranean drought severely impacts agricultural production.",
+            "The decline threatens agricultural exports and farming livelihoods across the region."
+          ],
+          "key_points_vi": [
+            "Sản lượng dầu ô liu Tunisia dự báo giảm 40% do nắng nóng khắc nghiệt.",
+            "Hạn hán kéo dài ở Địa Trung Hải ảnh hưởng nặng nề đến sản xuất nông nghiệp.",
+            "Sự suy giảm này đe dọa xuất khẩu nông sản và sinh kế người dân."
+          ],
+          "why_it_matters_en": "Agricultural disruptions in key Mediterranean crops highlight growing climate vulnerability in global food supplies.",
+          "why_it_matters_vi": "Sự gián đoạn sản xuất nông nghiệp ở Địa Trung Hải cho thấy mức độ tổn thương khí hậu ngày càng tăng đối với nguồn cung thực phẩm."
+        },
+        {
+          "id": "0ee45dff5ef6d928",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-10T22:33:16+00:00",
+          "read_minutes": 1,
+          "title_en": "Germany Approves Comprehensive Renewable Energy Reform Package",
+          "title_vi": "Đức Thông Qua Gói Cải Cách Năng Lượng Tái Tạo Toàn Diện",
+          "summary_en": "The German government has officially approved a new renewable energy reform package to accelerate its clean energy transition. The legislative push aims to streamline approval processes and expand green power infrastructure across the country. The policy reform reflects ongoing European efforts to bolster energy security and reduce dependence on fossil fuels.",
+          "summary_vi": "Chính phủ Đức đã chính thức thông qua gói cải cách năng lượng tái tạo mới nhằm đẩy nhanh quá trình chuyển dịch năng lượng sạch. Động thái pháp lý này hướng tới việc đơn giản hóa quy trình phê duyệt và mở rộng hạ tầng năng lượng xanh trên toàn quốc. Cải cách chính sách này thể hiện nỗ lực của châu Âu trong việc tăng cường an ninh năng lượng và giảm phụ thuộc nhiên liệu hóa thạch.",
+          "key_points_en": [
+            "Germany approved a major legislative reform package for renewable energy.",
+            "The measures aim to accelerate green infrastructure development.",
+            "The policy supports broader European goals for energy independence and decarbonization."
+          ],
+          "key_points_vi": [
+            "Đức thông qua gói cải cách pháp lý lớn cho ngành năng lượng tái tạo.",
+            "Các biện pháp nhằm đẩy nhanh phát triển hạ tầng năng lượng xanh.",
+            "Chính sách hỗ trợ mục tiêu tự chủ năng lượng và giảm phát thải của châu Âu."
+          ],
+          "why_it_matters_en": "Germany's policy package strengthens Europe's shift toward decarbonized power generation amidst global energy challenges.",
+          "why_it_matters_vi": "Gói chính sách của Đức củng cố bước chuyển dịch sang năng lượng xả thải thấp của châu Âu giữa lúc thách thức năng lượng gia tăng."
+        },
+        {
+          "id": "d302b8d61d163111",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+          "image_url": "https://i.guim.co.uk/img/media/0c6bd8e951cc274dbcbc7bbb79112981c7cb10db/0_217_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=43a2d28c313454d088e77bad0c9192df",
+          "published_at": "2026-12-11T05:01:47+00:00",
+          "read_minutes": 1,
+          "title_en": "Warming Climate Shifts UK Gardening Trends Toward Figs and Night-Time Plants",
+          "title_vi": "Khí Hậu Nóng Lên Làm Thay Đổi Xu Hướng Làm Vườn Sang Trồng Sung Và Hoa Đêm",
+          "summary_en": "Rising temperatures are transforming traditional British horticulture, according to the Royal Horticultural Society's annual report. While English orchards traditionally grew apples and pears, fig trees are now gaining widespread popularity due to warmer weather. Additionally, night-time gardening with evening-scented flowers is becoming a major trend for 2027 as hot summer evenings force people outdoors later at night.",
+          "summary_vi": "Nhiệt độ tăng cao đang làm thay đổi ngành làm vườn truyền thống tại Anh, theo báo cáo hàng năm của Hội Làm vườn Hoàng gia (RHS). Trong khi các khu vườn Anh từng trồng táo và lê, cây sung hiện đang trở nên phổ biến nhờ thời tiết ấm hơn. Bên cạnh đó, làm vườn ban đêm với các loài hoa tỏa hương buổi tối đang trở thành xu hướng cho năm 2027 khi các buổi tối mùa hè oi nóng khiến nhiều người ra vườn muộn hơn.",
+          "key_points_en": [
+            "RHS reports fig trees are becoming popular in UK gardens due to rising heat.",
+            "Night-time gardening is rising as hot summer evenings push people outdoors.",
+            "Traditional British orchard crops like apples and pears face shifting climate conditions."
+          ],
+          "key_points_vi": [
+            "RHS báo cáo cây sung đang trở nên phổ biến ở Anh nhờ nhiệt độ tăng.",
+            "Làm vườn ban đêm gia tăng khi buổi tối mùa hè oi nóng khiến người dân ra ngoài muộn hơn.",
+            "Cây trồng truyền thống như táo và lê đối mặt với điều kiện khí hậu thay đổi."
+          ],
+          "why_it_matters_en": "Everyday lifestyle adaptations demonstrate how climate change is altering local ecosystems and cultural habits.",
+          "why_it_matters_vi": "Sự thích nghi trong lối sống hàng ngày cho thấy biến đổi khí hậu đang làm thay đổi các hệ sinh thái và thói quen sinh hoạt địa phương."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Global conflicts saw major political and military developments today, from a leadership transition in Israel and a US House vote on Iran, to escalating Russian strikes in Ukraine and heightening maritime tensions in the Strait of Hormuz.",
+      "overview_vi": "Các xung đột toàn cầu hôm nay ghi nhận những chuyển biến chính trị và quân sự lớn, từ sự thay đổi lãnh đạo tại Israel và cuộc bỏ phiếu của Hạ viện Mỹ về cuộc chiến với Iran, đến các đòn tập kích leo thang của Nga ở Ukraine và căng thẳng hàng hải gia tăng tại eo biển Hormuz.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "f45e9eaa7b4c2153",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+          "published_at": "2026-12-10T22:12:55+00:00",
+          "read_minutes": 1,
+          "title_en": "Gadi Eisenkot Replaces Netanyahu as Israel's Prime Minister",
+          "title_vi": "Gadi Eisenkot Thay Thế Netanyahu Làm Thủ Tướng Mới Của Israel",
+          "summary_en": "Former military chief Gadi Eisenkot has officially replaced Benjamin Netanyahu as Israel's prime minister after his new minority government won a parliamentary vote of confidence. Eisenkot pledged to change the country's course and heal deep social divisions, while also offering potential openings for renewed diplomacy concerning Gaza and Iran.",
+          "summary_vi": "Cựu tổng tham mưu trưởng Gadi Eisenkot đã chính thức thay thế ông Benjamin Netanyahu làm Thủ tướng Israel sau khi chính phủ thiểu số mới của ông giành chiến thắng trong cuộc bỏ phiếu tín nhiệm tại quốc hội. Ông Eisenkot cam kết sẽ thay đổi hướng đi của đất nước, hàn gắn những chia rẽ xã hội và mở ra hy vọng ngoại giao mới về Gaza và Iran.",
+          "key_points_en": [
+            "Gadi Eisenkot forms a new minority coalition government after a Knesset confidence vote.",
+            "Eisenkot replaces Benjamin Netanyahu and vows to change Israel's national trajectory.",
+            "The new leadership offers potential openings for diplomatic engagement on Gaza and Iran."
+          ],
+          "key_points_vi": [
+            "Gadi Eisenkot thành lập chính phủ liên minh thiểu số mới sau cuộc bỏ phiếu tín nhiệm tại Knesset.",
+            "Eisenkot thay thế Benjamin Netanyahu và cam kết thay đổi quỹ đạo phát triển của Israel.",
+            "Lãnh đạo mới mở ra khả năng tiếp cận ngoại giao đối với các vấn đề Gaza và Iran."
+          ],
+          "why_it_matters_en": "A political transition in Israel could reshape military strategy and diplomatic negotiations across the Middle East.",
+          "why_it_matters_vi": "Sự chuyển giao quyền lực tại Israel có thể định hình lại chiến lược quân sự và các đàm phán ngoại giao trên khắp Trung Đông."
+        },
+        {
+          "id": "57d964293a3f3d0b",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b07dde5-1795677669.jpg?resize=1200%2C675",
+          "published_at": "2026-12-11T10:26:24+00:00",
+          "read_minutes": 1,
+          "title_en": "Russian Missile and Drone Strikes Kill 16 Across Ukraine",
+          "title_vi": "Tập Kích Tên Lửa Và UAV Của Nga Làm Ít Nhất 16 Người Thiệt Mạng Tại Ukraine",
+          "summary_en": "Russian forces launched a barrage of missile and drone attacks alongside a car bombing across Ukraine, killing at least 16 people. Ukrainian President Volodymyr Zelenskyy reported that the strikes targeted critical energy infrastructure and key bridges in Kyiv in an attempt to split the country in two. The escalated bombardment occurred shortly after Russian President Vladimir Putin signaled no intention to enter a ceasefire despite US-brokered talks.",
+          "summary_vi": "Các lực lượng Nga đã phát động đợt tập kích bằng tên lửa, drone và đánh bom xe trên khắp Ukraine, làm ít nhất 16 người thiệt mạng. Tổng thống Ukraine Volodymyr Zelenskyy cho biết các đòn tấn công nhằm vào hạ tầng năng lượng then chốt và các cây cầu quan trọng ở Kyiv nhằm chia cắt đất nước. Đợt oanh tạc diễn ra ngay sau khi Tổng thống Nga Vladimir Putin cho thấy ông không có ý định ngừng bắn.",
+          "key_points_en": [
+            "Russian strikes and a car bomb kill 16 people across Kyiv and several Ukrainian regions.",
+            "Attacks target critical energy infrastructure and strategic bridges dividing the capital.",
+            "Bombardments intensify despite ongoing US-brokered peace negotiations."
+          ],
+          "key_points_vi": [
+            "Các đòn tập kích của Nga và một vụ đánh bom xe làm 16 người thiệt mạng ở Kyiv và nhiều vùng.",
+            "Tấn công nhắm vào hạ tầng năng lượng quan trọng và các cây cầu chiến lược ở thủ đô.",
+            "Đợt oanh tạc gia tăng dù các cuộc đàm phán do Mỹ làm trung gian vẫn đang diễn ra."
+          ],
+          "why_it_matters_en": "Russia's targeting of key bridges and power grids threatens Ukraine's societal stability and military logistics.",
+          "why_it_matters_vi": "Việc Nga nhắm mục tiêu vào các cây cầu và lưới điện gây đe dọa nghiêm trọng đến sự ổn định xã hội và hậu cần của Ukraine."
+        },
+        {
+          "id": "fa59e28736bce893",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/10/epa_6accd51dc2ba-1791808797.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-11T11:05:38+00:00",
+          "read_minutes": 1,
+          "title_en": "Iran Imposes 24-Month Hormuz Ban on Ships Visiting Israeli Ports",
+          "title_vi": "Iran Cấm Các Tàu Ghé Cảng Israel Đi Qua Eo Biển Hormuz Trong 24 Tháng",
+          "summary_en": "Iran announced that beginning in January, any maritime vessel stopping at an Israeli port will be denied passage through the Strait of Hormuz for two years. Analysts warn the ban risks further escalating conflict and raising international shipping costs. The Strait of Hormuz remains a central flashpoint in the conflict between the United States and Iran, having previously been closed by Tehran following joint US-Israeli military strikes.",
+          "summary_vi": "Iran thông báo từ tháng 1, bất kỳ tàu biển nào dừng tại cảng của Israel sẽ bị cấm đi qua eo biển Hormuz trong hai năm. Các chuyên gia cảnh báo động thái này rủi ro làm leo thang xung đột và tăng chi phí vận tải biển quốc tế. Eo biển Hormuz tiếp tục là điểm nóng trung tâm trong cuộc xung đột giữa Mỹ và Iran sau các đòn tấn công quân sự trước đó.",
+          "key_points_en": [
+            "Iran to ban ships visiting Israeli ports from navigating the Strait of Hormuz for 24 months.",
+            "The measure takes effect in January and is expected to drive up maritime shipping costs.",
+            "The Strait of Hormuz remains the primary maritime theater in the US-Iran conflict."
+          ],
+          "key_points_vi": [
+            "Iran sẽ cấm các tàu ghé cảng Israel đi qua eo biển Hormuz trong thời hạn 24 tháng.",
+            "Biện pháp có hiệu lực từ tháng 1 và dự kiến sẽ làm tăng chi phí vận tải biển.",
+            "Eo biển Hormuz tiếp tục là chiến trường hàng hải chính trong cuộc xung đột Mỹ - Iran."
+          ],
+          "why_it_matters_en": "Restricting passage through a critical oil shipping corridor threatens global energy markets and supply chains.",
+          "why_it_matters_vi": "Việc hạn chế đi lại qua hành lang vận chuyển dầu mỏ thiết yếu này đe dọa trực tiếp đến thị trường năng lượng và chuỗi cung ứng toàn cầu."
+        },
+        {
+          "id": "8af1091f55711d3a",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T07:54:59+00:00",
+          "read_minutes": 1,
+          "title_en": "US House Passes Resolution Aiming to Curb and End Iran War",
+          "title_vi": "Hạ Viện Mỹ Thông Qua Nghị Quyết Hướng Tới Kết Thúc Chiến Tranh Với Iran",
+          "summary_en": "The US House of Representatives has voted in favor of a resolution seeking to curb military action and bring an end to the ongoing war with Iran. The legislative effort reflects growing congressional pressure to limit military engagements in the Middle East. News of the congressional vote contributed to a 5% drop in global crude oil prices as markets anticipated potential diplomatic de-escalation.",
+          "summary_vi": "Hạ viện Mỹ đã biểu quyết thông qua một nghị quyết nhằm hạn chế hành động quân sự và tiến tới chấm dứt cuộc chiến đang diễn ra với Iran. Nỗ lực lập pháp này phản ánh áp lực ngày càng tăng từ Quốc hội Mỹ trong việc kiềm chế can thiệp quân sự tại Trung Đông. Thông tin về cuộc bỏ phiếu đã khiến giá dầu thô toàn cầu giảm 5% do thị trường kỳ vọng căng thẳng hạ nhiệt.",
+          "key_points_en": [
+            "US House votes for a resolution designed to end military operations against Iran.",
+            "Congressional action reflects growing domestic political momentum to halt Middle East conflict.",
+            "Global oil prices fell 5% following news of the legislative vote in Washington."
+          ],
+          "key_points_vi": [
+            "Hạ viện Mỹ bỏ phiếu thông qua nghị quyết nhằm chấm dứt các hoạt động quân sự chống lại Iran.",
+            "Động thái lập pháp phản ánh áp lực chính trị trong nước gia tăng nhằm dừng xung đột Trung Đông.",
+            "Giá dầu toàn cầu giảm 5% sau thông tin về cuộc bỏ phiếu tại Washington."
+          ],
+          "why_it_matters_en": "Congressional intervention could constrain US military strategy and alter the trajectory of the Middle East conflict.",
+          "why_it_matters_vi": "Sự can thiệp của Quốc hội Mỹ có thể hạn chế chiến lược quân sự và làm thay đổi cục diện xung đột tại Trung Đông."
+        },
+        {
+          "id": "29eac1c4abaa4e6e",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T10:13:18+00:00",
+          "read_minutes": 1,
+          "title_en": "Ukrainian Strikes Plunge Russian Oil Production by 9% in November",
+          "title_vi": "Các Đòn Tấn Công Của Ukraine Làm Sản Lượng Dầu Của Nga Giảm Gần 9% Trong Tháng 11",
+          "summary_en": "Russia's crude oil output fell by nearly 9% in November due to targeted Ukrainian strikes against energy assets, according to a report by the International Energy Agency (IEA). The sustained drone and missile campaign by Ukraine has repeatedly hit Russian refineries and fuel depots. The sharp drop highlights how deep strikes into Russian territory are disrupting Moscow's main economic revenue source.",
+          "summary_vi": "Sản lượng dầu thô của Nga đã giảm gần 9% trong tháng 11 do các đòn tập kích của Ukraine vào hạ tầng năng lượng, theo báo cáo từ Cơ quan Năng lượng Quốc tế (IEA). Chiến dịch tấn công bằng drone và tên lửa của Ukraine liên tục đánh trúng các nhà máy lọc dầu và kho nhiên liệu của Nga. Sự sụt giảm mạnh này cho thấy tác động trực tiếp của Ukraine vào nguồn thu kinh tế chính của Moscow.",
+          "key_points_en": [
+            "Russian oil production dropped almost 9% in November following Ukrainian strikes.",
+            "International Energy Agency confirms significant impact on Russia's energy infrastructure.",
+            "Ukraine's long-range campaign continues targeting refineries and fuel depots deep in Russia."
+          ],
+          "key_points_vi": [
+            "Sản lượng dầu của Nga giảm gần 9% trong tháng 11 sau các đòn tấn công của Ukraine.",
+            "Cơ quan Năng lượng Quốc tế xác nhận tác động lớn tới hạ tầng năng lượng Nga.",
+            "Chiến dịch tầm xa của Ukraine tiếp tục nhắm vào các nhà máy lọc dầu và kho chứa nhiên liệu."
+          ],
+          "why_it_matters_en": "Disruption to Russian oil supplies weakens Moscow's war economy while creating broader energy market volatility.",
+          "why_it_matters_vi": "Việc gián đoạn nguồn cung dầu mỏ làm suy yếu nền kinh tế chiến tranh của Moscow và gây biến động thị trường năng lượng."
+        },
+        {
+          "id": "14895f09385de32f",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png",
+          "published_at": "2026-12-11T08:02:42+00:00",
+          "read_minutes": 1,
+          "title_en": "Eritreans Flee to Mountains as Forced Military Conscription Intensifies",
+          "title_vi": "Người Dân Eritrea Trốn Lên Núi Khi Chiến Dịch Nhập Ngũ Bắt Buộc Gia Tăng",
+          "summary_en": "Eritrean authorities are stepping up aggressive recruitment efforts to draft citizens into active military service, forcing many young people to flee into the mountains to evade authorities. Residents from the northern Anseba region reported that young people are being forcibly removed from their homes. All citizens in Eritrea are required to undergo military training during their final year of high school in a nation ruled without elections since 1993.",
+          "summary_vi": "Chính quyền Eritrea đang gia tăng các nỗ lực cưỡng chế nhập ngũ vào lực lượng quân sự, khiến nhiều thanh niên phải trốn lên núi để thoát khỏi lực lượng chức năng. Người dân tại vùng Anseba phía bắc cho biết thanh niên đang bị cưỡng ép bắt đi khỏi nhà. Toàn bộ người dân Eritrea phải trải qua huấn luyện quân sự vào năm học cuối cấp tại quốc gia chưa từng bầu cử từ năm 1993.",
+          "key_points_en": [
+            "Eritrean military authorities intensify forced conscription drives across the country.",
+            "Youth flee into mountain regions to avoid aggressive roundups by local officials.",
+            "Eritrea requires compulsory military service for all students in their final school year."
+          ],
+          "key_points_vi": [
+            "Chính quyền quân sự Eritrea gia tăng các đợt cưỡng chế nhập ngũ trên cả nước.",
+            "Thanh niên chạy trốn lên vùng núi để tránh bị chính quyền địa phương bắt giữ.",
+            "Eritrea bắt buộc tất cả học sinh năm cuối cấp phải trải qua huấn luyện quân sự."
+          ],
+          "why_it_matters_en": "Escalating conscription accentuates human rights concerns and displacement instability in the Horn of Africa.",
+          "why_it_matters_vi": "Đợt cưỡng chế nhập ngũ leo thang làm trầm trọng thêm lo ngại về nhân quyền và di tản tại sừng châu Phi."
+        },
+        {
+          "id": "ac07b1902b3be89d",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTklJTGlSV1VQVjNxalY3eFZjcE1tbENNbnA4MVdNcGxhUFlpU3FiMzdfMUFISTZYakJWcDMzN1hucXdMOE81aFVGbTNjWjYzVXI4SGY3bVQzNGtGa3JFc3FVVTlCaWRrcjVGTWZhTmhTWVBBa3dnbGxuaF9FeEhENF9PMFBjbmFlVVRQMzctMmRDYnpJTUhPaHV1bjVuRktHS3YtNVBRYS05UVNnSENjbkc0bDRoSVM0aWN3Z2VCY25UYmNoYzZ1WFJrcw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T08:23:45+00:00",
+          "read_minutes": 1,
+          "title_en": "Pentagon Warns China's Expanding Arsenal Poses Evolving Regional Challenge",
+          "title_vi": "Mỹ Cảnh Báo Kho Vũ Khí Mở Rộng Của Trung Quốc Tạo Ra Thách Thức Mới",
+          "summary_en": "The United States military has issued a warning stating that China's rapidly expanding nuclear and conventional military arsenal poses an evolving challenge to regional stability. Washington highlighted Beijing's defense modernization efforts as a primary national security concern. The assessment comes amid broader geopolitical rivalries in the Indo-Pacific region.",
+          "summary_vi": "Quân đội Mỹ đã phát đi cảnh báo cho rằng kho vũ khí hạt nhân và thông thường đang mở rộng nhanh chóng của Trung Quốc tạo ra một thách thức mới cho sự ổn định khu vực. Washington nhấn mạnh các nỗ lực hiện đại hóa quốc phòng của Bắc Kinh là mối quan tâm an ninh quốc gia hàng đầu. Đánh giá này đưa ra trong bối cảnh cạnh tranh địa chính trị gia tăng tại Ấn Độ Dương - Thái Bình Dương.",
+          "key_points_en": [
+            "US warns China's growing military arsenal presents an evolving security challenge.",
+            "Pentagon points to Beijing's defense expansion as a key stability concern.",
+            "Warning comes amid heightened strategic competition across the Indo-Pacific."
+          ],
+          "key_points_vi": [
+            "Mỹ cảnh báo kho vũ khí quân sự gia tăng của Trung Quốc tạo thách thức an ninh mới.",
+            "Lầu Năm Góc chỉ ra việc Bắc Kinh mở rộng quốc phòng là mối ngại lớn về ổn định.",
+            "Cảnh báo được đưa ra trong bối cảnh cạnh tranh chiến lược gia tăng tại Ấn Độ Dương - Thái Bình Dương."
+          ],
+          "why_it_matters_en": "China's military expansion shifts the strategic balance of power in Asia and impacts global security planning.",
+          "why_it_matters_vi": "Việc Trung Quốc mở rộng quân sự làm thay đổi cân bằng sức mạnh chiến lược tại châu Á và ảnh hưởng an ninh toàn cầu."
+        },
+        {
+          "id": "fb57114d8c6275ed",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T08:19:08+00:00",
+          "read_minutes": 1,
+          "title_en": "US Air Force Restricts Software Platform After Chinese Code Discovery",
+          "title_vi": "Không Quân Mỹ Hạn Chế Nền Tảng Phần Mềm Sau Khi Phát Hiện Mã Nguồn Trung Quốc",
+          "summary_en": "The US Air Force has restricted access to a key software delivery platform after discovering Chinese computer code embedded within the system. The restriction follows internal cybersecurity reviews designed to safeguard military software supply chains against foreign intrusion. Military officials are auditing software infrastructure to prevent potential espionage or operational disruption.",
+          "summary_vi": "Không quân Mỹ đã hạn chế truy cập vào một nền tảng chuyển giao phần mềm quan trọng sau khi phát hiện mã máy tính Trung Quốc nhúng trong hệ thống. Quyết định hạn chế được đưa ra sau các đợt rà soát an ninh mạng nội bộ nhằm bảo vệ chuỗi cung ứng phần mềm quân sự. Giới chức quân sự đang kiểm toán hạ tầng phần mềm để ngăn ngừa nguy cơ gián điệp hoặc gián đoạn vận hành.",
+          "key_points_en": [
+            "US Air Force limits software delivery system following detection of Chinese code.",
+            "Action taken during internal cybersecurity reviews of military IT infrastructure.",
+            "Defense officials aim to eliminate foreign supply chain risks in military systems."
+          ],
+          "key_points_vi": [
+            "Không quân Mỹ hạn chế hệ thống phần mềm sau khi phát hiện mã nguồn từ Trung Quốc.",
+            "Hành động được thực hiện trong quá trình rà soát an ninh mạng hạ tầng CNTT quân sự.",
+            "Giới chức quốc phòng nhằm loại bỏ rủi ro chuỗi cung ứng nước ngoài trong hệ thống quân sự."
+          ],
+          "why_it_matters_en": "Cybersecurity vulnerabilities in military hardware and software are now central fronts in superpower technological rivalry.",
+          "why_it_matters_vi": "Lỗ hổng an ninh mạng trong phần mềm quân sự đang trở thành mặt trận trung tâm trong cạnh tranh công nghệ giữa các cường quốc."
+        },
+        {
+          "id": "dbb7e7c2fab76ef7",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/tomato-1796666207.jpg?resize=1620%2C1080&quality=80",
+          "published_at": "2026-12-11T10:27:09+00:00",
+          "read_minutes": 1,
+          "title_en": "Famine Hardships and Food Shortages Intensify for Residents in Gaza",
+          "title_vi": "Khủng Hoảng Lương Thực Và Thiếu Thốn Nông Sản Nặng Nề Tại Gaza",
+          "summary_en": "Pregnant women and families in northern Gaza face severe shortages of basic foodstuffs as markets remain empty amid ongoing military conflict. Essential fresh produce like tomatoes have become rare luxuries, reminding residents of severe famine periods. Local markets in areas such as Safatawi report depleted stalls and few shoppers as finding daily sustenance remains a struggle.",
+          "summary_vi": "Phụ nữ mang thai và các gia đình ở bắc Gaza đang đối mặt với tình trạng thiếu hụt lương thực thiết yếu nghiêm trọng khi các khu chợ vẫn trống rỗng trong bối cảnh xung đột. Các loại nông sản tươi như cà chua đã trở thành món hàng xa xỉ hiếm hoi. Các khu chợ địa phương tại Safatawi ghi nhận các sạp hàng cạn kiệt và ít người mua khi việc tìm kiếm thức ăn hàng ngày vẫn là cuộc đấu tranh.",
+          "key_points_en": [
+            "Severe food shortages leave basic produce scarce across northern Gaza markets.",
+            "Local residents face daily struggles to acquire essential food during ongoing conflict.",
+            "Empty market stalls spark fears of worsening famine conditions for civilians."
+          ],
+          "key_points_vi": [
+            "Tình trạng thiếu lương thực nghiêm trọng khiến thực phẩm cơ bản trở nên hiếm hoi ở bắc Gaza.",
+            "Người dân địa phương đối mặt với cuộc đấu tranh hàng ngày để có thức ăn thiết yếu.",
+            "Sạp hàng trống rỗng làm dấy lên lo ngại về điều kiện nạn đói tồi tệ hơn đối với dân thường."
+          ],
+          "why_it_matters_en": "Severe food insecurity highlights the humanitarian crisis facing civilian populations trapped in conflict zones.",
+          "why_it_matters_vi": "Tình trạng mất an ninh lương thực nghiêm trọng phản ánh khủng hoảng nhân đạo đối với dân thường trong vùng xung đột."
+        },
+        {
+          "id": "1d64cafd69b46803",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796987420.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-11T11:11:03+00:00",
+          "read_minutes": 1,
+          "title_en": "Archaeologists Unearth Medieval Cathedral Sections in Sudan War Pause",
+          "title_vi": "Các Nhà Khảo Cổ Khai Quật Nhà Thờ Thời Trung Cổ Tại Sudan Sau Gián Đoạn Chiến Tranh",
+          "summary_en": "Archaeologists in Sudan have uncovered new sections of a massive medieval cathedral in Old Dongola, an ancient center of the Christian kingdom of Makuria. Excavation work resumed following a three-year hiatus caused by ongoing armed conflict in the country. The discoveries reveal the vast historical scale of the centuries-old religious complex.",
+          "summary_vi": "Các nhà khảo cổ tại Sudan đã phát hiện thêm nhiều phần mới của một nhà thờ trung cổ rộng lớn tại Old Dongola, trung tâm cổ xưa của vương quốc Makuria. Công tác khai quật được khôi phục sau 3 năm gián đoạn do xung đột vũ trang kéo dài tại quốc gia này. Các phát hiện cho thấy quy mô lịch sử to lớn của quần thể kiến trúc tôn giáo kéo dài nhiều thế kỷ.",
+          "key_points_en": [
+            "Archaeologists reveal new sections of a medieval cathedral in Old Dongola, Sudan.",
+            "Excavations resume after a three-year disruption caused by Sudan's internal war.",
+            "Site represents a major historical center of the medieval Christian kingdom of Makuria."
+          ],
+          "key_points_vi": [
+            "Các nhà khảo cổ hé lộ các phần mới của nhà thờ trung cổ tại Old Dongola, Sudan.",
+            "Hoạt động khai quật được khôi phục sau 3 năm gián đoạn vì xung đột vũ trang.",
+            "Di tích đại diện cho trung tâm lịch sử lớn của vương quốc Makuria thời trung cổ."
+          ],
+          "why_it_matters_en": "Resuming cultural preservation offers a rare focus on Sudan's rich heritage amid ongoing devastating conflict.",
+          "why_it_matters_vi": "Việc khôi phục bảo tồn văn hóa mang lại điểm sáng hiếm hoi về di sản của Sudan giữa cuộc xung đột tàn phá."
+        }
+      ]
+    }
+  ]
+}

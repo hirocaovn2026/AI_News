@@ -1,0 +1,1031 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T02:55:10.412786+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "5880df58fbbae65a",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
+          "published_at": "2026-12-16T14:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Download: The internet’s bot takeover and introducing AI @ Work",
+          "title_vi": "[EN-Source] The Download: The internet’s bot takeover and introducing AI @ Work",
+          "summary_en": "Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there.",
+          "summary_vi": "Bản tin từ MIT Technology Review: Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Bots have taken over the internet.",
+            "The data confirms it.",
+            "The internet has never been busier, but at the same time it feels awfully lonely out there."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "46812172aa993d91",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
+          "published_at": "2026-12-16T13:30:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Modernizing enterprise infrastructure for AI",
+          "title_vi": "[EN-Source] Modernizing enterprise infrastructure for AI",
+          "summary_en": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+          "summary_vi": "Bản tin từ MIT Technology Review: For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "For 15 years, cloud-first was the prevailing approach for enterprise IT.",
+            "The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+            "But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "9151e54c4e9db953",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+          "published_at": "2026-12-16T14:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Bots have taken over the internet. The data confirms it",
+          "title_vi": "[EN-Source] Bots have taken over the internet. The data confirms it",
+          "summary_en": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history.",
+          "summary_vi": "Bản tin từ MIT Technology Review: The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The internet has never been busier, but at the same time it feels awfully lonely out there.",
+            "That might be because bots now outnumber humans for the first time.",
+            "That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "86249f70d3600719",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-16T18:30:00+00:00",
+          "read_minutes": 2,
+          "title_en": "You can talk to Muse on Meta’s AI smart glasses now",
+          "title_vi": "[EN-Source] You can talk to Muse on Meta’s AI smart glasses now",
+          "summary_en": "Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name.",
+          "summary_vi": "Bản tin từ The Verge AI: Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ Muse is arriving on Meta’s glasses in beta, but not all of…",
+            "Posts from this author will be added to your daily email digest and your homepage feed.",
+            "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "162f82fe4b24e8ae",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T01:38:00+00:00",
+          "read_minutes": 1,
+          "title_en": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+          "title_vi": "[EN-Source] California police chase uncovers more than $200M worth of stolen Nvidia chips",
+          "summary_en": "California police chase uncovers more than $200M worth of stolen Nvidia chips AP News",
+          "summary_vi": "Bản tin từ AP News: California police chase uncovers more than $200M worth of stolen Nvidia chips AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "California police chase uncovers more than $200M worth of stolen Nvidia chips AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "6d1f848b3acb1295",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T01:36:33+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "title_vi": "[EN-Source] Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "summary_en": "Trump says Amazon, Microsoft will be allowed to sign White House Accord Reuters",
+          "summary_vi": "Bản tin từ Reuters: Trump says Amazon, Microsoft will be allowed to sign White House Accord Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Trump says Amazon, Microsoft will be allowed to sign White House Accord Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "0467739d233f1f3b",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
+          "published_at": "2026-12-16T13:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Making data security an advantage in the AI era",
+          "title_vi": "[EN-Source] Making data security an advantage in the AI era",
+          "summary_en": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact.",
+          "summary_vi": "Bản tin từ MIT Technology Review: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+            "But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how…",
+            "The tension is already having an impact."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "3691bef8c3c39392",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "published_at": "2026-12-16T18:20:59+00:00",
+          "read_minutes": 1,
+          "title_en": "Google scraps plan to force schools to allow AI summaries to use search",
+          "title_vi": "[EN-Source] Google scraps plan to force schools to allow AI summaries to use search",
+          "summary_en": "The reversal is part of a $1 billion settlement with the FTC. The reversal is part of a $1 billion settlement with the FTC. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: The reversal is part of a $1 billion settlement with the FTC. The reversal is part of a $1 billion settlement with the FTC. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The reversal is part of a $1 billion settlement with the FTC.",
+            "The reversal is part of a $1 billion settlement with the FTC.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "8b36e95dcdc31d8c",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T01:22:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "title_vi": "[EN-Source] Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "summary_en": "Microsoft and Amazon join Trump's voluntary AI safety pact CNBC",
+          "summary_vi": "Bản tin từ CNBC: Microsoft and Amazon join Trump's voluntary AI safety pact CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Microsoft and Amazon join Trump's voluntary AI safety pact CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        },
+        {
+          "id": "5e1bb2c9ebf1e69a",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkFmcEh3VU5sNmhKczB2VVNma0ROY1VkMHM4UTNzclo2WXlmU3V6eFFWYnhRQUNDVVdGZ1FkVnhBbXZkLUpGdjNBUmZ5WjdvdU9aYkdYOG05QTV0M3RlQXBjX0ttb2JLY3IyQ2lHWU9WZmQ1WEZKOTBsZ0lkczd6YWloQ2xtLXRtWF9OTk95MzZ1R0xiTzR4b2tqS0stWC0tenBvdmI2cTVRMjJITjJnRdIBtgFBVV95cUxQTHZQaWxwZkdrOW1NWDE2LVhBRG5ZN1hzWmN5RTRZTi0weXRsaTZjWUk3SmEzVnhwVnBveXJvOGR6ZEVZUjNkazZzTkQ2WWRjQVlDMjlOeG9LcDBRSDUyRzBndFNUNDhoZ2hEaGR5RTZZSTNudE5fWnlBOXIxZ3Z2bDFPMURXdVpMT3ZPWFBZQ3hHdWlsN0tCRk5Nc2dqeFE2blpKRTVCbUNWd2p5VTdHS212MDRQUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T00:27:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+          "title_vi": "[EN-Source] Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+          "summary_en": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet CNBC",
+          "summary_vi": "Bản tin từ CNBC: Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet CNBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet CNBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: CNBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by CNBC under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ CNBC."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "9317f62b0f586ae4",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
+          "published_at": "2026-12-16T23:03:19+00:00",
+          "read_minutes": 1,
+          "title_en": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+          "title_vi": "[EN-Source] Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+          "summary_en": "Explore This Section Perseverance Home Mission Overview Rover Components Mars Rock Samples Where is Perseverance? Ingenuity Mars Helicopter Mission Updates Science Overview Objectives Instruments Highlights Exploration Goals News and Features Multimedia Perseverance Raw Images Images Videos Audio More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home Pictured here are two versions of the Jezero Crater Rim Map – (a) The geologic map highlighting both bedrock and surficial cover. (b) The interpreted bedrock map that infers what bedrock units may be present under the surficial cover.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Explore This Section Perseverance Home Mission Overview Rover Components Mars Rock Samples Where is Perseverance? Ingenuity Mars Helicopter Mission Updates Science Overview Objectives Instruments Highlights Exploration Goals News and Features Multimedia Perseverance Raw Images Images Videos Audio More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home Pictured here are two versions of the Jezero Crater Rim Map – (a) The geologic map highlighting both bedrock and surficial cover. (b) The interpreted bedrock map that infers what bedrock units may be present under the surficial cover.",
+          "key_points_en": [
+            "Explore This Section Perseverance Home Mission Overview Rover Components Mars Rock Samples Where is Perseverance?",
+            "Ingenuity Mars Helicopter Mission Updates Science Overview Objectives Instruments Highlights Exploration Goals News and Features Multimedia…",
+            "(b) The interpreted bedrock map that infers what bedrock units may be present under the surficial cover."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "fdbca8d887c9e73f",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip",
+          "published_at": "2026-12-16T21:08:26+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "title_vi": "[EN-Source] NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "summary_en": "SVS Science Scientific Visualization… NASA’s Roman Space Telescope… SVS Home SVS Galleries SVS Search FAQ 4 min read NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel! HOT OFF THE PRESS…….. CLICK HERE FOR THE NEW IMAGES !!!",
+          "summary_vi": "Bản tin từ NASA Breaking News: SVS Science Scientific Visualization… NASA’s Roman Space Telescope… SVS Home SVS Galleries SVS Search FAQ 4 min read NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel! HOT OFF THE PRESS…….. CLICK HERE FOR THE NEW IMAGES !!! (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "SVS Science Scientific Visualization… NASA’s Roman Space Telescope… SVS Home SVS Galleries SVS Search FAQ 4 min read NASA’s Roman Space Telescope…",
+            "HOT OFF THE PRESS……..",
+            "CLICK HERE FOR THE NEW IMAGES !!!"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "10e6161101b29d0b",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip",
+          "published_at": "2026-12-16T18:53:01+00:00",
+          "read_minutes": 1,
+          "title_en": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "title_vi": "[EN-Source] EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "summary_en": "SVS Science Scientific Visualization… EIC: BioSCape – Tracking… SVS Home SVS Galleries SVS Search FAQ 1 min read EIC: BioSCape – Tracking Biodiversity Using NASA Satellites Show downloads Downloads EIC_BIOSCAPE_3MIN_V7_LowRes.mp4 (Original) MP4 BIOSCAPE_3MIN_V7.mp4 MP4 BIOSCAPE_STILLImage.png PNG 7680 × 2160 BIOSCAPE_3MIN_V7.srt X-SUBRIP To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
+          "summary_vi": "Bản tin từ NASA Breaking News: SVS Science Scientific Visualization… EIC: BioSCape – Tracking… SVS Home SVS Galleries SVS Search FAQ 1 min read EIC: BioSCape – Tracking Biodiversity Using NASA Satellites Show downloads Downloads EIC_BIOSCAPE_3MIN_V7_LowRes.mp4 (Original) MP4 BIOSCAPE_3MIN_V7.mp4 MP4 BIOSCAPE_STILLImage.png PNG 7680 × 2160 BIOSCAPE_3MIN_V7.srt X-SUBRIP To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
+          "key_points_en": [
+            "SVS Science Scientific Visualization… EIC: BioSCape – Tracking… SVS Home SVS Galleries SVS Search FAQ 1 min read EIC: BioSCape – Tracking…",
+            "BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and…",
+            "To learn more about NASA’s Earth Information Center, visit: https://earth.gov/ Credits Producer Elizabeth C."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "e69f890782b84b7f",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
+          "published_at": "2026-12-16T16:45:01+00:00",
+          "read_minutes": 1,
+          "title_en": "OSIRIS-APEX Sees Earth from a Distance",
+          "title_vi": "[EN-Source] OSIRIS-APEX Sees Earth from a Distance",
+          "summary_en": "NASA/University of Arizona/Lockheed Martin NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers).",
+          "summary_vi": "Bản tin từ NASA Breaking News: NASA/University of Arizona/Lockheed Martin NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "NASA/University of Arizona/Lockheed Martin NASA’s OSIRIS-APEX imaged Earth on Sept.",
+            "23, 2025, as it passed about 2,100 miles above the planet’s surface.",
+            "In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers)."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "57bdf3057689764b",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/XwDLxqouJ4urZXAwd3MKb9-1920-80.jpg",
+          "published_at": "2026-12-16T23:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
+          "title_vi": "[EN-Source] 'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
+          "summary_en": "The writing was on the wall after the Skydance merger uniting Warner Bros. Discovery and Paramount, but now it's official: longtime \" Star Trek \" executive producer Alex Kurtzman will be leaving CBS Studios' sci-fi franchise following a 15-year run that certainly had its high and low points. His departure will occur at the end of the month when his lucrative studio deal is done.",
+          "summary_vi": "Bản tin từ Space.com: The writing was on the wall after the Skydance merger uniting Warner Bros. Discovery and Paramount, but now it's official: longtime \" Star Trek \" executive producer Alex Kurtzman will be leaving CBS Studios' sci-fi franchise following a 15-year run that certainly had its high and low points. His departure will occur at the end of the month when his lucrative studio deal is done. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The writing was on the wall after the Skydance merger uniting Warner Bros.",
+            "Discovery and Paramount, but now it's official: longtime \" Star Trek \" executive producer Alex Kurtzman will be leaving CBS Studios' sci-fi…",
+            "His departure will occur at the end of the month when his lucrative studio deal is done."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "b0879abc6bdfbd30",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/QTbcVEfwZWVX5UUEyxozoK-1920-80.jpg",
+          "published_at": "2026-12-16T21:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
+          "title_vi": "[EN-Source] 'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
+          "summary_en": "\"The Force Awakens\" had one job. After the prequel trilogy had left many OG fans colder than a winter's night on Hoth, \"Star Wars\"' new owners, Disney, hired self-confessed uber-fan JJ Abrams to give the faithful what they thought they wanted. He delivered by making a de facto cover version of the first movie, bringing Han Solo, Leia Organa and — briefly — Luke Skywalker along for the ride, as well as the Millennium Falcon and a new generation of heroes.",
+          "summary_vi": "Bản tin từ Space.com: \"The Force Awakens\" had one job. After the prequel trilogy had left many OG fans colder than a winter's night on Hoth, \"Star Wars\"' new owners, Disney, hired self-confessed uber-fan JJ Abrams to give the faithful what they thought they wanted. He delivered by making a de facto cover version of the first movie, bringing Han Solo, Leia Organa and — briefly — Luke Skywalker along for the ride, as well as the Millennium Falcon and a new generation of heroes. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "\"The Force Awakens\" had one job.",
+            "After the prequel trilogy had left many OG fans colder than a winter's night on Hoth, \"Star Wars\"' new owners, Disney, hired self-confessed uber-fan…",
+            "He delivered by making a de facto cover version of the first movie, bringing Han Solo, Leia Organa and — briefly — Luke Skywalker along for the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "9670e8ad958d1070",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/bMF9KFDDT4imnn499qLSBj-1920-80.jpg",
+          "published_at": "2026-12-16T20:59:15+00:00",
+          "read_minutes": 1,
+          "title_en": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
+          "title_vi": "[EN-Source] On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
+          "summary_en": "16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. The mission would determine how likely it would be for spacecraft to get damaged by micrometeoroids , the small space rocks and dust particles around Earth. The cylindrically shaped spacecraft measured about 6 feet long and 2 feet in diameter.",
+          "summary_vi": "Bản tin từ Space.com: 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. The mission would determine how likely it would be for spacecraft to get damaged by micrometeoroids , the small space rocks and dust particles around Earth. The cylindrically shaped spacecraft measured about 6 feet long and 2 feet in diameter. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth.",
+            "The mission would determine how likely it would be for spacecraft to get damaged by micrometeoroids , the small space rocks and dust particles…",
+            "The cylindrically shaped spacecraft measured about 6 feet long and 2 feet in diameter."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "dad9301c33696499",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/hrV4Bh7Hx8DhvodfZLS2jh-1920-80.jpg",
+          "published_at": "2026-12-16T20:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
+          "title_vi": "[EN-Source] Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
+          "summary_en": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say. Whether you're a true early bird or couldn't possibly see yourself going to bed before midnight, human sleep patterns are influenced by everything from our busy schedules to the internal circadian rhythms that vary across the animal kingdom.",
+          "summary_vi": "Bản tin từ Space.com: Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say. Whether you're a true early bird or couldn't possibly see yourself going to bed before midnight, human sleep patterns are influenced by everything from our busy schedules to the internal circadian rhythms that vary across the animal kingdom. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Could the moon's gravity be influencing your sleep here on Earth?",
+            "It's possible, scientists say.",
+            "Whether you're a true early bird or couldn't possibly see yourself going to bed before midnight, human sleep patterns are influenced by everything…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "a8ec86f4964a28d3",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aUW1MN1dXLUdVRU9VcjdnWDhmdXBwbl9qaWNJYlZBdzA2RGthQkVkVHFvWWw5WEF1MDVveHVBb3pCOEZn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T00:57:50+00:00",
+          "read_minutes": 1,
+          "title_en": "World | Latest News & Updates",
+          "title_vi": "[EN-Source] World | Latest News & Updates",
+          "summary_en": "World | Latest News & Updates BBC",
+          "summary_vi": "Bản tin từ BBC: World | Latest News & Updates BBC (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "World | Latest News & Updates BBC"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ BBC."
+        },
+        {
+          "id": "b83c29e84eca7370",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T23:00:45+00:00",
+          "read_minutes": 1,
+          "title_en": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+          "title_vi": "[EN-Source] EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+          "summary_en": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters",
+          "summary_vi": "Bản tin từ Reuters: EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Reuters."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "43f5ddbbd610df8d",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/12/Screenshot_2026-12-16_at_15.26.44.png",
+          "published_at": "2026-12-16T23:01:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+          "title_vi": "[EN-Source] Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+          "summary_en": "Print article Share The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis. A “ coral reef bleaching forecast report ” from Climate Risk Lab and Barcelona Supercomputing Center finds that 77% of reefs across the Indian Ocean, the Great Barrier Reef and the coral triangle around Indonesia, Malaysia and the Philippines face a “severe” risk of bleaching. The analysis calculates damage to the world’s coral reefs between December 2026 and May 2027 by forecasting sea surface temperatures.",
+          "summary_vi": "Bản tin từ Carbon Brief: Print article Share The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis. A “ coral reef bleaching forecast report ” from Climate Risk Lab and Barcelona Supercomputing Center finds that 77% of reefs across the Indian Ocean, the Great Barrier Reef and the coral triangle around Indonesia, Malaysia and the Philippines face a “severe” risk of bleaching. The analysis calculates damage to the world’s coral reefs between December 2026 and May 2027 by forecasting sea surface temperatures. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Print article Share The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including…",
+            "A “ coral reef bleaching forecast report ” from Climate Risk Lab and Barcelona Supercomputing Center finds that 77% of reefs across the Indian…",
+            "The analysis calculates damage to the world’s coral reefs between December 2026 and May 2027 by forecasting sea surface temperatures."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+        },
+        {
+          "id": "893831aa6efae08b",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+          "image_url": "https://i.guim.co.uk/img/media/de224279e6717dffb727b497ccbb4b4458eaa5c2/648_0_6797_5437/master/6797.jpg?width=140&quality=85&auto=format&fit=max&s=11669db6395d8f544d939ccbea064f1e",
+          "published_at": "2026-12-17T00:01:58+00:00",
+          "read_minutes": 1,
+          "title_en": "2026 likely to have been UK’s hottest year on record, Met Office says",
+          "title_vi": "[EN-Source] 2026 likely to have been UK’s hottest year on record, Met Office says",
+          "summary_en": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there have been an unprecedented number of days above 30C, with the heat particularly focused in the south.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there have been an unprecedented number of days above 30C, with the heat particularly focused in the south. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884…",
+            "In the past 11 and a half months there have been an unprecedented number of days above 30C, with the heat particularly focused in the south."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "95ed1eecae1ba519",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+          "image_url": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
+          "published_at": "2026-12-16T23:09:10+00:00",
+          "read_minutes": 1,
+          "title_en": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "title_vi": "[EN-Source] Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "summary_en": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our…",
+            "Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "19938da930ff4c74",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wV0hWem5kNk5ZOVZnem1ialhhZU80ZDVMbGhwY3JNNWw5bjY4UTlGZ0lwNVNVeWhKNklrb095VnFENVdCYkg5MXNWX19NZDFXLUs5X3g5bENlOHdySko0?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T17:03:59+00:00",
+          "read_minutes": 1,
+          "title_en": "Neglected carbon leakage across global metal recycling supply chains",
+          "title_vi": "[EN-Source] Neglected carbon leakage across global metal recycling supply chains",
+          "summary_en": "Neglected carbon leakage across global metal recycling supply chains Nature",
+          "summary_vi": "Bản tin từ Nature: Neglected carbon leakage across global metal recycling supply chains Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Neglected carbon leakage across global metal recycling supply chains Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "7a18cf4f05083c87",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+          "image_url": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
+          "published_at": "2026-12-16T05:00:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Why Europe’s protected areas are increasingly at risk of wildfire",
+          "title_vi": "[EN-Source] Why Europe’s protected areas are increasingly at risk of wildfire",
+          "summary_en": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more…",
+            "Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire…",
+            "That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "68979728d025e438",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+          "image_url": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
+          "published_at": "2026-12-16T05:00:29+00:00",
+          "read_minutes": 1,
+          "title_en": "Warning about men’s fertility found in zebrafish study, say scientists",
+          "title_vi": "[EN-Source] Warning about men’s fertility found in zebrafish study, say scientists",
+          "summary_en": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to…",
+            "Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts .",
+            "Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "82f7425e210fe95c",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T13:38:34+00:00",
+          "read_minutes": 1,
+          "title_en": "Artificial intelligence drives divergent emission futures",
+          "title_vi": "[EN-Source] Artificial intelligence drives divergent emission futures",
+          "summary_en": "Artificial intelligence drives divergent emission futures Nature",
+          "summary_vi": "Bản tin từ Nature: Artificial intelligence drives divergent emission futures Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Artificial intelligence drives divergent emission futures Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "a4fe6ebfac53cf13",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/12/corsia-will-cover-86_1-658x1024.png",
+          "published_at": "2026-12-15T17:10:28+00:00",
+          "read_minutes": 1,
+          "title_en": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+          "title_vi": "[EN-Source] Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+          "summary_en": "Print article Share China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029. The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move. But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is mandatory for the majority of nations, including China.",
+          "summary_vi": "Bản tin từ Carbon Brief: Print article Share China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029. The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move. But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is mandatory for the majority of nations, including China. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Print article Share China’s aviation regulator has announced that the country will participate in global efforts to offset international flight…",
+            "The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move.",
+            "But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+        },
+        {
+          "id": "e3e0dfabc09f7140",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenYxX2ZKM1M2U3pTMTBOS1QteEg4UV9hR2N0aWxWSlE1aVRKcjI4XzdjaDRRbWhid2NFMzkycWRzdVJpMVMwUktXYzVHelRwa1ZwVGhiYTZKeklKbzhiSGtva256b2VuMjNNcGFKVFhFblAtc3N5WlcyQm9ELWZYMDlNb2c?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T10:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+          "title_vi": "[EN-Source] Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+          "summary_en": "Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals Inside Climate News",
+          "summary_vi": "Bản tin từ Inside Climate News: Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals Inside Climate News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals Inside Climate News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Inside Climate News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Inside Climate News under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Inside Climate News."
+        },
+        {
+          "id": "a96d4de75b32bde7",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0hpRzRCTnJVRHZEanlVckRUZEJROVFHMVpBWFlYdE5qVVhVWGhGMzBqc1FBSnNSNlVhdlpsTHo2ejRCNVR6Q2FqWlNyaV8tcnBtcmdPUkM1MVZEcUgxeXA0SWhyQ0h4dGNLZWhwaGt1aEx0OFYxNzFlNDBQanVyWERzUmJOVk1Pc3Z0Q1dSMGNPRjdENEpjNGhoa0hEREtkYS1YOHRB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T08:28:44+00:00",
+          "read_minutes": 1,
+          "title_en": "China to strengthen warnings for extreme weather in 2027",
+          "title_vi": "[EN-Source] China to strengthen warnings for extreme weather in 2027",
+          "summary_en": "China to strengthen warnings for extreme weather in 2027 Reuters",
+          "summary_vi": "Bản tin từ Reuters: China to strengthen warnings for extreme weather in 2027 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "China to strengthen warnings for extreme weather in 2027 Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "f72fbd19dd4bd5a7",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T00:36:19+00:00",
+          "read_minutes": 1,
+          "title_en": "US Senate passes Chinese car ban through at least 2042",
+          "title_vi": "[EN-Source] US Senate passes Chinese car ban through at least 2042",
+          "summary_en": "US Senate passes Chinese car ban through at least 2042 Reuters",
+          "summary_vi": "Bản tin từ Reuters: US Senate passes Chinese car ban through at least 2042 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "US Senate passes Chinese car ban through at least 2042 Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "ba59420762b9d02c",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE41c3FSNVptcC0xU1dnSFQydEZieWM1VTFiMEJCc2lwZW5CRlBRN2VRMmcxT1BxMFJWdVNHcFByQWY0MjhSY2twZXFLNHNqWmlUdndHN242bG5Vck5Nckdpc1k4Y2VmQUpNRFlHNU9lUEtfeWRzMElvWEFnWG5MS1JRSDRoN2twOUE0SFU4RjUxWW1yMGZCcV9lLWtLdGp3YVIyNQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T00:18:39+00:00",
+          "read_minutes": 1,
+          "title_en": "EU leaders show support for Zelenskiy after Trump's G20 criticism",
+          "title_vi": "[EN-Source] EU leaders show support for Zelenskiy after Trump's G20 criticism",
+          "summary_en": "EU leaders show support for Zelenskiy after Trump's G20 criticism Reuters",
+          "summary_vi": "Bản tin từ Reuters: EU leaders show support for Zelenskiy after Trump's G20 criticism Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "EU leaders show support for Zelenskiy after Trump's G20 criticism Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "7a7667002520f6e7",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-17T00:15:25+00:00",
+          "read_minutes": 1,
+          "title_en": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+          "title_vi": "[EN-Source] Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+          "summary_en": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters",
+          "summary_vi": "Bản tin từ Reuters: Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "7fd416e823e846cc",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-16T23:12:08+00:00",
+          "read_minutes": 1,
+          "title_en": "ECB to hike rates again as investors look ahead to 2027",
+          "title_vi": "[EN-Source] ECB to hike rates again as investors look ahead to 2027",
+          "summary_en": "ECB to hike rates again as investors look ahead to 2027 Reuters",
+          "summary_vi": "Bản tin từ Reuters: ECB to hike rates again as investors look ahead to 2027 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "ECB to hike rates again as investors look ahead to 2027 Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "ae4965d1aae0c915",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-17T01:00:52+00:00",
+          "read_minutes": 1,
+          "title_en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "title_vi": "[EN-Source] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "summary_en": "Wounded Nepalese peacekeepers were transported to Israeli hospitals for treatment Four UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, a UN official has said. Earlier the UN secretary general said 12 Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident in the Mount Hermon area on Wednesday. Israel's government expressed its \"deep regret\" to Nepal for what its military described as an \"inadvertent\" artillery strike on a UN facility.",
+          "summary_vi": "Bản tin từ BBC World News: Wounded Nepalese peacekeepers were transported to Israeli hospitals for treatment Four UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, a UN official has said. Earlier the UN secretary general said 12 Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident in the Mount Hermon area on Wednesday. Israel's government expressed its \"deep regret\" to Nepal for what its military described as an \"inadvertent\" artillery strike on a UN facility. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Wounded Nepalese peacekeepers were transported to Israeli hospitals for treatment Four UN peacekeepers from Nepal were killed when their position in…",
+            "Earlier the UN secretary general said 12 Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident in the…",
+            "Israel's government expressed its \"deep regret\" to Nepal for what its military described as an \"inadvertent\" artillery strike on a UN facility."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "5619d2a23e14ca8f",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a28/live/8fe2fc80-f581-11f1-9aeb-93c1e64a38f2.jpg",
+          "published_at": "2026-12-17T00:30:57+00:00",
+          "read_minutes": 1,
+          "title_en": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "title_vi": "[EN-Source] Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "summary_en": "Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret agents grooming vulnerable teenage girls. A girl who was barely 14 was soon arrested and found to have taken orders from a Russian she had met on the Telegram app. Serhiy's poisoning in the western city of Rivne appears to be far from an isolated case.",
+          "summary_vi": "Bản tin từ BBC World News: Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret agents grooming vulnerable teenage girls. A girl who was barely 14 was soon arrested and found to have taken orders from a Russian she had met on the Telegram app. Serhiy's poisoning in the western city of Rivne appears to be far from an isolated case. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Luring soldiers with the prospect of a so-called date is seen as a new type of sabotage by Ukrainian authorities When a Ukrainian soldier named…",
+            "A girl who was barely 14 was soon arrested and found to have taken orders from a Russian she had met on the Telegram app.",
+            "Serhiy's poisoning in the western city of Rivne appears to be far from an isolated case."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "6d438f9dec6ca913",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png",
+          "published_at": "2026-12-16T22:15:30+00:00",
+          "read_minutes": 1,
+          "title_en": "Latvian security guard jailed for spying for Russia",
+          "title_vi": "[EN-Source] Latvian security guard jailed for spying for Russia",
+          "summary_en": "Igors Andrejevs was sentenced at Riga City Court on Wednesday A Latvian security guard has been jailed for eight years and 10 months for spying on behalf of Russia. Igors Andrejevs was accused of gathering information on Latvia's border infrastructure and armed forces, as well as photographing and filming supporters of Ukraine who visited the store in which he worked. Prosecutors told the court in Riga that Andrejevs then passed this information onto the Russian Federal Security Service (FSB) and through a pro-Kremlin Telegram channel called \"Baltic anti-fascists\", local press agency Leta reports.",
+          "summary_vi": "Bản tin từ BBC World News: Igors Andrejevs was sentenced at Riga City Court on Wednesday A Latvian security guard has been jailed for eight years and 10 months for spying on behalf of Russia. Igors Andrejevs was accused of gathering information on Latvia's border infrastructure and armed forces, as well as photographing and filming supporters of Ukraine who visited the store in which he worked. Prosecutors told the court in Riga that Andrejevs then passed this information onto the Russian Federal Security Service (FSB) and through a pro-Kremlin Telegram channel called \"Baltic anti-fascists\", local press agency Leta reports. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Igors Andrejevs was sentenced at Riga City Court on Wednesday A Latvian security guard has been jailed for eight years and 10 months for spying on…",
+            "Igors Andrejevs was accused of gathering information on Latvia's border infrastructure and armed forces, as well as photographing and filming…",
+            "Prosecutors told the court in Riga that Andrejevs then passed this information onto the Russian Federal Security Service (FSB) and through a…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "a17c6ffe03a4964d",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+          "published_at": "2026-12-16T14:22:58+00:00",
+          "read_minutes": 1,
+          "title_en": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "title_vi": "[EN-Source] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "summary_en": "Witkoff (left) and Kushner (right) speak to reporters as they arrive in Belarus on Wednesday Hundreds more prisoners-of-war have been exchanged by Russia and Ukraine on the second day of a swap carried out in Belarus in the presence of US special envoys Steve Witkoff and Jared Kushner. Some 502 prisoners on each side were swapped on Wednesday, taking the total exchanged over the two days to 2,004. Although Moscow and Kyiv have been carrying out prisoner exchanges since the beginning of Russia's full-scale invasion of Ukraine in February 2022, this week's is the largest swap of its kind.",
+          "summary_vi": "Bản tin từ BBC World News: Witkoff (left) and Kushner (right) speak to reporters as they arrive in Belarus on Wednesday Hundreds more prisoners-of-war have been exchanged by Russia and Ukraine on the second day of a swap carried out in Belarus in the presence of US special envoys Steve Witkoff and Jared Kushner. Some 502 prisoners on each side were swapped on Wednesday, taking the total exchanged over the two days to 2,004. Although Moscow and Kyiv have been carrying out prisoner exchanges since the beginning of Russia's full-scale invasion of Ukraine in February 2022, this week's is the largest swap of its kind. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Witkoff (left) and Kushner (right) speak to reporters as they arrive in Belarus on Wednesday Hundreds more prisoners-of-war have been exchanged by…",
+            "Some 502 prisoners on each side were swapped on Wednesday, taking the total exchanged over the two days to 2,004.",
+            "Although Moscow and Kyiv have been carrying out prisoner exchanges since the beginning of Russia's full-scale invasion of Ukraine in February 2022…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "71b8fe7216c5431c",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2011/08/201183192527283734_20.jpeg?resize=1200%2C675",
+          "published_at": "2026-12-17T01:48:50+00:00",
+          "read_minutes": 1,
+          "title_en": "Security Council fails to break deadlock over next UN secretary-general",
+          "title_vi": "[EN-Source] Security Council fails to break deadlock over next UN secretary-general",
+          "summary_en": "Wednesday’s straw poll reflects divisions amoung the Security Council’s five permanent members. The United Nations Security Council has failed yet again to agree on a candidate to succeed Antonio Guterres as secretary-general of the UN before his term ends on December 31, with the council’s last day of business before the Christmas and New Year’s break due on Friday. On Wednesday, the Security Council’s 15 members failed for the 11th time to break the impasse and name a successor to Guterres in a confidential straw poll.",
+          "summary_vi": "Bản tin từ Al Jazeera: Wednesday’s straw poll reflects divisions amoung the Security Council’s five permanent members. The United Nations Security Council has failed yet again to agree on a candidate to succeed Antonio Guterres as secretary-general of the UN before his term ends on December 31, with the council’s last day of business before the Christmas and New Year’s break due on Friday. On Wednesday, the Security Council’s 15 members failed for the 11th time to break the impasse and name a successor to Guterres in a confidential straw poll. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Wednesday’s straw poll reflects divisions amoung the Security Council’s five permanent members.",
+            "The United Nations Security Council has failed yet again to agree on a candidate to succeed Antonio Guterres as secretary-general of the UN before…",
+            "On Wednesday, the Security Council’s 15 members failed for the 11th time to break the impasse and name a successor to Guterres in a confidential…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "bb157d407876e808",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6ad175ddeb-1792112093-1797469328.jpg?resize=1200%2C630&quality=80",
+          "published_at": "2026-12-17T01:02:48+00:00",
+          "read_minutes": 1,
+          "title_en": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+          "title_vi": "[EN-Source] Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+          "summary_en": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups. Less than three months after the withdrawal of United States-led coalition forces from Iraq, Baghdad is stepping up efforts to curb the influence of Iran-backed armed groups while expanding its economic relationship with Washington. On Tuesday, Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of three brigades affiliated with Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups.",
+          "summary_vi": "Bản tin từ Al Jazeera: Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups. Less than three months after the withdrawal of United States-led coalition forces from Iraq, Baghdad is stepping up efforts to curb the influence of Iran-backed armed groups while expanding its economic relationship with Washington. On Tuesday, Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of three brigades affiliated with Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+            "Less than three months after the withdrawal of United States-led coalition forces from Iraq, Baghdad is stepping up efforts to curb the influence of…",
+            "On Tuesday, Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of three brigades affiliated with Kataib Hezbollah, one of Iraq’s most…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        }
+      ]
+    }
+  ]
+}

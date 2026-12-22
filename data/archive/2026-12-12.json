@@ -1,0 +1,1039 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:00:53.459619+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "9a800ec2f2aaedf3",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+          "published_at": "2026-12-11T18:23:07+00:00",
+          "read_minutes": 1,
+          "title_en": "Why dim software factories are the way forward",
+          "title_vi": "[EN-Source] Why dim software factories are the way forward",
+          "summary_en": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset.",
+          "summary_vi": "Bản tin từ MIT Technology Review: In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "In the 1980s, most automobiles were not built as well as they are today.",
+            "Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
+            "Manufacturers were building for volume, with a fix-at-the-end mindset."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "6ebeb4a2197b76b5",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T08:59:46+00:00",
+          "read_minutes": 1,
+          "title_en": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+          "title_vi": "[EN-Source] OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+          "summary_en": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
+          "summary_vi": "Bản tin từ Reuters: OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "291fd10ee00ff0cb",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+          "published_at": "2026-12-11T23:13:05+00:00",
+          "read_minutes": 1,
+          "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "title_vi": "[EN-Source] Google’s SynthID Detector is checking for C2PA metadata now",
+          "summary_en": "Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+          "summary_vi": "Bản tin từ The Verge AI: Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Posts from this author will be added to your daily email digest and your homepage feed. Posts from this author will be added to your daily email digest and your homepage feed. Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.",
+            "Posts from this author will be added to your daily email digest and your homepage feed.",
+            "Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "9c8893bb963dfa5b",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T04:59:56+00:00",
+          "read_minutes": 1,
+          "title_en": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+          "title_vi": "[EN-Source] SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+          "summary_en": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports Reuters",
+          "summary_vi": "Bản tin từ Reuters: SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "b640f3c50737a675",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+          "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
+          "published_at": "2026-12-11T13:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "title_vi": "[EN-Source] The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "summary_en": "AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.",
+          "summary_vi": "Bản tin từ MIT Technology Review: AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "AI is infiltrating IVF.",
+            "We don’t know if it’s actually helping.",
+            "Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "9bd4e52a8f0fbf7e",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T04:04:24+00:00",
+          "read_minutes": 1,
+          "title_en": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+          "title_vi": "[EN-Source] Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+          "summary_en": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 Reuters",
+          "summary_vi": "Bản tin từ Reuters: Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "e42e73129f1195be",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T03:13:23+00:00",
+          "read_minutes": 1,
+          "title_en": "OpenAI sets up first mainland China subsidiary",
+          "title_vi": "[EN-Source] OpenAI sets up first mainland China subsidiary",
+          "summary_en": "OpenAI sets up first mainland China subsidiary Reuters",
+          "summary_vi": "Bản tin từ Reuters: OpenAI sets up first mainland China subsidiary Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "OpenAI sets up first mainland China subsidiary Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Reuters."
+        },
+        {
+          "id": "d0190dacf9efadfb",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "title_vi": "[EN-Source] OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "summary_en": "OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about…",
+            "OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about…",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "121e3aaaa450d1ea",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "Claude Help Center",
+          "source_url": "https://news.google.com/rss/articles/CBMi0AdBVV95cUxOUTgzT3VXR1pOaGxaaWJaUkJaTUFhSTV6MmZmT0I1VUpPNXRUblJQSmdhNmljeTlHODhZbWxJV1J1eGVBVER5T1pYdEp4blBub1pfRHlfWXM2bWNCWFIyVnF1MWF6MWZhUjUyQVNjREN1aUYxRExlSEVqaXY1a3hqOFZYeDRzUURlVE83SUR4cnRCWEh1MXY0N1VXbzdhUDVRVVhHbW43QjVDRzJEdDQ0YUlqbkh3SmpsQWM2UWlKNGcwemRpNTUtYllIWU9WSkhBamVKNVljMDBqaWpnZ2dzTXFwMlV5VVlGZE42MnNRaTFPUVR5V04xR2RGcHozUVBDSURaM1dlaGJUSzN2MHRuZ29Qc28xSUZqZVFYOE9aQU1CY2tqQ2dpemhRU0MwTFd4UGd4d3c4Sm9KTHhrQWJyWEN5TWU5X0E1cVd0MWxYd1RqbjcxMFpMYnRsV0xLZGVvZmlKb25sLVpfa2U0ZkpkY1FETXg0OTFGZnhidTV0d0NDZHNhZVVrQWxMNUxIaWt0bWdKMlVKXzJpZGNiY3Zub3kxZFpvUWRPbi1adE5OOUEtWFBTZjRfQ1R2YUh0dkQ4TDF4OEdlZUhILWJLOURvUDdLb2tXZHR0T0lfdFhZRmpGeWRmSUhneTZJOUZ4OW9ncHFRblpuR2hMQVVMYW5EY3JlVHg2eXBDcnhuMWJxWVpXNzdvd2dhQXhlZ3JubVFaWWVnZUVRS3RIOEJSdWphdnR1X3A3OVkyNnl0ek51V0hqRHk3al9haE9iYjV2SDBHckdKbm9qNUZBNUIyMzhQWnotYVJNNEgyMVR4b19rSjlYYlJ4bFd2anZBaHlYYlRaZGpTTFRtYWFBMnU1QlVNZ1NuVG9Ra2RYYTFDX0taQzhQQWtpMXpWTDRiRTdXR0tMTUtTV2JaZTE3aGUwUVZJMzZTSXFSUW00cFNYZzhfcGhYTGNwcXpyeTZ2ZHZFaG5kZXViZGJpekJ0QWlKejBtaG83Vlp2WHFqVmJkcDRmWmF5S3VBYmNORWJyMXdUaG9XYnJwUXphTVVUbTViTUp5Y2hQbndhUUlEVlRGU0RHV0dmemdRRGFzSzBQeTR5Y0wyX2lVaEVSQ2VHMkRLVEJVTUlyUTlvcVdqdzVHNFkyNldCQXlmTnRTd0U2RVM4cWVCbWlndDE4Wmw2V2sxUnR1SWtoMnl1OTlJMmZ0R3ItV01mbXpqOXFObXpjUUNZODE1UW96VlF1VjUtb0w0MjRnQ2s1OXVobGZ6UVEwMFo2V1FIUERpT0VoOFRSQy1JOUhJ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T00:46:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Cyber Verification Program | Claude Help Center",
+          "title_vi": "[EN-Source] Cyber Verification Program | Claude Help Center",
+          "summary_en": "Cyber Verification Program | Claude Help Center Claude Help Center",
+          "summary_vi": "Bản tin từ Claude Help Center: Cyber Verification Program | Claude Help Center Claude Help Center (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Cyber Verification Program | Claude Help Center Claude Help Center"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Claude Help Center",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Claude Help Center under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Claude Help Center."
+        },
+        {
+          "id": "c5e78952b7c8db81",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+          "published_at": "2026-12-11T10:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "title_vi": "[EN-Source] AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "summary_en": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies.",
+          "summary_vi": "Bản tin từ MIT Technology Review: Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Artificial intelligence is rapidly infiltrating medicine.",
+            "AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans.",
+            "And they might even be able to help people have babies."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "7a6c704aceea0d86",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+          "published_at": "2026-12-12T05:05:00+00:00",
+          "read_minutes": 1,
+          "title_en": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "title_vi": "[EN-Source] APOD: 2026 December 12 – Phaethon’s Brood",
+          "summary_en": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower .",
+          "summary_vi": "Bản tin từ NASA Breaking News: APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Phaethon’s Brood Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "6a5c15b0dd292f96",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/s64gz4haKartrUhui6LqEY-1920-80.jpg",
+          "published_at": "2026-12-12T11:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+          "title_vi": "[EN-Source] The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+          "summary_en": "Get ready for one of the most spectacular meteor showers of the year! The Geminid meteor shower peaks overnight Dec. 13-14, and with favorable moonlight conditions this year, we could be in for quite the show.",
+          "summary_vi": "Bản tin từ Space.com: Get ready for one of the most spectacular meteor showers of the year! The Geminid meteor shower peaks overnight Dec. 13-14, and with favorable moonlight conditions this year, we could be in for quite the show. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Get ready for one of the most spectacular meteor showers of the year!",
+            "The Geminid meteor shower peaks overnight Dec.",
+            "13-14, and with favorable moonlight conditions this year, we could be in for quite the show."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "51f19fa838b0690f",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
+          "published_at": "2026-12-11T19:22:28+00:00",
+          "read_minutes": 1,
+          "title_en": "Historical Wind Tunnel Gallery",
+          "title_vi": "[EN-Source] Historical Wind Tunnel Gallery",
+          "summary_en": "1 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Aerial View of the 10×10 Supersonic Wind Tunnel Complex at NASA Glenn Research Center, Cleveland, OH.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 1 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Aerial View of the 10×10 Supersonic Wind Tunnel Complex at NASA Glenn Research Center, Cleveland, OH. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "1 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the…",
+            "These are historical photographs of wind tunnels currently used by NASA.",
+            "Historical Wind Tunnel Gallery Aerial View of the 10×10 Supersonic Wind Tunnel Complex at NASA Glenn Research Center, Cleveland, OH."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "f82a3b5bd6efcb42",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
+          "published_at": "2026-12-11T17:05:34+00:00",
+          "read_minutes": 1,
+          "title_en": "Basic Object Motion",
+          "title_vi": "[EN-Source] Basic Object Motion",
+          "summary_en": "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Translation and Rotation Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Translation and Rotation Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Translation and Rotation Basic…",
+            "Objects move within this domain in two ways.",
+            "An object translates, or changes location , from one point to another."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "6b9cec19f4a016b1",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
+          "published_at": "2026-12-11T17:04:57+00:00",
+          "read_minutes": 1,
+          "title_en": "Motion of Free Falling Object",
+          "title_vi": "[EN-Source] Motion of Free Falling Object",
+          "summary_en": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free…",
+            "An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of…",
+            "With algebra we can solve for the acceleration of a free falling object."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "fae8a1d8aa6cbb5b",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/nJphYzY8HF76Ee7eBRWGx6-1920-80.png",
+          "published_at": "2026-12-11T21:01:24+00:00",
+          "read_minutes": 1,
+          "title_en": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of…",
+          "title_vi": "[EN-Source] On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar…",
+          "summary_en": "11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. With two astronauts on board, the Apollo 17 lunar module Challenger touched down in an area called the Taurus-Littrow Valley, where they spent three days doing moonwalks and collecting samples. Commander Gene Cernan was the last person to set foot on the lunar surface as he followed the lunar module pilot, Harrison Schmitt , back into the spacecraft on the last day.",
+          "summary_vi": "Bản tin từ Space.com: 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. With two astronauts on board, the Apollo 17 lunar module Challenger touched down in an area called the Taurus-Littrow Valley, where they spent three days doing moonwalks and collecting samples. Commander Gene Cernan was the last person to set foot on the lunar surface as he followed the lunar module pilot, Harrison Schmitt , back into the spacecraft on the last day. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century.",
+            "With two astronauts on board, the Apollo 17 lunar module Challenger touched down in an area called the Taurus-Littrow Valley, where they spent three…",
+            "Commander Gene Cernan was the last person to set foot on the lunar surface as he followed the lunar module pilot, Harrison Schmitt , back into the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "0f5e9d092799e7e1",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/cbzitVC499hBtmTmU56JiC-1920-80.jpg",
+          "published_at": "2026-12-11T21:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+          "title_vi": "[EN-Source] Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+          "summary_en": "There are really only two annual meteor showers to routinely get excited about in the Northern Hemisphere — August’s Perseids and December’s Geminids. The former is typically enjoyed by stargazers during summer camping trips, while the latter requires a little more dedication from stargazers. The reason, of course, is the cold.",
+          "summary_vi": "Bản tin từ Space.com: There are really only two annual meteor showers to routinely get excited about in the Northern Hemisphere — August’s Perseids and December’s Geminids. The former is typically enjoyed by stargazers during summer camping trips, while the latter requires a little more dedication from stargazers. The reason, of course, is the cold. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "There are really only two annual meteor showers to routinely get excited about in the Northern Hemisphere — August’s Perseids and December’s Geminids.",
+            "The former is typically enjoyed by stargazers during summer camping trips, while the latter requires a little more dedication from stargazers.",
+            "The reason, of course, is the cold."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "3ff8c1eb74ee7681",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/KH9o3WvqRGCXcJjgHvVJS3-1920-80.jpg",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+          "title_vi": "[EN-Source] Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+          "summary_en": "How does a dreidel spin in space? NASA astronaut Jessica Meir put this question to the test while celebrating Hanukkah aboard the International Space Station (ISS). 11) marks the final night of Hanukkah this year.",
+          "summary_vi": "Bản tin từ Space.com: How does a dreidel spin in space? NASA astronaut Jessica Meir put this question to the test while celebrating Hanukkah aboard the International Space Station (ISS). 11) marks the final night of Hanukkah this year. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "How does a dreidel spin in space?",
+            "NASA astronaut Jessica Meir put this question to the test while celebrating Hanukkah aboard the International Space Station (ISS).",
+            "11) marks the final night of Hanukkah this year."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "2c0fa6322b76f924",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
+          "published_at": "2026-12-11T17:04:40+00:00",
+          "read_minutes": 2,
+          "title_en": "Free Fall without Air Resistance",
+          "title_vi": "[EN-Source] Free Fall without Air Resistance",
+          "summary_en": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g : \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g : \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance…",
+            "The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g : \\[\\LARGE W=m\\cdot g\\ \\]…",
+            "The gravitational acceleration g decreases with the square of the distance from the center of the earth."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "0907f5dbf0441b00",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
+          "published_at": "2026-12-11T17:04:24+00:00",
+          "read_minutes": 2,
+          "title_en": "Falling Object with Air Resistance",
+          "title_vi": "[EN-Source] Falling Object with Air Resistance",
+          "summary_en": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g : \\[\\LARGE W=m\\cdot g\\ \\] Gravitational Acceleration The value of g is 9.8 meters per square second on the surface of the earth.",
+          "summary_vi": "Bản tin từ NASA Breaking News: 3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g : \\[\\LARGE W=m\\cdot g\\ \\] Gravitational Acceleration The value of g is 9.8 meters per square second on the surface of the earth. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance…",
+            "The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object.",
+            "The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g : \\[\\LARGE W=m\\cdot g\\ \\]…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "1e4afa30e61ec3b7",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+          "image_url": "https://i.guim.co.uk/img/media/63b624ce7aa955b7d15c9c859ae75360a7b12fc6/655_0_4226_3381/master/4226.jpg?width=140&quality=85&auto=format&fit=max&s=78dfc2d6135fb136fc0b118044792ef0",
+          "published_at": "2026-12-12T09:00:31+00:00",
+          "read_minutes": 1,
+          "title_en": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+          "title_vi": "[EN-Source] Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+          "summary_en": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video. Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video. Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the…",
+            "Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "5393dfc84448ffd6",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+          "image_url": "https://i.guim.co.uk/img/media/3db67b9b1943ff8b752181b8b1bbfc74f13a07ea/0_321_1772_1418/master/1772.jpg?width=140&quality=85&auto=format&fit=max&s=2fe6a71845eee1d4f9c7f101777a240d",
+          "published_at": "2026-12-12T08:45:39+00:00",
+          "read_minutes": 1,
+          "title_en": "The Guardian charity telethon 2026: speak to our journalists and donate",
+          "title_vi": "[EN-Source] The Guardian charity telethon 2026: speak to our journalists and donate",
+          "summary_en": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal . Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner?",
+          "summary_vi": "Bản tin từ The Guardian Climate: Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal . Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee? Editing the Guardian and the future of the media with Katharine Viner? (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The…",
+            "Fancy a chat about Westminster politics with John Crace or the state of the nation with Polly Toynbee?",
+            "Editing the Guardian and the future of the media with Katharine Viner?"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "a5274f630554c60b",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+          "image_url": "https://i.guim.co.uk/img/media/7960bc87a60f6d50813b4abf129a81590ee06299/598_0_2835_2268/master/2835.jpg?width=140&quality=85&auto=format&fit=max&s=e786873f06c1cbe46e2744b97932b496",
+          "published_at": "2026-12-12T07:00:29+00:00",
+          "read_minutes": 1,
+          "title_en": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+          "title_vi": "[EN-Source] ‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+          "summary_en": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here “This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline. He and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental protection area in the Brazilian state of Pará.",
+          "summary_vi": "Bản tin từ The Guardian Climate: A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here “This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline. He and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental protection area in the Brazilian state of Pará. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026…",
+            "He and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "ad6aeee8ab9f49dd",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+          "image_url": "https://i.guim.co.uk/img/media/c8933c913644e412c3817e6111d64059e4db5142/0_0_3543_2835/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=0e186519b84628b7665b1cc33fff704d",
+          "published_at": "2026-12-12T06:00:33+00:00",
+          "read_minutes": 1,
+          "title_en": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+          "title_vi": "[EN-Source] Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+          "summary_en": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube.",
+          "summary_vi": "Bản tin từ The Guardian Climate: The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way…",
+            "Suddenly you’re being called “sir”.",
+            "My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "c846add12ae042fd",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/07/debriefed_MAILERLITE-copy_MAILERLITE-copy.webp",
+          "published_at": "2026-12-11T12:36:10+00:00",
+          "read_minutes": 1,
+          "title_en": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+          "title_vi": "[EN-Source] ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+          "summary_en": "Print article Share Article Contents Expand menu Close Taking a stand Taking it back ‘No coherence’ ‘Moral authority’ Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “ petroleum mafia ” at the COP31 climate summit. Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations . Experts tell Carbon Brief this contradiction stems from a mix of US pressure, concerns about the loss of shipping revenues and severe climate threats.",
+          "summary_vi": "Bản tin từ Carbon Brief: Print article Share Article Contents Expand menu Close Taking a stand Taking it back ‘No coherence’ ‘Moral authority’ Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “ petroleum mafia ” at the COP31 climate summit. Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations . Experts tell Carbon Brief this contradiction stems from a mix of US pressure, concerns about the loss of shipping revenues and severe climate threats. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Print article Share Article Contents Expand menu Close Taking a stand Taking it back ‘No coherence’ ‘Moral authority’ Panamanian environment…",
+            "Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations .",
+            "Experts tell Carbon Brief this contradiction stems from a mix of US pressure, concerns about the loss of shipping revenues and severe climate threats."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+        },
+        {
+          "id": "2a4fe666a139bf41",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11RVJBdHRuaVduaUdaYVhjbXd5NU45c3U0UGxQRUFzRjFmc2ZMU0dSelE3UV9vcjNOUmtRRXY3ZDhkZ1VGSUxiUlBnbUVNMk5GSV9ZZXN0UWJ1Ui1NXzVz?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-12T05:51:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation",
+          "title_vi": "[EN-Source] Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation",
+          "summary_en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation Nature",
+          "summary_vi": "Bản tin từ Nature: Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "d6ecd7659aad5365",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkUxWHhWN3ZhcTFUMFhnOGExLTIwck9sckZsSlhHR3VxRFhDQmlETnp0U1M5SWdVQkFFNE9oNEw2VjZ1Y0prMktJazV1Q04tTWNpX2pVeHNfREY3UTdtSGtKaW0xV3Y4UUFraGRkMzRkZmxUMDcxeklhcTZ3VndDdmJtbXRJaktsblBnUi1Sa2FCelN3Y1RWQ1gtTkVUejlYWV9iQkF0TGpyNncyS1BwXzhn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T23:59:43+00:00",
+          "read_minutes": 1,
+          "title_en": "Australia's south sweats in heatwave, elevates bushfire risk",
+          "title_vi": "[EN-Source] Australia's south sweats in heatwave, elevates bushfire risk",
+          "summary_en": "Australia's south sweats in heatwave, elevates bushfire risk Reuters",
+          "summary_vi": "Bản tin từ Reuters: Australia's south sweats in heatwave, elevates bushfire risk Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Australia's south sweats in heatwave, elevates bushfire risk Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "d3ac0f89111d3dde",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50by03NUVqeXd5U0plUW9fd0s2UWJRM2EwOWI0OFZ2SzVqaHUxZTVOYWl5dzlxZ0h3d3ZGWWxPN0NNQTRIaGVUUkxDR2k5U0VFcXR4VVp2N2dBeS1TbkdV?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T15:07:07+00:00",
+          "read_minutes": 1,
+          "title_en": "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean",
+          "title_vi": "[EN-Source] Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean",
+          "summary_en": "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean Nature",
+          "summary_vi": "Bản tin từ Nature: Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "3f4b50085172bfa9",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pRGpfdF9xOUJncjExUGZqM1lFTVlLVGZmOXppUjdUN0tqNzY4b05wdnl3aFdsQ3BHa2g4dm1kOTN5c2dLVldicEFxQm16TWNyWm44Mmprc3FZR25NUXp3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T12:04:30+00:00",
+          "read_minutes": 1,
+          "title_en": "A longitudinal perspective is needed in climate adaptation assessment science",
+          "title_vi": "[EN-Source] A longitudinal perspective is needed in climate adaptation assessment science",
+          "summary_en": "A longitudinal perspective is needed in climate adaptation assessment science Nature",
+          "summary_vi": "Bản tin từ Nature: A longitudinal perspective is needed in climate adaptation assessment science Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A longitudinal perspective is needed in climate adaptation assessment science Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        },
+        {
+          "id": "4c0c48433c5c6d0a",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rLUtoVjFkV2c3bmhrRlAyeUxIWE5Tc1VMQVRSYVA0ZUhmVm9SNnlKNENlZHpRT3p1SlNyYlZNRTl5a1Jkd1o4MndSRzBpaU1xZWctR1FuVk9BNmVYQjJz?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-11T12:04:29+00:00",
+          "read_minutes": 1,
+          "title_en": "Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves",
+          "title_vi": "[EN-Source] Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves",
+          "summary_en": "Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves Nature",
+          "summary_vi": "Bản tin từ Nature: Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "722300a14393db9e",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+          "published_at": "2026-12-12T11:25:39+00:00",
+          "read_minutes": 1,
+          "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "title_vi": "[EN-Source] Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "summary_en": "The baby has been transferred to a neonatal intensive care unit Doctors in Gaza say they have managed to save a baby after delivering him from his mother's womb shortly after she and her husband were killed in an Israeli air strike. A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby from 37-year-old Rawya Abu Musa, shortly after she died from injuries sustained in the strike. Her husband, 38-year-old Tawfiq Abu Musa, was also killed.",
+          "summary_vi": "Bản tin từ BBC World News: The baby has been transferred to a neonatal intensive care unit Doctors in Gaza say they have managed to save a baby after delivering him from his mother's womb shortly after she and her husband were killed in an Israeli air strike. A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby from 37-year-old Rawya Abu Musa, shortly after she died from injuries sustained in the strike. Her husband, 38-year-old Tawfiq Abu Musa, was also killed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The baby has been transferred to a neonatal intensive care unit Doctors in Gaza say they have managed to save a baby after delivering him from his…",
+            "A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby…",
+            "Her husband, 38-year-old Tawfiq Abu Musa, was also killed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "7852ef1911967583",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+          "published_at": "2026-12-12T06:02:14+00:00",
+          "read_minutes": 2,
+          "title_en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "title_vi": "[EN-Source] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "summary_en": "US President Donald Trump held phone calls with the leaders of Russia and Ukraine Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump. Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal. Volodymyr Zelensky also spoke to Trump, writing on social media that Ukraine supported the US proposal for ceasefires - but he stopped short of confirming it was agreed.",
+          "summary_vi": "Bản tin từ BBC World News: US President Donald Trump held phone calls with the leaders of Russia and Ukraine Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump. Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal. Volodymyr Zelensky also spoke to Trump, writing on social media that Ukraine supported the US proposal for ceasefires - but he stopped short of confirming it was agreed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "US President Donald Trump held phone calls with the leaders of Russia and Ukraine Both Ukraine and Russia have signalled their support for proposed…",
+            "Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin…",
+            "Volodymyr Zelensky also spoke to Trump, writing on social media that Ukraine supported the US proposal for ceasefires - but he stopped short of…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "9766b76cc50a2f7d",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-12T10:02:37+00:00",
+          "read_minutes": 1,
+          "title_en": "Pregnant woman and husband among six killed in Israeli attacks on Gaza",
+          "title_vi": "[EN-Source] Pregnant woman and husband among six killed in Israeli attacks on Gaza",
+          "summary_en": "Israeli attacks on the enclave continue on second day of Eisenkot taking power. Israeli attacks across the Gaza Strip have killed at least six Palestinians since dawn on Saturday, including a pregnant woman and her husband, according to medical sources. The Palestinian news agency Wafa reported that Rawya Abdul Rahman Abu Musa, 37, and her husband, Tawfiq Abu Musa, 38, were killed when Israeli raids hit tents sheltering displaced people in al-Mawasi, west of Khan Younis.",
+          "summary_vi": "Bản tin từ Al Jazeera: Israeli attacks on the enclave continue on second day of Eisenkot taking power. Israeli attacks across the Gaza Strip have killed at least six Palestinians since dawn on Saturday, including a pregnant woman and her husband, according to medical sources. The Palestinian news agency Wafa reported that Rawya Abdul Rahman Abu Musa, 37, and her husband, Tawfiq Abu Musa, 38, were killed when Israeli raids hit tents sheltering displaced people in al-Mawasi, west of Khan Younis. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+            "Israeli attacks across the Gaza Strip have killed at least six Palestinians since dawn on Saturday, including a pregnant woman and her husband…",
+            "The Palestinian news agency Wafa reported that Rawya Abdul Rahman Abu Musa, 37, and her husband, Tawfiq Abu Musa, 38, were killed when Israeli raids…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "7e0f7bb7401dea69",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Finaljail-1796911646.jpg?resize=1620%2C1080&quality=80",
+          "published_at": "2026-12-12T09:18:58+00:00",
+          "read_minutes": 1,
+          "title_en": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+          "title_vi": "[EN-Source] Exclusive: The lawyer who fled Madagascar while fighting for her father",
+          "summary_en": "One family’s ordeal raises fears of political repression under military rule. Soamiadana Rabetsaroana, 35, is the one in her family who looks after the security alarms. “So when something happens, it is my phone that rings,” she says.",
+          "summary_vi": "Bản tin từ Al Jazeera: One family’s ordeal raises fears of political repression under military rule. Soamiadana Rabetsaroana, 35, is the one in her family who looks after the security alarms. “So when something happens, it is my phone that rings,” she says. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "One family’s ordeal raises fears of political repression under military rule.",
+            "Soamiadana Rabetsaroana, 35, is the one in her family who looks after the security alarms.",
+            "“So when something happens, it is my phone that rings,” she says."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "3047bded08b1512c",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+          "published_at": "2026-12-11T20:56:01+00:00",
+          "read_minutes": 2,
+          "title_en": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "title_vi": "[EN-Source] Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "summary_en": "Impact 'very real', says security analyst who says he exploited flaws A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex. Eaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed. He also shared passports appearing to belong to former prime ministers Sir Tony Blair and Boris Johnson, which he said he accessed through Nigeria, and visa applications for French President Emmanuel Macron and OpenAI founder Sam Altman.",
+          "summary_vi": "Bản tin từ BBC World News: Impact 'very real', says security analyst who says he exploited flaws A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex. Eaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed. He also shared passports appearing to belong to former prime ministers Sir Tony Blair and Boris Johnson, which he said he accessed through Nigeria, and visa applications for French President Emmanuel Macron and OpenAI founder Sam Altman. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Impact 'very real', says security analyst who says he exploited flaws A US security researcher has released photos online which appear to be…",
+            "Eaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these…",
+            "He also shared passports appearing to belong to former prime ministers Sir Tony Blair and Boris Johnson, which he said he accessed through Nigeria…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "355ca31667eb78e0",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1d02d30c12-1797063379.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-12T07:21:53+00:00",
+          "read_minutes": 1,
+          "title_en": "Hezbollah supporters close Beirut roads overnight before planned march",
+          "title_vi": "[EN-Source] Hezbollah supporters close Beirut roads overnight before planned march",
+          "summary_en": "Standoff with the Lebanese government continues as protesters clash with security forces. Hezbollah supporters are preparing to march through Beirut’s Hamra Street on Saturday afternoon. The march follows a night of clashes with security forces near the Grand Serail, the government’s headquarters, as protests over an explosives case enter their 12th day.",
+          "summary_vi": "Bản tin từ Al Jazeera: Standoff with the Lebanese government continues as protesters clash with security forces. Hezbollah supporters are preparing to march through Beirut’s Hamra Street on Saturday afternoon. The march follows a night of clashes with security forces near the Grand Serail, the government’s headquarters, as protests over an explosives case enter their 12th day. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Standoff with the Lebanese government continues as protesters clash with security forces.",
+            "Hezbollah supporters are preparing to march through Beirut’s Hamra Street on Saturday afternoon.",
+            "The march follows a night of clashes with security forces near the Grand Serail, the government’s headquarters, as protests over an explosives case…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "4a6b02b58af7220c",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/musa-khalid-musa-palestine-basketball-player-khidmat-al-maghazi-1797053801.jpg?resize=1800%2C1200&quality=80",
+          "published_at": "2026-12-12T06:59:50+00:00",
+          "read_minutes": 1,
+          "title_en": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+          "title_vi": "[EN-Source] Palestinian basketball player Musa killed in Israeli attack on Gaza",
+          "summary_en": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza. Former Palestine international basketball player Musa Khaled Musa has been killed by an Israeli air attack in Gaza , the Palestinian Basketball Federation (PBF) has said. Musa, also known as Mousa Mousa, was taking refuge in the Maghazi camp and was among the 10 people killed by Israeli air raids across the Gaza Strip on Friday, Palestinian health officials told the Reuters news agency.",
+          "summary_vi": "Bản tin từ Al Jazeera: Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza. Former Palestine international basketball player Musa Khaled Musa has been killed by an Israeli air attack in Gaza , the Palestinian Basketball Federation (PBF) has said. Musa, also known as Mousa Mousa, was taking refuge in the Maghazi camp and was among the 10 people killed by Israeli air raids across the Gaza Strip on Friday, Palestinian health officials told the Reuters news agency. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
+            "Former Palestine international basketball player Musa Khaled Musa has been killed by an Israeli air attack in Gaza , the Palestinian Basketball…",
+            "Musa, also known as Mousa Mousa, was taking refuge in the Maghazi camp and was among the 10 people killed by Israeli air raids across the Gaza Strip…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "9afbd603b0001a0c",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+          "published_at": "2026-12-11T23:09:01+00:00",
+          "read_minutes": 1,
+          "title_en": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+          "title_vi": "[EN-Source] Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+          "summary_en": "This year, K-pop mega-stars Stray Kids have headlined major festivals, topped the US album charts for the ninth time and just announced another global tour. The tell BBC Korean's Yuna Ku about their meteoric rise, what's next and how one of their members is about to enlist for South Korea's mandatory military service. Stray Kids say they feel really old after nine years in K-pop - despite all being under 30.",
+          "summary_vi": "Bản tin từ BBC World News: This year, K-pop mega-stars Stray Kids have headlined major festivals, topped the US album charts for the ninth time and just announced another global tour. The tell BBC Korean's Yuna Ku about their meteoric rise, what's next and how one of their members is about to enlist for South Korea's mandatory military service. Stray Kids say they feel really old after nine years in K-pop - despite all being under 30. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "This year, K-pop mega-stars Stray Kids have headlined major festivals, topped the US album charts for the ninth time and just announced another…",
+            "The tell BBC Korean's Yuna Ku about their meteoric rise, what's next and how one of their members is about to enlist for South Korea's mandatory…",
+            "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "21f2300bc4ea127f",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2B29TV__v1__HighRes__MyanmarMalaysiaMigrationConflict-1797055152.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-12T06:57:58+00:00",
+          "read_minutes": 1,
+          "title_en": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+          "title_vi": "[EN-Source] Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+          "summary_en": "UNHCR and rights groups have warned that returnees face serious risks, including persecution, in war-torn Myanmar. A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week has arrived in Myanmar’s largest city, Yangon. The returnees, who sailed from Malaysia on Monday on two naval vessels and a hospital ship, arrived at a port in southern Yangon at about 7am (00:30 GMT) on Saturday, a navy official who spoke on condition of anonymity because he was not authorised to speak to the media told The Associated Press news agency.",
+          "summary_vi": "Bản tin từ Al Jazeera: UNHCR and rights groups have warned that returnees face serious risks, including persecution, in war-torn Myanmar. A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week has arrived in Myanmar’s largest city, Yangon. The returnees, who sailed from Malaysia on Monday on two naval vessels and a hospital ship, arrived at a port in southern Yangon at about 7am (00:30 GMT) on Saturday, a navy official who spoke on condition of anonymity because he was not authorised to speak to the media told The Associated Press news agency. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "UNHCR and rights groups have warned that returnees face serious risks, including persecution, in war-torn Myanmar.",
+            "A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week has arrived in Myanmar’s largest city, Yangon.",
+            "The returnees, who sailed from Malaysia on Monday on two naval vessels and a hospital ship, arrived at a port in southern Yangon at about 7am (00:30…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "287a02fd48c04edf",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26161383278763-1797000459.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-12T04:48:51+00:00",
+          "read_minutes": 1,
+          "title_en": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+          "title_vi": "[EN-Source] Why Israel’s closure of UNRWA schools continues despite UN demands",
+          "summary_en": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed. The United Nations General Assembly has demanded that Israel lift restrictions on the UN agency for Palestinian refugees, UNRWA. But the resolution, passed in a December 7 vote, gives families from occupied East Jerusalem no date to return to six schools Israel closed in East Jerusalem last year – and has no power to force Israel to allow the schools to reopen.",
+          "summary_vi": "Bản tin từ Al Jazeera: A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed. The United Nations General Assembly has demanded that Israel lift restrictions on the UN agency for Palestinian refugees, UNRWA. But the resolution, passed in a December 7 vote, gives families from occupied East Jerusalem no date to return to six schools Israel closed in East Jerusalem last year – and has no power to force Israel to allow the schools to reopen. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
+            "The United Nations General Assembly has demanded that Israel lift restrictions on the UN agency for Palestinian refugees, UNRWA.",
+            "But the resolution, passed in a December 7 vote, gives families from occupied East Jerusalem no date to return to six schools Israel closed in East…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        }
+      ]
+    }
+  ]
+}
