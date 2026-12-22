@@ -1,0 +1,1030 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:36:21.426192+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name_en": "AI & Tech",
+      "name_vi": "Trí tuệ nhân tạo",
+      "description_en": "Frontier models, AI research, chips, and global regulation.",
+      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "accent_hex": "#2563EB",
+      "overview_en": "Top 10 AI & Tech updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Trí tuệ nhân tạo.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "016f644ab14df041",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+          "published_at": "2026-12-21T19:26:41+00:00",
+          "read_minutes": 1,
+          "title_en": "Why biologists sense an AI reckoning ahead",
+          "title_vi": "[EN-Source] Why biologists sense an AI reckoning ahead",
+          "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+          "summary_vi": "Bản tin từ MIT Technology Review: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+            "To get stories like this in your inbox first, sign up here .",
+            "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "d291fe78cb08d015",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-21T23:05:26+00:00",
+          "read_minutes": 1,
+          "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+          "title_vi": "[EN-Source] Nvidia scandal propels Congress to crack down on chip exports",
+          "summary_en": "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.",
+            "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "dc24f400494a4ae7",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+          "published_at": "2026-12-21T13:10:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "title_vi": "[EN-Source] The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "summary_en": "The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines, which release significant amounts of unburned methane into the air. Data centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running on the grid.",
+          "summary_vi": "Bản tin từ MIT Technology Review: The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines, which release significant amounts of unburned methane into the air. Data centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running on the grid. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a…",
+            "Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines…",
+            "Data centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running on the grid."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "896a6f629dbdcb4c",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YNUNaSTdXWGVXWWhPSWQzUERYVm9abXFJdjJkOXZBOGpsMkZqM3h5ZFR0aTY0Ymx4WkwyVUF4ZDlzc3RuZ2tya2xzSVF5dHoxZkVrQVZVNkRQVzRoQVYw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T03:06:03+00:00",
+          "read_minutes": 1,
+          "title_en": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+          "title_vi": "[EN-Source] Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+          "summary_en": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny Nature",
+          "summary_vi": "Bản tin từ Nature: Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ Nature."
+        },
+        {
+          "id": "1364825c66201de3",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:52:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "title_vi": "[EN-Source] Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "summary_en": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News",
+          "summary_vi": "Bản tin từ AP News: Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "20ba11ce12f9c7c1",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:35:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "title_vi": "[EN-Source] Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "summary_en": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News",
+          "summary_vi": "Bản tin từ AP News: Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "c557139f8e9d8f7f",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-21T19:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+          "title_vi": "[EN-Source] Anthropic debuts new models with controversial restrictions on AI research",
+          "summary_en": "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. Posts from this author will be added to your daily email digest and your homepage feed.",
+          "summary_vi": "Bản tin từ The Verge AI: ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. ‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. Posts from this author will be added to your daily email digest and your homepage feed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.",
+            "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.",
+            "Posts from this author will be added to your daily email digest and your homepage feed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Verge AI",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Verge AI under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ The Verge AI."
+        },
+        {
+          "id": "9fd4e5c7d8dbe528",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+          "published_at": "2026-12-21T10:00:00+00:00",
+          "read_minutes": 1,
+          "title_en": "The six worst technologies of 2026",
+          "title_vi": "[EN-Source] The six worst technologies of 2026",
+          "summary_en": "Hello, and welcome to MIT Technology Review ’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. We’d also love to hear your picks … and what we might have missed.",
+          "summary_vi": "Bản tin từ MIT Technology Review: Hello, and welcome to MIT Technology Review ’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. We’d also love to hear your picks … and what we might have missed. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Hello, and welcome to MIT Technology Review ’s list of the top technological mistakes, menaces, and misfires of 2026.",
+            "The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we…",
+            "We’d also love to hear your picks … and what we might have missed."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: MIT Technology Review",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by MIT Technology Review under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ MIT Technology Review."
+        },
+        {
+          "id": "9dd3dd2f4d5dc007",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T01:25:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Judge orders release of woman arrested on the jet bridge at Seattle’s airport",
+          "title_vi": "[EN-Source] Judge orders release of woman arrested on the jet bridge at Seattle’s airport",
+          "summary_en": "Judge orders release of woman arrested on the jet bridge at Seattle’s airport AP News",
+          "summary_vi": "Bản tin từ AP News: Judge orders release of woman arrested on the jet bridge at Seattle’s airport AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Judge orders release of woman arrested on the jet bridge at Seattle’s airport AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        },
+        {
+          "id": "e6d0eb9845cf56cf",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T01:22:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
+          "title_vi": "[EN-Source] Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
+          "summary_en": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole AP News",
+          "summary_vi": "Bản tin từ AP News: Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under AI & Tech.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Trí tuệ nhân tạo từ AP News."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name_en": "Space Science",
+      "name_vi": "Khoa học vũ trụ",
+      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "accent_hex": "#7C3AED",
+      "overview_en": "Top 10 Space Science updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khoa học vũ trụ.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "8a45e2df779e383d",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+          "published_at": "2026-12-21T23:43:48+00:00",
+          "read_minutes": 1,
+          "title_en": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "title_vi": "[EN-Source] Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "summary_en": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ This image was taken by Front Hazard Avoidance Camera (Front Hazcam) on NASA’s Mars Curiosity rover on Sol 5109 (2026-12-20 15:56:15 UTC). Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ This image was taken by Front Hazard Avoidance Camera (Front Hazcam) on NASA’s Mars Curiosity rover on Sol 5109 (2026-12-20 15:56:15 UTC). Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
+          "key_points_en": [
+            "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity?",
+            "Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio…",
+            "Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "349b7910d8ac5d63",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+          "published_at": "2026-12-21T22:06:50+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Awards Contracts to Expand Moon Base Development",
+          "title_vi": "[EN-Source] NASA Awards Contracts to Expand Moon Base Development",
+          "summary_en": "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by…",
+            "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by…",
+            "The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "66c5995d69bba171",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+          "published_at": "2026-12-21T21:27:20+00:00",
+          "read_minutes": 2,
+          "title_en": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "title_vi": "[EN-Source] NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "summary_en": "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled “Moon Joy.” NASA/Wayne Saxer Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled “Moon Joy.” NASA/Wayne Saxer Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
+          "key_points_en": [
+            "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part…",
+            "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a…",
+            "The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "33060ad256b995b4",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048",
+          "published_at": "2026-12-21T21:05:16+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA Looks Ahead to Moon Base Mission Control",
+          "title_vi": "[EN-Source] NASA Looks Ahead to Moon Base Mission Control",
+          "summary_en": "Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec. 21, 2026, during which agency leaders shared their vision for Moon Base Mission Control. NASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not pictured), and Apollo Flight Director Gene Kranz participate in a fireside chat during a Moon Base update on Dec.",
+          "summary_vi": "Bản tin từ NASA Breaking News: Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec. 21, 2026, during which agency leaders shared their vision for Moon Base Mission Control. NASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not pictured), and Apollo Flight Director Gene Kranz participate in a fireside chat during a Moon Base update on Dec. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec.",
+            "21, 2026, during which agency leaders shared their vision for Moon Base Mission Control.",
+            "NASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: NASA Breaking News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by NASA Breaking News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ NASA Breaking News."
+        },
+        {
+          "id": "c26d9643888ebbeb",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+          "published_at": "2026-12-22T02:49:33+00:00",
+          "read_minutes": 1,
+          "title_en": "NASA working to fix faulty cooling unit on the International Space Station",
+          "title_vi": "[EN-Source] NASA working to fix faulty cooling unit on the International Space Station",
+          "summary_en": "A problem has cropped up on the International Space Station. One of the orbiting lab's two temperature-regulating external cooling systems, known as Loop B, shut down unexpectedly today (Dec. 21) at about 9:30 a.m.",
+          "summary_vi": "Bản tin từ Space.com: A problem has cropped up on the International Space Station. One of the orbiting lab's two temperature-regulating external cooling systems, known as Loop B, shut down unexpectedly today (Dec. 21) at about 9:30 a.m. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A problem has cropped up on the International Space Station.",
+            "One of the orbiting lab's two temperature-regulating external cooling systems, known as Loop B, shut down unexpectedly today (Dec.",
+            "21) at about 9:30 a.m."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "203e2d035bc2e31f",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/EH3XagqSA858VsgBua2DGm-1920-80.png",
+          "published_at": "2026-12-21T21:48:39+00:00",
+          "read_minutes": 1,
+          "title_en": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+          "title_vi": "[EN-Source] SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+          "summary_en": "STARBASE, Texas — For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket. The milestone catch, by the \"chopstick\" arms of the launch tower here in South Texas, occurred today (Dec. 21), about 6.5 minutes into Starship's 16th test flight.",
+          "summary_vi": "Bản tin từ Space.com: STARBASE, Texas — For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket. The milestone catch, by the \"chopstick\" arms of the launch tower here in South Texas, occurred today (Dec. 21), about 6.5 minutes into Starship's 16th test flight. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "STARBASE, Texas — For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket.",
+            "The milestone catch, by the \"chopstick\" arms of the launch tower here in South Texas, occurred today (Dec.",
+            "21), about 6.5 minutes into Starship's 16th test flight."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "4a3935b9896630b7",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/sjJtwpqkVM8UczmDrJrZe6-1920-80.jpg",
+          "published_at": "2026-12-21T21:19:08+00:00",
+          "read_minutes": 1,
+          "title_en": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+          "title_vi": "[EN-Source] 'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+          "summary_en": "One of the \"Alien\" franchise's most indelible actors, Lance Henriksen, sadly passed away on Dec. 17, 2026, at the age of 86. Henriksen enjoyed a long, fertile Hollywood career, including a small part in Spielberg's \" Close Encounters of the Third Kind ,\" where he played a member of the Mayflower Project’s alien welcoming committee and Dr.",
+          "summary_vi": "Bản tin từ Space.com: One of the \"Alien\" franchise's most indelible actors, Lance Henriksen, sadly passed away on Dec. 17, 2026, at the age of 86. Henriksen enjoyed a long, fertile Hollywood career, including a small part in Spielberg's \" Close Encounters of the Third Kind ,\" where he played a member of the Mayflower Project’s alien welcoming committee and Dr. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "One of the \"Alien\" franchise's most indelible actors, Lance Henriksen, sadly passed away on Dec.",
+            "17, 2026, at the age of 86.",
+            "Henriksen enjoyed a long, fertile Hollywood career, including a small part in Spielberg's \" Close Encounters of the Third Kind ,\" where he played a…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "e8108a94bce77157",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
+          "published_at": "2026-12-21T19:59:48+00:00",
+          "read_minutes": 1,
+          "title_en": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+          "title_vi": "[EN-Source] On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first…",
+          "summary_en": "21, 1968, NASA's Apollo 8 mission launched to the moon. Apollo 8 was the second crewed mission in NASA's Apollo program. It was also the first mission to bring humans to the moon.",
+          "summary_vi": "Bản tin từ Space.com: 21, 1968, NASA's Apollo 8 mission launched to the moon. Apollo 8 was the second crewed mission in NASA's Apollo program. It was also the first mission to bring humans to the moon. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "21, 1968, NASA's Apollo 8 mission launched to the moon.",
+            "Apollo 8 was the second crewed mission in NASA's Apollo program.",
+            "It was also the first mission to bring humans to the moon."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Space.com",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Space.com under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ Space.com."
+        },
+        {
+          "id": "7fa1aa23fdd219fc",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:52:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "title_vi": "[EN-Source] Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "summary_en": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News",
+          "summary_vi": "Bản tin từ AP News: Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
+        },
+        {
+          "id": "04eca6c5db9ddd64",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:35:00+00:00",
+          "read_minutes": 1,
+          "title_en": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "title_vi": "[EN-Source] Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "summary_en": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News",
+          "summary_vi": "Bản tin từ AP News: Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: AP News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by AP News under Space Science.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khoa học vũ trụ từ AP News."
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name_en": "Climate",
+      "name_vi": "Khí hậu",
+      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "accent_hex": "#059669",
+      "overview_en": "Top 10 Climate updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Khí hậu.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "e1ffd1b4be138fd5",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "image_url": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
+          "published_at": "2026-12-22T03:29:38+00:00",
+          "read_minutes": 1,
+          "title_en": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
+          "title_vi": "[EN-Source] Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire…",
+          "summary_en": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates extreme bushfire conditions.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates extreme bushfire conditions. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking…",
+            "Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "1deb65f7ef0b34ca",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
+          "published_at": "2026-12-22T03:36:05+00:00",
+          "read_minutes": 1,
+          "title_en": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "title_vi": "[EN-Source] Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "summary_en": "Hundreds of thousands of people in Washington state, California and Oregon have been left without power after a weekend of winter storms, a precursor to stormy weather expected to roll across the continent over Christmas holidays. Officials in Canada and the US have warned travellers to brace for disruptions as the powerful winter storm is expected to bring dangerous wind speeds and heavy snowfall. The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: Hundreds of thousands of people in Washington state, California and Oregon have been left without power after a weekend of winter storms, a precursor to stormy weather expected to roll across the continent over Christmas holidays. Officials in Canada and the US have warned travellers to brace for disruptions as the powerful winter storm is expected to bring dangerous wind speeds and heavy snowfall. The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Hundreds of thousands of people in Washington state, California and Oregon have been left without power after a weekend of winter storms, a…",
+            "Officials in Canada and the US have warned travellers to brace for disruptions as the powerful winter storm is expected to bring dangerous wind…",
+            "The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "fedb8e03b196abf7",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+          "image_url": "https://i.guim.co.uk/img/media/8acf346384bc03223414026dc0c8e7f3829edabc/937_0_4691_3753/master/4691.jpg?width=140&quality=85&auto=format&fit=max&s=2465cf94f4dec051a5e6157338dd14d0",
+          "published_at": "2026-12-21T20:00:43+00:00",
+          "read_minutes": 2,
+          "title_en": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+          "title_vi": "[EN-Source] How a common mineral could help Europe’s ski resorts hold off climate crisis",
+          "summary_en": "Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism As winter starts to bite, the ski resort of Vall de Núria in the eastern Pyrenees draws families who ride the rack railway to the car-free mountain valley for its nearly a dozen mostly gentle, tree-lined runs. This season, a team of researchers will join them for a field trial that could have consequences for resorts across Europe. The aim is ambitious: to try to make it snow and delay the collapse of winter tourism as the continent inexorably warms up.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism As winter starts to bite, the ski resort of Vall de Núria in the eastern Pyrenees draws families who ride the rack railway to the car-free mountain valley for its nearly a dozen mostly gentle, tree-lined runs. This season, a team of researchers will join them for a field trial that could have consequences for resorts across Europe. The aim is ambitious: to try to make it snow and delay the collapse of winter tourism as the continent inexorably warms up. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism As winter starts to bite, the…",
+            "This season, a team of researchers will join them for a field trial that could have consequences for resorts across Europe.",
+            "The aim is ambitious: to try to make it snow and delay the collapse of winter tourism as the continent inexorably warms up."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "5746fc35407047e7",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+          "image_url": "https://i.guim.co.uk/img/media/b0b51757629f412d998c70e0891fc17c02a45b4e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=01ad6e22967ec471054eb2e696317138",
+          "published_at": "2026-12-21T18:30:41+00:00",
+          "read_minutes": 1,
+          "title_en": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+          "title_vi": "[EN-Source] The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+          "summary_en": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces. But the fact that the countries most exposed to climate risks are those that have done least to cause them, while the nations that have contributed most through historically high emissions are relatively insulated, makes the ethical case for supporting them overwhelming.",
+          "summary_vi": "Bản tin từ The Guardian Climate: Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces. But the fact that the countries most exposed to climate risks are those that have done least to cause them, while the nations that have contributed most through historically high emissions are relatively insulated, makes the ethical case for supporting them overwhelming. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only…",
+            "Nor is it the sole threat that humanity faces.",
+            "But the fact that the countries most exposed to climate risks are those that have done least to cause them, while the nations that have contributed…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "be7387c1db8e943f",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-21T18:03:26+00:00",
+          "read_minutes": 1,
+          "title_en": "Winter storm threatens holiday travel in US",
+          "title_vi": "[EN-Source] Winter storm threatens holiday travel in US",
+          "summary_en": "Hundreds of thousands of people in California, Oregon, and Washington were reported without power on Monday after a weekend of winter storms, a precursor to stormy weather expected to roll across the continent over Christmas holidays. Officials in Canada and the US have warned travellers to brace for disruptions as a powerful winter storm is expected to bring dangerous wind speeds and heavy snowfall. The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: Hundreds of thousands of people in California, Oregon, and Washington were reported without power on Monday after a weekend of winter storms, a precursor to stormy weather expected to roll across the continent over Christmas holidays. Officials in Canada and the US have warned travellers to brace for disruptions as a powerful winter storm is expected to bring dangerous wind speeds and heavy snowfall. The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Hundreds of thousands of people in California, Oregon, and Washington were reported without power on Monday after a weekend of winter storms, a…",
+            "Officials in Canada and the US have warned travellers to brace for disruptions as a powerful winter storm is expected to bring dangerous wind speeds…",
+            "The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "a63f8183dd21e435",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+          "published_at": "2026-12-21T23:06:49+00:00",
+          "read_minutes": 1,
+          "title_en": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "title_vi": "[EN-Source] Hydropower project threatens one of India's richest biodiversity hotspots",
+          "summary_en": "Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests \"These trees gave us free oxygen for generations. I cannot bear to see them fall.\" Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India. Thousands of felled logs lie around him, with hundreds more trees marked for cutting.",
+          "summary_vi": "Bản tin từ BBC Science & Environment: Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests \"These trees gave us free oxygen for generations. I cannot bear to see them fall.\" Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India. Thousands of felled logs lie around him, with hundreds more trees marked for cutting. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests \"These trees gave us free oxygen for generations.",
+            "I cannot bear to see them fall.\" Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India.",
+            "Thousands of felled logs lie around him, with hundreds more trees marked for cutting."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC Science & Environment",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC Science & Environment under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ BBC Science & Environment."
+        },
+        {
+          "id": "0a54455ba6b866a6",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation",
+          "image_url": "https://i.guim.co.uk/img/media/b0a5abbd9679d4f94b092548b027e77785c2eda7/880_0_2398_1920/master/2398.jpg?width=140&quality=85&auto=format&fit=max&s=566b508e5c7e4e21c657eaccbc40a25c",
+          "published_at": "2026-12-21T11:35:03+00:00",
+          "read_minutes": 1,
+          "title_en": "‘Now I am able to plan’: the project helping farmers in Malawi prepare for El Niño",
+          "title_vi": "[EN-Source] ‘Now I am able to plan’: the project helping farmers in Malawi prepare for El Niño",
+          "summary_en": "A Care International project gets real-time climate data to women working the land, taking the guesswork out of what and when to plant Donate to the charity appeal here Beneath the hazy, towering outline of Mount Mulanje in southern Malawi, Loveness Chaponda bends over a neat row of leafy green sweet potato vines, checking the soil’s moisture. The thriving green patch, part of a 0.3-hectare (0.7-acre) plot she rented near a stream, stands in contrast to the dry, unplanted earth bordering it, a calculated gamble against a drought that meteorologists warn is already gathering pace across the region.",
+          "summary_vi": "Bản tin từ The Guardian Climate: A Care International project gets real-time climate data to women working the land, taking the guesswork out of what and when to plant Donate to the charity appeal here Beneath the hazy, towering outline of Mount Mulanje in southern Malawi, Loveness Chaponda bends over a neat row of leafy green sweet potato vines, checking the soil’s moisture. The thriving green patch, part of a 0.3-hectare (0.7-acre) plot she rented near a stream, stands in contrast to the dry, unplanted earth bordering it, a calculated gamble against a drought that meteorologists warn is already gathering pace across the region. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "A Care International project gets real-time climate data to women working the land, taking the guesswork out of what and when to plant Donate to the…",
+            "The thriving green patch, part of a 0.3-hectare (0.7-acre) plot she rented near a stream, stands in contrast to the dry, unplanted earth bordering…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: The Guardian Climate",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by The Guardian Climate under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ The Guardian Climate."
+        },
+        {
+          "id": "704e41c8bb8391ce",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Carbon Brief",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BLU5IWWlZeVZGUW5LXzdvdUlZOTdhTUJxbFhoU0NRMHVEdW4xcHdJUW9MTVBNUmRsOXZrRUFsVXktaTh3MUJIa0ExMHcwdEpkRklDTA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T22:33:29+00:00",
+          "read_minutes": 1,
+          "title_en": "IEA Archives - Page 6 of 7",
+          "title_vi": "[EN-Source] IEA Archives - Page 6 of 7",
+          "summary_en": "IEA Archives - Page 6 of 7 Carbon Brief",
+          "summary_vi": "Bản tin từ Carbon Brief: IEA Archives - Page 6 of 7 Carbon Brief (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "IEA Archives - Page 6 of 7 Carbon Brief"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Carbon Brief",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Carbon Brief under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Carbon Brief."
+        },
+        {
+          "id": "e2d9a0173d4beac8",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFpUUlo2ZUhYSVZjX1p1UFRCaTlxYUV0ODZUSGwyaEpSbERWaXBjMmxFd3VuSW5wUkVZVFdadVZRanFRS0FOeFhxZkl6YkdHbWtBcGxEZnJGbWRKUE1oMElNWGdMZlNWTWxLbWllUEpTRzhpT1RlZDhnNXVhTEVadlJ5VmUyNFFVMGhQMVkyZUtWWFVZaXNTWlI4dkV2aVJ1NUE4bVpEQ2R6d21tUmlTZ3JqSVpzRDdUS3htek9pRUpOeEoyc1k4eGExZEJZQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T21:19:14+00:00",
+          "read_minutes": 1,
+          "title_en": "Oregon justice exits climate case after Koch questions role in environmental group's program",
+          "title_vi": "[EN-Source] Oregon justice exits climate case after Koch questions role in environmental group's program",
+          "summary_en": "Oregon justice exits climate case after Koch questions role in environmental group's program Reuters",
+          "summary_vi": "Bản tin từ Reuters: Oregon justice exits climate case after Koch questions role in environmental group's program Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Oregon justice exits climate case after Koch questions role in environmental group's program Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Reuters."
+        },
+        {
+          "id": "3f7b4700838213e1",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPX1d6a2hQVDdSTmlKeVVqTldGRHk3ZmtWcUFqbEQtVlpnUENNVWk2TERRYkpkVlg5U2YtT1RqMkF5cjFBSWxaaF9veXpNQm9uTGpyb3lWbEljTWF5aFRF?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T20:08:13+00:00",
+          "read_minutes": 1,
+          "title_en": "Reduced global atmospheric microplastic emissions from size-harmonized observations",
+          "title_vi": "[EN-Source] Reduced global atmospheric microplastic emissions from size-harmonized observations",
+          "summary_en": "Reduced global atmospheric microplastic emissions from size-harmonized observations Nature",
+          "summary_vi": "Bản tin từ Nature: Reduced global atmospheric microplastic emissions from size-harmonized observations Nature (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Reduced global atmospheric microplastic emissions from size-harmonized observations Nature"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Nature",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Nature under Climate.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Khí hậu từ Nature."
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name_en": "Conflicts & War",
+      "name_vi": "Xung đột & Chiến tranh",
+      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "accent_hex": "#DC2626",
+      "overview_en": "Top 10 Conflicts & War updates curated from verified RSS feeds.",
+      "overview_vi": "Tổng hợp 10 tin nổi bật chuyên đề Xung đột & Chiến tranh.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "9d393f772b38b770",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:55:09+00:00",
+          "read_minutes": 1,
+          "title_en": "North Korea adopts new measures to bolster nuclear forces, Kim says",
+          "title_vi": "[EN-Source] North Korea adopts new measures to bolster nuclear forces, Kim says",
+          "summary_en": "North Korea adopts new measures to bolster nuclear forces, Kim says Reuters",
+          "summary_vi": "Bản tin từ Reuters: North Korea adopts new measures to bolster nuclear forces, Kim says Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "North Korea adopts new measures to bolster nuclear forces, Kim says Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "3a1ba170a89254db",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:42:32+00:00",
+          "read_minutes": 1,
+          "title_en": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right",
+          "title_vi": "[EN-Source] Vance's quest to emerge from Trump's shadow meets skepticism on the young right",
+          "summary_en": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right Reuters",
+          "summary_vi": "Bản tin từ Reuters: Vance's quest to emerge from Trump's shadow meets skepticism on the young right Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Vance's quest to emerge from Trump's shadow meets skepticism on the young right Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "2b9fde59b0d08aca",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:13:55+00:00",
+          "read_minutes": 1,
+          "title_en": "Gold hits near three-week low; US inflation data in focus",
+          "title_vi": "[EN-Source] Gold hits near three-week low; US inflation data in focus",
+          "summary_en": "Gold hits near three-week low; US inflation data in focus Reuters",
+          "summary_vi": "Bản tin từ Reuters: Gold hits near three-week low; US inflation data in focus Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Gold hits near three-week low; US inflation data in focus Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "d7ece4f7ca78af8f",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-21T22:44:35+00:00",
+          "read_minutes": 2,
+          "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "title_vi": "[EN-Source] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "summary_en": "Unrwa said two shells struck the second floor of one of its closed office buildings in Gaza City Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say. A child, a woman and a man were killed when Israeli artillery fire hit a closed UN office building that was being used as a shelter for displaced families in Gaza City, according to the Civil Defence service, which operates under the Hamas-led government. Another three people were killed in a strike elsewhere in Gaza City, while one person was killed in another strike in Nuseirat refugee camp.",
+          "summary_vi": "Bản tin từ BBC World News: Unrwa said two shells struck the second floor of one of its closed office buildings in Gaza City Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say. A child, a woman and a man were killed when Israeli artillery fire hit a closed UN office building that was being used as a shelter for displaced families in Gaza City, according to the Civil Defence service, which operates under the Hamas-led government. Another three people were killed in a strike elsewhere in Gaza City, while one person was killed in another strike in Nuseirat refugee camp. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Unrwa said two shells struck the second floor of one of its closed office buildings in Gaza City Israeli strikes in Gaza have killed at least seven…",
+            "A child, a woman and a man were killed when Israeli artillery fire hit a closed UN office building that was being used as a shelter for displaced…",
+            "Another three people were killed in a strike elsewhere in Gaza City, while one person was killed in another strike in Nuseirat refugee camp."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "10705e76f8554406",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T00:42:20+00:00",
+          "read_minutes": 1,
+          "title_en": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+          "title_vi": "[EN-Source] Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+          "summary_en": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase Reuters",
+          "summary_vi": "Bản tin từ Reuters: Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase Reuters (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase Reuters"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Reuters",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Reuters under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Reuters."
+        },
+        {
+          "id": "3b1693f0f3ecb91d",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+          "published_at": "2026-12-22T01:35:15+00:00",
+          "read_minutes": 1,
+          "title_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "title_vi": "[EN-Source] US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary_en": "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations. The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy. Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.",
+          "summary_vi": "Bản tin từ BBC World News: The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations. The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy. Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring…",
+            "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top…",
+            "Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "4d2906fed004080f",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-22T03:03:14+00:00",
+          "read_minutes": 1,
+          "title_en": "UN Security Council recommends Catherine Pollard as interim chief",
+          "title_vi": "[EN-Source] UN Security Council recommends Catherine Pollard as interim chief",
+          "summary_en": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres. The United Nations Security Council has unanimously recommended senior official Catherine Pollard as caretaker secretary-general after 11 failed attempts to choose a permanent chief. Liberia’s UN ambassador, Lewis Brown II, the council president, announced that the resolution was adopted on Monday during a private meeting by acclamation, meaning unanimously without a vote.",
+          "summary_vi": "Bản tin từ Al Jazeera: Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres. The United Nations Security Council has unanimously recommended senior official Catherine Pollard as caretaker secretary-general after 11 failed attempts to choose a permanent chief. Liberia’s UN ambassador, Lewis Brown II, the council president, announced that the resolution was adopted on Monday during a private meeting by acclamation, meaning unanimously without a vote. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+            "The United Nations Security Council has unanimously recommended senior official Catherine Pollard as caretaker secretary-general after 11 failed…",
+            "Liberia’s UN ambassador, Lewis Brown II, the council president, announced that the resolution was adopted on Monday during a private meeting by…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "c2571633a9cc9629",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-22T01:12:23+00:00",
+          "read_minutes": 1,
+          "title_en": "Poland detains four suspected of Russia-linked arson plots",
+          "title_vi": "[EN-Source] Poland detains four suspected of Russia-linked arson plots",
+          "summary_en": "Poland thwarts arson plot against a warehouse for Ukrainian army supplies, catching suspects in a prepared ambush. Poland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia , officials say. Officers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday.",
+          "summary_vi": "Bản tin từ Al Jazeera: Poland thwarts arson plot against a warehouse for Ukrainian army supplies, catching suspects in a prepared ambush. Poland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia , officials say. Officers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Poland thwarts arson plot against a warehouse for Ukrainian army supplies, catching suspects in a prepared ambush.",
+            "Poland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia…",
+            "Officers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        },
+        {
+          "id": "939d28aaca8f765b",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-21T18:35:49+00:00",
+          "read_minutes": 1,
+          "title_en": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "title_vi": "[EN-Source] Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "summary_en": "Last week a Russian strike destroyed one of Zaporizhzhia's churches Ukraine's President Volodymyr Zelensky calls it a tormented city. Since the start of December, the southern Ukrainian city of Zaporizhzhia has been the focus of relentless Russian attacks, making life increasingly precarious for its population of a little over 600,000. \"The challenges the city is facing right now are extremely difficult,\" Zelensky said on Monday.",
+          "summary_vi": "Bản tin từ BBC World News: Last week a Russian strike destroyed one of Zaporizhzhia's churches Ukraine's President Volodymyr Zelensky calls it a tormented city. Since the start of December, the southern Ukrainian city of Zaporizhzhia has been the focus of relentless Russian attacks, making life increasingly precarious for its population of a little over 600,000. \"The challenges the city is facing right now are extremely difficult,\" Zelensky said on Monday. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Last week a Russian strike destroyed one of Zaporizhzhia's churches Ukraine's President Volodymyr Zelensky calls it a tormented city.",
+            "Since the start of December, the southern Ukrainian city of Zaporizhzhia has been the focus of relentless Russian attacks, making life increasingly…",
+            "\"The challenges the city is facing right now are extremely difficult,\" Zelensky said on Monday."
+          ],
+          "key_points_vi": [
+            "Nguồn tin: BBC World News",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by BBC World News under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ BBC World News."
+        },
+        {
+          "id": "170de6bf2740a464",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-22T00:20:07+00:00",
+          "read_minutes": 1,
+          "title_en": "Sirens sound as Kuwait comes under Iranian attack",
+          "title_vi": "[EN-Source] Sirens sound as Kuwait comes under Iranian attack",
+          "summary_en": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian airspace.",
+          "summary_vi": "Bản tin từ Al Jazeera: Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian airspace. (Chưa cấu hình GEMINI_API_KEY nên phần tóm tắt tiếng Việt đang hiển thị bản trích xuất gốc.)",
+          "key_points_en": [
+            "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+            "Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged…"
+          ],
+          "key_points_vi": [
+            "Nguồn tin: Al Jazeera",
+            "Cần gắn GEMINI_API_KEY để kích hoạt dịch và tóm tắt AI tiếng Việt."
+          ],
+          "why_it_matters_en": "Reported by Al Jazeera under Conflicts & War.",
+          "why_it_matters_vi": "Tin nổi bật thuộc chuyên đề Xung đột & Chiến tranh từ Al Jazeera."
+        }
+      ]
+    }
+  ]
+}
