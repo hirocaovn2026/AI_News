@@ -37,7 +37,6 @@ class MainActivity : ComponentActivity() {
                         article = activeArticle,
                         topicTitle = topicTitle,
                         savedEntry = uiState.savedById[activeArticle.id],
-                        layoutMode = uiState.layoutMode,
                         isDark = isDark,
                         hasPrevious = currentIndex > 0,
                         hasNext = currentIndex in 0 until visibleList.lastIndex,
@@ -48,7 +47,6 @@ class MainActivity : ComponentActivity() {
                         onDeleteSaved = { viewModel.deleteSavedArticle(activeArticle.id) },
                         onBuildExportMarkdown = viewModel::buildSavedMarkdownExport,
                         onNotifyStatus = viewModel::notifyStatus,
-                        onToggleLayoutMode = viewModel::toggleLayoutMode,
                         onNavigatePrevious = { viewModel.navigateAdjacentArticle(-1) },
                         onNavigateNext = { viewModel.navigateAdjacentArticle(1) }
                     )
@@ -72,7 +70,6 @@ class MainActivity : ComponentActivity() {
                         onSearchQueryChange = viewModel::updateSearchQuery,
                         onSelectEdition = viewModel::selectEdition,
                         onSaveFeedConfig = viewModel::saveFeedUrlAndRefresh,
-                        onSetLayoutMode = viewModel::setLayoutMode,
                         onToggleDark = { viewModel.toggleDarkTheme(isDark) },
                         onDismissStatus = viewModel::clearStatusMessage
                     )

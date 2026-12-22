@@ -45,6 +45,15 @@ BLOCKED_SOURCES = {
 
 BOILERPLATE_PHRASES = (
     "posts from this topic will be added to your daily email digest",
+    "posts from this author will be added",
+    "added to your daily email digest",
+    "this story originally appeared in",
+    "in your inbox first",
+    "sign up here",
+    "get our breaking news email",
+    "free app or daily podcast",
+    "curiosity navigation",
+    "more mars missions",
     "this is today’s edition of the download",
     "this is today's edition of the download",
     "our weekday newsletter that provides a daily dose",
@@ -259,8 +268,11 @@ def parse_feed_xml(
                 continue
 
         summary_text = _strip_boilerplate_sentences(clean_html(raw_desc))
-        if feed.is_google_news and summary_text.lower().startswith(title.lower()[:20]):
-            summary_text = summary_text[:500]
+        if feed.is_google_news:
+            if summary_text.endswith(f" {source_name}"):
+                summary_text = summary_text[: -len(source_name)].strip()
+            if summary_text.lower().startswith(title.lower()[:20]):
+                summary_text = summary_text[:500]
 
         if not matches_keywords(title, summary_text, feed.filter_keywords):
             continue
@@ -368,9 +380,13 @@ def fetch_article_excerpt(url: str, session: Optional[requests.Session] = None) 
         if meta_img and meta_img.get("content", "").startswith("http"):
             og_image = meta_img["content"].strip()
 
+        for tag in soup(["script", "style", "noscript", "nav", "header", "footer", "aside", "form"]):
+            tag.decompose()
+
         paragraphs: List[str] = []
         for p in soup.find_all("p"):
-            txt = WHITESPACE_RE.sub(" ", p.get_text(" ", strip=True)).strip()
+            raw_txt = WHITESPACE_RE.sub(" ", p.get_text(" ", strip=True)).strip()
+            txt = _strip_boilerplate_sentences(raw_txt)
             if len(txt) >= 60 and not _is_boilerplate(txt):
                 paragraphs.append(txt)
             if len(" ".join(paragraphs)) >= 1100:
@@ -425,7 +441,7 @@ def fetch_topic_candidates(
     )
 
     if enrich_short_summaries:
-        needs_enrich = [item for item in ranked if len(item.raw_summary) < 220 or not item.image_url]
+        needs_enrich = [item for item in ranked if len(item.raw_summary) < 420 or not item.image_url]
         if needs_enrich:
             with ThreadPoolExecutor(max_workers=6) as pool:
                 excerpts = list(pool.map(lambda item: fetch_article_excerpt(item.url), needs_enrich))

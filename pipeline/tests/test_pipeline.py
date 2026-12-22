@@ -1,4 +1,4 @@
-"""Unit tests for the GlobalBrief daily bilingual news pipeline."""
+"""Unit tests for the GlobalBrief daily English RSS news pipeline."""
 
 from __future__ import annotations
 
@@ -6,7 +6,6 @@ from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import sys
-from types import SimpleNamespace
 
 PIPELINE_DIR = Path(__file__).resolve().parents[1]
 if str(PIPELINE_DIR) not in sys.path:
@@ -22,18 +21,14 @@ from config import (
     TOPICS_BY_ID,
     FeedSource,
 )
-from generate_digest import DailyDigest, write_digest_outputs
+from generate_digest import DailyDigest, parse_args, write_digest_outputs
 from rss_fetcher import (
     RawArticle,
     are_similar_titles,
     deduplicate_and_rank,
     parse_feed_xml,
 )
-from summarizer import (
-    SummarizedArticlePayload,
-    TopicDigestResponse,
-    summarize_topic_with_gemini,
-)
+from summarizer import summarize_topic
 
 
 SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
@@ -113,6 +108,18 @@ def test_parse_rss_and_atom_with_filtering():
     assert atom_items[0].url == "https://example.org/jwst-plume"
     assert atom_items[0].image_url == "https://example.org/jwst.png"
 
+    gnews_suffix_rss = b"""<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0"><channel><item>
+      <title>Megaspeed AI computing deals under review - Reuters</title>
+      <link>https://news.google.com/rss/articles/mega1</link>
+      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
+      <description>&lt;a href="https://reuters.com/1"&gt;Megaspeed AI computing deals under review&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;Reuters&lt;/font&gt;</description>
+    </item></channel></rss>"""
+    gnews_items = parse_feed_xml(gnews_suffix_rss, feed=ai_feed, topic_id="ai", now=now)
+    assert len(gnews_items) == 1
+    assert gnews_items[0].source_name == "Reuters"
+    assert gnews_items[0].raw_summary == "Megaspeed AI computing deals under review"
+
 
 def test_deduplicate_and_rank_collapses_similar_stories():
     now = datetime(2026, 11, 26, 12, 0, tzinfo=timezone.utc)
@@ -187,77 +194,72 @@ def test_deduplicate_and_rank_collapses_similar_stories():
     assert any(item.source_name == "BBC World News" for item in diverse)
 
 
-def test_summarizer_enforces_ten_article_limit_and_two_page_budget():
+def test_summarize_topic_enforces_ten_article_limit_and_budget():
     now = datetime(2026, 11, 26, 12, 0, tzinfo=timezone.utc)
+    long_excerpt = (
+        "Researchers unveiled a modular training cluster designed to reduce energy draw by forty percent across major workloads. "
+        "Engineers benchmarked multi-step reasoning tasks across open scientific datasets under strict safety audits. "
+        "Partner laboratories confirmed plans to publish open weight checkpoints along with reproducibility guidelines later this quarter. "
+        "Industry analysts noted that lower power requirements could expand regional cloud deployments in emerging markets. "
+        + ("Additional technical evaluation metrics demonstrated steady latency improvements across distributed inference nodes. " * 6)
+    )
     candidates = [
         RawArticle(
             id=f"art-{i}",
             topic_id="ai",
-            title=f"AI milestone event number {i} announced by research lab",
+            title=f"AI milestone event number {i} announced by research consortium " + ("extra " * 18),
             url=f"https://example.com/ai/{i}",
             source_name="MIT Technology Review",
             published_at=now - timedelta(hours=i),
-            raw_summary="Detailed announcement about AI systems and safety benchmarks.",
+            raw_summary=long_excerpt,
         )
         for i in range(15)
     ]
 
-    # Mock Gemini returning 13 articles with overly long text to verify strict enforcement.
-    overlong = "Sentence one explains the breakthrough clearly. " * 35
-    mock_payloads = [
-        SummarizedArticlePayload(
-            candidate_index=i,
-            title_en=("Headline " * 25) + str(i),
-            title_vi=("Tiêu đề " * 25) + str(i),
-            summary_en=overlong,
-            summary_vi=overlong,
-            key_points_en=["Point A " * 30, "Point B", "Point C", "Point D extra"],
-            key_points_vi=["Điểm 1 " * 30, "Điểm 2", "Điểm 3", "Điểm 4 dư"],
-            why_it_matters_en="Global impact " * 30,
-            why_it_matters_vi="Tác động toàn cầu " * 30,
-        )
-        for i in range(13)
-    ]
-
-    fake_response = SimpleNamespace(
-        parsed=TopicDigestResponse(
-            topic_overview_en="Busy day in AI research.",
-            topic_overview_vi="Ngày sôi động của ngành AI.",
-            articles=mock_payloads,
-        ),
-        text="{}",
-    )
-
-    class FakeModels:
-        def generate_content(self, **kwargs):
-            return fake_response
-
-    fake_client = SimpleNamespace(models=FakeModels())
-    digest = summarize_topic_with_gemini(
+    digest = summarize_topic(
         topic=TOPICS_BY_ID["ai"],
         candidates=candidates,
-        max_articles=MAX_ARTICLES_PER_TOPIC,
-        client_override=fake_client,
+        max_articles=14,
     )
 
-    assert digest.article_count == 10
-    assert len(digest.articles) == 10
+    assert digest.article_count == MAX_ARTICLES_PER_TOPIC
+    assert len(digest.articles) == MAX_ARTICLES_PER_TOPIC
+    assert "MIT Technology Review" in digest.overview
     for idx, article in enumerate(digest.articles, start=1):
         assert article.rank == idx
-        assert len(article.title_en) <= MAX_TITLE_CHARS
-        assert len(article.title_vi) <= MAX_TITLE_CHARS
-        assert len(article.summary_en) <= MAX_SUMMARY_CHARS
-        assert len(article.summary_vi) <= MAX_SUMMARY_CHARS
-        assert len(article.key_points_en) <= MAX_KEY_POINTS
-        assert len(article.key_points_vi) <= MAX_KEY_POINTS
-        assert all(len(kp) <= MAX_KEY_POINT_CHARS for kp in article.key_points_en)
-        assert all(len(kp) <= MAX_KEY_POINT_CHARS for kp in article.key_points_vi)
-        assert len(article.why_it_matters_en) <= MAX_WHY_MATTERS_CHARS
-        assert len(article.why_it_matters_vi) <= MAX_WHY_MATTERS_CHARS
+        assert len(article.title) <= MAX_TITLE_CHARS
+        assert len(article.summary) <= MAX_SUMMARY_CHARS
+        assert len(article.key_points) <= MAX_KEY_POINTS
+        assert all(len(kp) <= MAX_KEY_POINT_CHARS for kp in article.key_points)
+        assert len(article.why_it_matters) <= MAX_WHY_MATTERS_CHARS
         assert article.read_minutes <= 2
+        assert "\n\n" in article.summary
 
 
-def test_fallback_and_write_outputs(tmp_path: Path):
+def test_summarize_topic_avoids_duplicate_headline_bullets():
+    now = datetime(2026, 11, 26, 12, 0, tzinfo=timezone.utc)
+    candidates = [
+        RawArticle(
+            id="gn-1",
+            topic_id="ai",
+            title="Megaspeed AI computing deals under review",
+            url="https://news.google.com/rss/articles/mega1",
+            source_name="Reuters",
+            published_at=now,
+            raw_summary="Megaspeed AI computing deals under review",
+        )
+    ]
+
+    digest = summarize_topic(topic=TOPICS_BY_ID["ai"], candidates=candidates)
+    assert digest.article_count == 1
+    article = digest.articles[0]
+    assert article.title == "Megaspeed AI computing deals under review"
+    assert article.summary == "Megaspeed AI computing deals under review"
+    assert article.key_points == []
+    assert article.why_it_matters == ""
+
+
+def test_write_outputs_creates_latest_archive_manifest_and_asset(tmp_path: Path):
     now = datetime(2026, 11, 26, 12, 0, tzinfo=timezone.utc)
     candidates = [
         RawArticle(
@@ -267,18 +269,22 @@ def test_fallback_and_write_outputs(tmp_path: Path):
             url="https://nasa.gov/artemis-rover",
             source_name="NASA",
             published_at=now,
-            raw_summary="Engineers verified rover operations in extreme cold conditions.",
+            raw_summary=(
+                "Engineers verified rover operations in extreme cold conditions at Johnson Space Center. "
+                "Battery systems maintained full power output throughout simulated lunar night cycles. "
+                "Flight controllers cleared the mobility assembly for upcoming integration milestones."
+            ),
             image_url="https://nasa.gov/rover.jpg",
         )
     ]
-    topic_digest = summarize_topic_with_gemini(
+    topic_digest = summarize_topic(
         topic=TOPICS_BY_ID["space"],
         candidates=candidates,
-        api_key="",
         max_articles=10,
     )
     assert topic_digest.article_count == 1
-    assert topic_digest.articles[0].title_en == "Artemis lunar rover completes thermal vacuum testing"
+    assert topic_digest.articles[0].title == "Artemis lunar rover completes thermal vacuum testing"
+    assert len(topic_digest.articles[0].key_points) == 3
 
     digest = DailyDigest(
         date="2026-11-26",
@@ -296,59 +302,4 @@ def test_fallback_and_write_outputs(tmp_path: Path):
     assert archive["date"] == "2026-11-26"
     assert manifest["latest_date"] == "2026-11-26"
     assert asset_target.exists()
-
-
-def test_summarizer_falls_back_across_models_on_quota_error(monkeypatch):
-    monkeypatch.setattr("summarizer.time.sleep", lambda _sec: None)
-    now = datetime(2026, 11, 26, 12, 0, tzinfo=timezone.utc)
-    candidates = [
-        RawArticle(
-            id="clim-1",
-            topic_id="climate",
-            title="Global renewable capacity hits new milestone",
-            url="https://carbonbrief.org/1",
-            source_name="Carbon Brief",
-            published_at=now,
-            raw_summary="Solar and wind additions set a record across major grids.",
-        )
-    ]
-
-    called_models = []
-
-    class FlakyModels:
-        def generate_content(self, **kwargs):
-            model = kwargs["model"]
-            called_models.append(model)
-            if model == "model-primary":
-                raise RuntimeError("429 RESOURCE_EXHAUSTED quota limit")
-            return SimpleNamespace(
-                parsed=TopicDigestResponse(
-                    topic_overview_en="Clean energy growth leads today's climate updates.",
-                    topic_overview_vi="Năng lượng sạch dẫn đầu tin khí hậu hôm nay.",
-                    articles=[
-                        SummarizedArticlePayload(
-                            candidate_index=0,
-                            title_en="Global renewable capacity hits record",
-                            title_vi="Công suất năng lượng tái tạo đạt kỷ lục",
-                            summary_en="Solar and wind installations reached a record pace.",
-                            summary_vi="Điện mặt trời và điện gió tăng trưởng kỷ lục.",
-                            key_points_en=["Record grid additions"],
-                            key_points_vi=["Bổ sung lưới điện kỷ lục"],
-                            why_it_matters_en="Accelerates power sector decarbonization.",
-                            why_it_matters_vi="Thúc đẩy giảm phát thải ngành điện.",
-                        )
-                    ],
-                ),
-                text="{}",
-            )
-
-    digest = summarize_topic_with_gemini(
-        topic=TOPICS_BY_ID["climate"],
-        candidates=candidates,
-        models=("model-primary", "model-lite"),
-        client_override=SimpleNamespace(models=FlakyModels()),
-    )
-
-    assert called_models == ["model-primary", "model-primary", "model-lite"]
-    assert digest.article_count == 1
-    assert digest.articles[0].title_vi == "Công suất năng lượng tái tạo đạt kỷ lục"
+    assert parse_args([]).max_per_topic == MAX_ARTICLES_PER_TOPIC

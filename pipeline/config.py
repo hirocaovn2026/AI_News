@@ -1,7 +1,7 @@
-"""Configuration for GlobalBrief daily bilingual news pipeline."""
+"""Configuration for GlobalBrief daily English news pipeline."""
 
 from dataclasses import dataclass, field
-from typing import Dict, List, Tuple
+from typing import Dict, Tuple
 
 
 # Hard content limits requested by the user:
@@ -21,15 +21,6 @@ ARCHIVE_RETENTION_DAYS = 30
 REQUEST_TIMEOUT_SECONDS = 12
 USER_AGENT = "GlobalBriefBot/1.0 (+https://github.com/globalbrief-news)"
 
-# Ordered fallback list of Gemini Flash models available on the free tier.
-# Includes Flash-Lite as a higher-quota backup if standard Flash hits daily caps.
-DEFAULT_GEMINI_MODELS: Tuple[str, ...] = (
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-2.5-flash",
-)
-
 
 @dataclass(frozen=True)
 class FeedSource:
@@ -47,10 +38,8 @@ class TopicConfig:
     """Configuration for one of the 4 core news topics."""
 
     id: str
-    name_en: str
-    name_vi: str
-    description_en: str
-    description_vi: str
+    name: str
+    description: str
     accent_hex: str
     feeds: Tuple[FeedSource, ...] = field(default_factory=tuple)
 
@@ -144,10 +133,8 @@ CONFLICT_KEYWORDS: Tuple[str, ...] = (
 TOPICS: Tuple[TopicConfig, ...] = (
     TopicConfig(
         id="ai",
-        name_en="AI & Tech",
-        name_vi="Trí tuệ nhân tạo",
-        description_en="Frontier models, AI research, chips, and global regulation.",
-        description_vi="Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+        name="AI & Tech",
+        description="Frontier models, AI research, chips, and global regulation.",
         accent_hex="#2563EB",
         feeds=(
             FeedSource(
@@ -187,10 +174,8 @@ TOPICS: Tuple[TopicConfig, ...] = (
     ),
     TopicConfig(
         id="space",
-        name_en="Space Science",
-        name_vi="Khoa học vũ trụ",
-        description_en="Space missions, telescopes, astronomy breakthroughs, and launches.",
-        description_vi="Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+        name="Space Science",
+        description="Space missions, telescopes, astronomy breakthroughs, and launches.",
         accent_hex="#7C3AED",
         feeds=(
             FeedSource(
@@ -218,10 +203,8 @@ TOPICS: Tuple[TopicConfig, ...] = (
     ),
     TopicConfig(
         id="climate",
-        name_en="Climate",
-        name_vi="Khí hậu",
-        description_en="Climate milestones, extreme weather, emissions, and clean energy.",
-        description_vi="Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+        name="Climate",
+        description="Climate milestones, extreme weather, emissions, and clean energy.",
         accent_hex="#059669",
         feeds=(
             FeedSource(
@@ -256,10 +239,8 @@ TOPICS: Tuple[TopicConfig, ...] = (
     ),
     TopicConfig(
         id="conflict",
-        name_en="Conflicts & War",
-        name_vi="Xung đột & Chiến tranh",
-        description_en="Major armed conflicts, ceasefires, military shifts, and diplomacy.",
-        description_vi="Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+        name="Conflicts & War",
+        description="Major armed conflicts, ceasefires, military shifts, and diplomacy.",
         accent_hex="#DC2626",
         feeds=(
             FeedSource(
@@ -270,6 +251,7 @@ TOPICS: Tuple[TopicConfig, ...] = (
                     "&ceid=US:en&hl=en-US&gl=US"
                 ),
                 authority_weight=1.45,
+                filter_keywords=CONFLICT_KEYWORDS,
                 is_google_news=True,
             ),
             FeedSource(

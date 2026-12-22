@@ -1,8 +1,8 @@
 package com.ainews.globalbrief
 
-import com.ainews.globalbrief.data.model.BilingualArticle
 import com.ainews.globalbrief.data.model.DailyDigest
 import com.ainews.globalbrief.data.model.FeedDefaults
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
 import com.ainews.globalbrief.data.model.SavedExportFormatter
 import kotlinx.serialization.encodeToString
@@ -27,17 +27,15 @@ class DigestModelsTest {
               "source_url": "https://example.com/$idx",
               "published_at": "2026-11-26T06:00:00Z",
               "read_minutes": 1,
-              "title_en": "AI Story $idx",
-              "title_vi": "Tin AI $idx",
-              "summary_en": "Concise English summary.",
-              "summary_vi": "Tóm tắt tiếng Việt ngắn gọn."
+              "title": "AI Story $idx",
+              "summary": "Concise English summary."
             }
             """.trimIndent()
         }
 
         val payload = """
             {
-              "schema_version": 1,
+              "schema_version": 2,
               "date": "2026-11-26",
               "generated_at": "2026-11-26T06:05:00Z",
               "max_articles_per_topic": 10,
@@ -45,8 +43,7 @@ class DigestModelsTest {
               "topics": [
                 {
                   "id": "ai",
-                  "name_en": "AI & Tech",
-                  "name_vi": "Trí tuệ nhân tạo",
+                  "name": "AI & Tech",
                   "article_count": 13,
                   "articles": [$articlesJson]
                 }
@@ -58,6 +55,57 @@ class DigestModelsTest {
         assertEquals(10, parsed.topics.first().articles.size)
         assertEquals(10, parsed.topics.first().articleCount)
         assertEquals(10, parsed.totalArticles)
+    }
+
+    @Test
+    fun legacyBilingualJsonStillDeserializesCleanly() {
+        val legacyPayload = """
+            {
+              "schema_version": 1,
+              "date": "2026-11-26",
+              "generated_at": "2026-11-26T06:05:00Z",
+              "total_articles": 1,
+              "topics": [
+                {
+                  "id": "space",
+                  "name_en": "Space Science",
+                  "name_vi": "Khoa học vũ trụ",
+                  "overview_en": "Top Space Science updates.",
+                  "overview_vi": "Tổng hợp tin vũ trụ.",
+                  "article_count": 1,
+                  "articles": [
+                    {
+                      "id": "space-legacy-1",
+                      "topic_id": "space",
+                      "rank": 1,
+                      "source_name": "NASA",
+                      "source_url": "https://nasa.gov/1",
+                      "published_at": "2026-11-26T06:00:00Z",
+                      "read_minutes": 1,
+                      "title_en": "Voyager probe resumes telemetry",
+                      "title_vi": "[EN-Source] Voyager probe resumes telemetry",
+                      "summary_en": "Deep space engineers restored communications.",
+                      "summary_vi": "Bản tin cũ...",
+                      "key_points_en": ["Signal locked at Goldstone"],
+                      "key_points_vi": ["Nguồn tin: NASA"],
+                      "why_it_matters_en": "Extends interstellar science.",
+                      "why_it_matters_vi": "Kéo dài sứ mệnh."
+                    }
+                  ]
+                }
+              ]
+            }
+        """.trimIndent()
+
+        val parsed = json.decodeFromString<DailyDigest>(legacyPayload).enforcedLimit()
+        val topic = parsed.topics.first()
+        val article = topic.articles.first()
+        assertEquals("Space Science", topic.name)
+        assertEquals("Top Space Science updates.", topic.overview)
+        assertEquals("Voyager probe resumes telemetry", article.title)
+        assertEquals("Deep space engineers restored communications.", article.summary)
+        assertEquals(listOf("Signal locked at Goldstone"), article.keyPoints)
+        assertEquals("Extends interstellar science.", article.whyItMatters)
     }
 
     @Test
@@ -77,39 +125,34 @@ class DigestModelsTest {
 
     @Test
     fun savedVaultRoundTripAndMarkdownExportWork() {
-        val article = BilingualArticle(
+        val article = NewsArticle(
             id = "ai-99",
             topicId = "ai",
             rank = 1,
             sourceName = "Reuters",
             sourceUrl = "https://reuters.com/ai-99",
             publishedAt = "2026-11-26T06:00:00Z",
-            titleEn = "Global AI safety framework signed",
-            titleVi = "Ký kết khung an toàn AI toàn cầu",
-            summaryEn = "Countries agreed on shared evaluation benchmarks.",
-            summaryVi = "Các quốc gia thống nhất tiêu chuẩn đánh giá chung.",
-            keyPointsEn = listOf("Shared safety tests"),
-            keyPointsVi = listOf("Kiểm thử an toàn chung"),
-            whyItMattersEn = "Sets baseline cross-border rules.",
-            whyItMattersVi = "Đặt chuẩn mực xuyên biên giới."
+            title = "Global AI safety framework signed",
+            summary = "Countries agreed on shared evaluation benchmarks.",
+            keyPoints = listOf("Shared safety tests"),
+            whyItMatters = "Sets baseline cross-border rules."
         )
         val entry = SavedArticleEntry(
             article = article,
             savedAt = "2026-11-26 21:20",
             isImportant = true,
-            userNote = "Cần theo dõi tác động pháp lý"
+            userNote = "Track regulatory enforcement timeline"
         )
 
         val encoded = json.encodeToString(listOf(entry))
         val decoded = json.decodeFromString<List<SavedArticleEntry>>(encoded)
         assertEquals(1, decoded.size)
         assertTrue(decoded.first().isImportant)
-        assertEquals("Cần theo dõi tác động pháp lý", decoded.first().userNote)
+        assertEquals("Track regulatory enforcement timeline", decoded.first().userNote)
 
         val markdown = SavedExportFormatter.toMarkdown(decoded, "2026-11-26")
-        assertTrue(markdown.contains("QUAN TRỌNG"))
-        assertTrue(markdown.contains("Ký kết khung an toàn AI toàn cầu"))
+        assertTrue(markdown.contains("IMPORTANT"))
         assertTrue(markdown.contains("Global AI safety framework signed"))
-        assertTrue(markdown.contains("Cần theo dõi tác động pháp lý"))
+        assertTrue(markdown.contains("Track regulatory enforcement timeline"))
     }
 }

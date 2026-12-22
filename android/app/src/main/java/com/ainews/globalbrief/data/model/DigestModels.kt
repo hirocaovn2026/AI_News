@@ -1,7 +1,11 @@
+@file:OptIn(ExperimentalSerializationApi::class)
+
 package com.ainews.globalbrief.data.model
 
+import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonNames
 
 object FeedDefaults {
     /**
@@ -33,7 +37,7 @@ object FeedDefaults {
 }
 
 @Serializable
-data class BilingualArticle(
+data class NewsArticle(
     val id: String,
     @SerialName("topic_id") val topicId: String,
     val rank: Int,
@@ -42,19 +46,15 @@ data class BilingualArticle(
     @SerialName("image_url") val imageUrl: String? = null,
     @SerialName("published_at") val publishedAt: String,
     @SerialName("read_minutes") val readMinutes: Int = 1,
-    @SerialName("title_en") val titleEn: String,
-    @SerialName("title_vi") val titleVi: String,
-    @SerialName("summary_en") val summaryEn: String,
-    @SerialName("summary_vi") val summaryVi: String,
-    @SerialName("key_points_en") val keyPointsEn: List<String> = emptyList(),
-    @SerialName("key_points_vi") val keyPointsVi: List<String> = emptyList(),
-    @SerialName("why_it_matters_en") val whyItMattersEn: String = "",
-    @SerialName("why_it_matters_vi") val whyItMattersVi: String = "",
+    @JsonNames("title_en") val title: String = "",
+    @JsonNames("summary_en") val summary: String = "",
+    @SerialName("key_points") @JsonNames("key_points_en") val keyPoints: List<String> = emptyList(),
+    @SerialName("why_it_matters") @JsonNames("why_it_matters_en") val whyItMatters: String = "",
 )
 
 @Serializable
 data class SavedArticleEntry(
-    val article: BilingualArticle,
+    val article: NewsArticle,
     @SerialName("saved_at") val savedAt: String,
     @SerialName("is_important") val isImportant: Boolean = false,
     @SerialName("user_note") val userNote: String = "",
@@ -63,20 +63,17 @@ data class SavedArticleEntry(
 @Serializable
 data class TopicDigest(
     val id: String,
-    @SerialName("name_en") val nameEn: String,
-    @SerialName("name_vi") val nameVi: String,
-    @SerialName("description_en") val descriptionEn: String = "",
-    @SerialName("description_vi") val descriptionVi: String = "",
+    @JsonNames("name_en") val name: String = "",
+    @JsonNames("description_en") val description: String = "",
     @SerialName("accent_hex") val accentHex: String = "#2563EB",
-    @SerialName("overview_en") val overviewEn: String = "",
-    @SerialName("overview_vi") val overviewVi: String = "",
+    @JsonNames("overview_en") val overview: String = "",
     @SerialName("article_count") val articleCount: Int = 0,
-    val articles: List<BilingualArticle> = emptyList(),
+    val articles: List<NewsArticle> = emptyList(),
 )
 
 @Serializable
 data class DailyDigest(
-    @SerialName("schema_version") val schemaVersion: Int = 1,
+    @SerialName("schema_version") val schemaVersion: Int = 2,
     val date: String,
     @SerialName("generated_at") val generatedAt: String,
     @SerialName("max_articles_per_topic") val maxArticlesPerTopic: Int = FeedDefaults.MAX_ARTICLES_PER_TOPIC,
@@ -113,51 +110,38 @@ data class DigestManifest(
     val editions: List<ManifestEntry> = emptyList(),
 )
 
-enum class ParallelLayoutMode {
-    STACKED,
-    SIDE_BY_SIDE
-}
-
 object SavedExportFormatter {
     fun toMarkdown(entries: List<SavedArticleEntry>, exportedDateLabel: String): String {
         return buildString {
-            appendLine("# GlobalBrief — Kho tin quan trọng đã lưu ($exportedDateLabel)")
+            appendLine("# GlobalBrief — Saved Important Stories ($exportedDateLabel)")
             appendLine()
-            appendLine("Tổng số bài viết: ${entries.size}")
+            appendLine("Total articles: ${entries.size}")
             appendLine()
             entries.forEachIndexed { idx, entry ->
                 val a = entry.article
-                val star = if (entry.isImportant) "⭐ QUAN TRỌNG | " else ""
+                val star = if (entry.isImportant) "IMPORTANT | " else ""
                 appendLine("---")
-                appendLine("## ${idx + 1}. ${star}[${a.topicId.uppercase()}] ${a.titleVi}")
-                appendLine("**English:** ${a.titleEn}")
+                appendLine("## ${idx + 1}. ${star}[${a.topicId.uppercase()}] ${a.title}")
                 appendLine()
-                appendLine("- **Nguồn:** ${a.sourceName} | **Ngày đăng:** ${a.publishedAt}")
-                appendLine("- **Lưu lúc:** ${entry.savedAt}")
-                appendLine("- **Link gốc:** ${a.sourceUrl}")
+                appendLine("- **Source:** ${a.sourceName} | **Published:** ${a.publishedAt}")
+                appendLine("- **Saved at:** ${entry.savedAt}")
+                appendLine("- **Original link:** ${a.sourceUrl}")
                 if (entry.userNote.isNotBlank()) {
-                    appendLine("- **Ghi chú cá nhân:** ${entry.userNote}")
+                    appendLine("- **Personal note:** ${entry.userNote}")
                 }
                 appendLine()
-                appendLine("### Tóm tắt (VI)")
-                appendLine(a.summaryVi)
-                appendLine()
-                appendLine("### Summary (EN)")
-                appendLine(a.summaryEn)
-                if (a.keyPointsVi.isNotEmpty() || a.keyPointsEn.isNotEmpty()) {
+                appendLine("### Summary")
+                appendLine(a.summary)
+                if (a.keyPoints.isNotEmpty()) {
                     appendLine()
-                    appendLine("### Điểm chính / Key Takeaways")
-                    val maxK = maxOf(a.keyPointsVi.size, a.keyPointsEn.size)
-                    for (i in 0 until maxK) {
-                        a.keyPointsEn.getOrNull(i)?.let { appendLine("- **EN:** $it") }
-                        a.keyPointsVi.getOrNull(i)?.let { appendLine("- **VI:** $it") }
+                    appendLine("### Key Takeaways")
+                    a.keyPoints.forEachIndexed { kpIdx, point ->
+                        appendLine("${kpIdx + 1}. $point")
                     }
                 }
-                if (a.whyItMattersVi.isNotBlank() || a.whyItMattersEn.isNotBlank()) {
+                if (a.whyItMatters.isNotBlank()) {
                     appendLine()
-                    appendLine("**Tầm ảnh hưởng / Why it matters:**")
-                    if (a.whyItMattersEn.isNotBlank()) appendLine("- EN: ${a.whyItMattersEn}")
-                    if (a.whyItMattersVi.isNotBlank()) appendLine("- VI: ${a.whyItMattersVi}")
+                    appendLine("**Why It Matters:** ${a.whyItMatters}")
                 }
                 appendLine()
             }

@@ -23,16 +23,6 @@ val DarkCard = Color(0xFF141E33)
 val DarkCardAlt = Color(0xFF1B2740)
 val DarkBorder = Color(0xFF263554)
 
-val EnglishBadgeBgLight = Color(0xFFE0ECFF)
-val EnglishBadgeFgLight = Color(0xFF1D4ED8)
-val EnglishBadgeBgDark = Color(0xFF1E3A5F)
-val EnglishBadgeFgDark = Color(0xFF93C5FD)
-
-val VietnameseBadgeBgLight = Color(0xFFDCFCE7)
-val VietnameseBadgeFgLight = Color(0xFF15803D)
-val VietnameseBadgeBgDark = Color(0xFF144232)
-val VietnameseBadgeFgDark = Color(0xFF86EFAC)
-
 private val LightColors = lightColorScheme(
     primary = Color(0xFF102542),
     onPrimary = Color.White,
@@ -88,7 +78,7 @@ private val EditorialTypography = Typography(
         fontFamily = FontFamily.SansSerif,
         fontWeight = FontWeight.Normal,
         fontSize = 15.sp,
-        lineHeight = 22.sp
+        lineHeight = 23.sp
     ),
     bodyMedium = TextStyle(
         fontFamily = FontFamily.SansSerif,

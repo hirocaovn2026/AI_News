@@ -1,8 +1,8 @@
-name: Daily Bilingual News Digest
+name: Daily English News Digest
 
 on:
   schedule:
-    # 23:00 UTC = 06:00 AM Vietnam Time (UTC+7) every day
+    # 23:00 UTC = 06:00 AM UTC+7 every day
     - cron: "0 23 * * *"
   workflow_dispatch:
 
@@ -30,9 +30,7 @@ jobs:
       - name: Run pipeline tests
         run: pytest pipeline/tests -v
 
-      - name: Generate daily EN-VI digest
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Generate daily English digest
         run: python pipeline/generate_digest.py --output-dir data --max-per-topic 10
 
       - name: Commit and push updated data
@@ -43,6 +41,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore(news): update daily bilingual digest ($(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d))"
+            git commit -m "chore(news): update daily English digest ($(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d))"
             git push
           fi

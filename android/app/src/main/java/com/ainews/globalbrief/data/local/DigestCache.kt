@@ -1,11 +1,10 @@
 package com.ainews.globalbrief.data.local
 
 import android.content.Context
-import com.ainews.globalbrief.data.model.BilingualArticle
 import com.ainews.globalbrief.data.model.DailyDigest
 import com.ainews.globalbrief.data.model.DigestManifest
 import com.ainews.globalbrief.data.model.FeedDefaults
-import com.ainews.globalbrief.data.model.ParallelLayoutMode
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -44,16 +43,6 @@ class DigestCache(private val context: Context) {
         prefs.edit().putString(KEY_GITHUB_TOKEN, token.trim()).apply()
     }
 
-    fun getLayoutMode(): ParallelLayoutMode {
-        val raw = prefs.getString(KEY_LAYOUT_MODE, ParallelLayoutMode.STACKED.name)
-        return runCatching { ParallelLayoutMode.valueOf(raw ?: "") }
-            .getOrDefault(ParallelLayoutMode.STACKED)
-    }
-
-    fun setLayoutMode(mode: ParallelLayoutMode) {
-        prefs.edit().putString(KEY_LAYOUT_MODE, mode.name).apply()
-    }
-
     fun isDarkThemeOverride(): Boolean? {
         return if (!prefs.contains(KEY_DARK_THEME)) null else prefs.getBoolean(KEY_DARK_THEME, false)
     }
@@ -90,7 +79,7 @@ class DigestCache(private val context: Context) {
         val legacyFile = File(cacheDir, "bookmarks.json")
         if (legacyFile.exists()) {
             val migrated = runCatching {
-                val old = json.decodeFromString<List<BilingualArticle>>(legacyFile.readText(Charsets.UTF_8))
+                val old = json.decodeFromString<List<NewsArticle>>(legacyFile.readText(Charsets.UTF_8))
                 val now = currentTimestamp()
                 old.map { SavedArticleEntry(article = it, savedAt = now) }
             }.getOrDefault(emptyList())
@@ -108,7 +97,7 @@ class DigestCache(private val context: Context) {
     }
 
     fun currentTimestamp(): String {
-        val sdf = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.getDefault())
+        val sdf = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US)
         return sdf.format(Date())
     }
 
@@ -163,7 +152,6 @@ class DigestCache(private val context: Context) {
     companion object {
         private const val KEY_FEED_BASE_URL = "feed_base_url"
         private const val KEY_GITHUB_TOKEN = "github_token"
-        private const val KEY_LAYOUT_MODE = "parallel_layout_mode"
         private const val KEY_DARK_THEME = "dark_theme_override"
         private const val KEY_READ_IDS = "read_article_ids"
     }

@@ -29,8 +29,6 @@ import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.EditNote
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Star
-import androidx.compose.material.icons.rounded.ViewAgenda
-import androidx.compose.material.icons.rounded.ViewColumn
 import androidx.compose.material3.Button
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -55,21 +53,18 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.ainews.globalbrief.data.model.BilingualArticle
-import com.ainews.globalbrief.data.model.ParallelLayoutMode
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
 import com.ainews.globalbrief.ui.components.DeleteSavedConfirmDialog
-import com.ainews.globalbrief.ui.components.ParallelLanguageBlock
 import com.ainews.globalbrief.ui.components.SaveManageDialog
 import com.ainews.globalbrief.ui.components.formatTimestampCompact
 import com.ainews.globalbrief.ui.theme.topicAccentColor
 
 @Composable
 fun ArticleDetailScreen(
-    article: BilingualArticle,
+    article: NewsArticle,
     topicTitle: String,
     savedEntry: SavedArticleEntry?,
-    layoutMode: ParallelLayoutMode,
     isDark: Boolean,
     hasPrevious: Boolean,
     hasNext: Boolean,
@@ -78,7 +73,6 @@ fun ArticleDetailScreen(
     onDeleteSaved: () -> Unit,
     onBuildExportMarkdown: (List<SavedArticleEntry>) -> String,
     onNotifyStatus: (String) -> Unit,
-    onToggleLayoutMode: () -> Unit,
     onNavigatePrevious: () -> Unit,
     onNavigateNext: () -> Unit,
 ) {
@@ -101,9 +95,9 @@ fun ArticleDetailScreen(
                     out.write(content.toByteArray(Charsets.UTF_8))
                 }
             }.onSuccess {
-                onNotifyStatus("Đã lưu file bài viết về điện thoại.")
+                onNotifyStatus("Exported story to device storage.")
             }.onFailure { err ->
-                onNotifyStatus("Không thể ghi file: ${err.message}")
+                onNotifyStatus("Unable to write file: ${err.message}")
             }
         }
     }
@@ -134,7 +128,7 @@ fun ArticleDetailScreen(
                     IconButton(onClick = onBack) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
-                            contentDescription = "Quay lại"
+                            contentDescription = "Back"
                         )
                     }
                     Surface(
@@ -150,47 +144,37 @@ fun ArticleDetailScreen(
                         )
                     }
                     Spacer(modifier = Modifier.weight(1f))
-                    IconButton(onClick = onToggleLayoutMode) {
-                        Icon(
-                            imageVector = if (layoutMode == ParallelLayoutMode.STACKED)
-                                Icons.Rounded.ViewColumn
-                            else
-                                Icons.Rounded.ViewAgenda,
-                            contentDescription = "Đổi bố cục song ngữ"
-                        )
-                    }
                     IconButton(onClick = { showSaveDialog = true }) {
                         Icon(
                             imageVector = if (isBookmarked) Icons.Rounded.Bookmark else Icons.Rounded.BookmarkBorder,
-                            contentDescription = "Lưu & ghi chú",
+                            contentDescription = "Save & Note",
                             tint = if (isBookmarked) Color(0xFFD97706) else MaterialTheme.colorScheme.onSurface
                         )
                     }
                     IconButton(onClick = { exportThisArticle() }) {
                         Icon(
                             imageVector = Icons.Rounded.Download,
-                            contentDescription = "Xuất file về điện thoại"
+                            contentDescription = "Export Markdown"
                         )
                     }
                     IconButton(onClick = {
                         val shareText = buildString {
-                            appendLine(article.titleEn)
-                            appendLine(article.titleVi)
+                            appendLine(article.title)
                             appendLine()
-                            appendLine(article.summaryVi)
+                            appendLine(article.summary)
                             appendLine()
                             append(article.sourceUrl)
                         }
                         val intent = Intent(Intent.ACTION_SEND).apply {
                             type = "text/plain"
-                            putExtra(Intent.EXTRA_SUBJECT, article.titleVi)
+                            putExtra(Intent.EXTRA_SUBJECT, article.title)
                             putExtra(Intent.EXTRA_TEXT, shareText)
                         }
-                        context.startActivity(Intent.createChooser(intent, "Chia sẻ bản tin"))
+                        context.startActivity(Intent.createChooser(intent, "Share story"))
                     }) {
                         Icon(
                             imageVector = Icons.Rounded.Share,
-                            contentDescription = "Chia sẻ"
+                            contentDescription = "Share"
                         )
                     }
                 }
@@ -213,14 +197,14 @@ fun ArticleDetailScreen(
                         enabled = hasPrevious,
                         modifier = Modifier.weight(1f)
                     ) {
-                        Text("← Tin trước")
+                        Text("← Previous")
                     }
                     OutlinedButton(
                         onClick = onNavigateNext,
                         enabled = hasNext,
                         modifier = Modifier.weight(1f)
                     ) {
-                        Text("Tin tiếp →")
+                        Text("Next →")
                     }
                 }
             }
@@ -237,7 +221,7 @@ fun ArticleDetailScreen(
             if (!article.imageUrl.isNullOrBlank()) {
                 AsyncImage(
                     model = article.imageUrl,
-                    contentDescription = article.titleEn,
+                    contentDescription = article.title,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -268,15 +252,15 @@ fun ArticleDetailScreen(
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
                                 text = if (savedEntry.isImportant)
-                                    "Tin quan trọng đã lưu (${savedEntry.savedAt})"
+                                    "Important saved story (${savedEntry.savedAt})"
                                 else
-                                    "Đã lưu trong kho (${savedEntry.savedAt})",
+                                    "Saved in vault (${savedEntry.savedAt})",
                                 style = MaterialTheme.typography.labelLarge,
                                 fontWeight = FontWeight.Bold
                             )
                             if (savedEntry.userNote.isNotBlank()) {
                                 Text(
-                                    text = "Ghi chú: ${savedEntry.userNote}",
+                                    text = "Note: ${savedEntry.userNote}",
                                     style = MaterialTheme.typography.bodySmall
                                 )
                             }
@@ -284,65 +268,42 @@ fun ArticleDetailScreen(
                         TextButton(onClick = { showSaveDialog = true }) {
                             Icon(Icons.Rounded.EditNote, contentDescription = null, modifier = Modifier.size(16.dp))
                             Spacer(modifier = Modifier.width(4.dp))
-                            Text("Sửa")
+                            Text("Edit")
                         }
                     }
                 }
             }
 
             Text(
-                text = "${article.sourceName}  •  ${formatTimestampCompact(article.publishedAt)}  •  ~${article.readMinutes} phút đọc",
+                text = "${article.sourceName}  •  ${formatTimestampCompact(article.publishedAt)}  •  ~${article.readMinutes} min read",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
-            ParallelLanguageBlock(
-                englishContent = {
-                    Text(
-                        text = article.titleEn,
-                        style = MaterialTheme.typography.headlineSmall,
-                        fontWeight = FontWeight.Bold
-                    )
-                },
-                vietnameseContent = {
-                    Text(
-                        text = article.titleVi,
-                        style = MaterialTheme.typography.titleLarge,
-                        fontWeight = FontWeight.Bold
-                    )
-                },
-                layoutMode = layoutMode,
-                isDark = isDark
+            Text(
+                text = article.title,
+                style = MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onBackground
             )
 
             HorizontalDivider(color = MaterialTheme.colorScheme.outline)
 
             Text(
-                text = "Tóm tắt song ngữ / Bilingual Summary",
+                text = "Summary",
                 style = MaterialTheme.typography.labelLarge,
                 color = accent,
                 fontWeight = FontWeight.Bold
             )
 
-            ParallelLanguageBlock(
-                englishContent = {
-                    Text(
-                        text = article.summaryEn,
-                        style = MaterialTheme.typography.bodyLarge
-                    )
-                },
-                vietnameseContent = {
-                    Text(
-                        text = article.summaryVi,
-                        style = MaterialTheme.typography.bodyLarge
-                    )
-                },
-                layoutMode = layoutMode,
-                isDark = isDark
+            Text(
+                text = article.summary,
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onBackground
             )
 
-            val maxBullets = maxOf(article.keyPointsEn.size, article.keyPointsVi.size)
-            if (maxBullets > 0) {
+            val nonBlankPoints = article.keyPoints.map { it.trim() }.filter { it.isNotBlank() }
+            if (nonBlankPoints.isNotEmpty()) {
                 Surface(
                     shape = RoundedCornerShape(14.dp),
                     color = MaterialTheme.colorScheme.surface,
@@ -353,30 +314,16 @@ fun ArticleDetailScreen(
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         Text(
-                            text = "Điểm chính / Key Takeaways",
+                            text = "Key Takeaways",
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold
                         )
-                        for (i in 0 until maxBullets) {
-                            val enPoint = article.keyPointsEn.getOrNull(i).orEmpty()
-                            val viPoint = article.keyPointsVi.getOrNull(i).orEmpty()
-                            ParallelLanguageBlock(
-                                englishContent = {
-                                    Text(
-                                        text = "${i + 1}. $enPoint",
-                                        style = MaterialTheme.typography.bodyMedium
-                                    )
-                                },
-                                vietnameseContent = {
-                                    Text(
-                                        text = "${i + 1}. $viPoint",
-                                        style = MaterialTheme.typography.bodyMedium
-                                    )
-                                },
-                                layoutMode = layoutMode,
-                                isDark = isDark
+                        nonBlankPoints.forEachIndexed { idx, point ->
+                            Text(
+                                text = "${idx + 1}. $point",
+                                style = MaterialTheme.typography.bodyMedium
                             )
-                            if (i < maxBullets - 1) {
+                            if (idx < nonBlankPoints.lastIndex) {
                                 HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.45f))
                             }
                         }
@@ -384,7 +331,7 @@ fun ArticleDetailScreen(
                 }
             }
 
-            if (article.whyItMattersEn.isNotBlank() || article.whyItMattersVi.isNotBlank()) {
+            if (article.whyItMatters.isNotBlank()) {
                 Surface(
                     shape = RoundedCornerShape(14.dp),
                     color = accent.copy(alpha = 0.08f),
@@ -392,29 +339,17 @@ fun ArticleDetailScreen(
                 ) {
                     Column(
                         modifier = Modifier.padding(14.dp),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         Text(
-                            text = "Tầm ảnh hưởng / Why It Matters",
+                            text = "Why It Matters",
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold,
                             color = accent
                         )
-                        ParallelLanguageBlock(
-                            englishContent = {
-                                Text(
-                                    text = article.whyItMattersEn,
-                                    style = MaterialTheme.typography.bodyMedium
-                                )
-                            },
-                            vietnameseContent = {
-                                Text(
-                                    text = article.whyItMattersVi,
-                                    style = MaterialTheme.typography.bodyMedium
-                                )
-                            },
-                            layoutMode = layoutMode,
-                            isDark = isDark
+                        Text(
+                            text = article.whyItMatters,
+                            style = MaterialTheme.typography.bodyMedium
                         )
                     }
                 }
@@ -434,7 +369,7 @@ fun ArticleDetailScreen(
                         modifier = Modifier.size(18.dp)
                     )
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text(if (isBookmarked) "Ghi chú / ⭐" else "Lưu kho")
+                    Text(if (isBookmarked) "Note / ⭐" else "Save Story")
                 }
                 OutlinedButton(
                     onClick = { exportThisArticle() },
@@ -446,7 +381,7 @@ fun ArticleDetailScreen(
                         modifier = Modifier.size(18.dp)
                     )
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("Lưu file (.md)")
+                    Text("Export (.md)")
                 }
             }
 
@@ -463,7 +398,7 @@ fun ArticleDetailScreen(
                     modifier = Modifier.size(18.dp)
                 )
                 Spacer(modifier = Modifier.width(8.dp))
-                Text("Đọc bài gốc tại ${article.sourceName} / Open Source")
+                Text("Read Full Article at ${article.sourceName}")
             }
         }
     }
@@ -481,7 +416,7 @@ fun ArticleDetailScreen(
 
     if (showDeleteConfirm) {
         DeleteSavedConfirmDialog(
-            articleTitle = article.titleVi,
+            articleTitle = article.title,
             onConfirmDelete = onDeleteSaved,
             onDismiss = { showDeleteConfirm = false }
         )

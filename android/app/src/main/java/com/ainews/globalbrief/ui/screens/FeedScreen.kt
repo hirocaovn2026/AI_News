@@ -51,14 +51,12 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.ainews.globalbrief.data.model.BilingualArticle
 import com.ainews.globalbrief.data.model.ManifestEntry
-import com.ainews.globalbrief.data.model.ParallelLayoutMode
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
-import com.ainews.globalbrief.ui.components.BilingualArticleCard
 import com.ainews.globalbrief.ui.components.DeleteSavedConfirmDialog
 import com.ainews.globalbrief.ui.components.EditionPickerDialog
-import com.ainews.globalbrief.ui.components.ParallelLanguageBlock
+import com.ainews.globalbrief.ui.components.NewsArticleCard
 import com.ainews.globalbrief.ui.components.SaveManageDialog
 import com.ainews.globalbrief.ui.components.SavedVaultFilterBar
 import com.ainews.globalbrief.ui.components.SettingsDialog
@@ -73,8 +71,8 @@ fun FeedScreen(
     isDark: Boolean,
     onRefresh: () -> Unit,
     onSelectSection: (String) -> Unit,
-    onOpenArticle: (BilingualArticle) -> Unit,
-    onSaveArticle: (BilingualArticle, Boolean?, String?) -> Unit,
+    onOpenArticle: (NewsArticle) -> Unit,
+    onSaveArticle: (NewsArticle, Boolean?, String?) -> Unit,
     onDeleteSavedArticle: (String) -> Unit,
     onToggleSelectionMode: () -> Unit,
     onToggleBatchItem: (String) -> Unit,
@@ -87,15 +85,14 @@ fun FeedScreen(
     onSearchQueryChange: (String) -> Unit,
     onSelectEdition: (ManifestEntry) -> Unit,
     onSaveFeedConfig: (String, String) -> Unit,
-    onSetLayoutMode: (ParallelLayoutMode) -> Unit,
     onToggleDark: () -> Unit,
     onDismissStatus: () -> Unit,
 ) {
     val context = LocalContext.current
     var showSettings by remember { mutableStateOf(false) }
     var showEditions by remember { mutableStateOf(false) }
-    var manageTarget by remember { mutableStateOf<BilingualArticle?>(null) }
-    var deleteTarget by remember { mutableStateOf<BilingualArticle?>(null) }
+    var manageTarget by remember { mutableStateOf<NewsArticle?>(null) }
+    var deleteTarget by remember { mutableStateOf<NewsArticle?>(null) }
     var pendingExportText by remember { mutableStateOf<String?>(null) }
 
     val exportLauncher = rememberLauncherForActivityResult(
@@ -109,9 +106,9 @@ fun FeedScreen(
                     out.write(content.toByteArray(Charsets.UTF_8))
                 }
             }.onSuccess {
-                onNotifyStatus("Đã xuất file tin song ngữ về điện thoại thành công.")
+                onNotifyStatus("Exported stories to device storage.")
             }.onFailure { err ->
-                onNotifyStatus("Không thể ghi file: ${err.message}")
+                onNotifyStatus("Unable to write file: ${err.message}")
             }
         }
     }
@@ -156,7 +153,7 @@ fun FeedScreen(
                                 fontWeight = FontWeight.Bold
                             )
                             Text(
-                                text = "Bản tin Song Ngữ EN–VI hằng ngày",
+                                text = "Daily Briefings: AI • Space • Climate • Conflicts",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 maxLines = 1,
@@ -167,7 +164,7 @@ fun FeedScreen(
                             IconButton(onClick = onToggleSelectionMode) {
                                 Icon(
                                     imageVector = Icons.Rounded.Checklist,
-                                    contentDescription = "Chọn lưu nhiều tin",
+                                    contentDescription = "Select stories to save",
                                     tint = if (uiState.isSelectionMode)
                                         MaterialTheme.colorScheme.primary
                                     else
@@ -178,19 +175,19 @@ fun FeedScreen(
                         IconButton(onClick = { onToggleSearch(!uiState.isSearchActive) }) {
                             Icon(
                                 imageVector = if (uiState.isSearchActive) Icons.Rounded.Close else Icons.Rounded.Search,
-                                contentDescription = "Tìm kiếm"
+                                contentDescription = "Search"
                             )
                         }
                         IconButton(onClick = onRefresh) {
                             Icon(
                                 imageVector = Icons.Rounded.Refresh,
-                                contentDescription = "Làm mới"
+                                contentDescription = "Refresh"
                             )
                         }
                         IconButton(onClick = { showSettings = true }) {
                             Icon(
                                 imageVector = Icons.Rounded.Settings,
-                                contentDescription = "Cài đặt"
+                                contentDescription = "Settings"
                             )
                         }
                     }
@@ -199,7 +196,7 @@ fun FeedScreen(
                         OutlinedTextField(
                             value = uiState.searchQuery,
                             onValueChange = onSearchQueryChange,
-                            placeholder = { Text("Tìm tiêu đề, nội dung EN/VI hoặc ghi chú...") },
+                            placeholder = { Text("Search headlines, summaries, sources, or notes...") },
                             singleLine = true,
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -231,7 +228,7 @@ fun FeedScreen(
                                     tint = MaterialTheme.colorScheme.primary
                                 )
                                 Text(
-                                    text = "Số ngày ${digest?.date ?: "--"}",
+                                    text = "Edition ${digest?.date ?: "--"}",
                                     style = MaterialTheme.typography.labelMedium,
                                     color = MaterialTheme.colorScheme.onSurface
                                 )
@@ -239,7 +236,7 @@ fun FeedScreen(
                         }
 
                         Text(
-                            text = "Tối đa 10 tin/chuyên đề • ≤ 2 trang/tin",
+                            text = "Max 10/topic • ≤ 2 pages/story",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -291,7 +288,7 @@ fun FeedScreen(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text(
-                            text = "Đã chọn ${uiState.selectedBatchIds.size}",
+                            text = "${uiState.selectedBatchIds.size} selected",
                             style = MaterialTheme.typography.titleSmall,
                             fontWeight = FontWeight.Bold
                         )
@@ -300,7 +297,7 @@ fun FeedScreen(
                             onClick = { onSaveBatchSelected(false) },
                             enabled = uiState.selectedBatchIds.isNotEmpty()
                         ) {
-                            Text("Lưu kho")
+                            Text("Save")
                         }
                         Button(
                             onClick = {
@@ -309,7 +306,7 @@ fun FeedScreen(
                             },
                             enabled = uiState.selectedBatchIds.isNotEmpty()
                         ) {
-                            Text("Lưu ⭐ & Xuất file")
+                            Text("Save ⭐ & Export")
                         }
                     }
                 }
@@ -338,18 +335,18 @@ fun FeedScreen(
                         ) {
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
-                                    text = "Đang dùng bản tin mẫu tích hợp sẵn",
+                                    text = "Using bundled sample edition",
                                     style = MaterialTheme.typography.titleSmall,
                                     fontWeight = FontWeight.Bold
                                 )
                                 Text(
-                                    text = "Mở Cài đặt để gắn URL GitHub Raw/Pages của bạn và nhận tin tự động hằng ngày.",
+                                    text = "Open Settings to configure your GitHub Raw URL for daily updates.",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
                             TextButton(onClick = { showSettings = true }) {
-                                Text("Cài đặt")
+                                Text("Settings")
                             }
                         }
                     }
@@ -375,7 +372,7 @@ fun FeedScreen(
                                 modifier = Modifier.weight(1f)
                             )
                             TextButton(onClick = onDismissStatus) {
-                                Text("Ẩn")
+                                Text("Dismiss")
                             }
                         }
                     }
@@ -383,7 +380,7 @@ fun FeedScreen(
             }
 
             val activeTopic = uiState.currentTopic()
-            if (activeTopic != null && (activeTopic.overviewEn.isNotBlank() || activeTopic.overviewVi.isNotBlank())) {
+            if (activeTopic != null && activeTopic.overview.isNotBlank()) {
                 item(key = "topic_overview_${activeTopic.id}") {
                     val accent = topicAccentColor(activeTopic.id, activeTopic.accentHex)
                     Surface(
@@ -393,27 +390,16 @@ fun FeedScreen(
                     ) {
                         Column(modifier = Modifier.padding(14.dp)) {
                             Text(
-                                text = "Điểm nhấn ${activeTopic.nameVi} / ${activeTopic.nameEn}",
+                                text = "${activeTopic.name} Briefing",
                                 style = MaterialTheme.typography.titleSmall,
                                 fontWeight = FontWeight.Bold,
                                 color = accent
                             )
-                            Spacer(modifier = Modifier.height(8.dp))
-                            ParallelLanguageBlock(
-                                englishContent = {
-                                    Text(
-                                        text = activeTopic.overviewEn,
-                                        style = MaterialTheme.typography.bodySmall
-                                    )
-                                },
-                                vietnameseContent = {
-                                    Text(
-                                        text = activeTopic.overviewVi,
-                                        style = MaterialTheme.typography.bodySmall
-                                    )
-                                },
-                                layoutMode = uiState.layoutMode,
-                                isDark = isDark
+                            Spacer(modifier = Modifier.height(6.dp))
+                            Text(
+                                text = activeTopic.overview,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurface
                             )
                         }
                     }
@@ -431,17 +417,17 @@ fun FeedScreen(
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(
                                 text = if (isInSavedVault)
-                                    "Kho lưu trữ chưa có bài phù hợp"
+                                    "No saved stories match your filter"
                                 else
-                                    "Không tìm thấy bài viết phù hợp",
+                                    "No matching stories found",
                                 style = MaterialTheme.typography.titleMedium
                             )
                             Spacer(modifier = Modifier.height(6.dp))
                             Text(
                                 text = if (isInSavedVault)
-                                    "Bấm biểu tượng đánh dấu ở bất kỳ tin nào để lưu giữ lâu dài."
+                                    "Tap the bookmark icon on any story to save it permanently."
                                 else
-                                    "Thử đổi chuyên đề hoặc xóa từ khóa tìm kiếm.",
+                                    "Try another topic tab or clear your search query.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -454,12 +440,11 @@ fun FeedScreen(
                     val topicLabel = topicMeta?.let(::shortTopicTitle) ?: article.topicId.uppercase()
                     val savedEntry = uiState.savedById[article.id]
 
-                    BilingualArticleCard(
+                    NewsArticleCard(
                         article = article,
                         topicLabel = topicLabel,
                         savedEntry = savedEntry,
                         isRead = article.id in uiState.readIds,
-                        isDark = isDark,
                         isSelectionMode = uiState.isSelectionMode,
                         isBatchSelected = article.id in uiState.selectedBatchIds,
                         showVaultActions = isInSavedVault,
@@ -506,7 +491,7 @@ fun FeedScreen(
 
     deleteTarget?.let { article ->
         DeleteSavedConfirmDialog(
-            articleTitle = article.titleVi,
+            articleTitle = article.title,
             onConfirmDelete = { onDeleteSavedArticle(article.id) },
             onDismiss = { deleteTarget = null }
         )
@@ -516,11 +501,9 @@ fun FeedScreen(
         SettingsDialog(
             currentFeedUrl = uiState.feedBaseUrl,
             currentGitHubToken = uiState.githubToken,
-            layoutMode = uiState.layoutMode,
             isDark = isDark,
             onDismiss = { showSettings = false },
             onSaveFeedConfig = onSaveFeedConfig,
-            onSetLayoutMode = onSetLayoutMode,
             onToggleDark = onToggleDark
         )
     }

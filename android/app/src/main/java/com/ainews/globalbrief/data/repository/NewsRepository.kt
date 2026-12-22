@@ -1,11 +1,10 @@
 package com.ainews.globalbrief.data.repository
 
 import com.ainews.globalbrief.data.local.DigestCache
-import com.ainews.globalbrief.data.model.BilingualArticle
 import com.ainews.globalbrief.data.model.DailyDigest
 import com.ainews.globalbrief.data.model.DigestManifest
 import com.ainews.globalbrief.data.model.ManifestEntry
-import com.ainews.globalbrief.data.model.ParallelLayoutMode
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
 import com.ainews.globalbrief.data.remote.DigestApiClient
 
@@ -49,7 +48,7 @@ class NewsRepository(
         val token = cache.getGitHubToken()
         if (baseUrl.isBlank()) {
             return loadInitialCachedOrBundled().copy(
-                errorMessage = "Chưa cấu hình Feed URL. Đang hiển thị bản tin mẫu offline."
+                errorMessage = "Feed URL is not configured. Showing bundled offline edition."
             )
         }
         return try {
@@ -67,9 +66,9 @@ class NewsRepository(
         } catch (exc: Exception) {
             val msg = exc.message.orEmpty()
             val hint = if ("HTTP 404" in msg && token.isBlank()) {
-                "HTTP 404 — Nếu repo ở chế độ Private, hãy nhập GitHub Token (Read-only) trong Cài đặt."
+                "HTTP 404 — If the repository is Private, enter a read-only GitHub Token in Settings."
             } else {
-                "Không thể tải bản tin mới (${msg.ifBlank { "lỗi mạng" }}). Đang dùng dữ liệu offline."
+                "Unable to refresh news (${msg.ifBlank { "network error" }}). Showing offline cache."
             }
             loadInitialCachedOrBundled().copy(errorMessage = hint)
         }
@@ -88,7 +87,7 @@ class NewsRepository(
         val token = cache.getGitHubToken()
         if (baseUrl.isBlank()) {
             return loadInitialCachedOrBundled().copy(
-                errorMessage = "Chưa cấu hình Feed URL để tải các ngày trước."
+                errorMessage = "Feed URL is not configured to load past editions."
             )
         }
         return try {
@@ -101,7 +100,7 @@ class NewsRepository(
             )
         } catch (exc: Exception) {
             loadInitialCachedOrBundled().copy(
-                errorMessage = "Không tải được bản tin ngày ${entry.date}: ${exc.message}"
+                errorMessage = "Unable to load edition for ${entry.date}: ${exc.message}"
             )
         }
     }
@@ -117,7 +116,7 @@ class NewsRepository(
     fun getSavedVault(): List<SavedArticleEntry> = cache.loadSavedVault()
 
     fun saveOrUpdateInVault(
-        article: BilingualArticle,
+        article: NewsArticle,
         isImportant: Boolean? = null,
         userNote: String? = null,
     ): List<SavedArticleEntry> {
@@ -146,7 +145,7 @@ class NewsRepository(
     }
 
     fun saveBatchToVault(
-        articles: List<BilingualArticle>,
+        articles: List<NewsArticle>,
         markImportant: Boolean = false,
     ): List<SavedArticleEntry> {
         val current = cache.loadSavedVault().toMutableList()
@@ -183,10 +182,6 @@ class NewsRepository(
     fun getReadIds(): Set<String> = cache.getReadArticleIds()
 
     fun markRead(articleId: String): Set<String> = cache.markArticleRead(articleId)
-
-    fun getLayoutMode(): ParallelLayoutMode = cache.getLayoutMode()
-
-    fun setLayoutMode(mode: ParallelLayoutMode) = cache.setLayoutMode(mode)
 
     fun isDarkThemeOverride(): Boolean? = cache.isDarkThemeOverride()
 

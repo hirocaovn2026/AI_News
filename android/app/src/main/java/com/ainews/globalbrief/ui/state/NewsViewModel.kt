@@ -4,11 +4,10 @@ import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.ainews.globalbrief.data.local.DigestCache
-import com.ainews.globalbrief.data.model.BilingualArticle
 import com.ainews.globalbrief.data.model.DailyDigest
 import com.ainews.globalbrief.data.model.DigestManifest
 import com.ainews.globalbrief.data.model.ManifestEntry
-import com.ainews.globalbrief.data.model.ParallelLayoutMode
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
 import com.ainews.globalbrief.data.model.SavedExportFormatter
 import com.ainews.globalbrief.data.model.TopicDigest
@@ -23,7 +22,7 @@ data class NewsUiState(
     val digest: DailyDigest? = null,
     val manifest: DigestManifest? = null,
     val selectedSection: String = SECTION_ALL,
-    val selectedArticle: BilingualArticle? = null,
+    val selectedArticle: NewsArticle? = null,
     val searchQuery: String = "",
     val isSearchActive: Boolean = false,
     val savedVault: List<SavedArticleEntry> = emptyList(),
@@ -34,7 +33,6 @@ data class NewsUiState(
     val readIds: Set<String> = emptySet(),
     val feedBaseUrl: String = "",
     val githubToken: String = "",
-    val layoutMode: ParallelLayoutMode = ParallelLayoutMode.STACKED,
     val darkThemeOverride: Boolean? = null,
     val isRefreshing: Boolean = false,
     val isFromNetwork: Boolean = false,
@@ -58,7 +56,7 @@ data class NewsUiState(
         }
     }
 
-    fun visibleArticles(): List<BilingualArticle> {
+    fun visibleArticles(): List<NewsArticle> {
         if (selectedSection == SECTION_SAVED) {
             return visibleSavedEntries().map { it.article }
         }
@@ -71,11 +69,9 @@ data class NewsUiState(
         return baseList.filter { matchesArticleQuery(it, query) }
     }
 
-    private fun matchesArticleQuery(article: BilingualArticle, query: String): Boolean {
-        return article.titleEn.lowercase().contains(query) ||
-            article.titleVi.lowercase().contains(query) ||
-            article.summaryEn.lowercase().contains(query) ||
-            article.summaryVi.lowercase().contains(query) ||
+    private fun matchesArticleQuery(article: NewsArticle, query: String): Boolean {
+        return article.title.lowercase().contains(query) ||
+            article.summary.lowercase().contains(query) ||
             article.sourceName.lowercase().contains(query)
     }
 
@@ -102,7 +98,6 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
             readIds = repository.getReadIds(),
             feedBaseUrl = feedUrl,
             githubToken = token,
-            layoutMode = repository.getLayoutMode(),
             darkThemeOverride = repository.isDarkThemeOverride(),
             isFromNetwork = initial.fromNetwork,
         )
@@ -125,7 +120,7 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
                     isRefreshing = false,
                     isFromNetwork = result.fromNetwork,
                     statusMessage = result.errorMessage
-                        ?: if (result.fromNetwork) "Đã cập nhật bản tin mới nhất (${result.digest?.date})" else null
+                        ?: if (result.fromNetwork) "Updated latest edition (${result.digest?.date})." else null
                 )
             }
         }
@@ -157,7 +152,7 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun openArticle(article: BilingualArticle) {
+    fun openArticle(article: NewsArticle) {
         val updatedRead = repository.markRead(article.id)
         _uiState.update { it.copy(selectedArticle = article, readIds = updatedRead) }
     }
@@ -178,7 +173,7 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     fun saveArticleToVault(
-        article: BilingualArticle,
+        article: NewsArticle,
         isImportant: Boolean? = null,
         userNote: String? = null,
     ) {
@@ -186,7 +181,7 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
         _uiState.update {
             it.copy(
                 savedVault = updated,
-                statusMessage = "Đã lưu tin vào kho lưu trữ lâu dài (chỉ xóa khi bạn xóa)."
+                statusMessage = "Saved to your permanent vault (kept until you delete it)."
             )
         }
     }
@@ -196,7 +191,7 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
         _uiState.update {
             it.copy(
                 savedVault = updated,
-                statusMessage = "Đã xóa tin khỏi kho lưu trữ."
+                statusMessage = "Removed from saved vault."
             )
         }
     }
@@ -232,7 +227,7 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
                 savedVault = updated,
                 isSelectionMode = false,
                 selectedBatchIds = emptySet(),
-                statusMessage = "Đã lưu ${articles.size} tin đã chọn vào kho lưu trữ."
+                statusMessage = "Saved ${articles.size} selected stories to your vault."
             )
         }
         return updated.filter { it.article.id in selectedIds }
@@ -266,21 +261,6 @@ class NewsViewModel(application: Application) : AndroidViewModel(application) {
 
     fun updateSearchQuery(query: String) {
         _uiState.update { it.copy(searchQuery = query) }
-    }
-
-    fun toggleLayoutMode() {
-        val next = if (_uiState.value.layoutMode == ParallelLayoutMode.STACKED) {
-            ParallelLayoutMode.SIDE_BY_SIDE
-        } else {
-            ParallelLayoutMode.STACKED
-        }
-        repository.setLayoutMode(next)
-        _uiState.update { it.copy(layoutMode = next) }
-    }
-
-    fun setLayoutMode(mode: ParallelLayoutMode) {
-        repository.setLayoutMode(mode)
-        _uiState.update { it.copy(layoutMode = mode) }
     }
 
     fun toggleDarkTheme(currentlyDark: Boolean) {

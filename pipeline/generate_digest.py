@@ -1,4 +1,4 @@
-"""CLI entrypoint to generate daily bilingual news digest JSON files."""
+"""CLI entrypoint to generate daily English RSS news digest JSON files."""
 
 from __future__ import annotations
 
@@ -8,8 +8,7 @@ import json
 from pathlib import Path
 import shutil
 import sys
-import time
-from typing import Dict, List, Optional
+from typing import List, Optional
 
 from pydantic import BaseModel
 import requests
@@ -27,7 +26,7 @@ from config import (
     TOPICS_BY_ID,
 )
 from rss_fetcher import fetch_topic_candidates
-from summarizer import TopicDigest, summarize_topic_with_gemini
+from summarizer import TopicDigest, summarize_topic
 
 
 VIETNAM_TZ = timezone(timedelta(hours=7))
@@ -36,7 +35,7 @@ VIETNAM_TZ = timezone(timedelta(hours=7))
 class DailyDigest(BaseModel):
     """Top-level JSON document consumed by the Android app."""
 
-    schema_version: int = 1
+    schema_version: int = 2
     date: str
     generated_at: str
     max_articles_per_topic: int = MAX_ARTICLES_PER_TOPIC
@@ -64,10 +63,9 @@ class DigestManifest(BaseModel):
 def build_daily_digest(
     date_str: Optional[str] = None,
     max_per_topic: int = MAX_ARTICLES_PER_TOPIC,
-    use_llm: bool = True,
     topic_ids: Optional[List[str]] = None,
 ) -> DailyDigest:
-    """Fetch feeds for selected topics and produce a validated DailyDigest."""
+    """Fetch RSS feeds for selected topics and produce a validated DailyDigest."""
     now_utc = datetime.now(timezone.utc)
     edition_date = date_str or now_utc.astimezone(VIETNAM_TZ).strftime("%Y-%m-%d")
 
@@ -79,32 +77,30 @@ def build_daily_digest(
 
     session = requests.Session()
     topic_digests: List[TopicDigest] = []
+    capped_limit = min(max_per_topic, MAX_ARTICLES_PER_TOPIC)
 
-    for idx, topic in enumerate(selected_topics):
+    for topic in selected_topics:
         candidates = fetch_topic_candidates(
             topic=topic,
             session=session,
             now=now_utc,
-            max_candidates=max(max_per_topic + 6, MAX_CANDIDATES_PER_TOPIC),
+            max_candidates=max(capped_limit + 6, MAX_CANDIDATES_PER_TOPIC),
         )
         print(f"[info] {topic.id}: fetched {len(candidates)} ranked candidates")
 
-        digest = summarize_topic_with_gemini(
+        digest = summarize_topic(
             topic=topic,
             candidates=candidates,
-            api_key=None if use_llm else "",
-            max_articles=min(max_per_topic, MAX_ARTICLES_PER_TOPIC),
+            max_articles=capped_limit,
         )
         topic_digests.append(digest)
-        if use_llm and idx < len(selected_topics) - 1:
-            time.sleep(1.5)
 
     total_articles = sum(t.article_count for t in topic_digests)
     return DailyDigest(
-        schema_version=1,
+        schema_version=2,
         date=edition_date,
         generated_at=now_utc.isoformat(),
-        max_articles_per_topic=min(max_per_topic, MAX_ARTICLES_PER_TOPIC),
+        max_articles_per_topic=capped_limit,
         total_articles=total_articles,
         topics=topic_digests,
     )
@@ -160,19 +156,14 @@ def write_digest_outputs(
 
 
 def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Generate daily bilingual AI/Space/Climate/Conflict news digest.")
+    parser = argparse.ArgumentParser(description="Generate daily English AI/Space/Climate/Conflict news digest.")
     parser.add_argument("--output-dir", type=Path, default=Path("data"), help="Directory for output JSON files.")
-    parser.add_argument("--date", type=str, default=None, help="Edition date (YYYY-MM-DD). Defaults to today (ICT).")
+    parser.add_argument("--date", type=str, default=None, help="Edition date (YYYY-MM-DD). Defaults to today (UTC+7).")
     parser.add_argument(
         "--max-per-topic",
         type=int,
         default=MAX_ARTICLES_PER_TOPIC,
         help="Max stories per topic (capped at 10).",
-    )
-    parser.add_argument(
-        "--no-llm",
-        action="store_true",
-        help="Disable Gemini API calls and generate extractive fallback summaries.",
     )
     parser.add_argument(
         "--sync-android-asset",
@@ -188,7 +179,6 @@ def main(argv: Optional[List[str]] = None) -> int:
     digest = build_daily_digest(
         date_str=args.date,
         max_per_topic=min(args.max_per_topic, MAX_ARTICLES_PER_TOPIC),
-        use_llm=not args.no_llm,
     )
     write_digest_outputs(
         digest=digest,

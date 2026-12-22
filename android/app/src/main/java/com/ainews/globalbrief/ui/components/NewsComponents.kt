@@ -3,7 +3,6 @@ package com.ainews.globalbrief.ui.components
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -66,20 +65,11 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.ainews.globalbrief.data.model.BilingualArticle
 import com.ainews.globalbrief.data.model.ManifestEntry
-import com.ainews.globalbrief.data.model.ParallelLayoutMode
+import com.ainews.globalbrief.data.model.NewsArticle
 import com.ainews.globalbrief.data.model.SavedArticleEntry
 import com.ainews.globalbrief.data.model.TopicDigest
 import com.ainews.globalbrief.ui.state.NewsUiState
-import com.ainews.globalbrief.ui.theme.EnglishBadgeBgDark
-import com.ainews.globalbrief.ui.theme.EnglishBadgeBgLight
-import com.ainews.globalbrief.ui.theme.EnglishBadgeFgDark
-import com.ainews.globalbrief.ui.theme.EnglishBadgeFgLight
-import com.ainews.globalbrief.ui.theme.VietnameseBadgeBgDark
-import com.ainews.globalbrief.ui.theme.VietnameseBadgeBgLight
-import com.ainews.globalbrief.ui.theme.VietnameseBadgeFgDark
-import com.ainews.globalbrief.ui.theme.VietnameseBadgeFgLight
 import com.ainews.globalbrief.ui.theme.topicAccentColor
 
 fun topicIcon(topicId: String): ImageVector {
@@ -96,19 +86,19 @@ fun topicIcon(topicId: String): ImageVector {
 fun shortTopicTitle(topic: TopicDigest): String {
     return when (topic.id) {
         "ai" -> "AI"
-        "space" -> "Vũ trụ / Space"
-        "climate" -> "Khí hậu / Climate"
-        "conflict" -> "Xung đột / War"
-        else -> topic.nameVi
+        "space" -> "Space"
+        "climate" -> "Climate"
+        "conflict" -> "Conflicts"
+        else -> topic.name.ifBlank { topic.id.uppercase() }
     }
 }
 
 fun shortTopicTitleById(topicId: String): String {
     return when (topicId) {
         "ai" -> "AI"
-        "space" -> "Vũ trụ"
-        "climate" -> "Khí hậu"
-        "conflict" -> "Xung đột"
+        "space" -> "Space"
+        "climate" -> "Climate"
+        "conflict" -> "Conflicts"
         else -> topicId.uppercase()
     }
 }
@@ -118,99 +108,6 @@ fun formatTimestampCompact(isoString: String): String {
         return isoString.substring(5, 10) + " " + isoString.substring(11, 16) + " UTC"
     }
     return isoString.take(10)
-}
-
-@Composable
-fun LanguageBadge(
-    code: String,
-    isDark: Boolean = isSystemInDarkTheme(),
-    modifier: Modifier = Modifier
-) {
-    val isEn = code.equals("EN", ignoreCase = true)
-    val bg = when {
-        isEn && isDark -> EnglishBadgeBgDark
-        isEn -> EnglishBadgeBgLight
-        isDark -> VietnameseBadgeBgDark
-        else -> VietnameseBadgeBgLight
-    }
-    val fg = when {
-        isEn && isDark -> EnglishBadgeFgDark
-        isEn -> EnglishBadgeFgLight
-        isDark -> VietnameseBadgeFgDark
-        else -> VietnameseBadgeFgLight
-    }
-
-    Surface(
-        modifier = modifier,
-        shape = RoundedCornerShape(6.dp),
-        color = bg
-    ) {
-        Text(
-            text = code.uppercase(),
-            color = fg,
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-        )
-    }
-}
-
-@Composable
-fun ParallelLanguageBlock(
-    englishContent: @Composable () -> Unit,
-    vietnameseContent: @Composable () -> Unit,
-    layoutMode: ParallelLayoutMode,
-    isDark: Boolean,
-    modifier: Modifier = Modifier,
-) {
-    if (layoutMode == ParallelLayoutMode.SIDE_BY_SIDE) {
-        Row(
-            modifier = modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
-            verticalAlignment = Alignment.Top
-        ) {
-            Column(modifier = Modifier.weight(1f)) {
-                LanguageBadge("EN", isDark = isDark)
-                Spacer(modifier = Modifier.height(6.dp))
-                englishContent()
-            }
-            Box(
-                modifier = Modifier
-                    .width(1.dp)
-                    .height(60.dp)
-                    .background(MaterialTheme.colorScheme.outline.copy(alpha = 0.6f))
-            )
-            Column(modifier = Modifier.weight(1f)) {
-                LanguageBadge("VI", isDark = isDark)
-                Spacer(modifier = Modifier.height(6.dp))
-                vietnameseContent()
-            }
-        }
-    } else {
-        Column(
-            modifier = modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            Row(
-                verticalAlignment = Alignment.Top,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                LanguageBadge("EN", isDark = isDark, modifier = Modifier.padding(top = 2.dp))
-                Box(modifier = Modifier.weight(1f)) {
-                    englishContent()
-                }
-            }
-            Row(
-                verticalAlignment = Alignment.Top,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                LanguageBadge("VI", isDark = isDark, modifier = Modifier.padding(top = 2.dp))
-                Box(modifier = Modifier.weight(1f)) {
-                    vietnameseContent()
-                }
-            }
-        }
-    }
 }
 
 @Composable
@@ -227,7 +124,7 @@ fun TopicTabBar(
     ) {
         item(key = NewsUiState.SECTION_ALL) {
             TopicPill(
-                label = "Tất cả ($totalCount)",
+                label = "All ($totalCount)",
                 icon = topicIcon(NewsUiState.SECTION_ALL),
                 accentColor = MaterialTheme.colorScheme.primary,
                 selected = selectedSection == NewsUiState.SECTION_ALL,
@@ -245,7 +142,7 @@ fun TopicTabBar(
         }
         item(key = NewsUiState.SECTION_SAVED) {
             TopicPill(
-                label = "Đã lưu ($savedCount)",
+                label = "Saved ($savedCount)",
                 icon = topicIcon(NewsUiState.SECTION_SAVED),
                 accentColor = Color(0xFFD97706),
                 selected = selectedSection == NewsUiState.SECTION_SAVED,
@@ -318,7 +215,7 @@ fun SavedVaultFilterBar(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = "Kho lưu trữ lâu dài ($filteredCount tin)",
+                text = "Saved Vault ($filteredCount)",
                 style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.Bold
             )
@@ -333,7 +230,7 @@ fun SavedVaultFilterBar(
                     modifier = Modifier.size(16.dp)
                 )
                 Spacer(modifier = Modifier.width(6.dp))
-                Text("Lưu file (.md)", style = MaterialTheme.typography.labelMedium)
+                Text("Export (.md)", style = MaterialTheme.typography.labelMedium)
             }
         }
 
@@ -345,7 +242,7 @@ fun SavedVaultFilterBar(
                 FilterChip(
                     selected = onlyImportant,
                     onClick = onToggleOnlyImportant,
-                    label = { Text("Quan trọng") },
+                    label = { Text("Important") },
                     leadingIcon = {
                         Icon(
                             imageVector = Icons.Rounded.Star,
@@ -360,7 +257,7 @@ fun SavedVaultFilterBar(
                 FilterChip(
                     selected = selectedTopicFilter == NewsUiState.SECTION_ALL,
                     onClick = { onSelectTopicFilter(NewsUiState.SECTION_ALL) },
-                    label = { Text("Tất cả chuyên đề") }
+                    label = { Text("All topics") }
                 )
             }
             items(topics, key = { "vault_${it.id}" }) { topic ->
@@ -375,12 +272,11 @@ fun SavedVaultFilterBar(
 }
 
 @Composable
-fun BilingualArticleCard(
-    article: BilingualArticle,
+fun NewsArticleCard(
+    article: NewsArticle,
     topicLabel: String,
     savedEntry: SavedArticleEntry?,
     isRead: Boolean,
-    isDark: Boolean,
     isSelectionMode: Boolean = false,
     isBatchSelected: Boolean = false,
     showVaultActions: Boolean = false,
@@ -416,7 +312,7 @@ fun BilingualArticleCard(
                 if (isSelectionMode) {
                     Icon(
                         imageVector = if (isBatchSelected) Icons.Rounded.CheckBox else Icons.Rounded.CheckBoxOutlineBlank,
-                        contentDescription = "Chọn tin",
+                        contentDescription = "Select story",
                         tint = if (isBatchSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier
                             .size(22.dp)
@@ -456,7 +352,7 @@ fun BilingualArticleCard(
                             )
                             Spacer(modifier = Modifier.width(2.dp))
                             Text(
-                                text = "Quan trọng",
+                                text = "Important",
                                 color = Color(0xFF92400E),
                                 style = MaterialTheme.typography.labelMedium,
                                 fontWeight = FontWeight.Bold
@@ -477,7 +373,7 @@ fun BilingualArticleCard(
                 if (isRead && !isSelectionMode) {
                     Icon(
                         imageVector = Icons.Rounded.CheckCircle,
-                        contentDescription = "Đã đọc",
+                        contentDescription = "Read",
                         tint = MaterialTheme.colorScheme.secondary,
                         modifier = Modifier
                             .size(18.dp)
@@ -491,7 +387,7 @@ fun BilingualArticleCard(
                     ) {
                         Icon(
                             imageVector = if (isSaved) Icons.Rounded.Bookmark else Icons.Rounded.BookmarkBorder,
-                            contentDescription = if (isSaved) "Quản lý tin đã lưu" else "Lưu tin",
+                            contentDescription = if (isSaved) "Manage saved story" else "Save story",
                             tint = if (isSaved) Color(0xFFD97706) else MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.size(20.dp)
                         )
@@ -503,7 +399,7 @@ fun BilingualArticleCard(
                 Spacer(modifier = Modifier.height(10.dp))
                 AsyncImage(
                     model = article.imageUrl,
-                    contentDescription = article.titleEn,
+                    contentDescription = article.title,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
                         .fillMaxWidth()
@@ -514,53 +410,22 @@ fun BilingualArticleCard(
 
             Spacer(modifier = Modifier.height(10.dp))
 
-            Row(
-                verticalAlignment = Alignment.Top,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                LanguageBadge("EN", isDark = isDark, modifier = Modifier.padding(top = 3.dp))
-                Text(
-                    text = article.titleEn,
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.weight(1f)
-                )
-            }
+            Text(
+                text = article.title,
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onSurface
+            )
 
-            Spacer(modifier = Modifier.height(6.dp))
-
-            Row(
-                verticalAlignment = Alignment.Top,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                LanguageBadge("VI", isDark = isDark, modifier = Modifier.padding(top = 3.dp))
-                Text(
-                    text = article.titleVi,
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.SemiBold,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.weight(1f)
-                )
-            }
-
-            Spacer(modifier = Modifier.height(10.dp))
+            Spacer(modifier = Modifier.height(8.dp))
             HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.6f))
             Spacer(modifier = Modifier.height(8.dp))
 
             Text(
-                text = "EN: ${article.summaryEn}",
+                text = article.summary,
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis
-            )
-            Spacer(modifier = Modifier.height(4.dp))
-            Text(
-                text = "VI: ${article.summaryVi}",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurface,
-                maxLines = 2,
+                maxLines = 3,
                 overflow = TextOverflow.Ellipsis
             )
 
@@ -576,13 +441,13 @@ fun BilingualArticleCard(
                         verticalArrangement = Arrangement.spacedBy(4.dp)
                     ) {
                         Text(
-                            text = "Đã lưu: ${savedEntry.savedAt}",
+                            text = "Saved: ${savedEntry.savedAt}",
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         if (savedEntry.userNote.isNotBlank()) {
                             Text(
-                                text = "Ghi chú: ${savedEntry.userNote}",
+                                text = "Note: ${savedEntry.userNote}",
                                 style = MaterialTheme.typography.bodySmall,
                                 fontWeight = FontWeight.Medium,
                                 color = MaterialTheme.colorScheme.onSurface
@@ -599,7 +464,7 @@ fun BilingualArticleCard(
                                 ) {
                                     Icon(Icons.Rounded.EditNote, null, modifier = Modifier.size(16.dp))
                                     Spacer(modifier = Modifier.width(4.dp))
-                                    Text("Ghi chú / ⭐")
+                                    Text("Edit / ⭐")
                                 }
                                 if (onExportSingle != null) {
                                     TextButton(
@@ -608,7 +473,7 @@ fun BilingualArticleCard(
                                     ) {
                                         Icon(Icons.Rounded.Download, null, modifier = Modifier.size(16.dp))
                                         Spacer(modifier = Modifier.width(4.dp))
-                                        Text("Lưu file")
+                                        Text("Export")
                                     }
                                 }
                                 if (onDeleteSaved != null) {
@@ -621,7 +486,7 @@ fun BilingualArticleCard(
                                     ) {
                                         Icon(Icons.Rounded.DeleteOutline, null, modifier = Modifier.size(16.dp))
                                         Spacer(modifier = Modifier.width(4.dp))
-                                        Text("Xóa")
+                                        Text("Delete")
                                     }
                                 }
                             }
@@ -635,7 +500,7 @@ fun BilingualArticleCard(
 
 @Composable
 fun SaveManageDialog(
-    article: BilingualArticle,
+    article: NewsArticle,
     existingEntry: SavedArticleEntry?,
     onSave: (isImportant: Boolean, userNote: String) -> Unit,
     onExportSingle: () -> Unit,
@@ -653,21 +518,21 @@ fun SaveManageDialog(
         onDismissRequest = onDismiss,
         title = {
             Text(
-                text = if (existingEntry == null) "Lưu vào kho lưu trữ" else "Quản lý tin đã lưu",
+                text = if (existingEntry == null) "Save to Vault" else "Manage Saved Story",
                 style = MaterialTheme.typography.titleLarge
             )
         },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text(
-                    text = article.titleVi,
+                    text = article.title,
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.SemiBold,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
                 Text(
-                    text = "Tin đã lưu sẽ tồn tại vĩnh viễn trong ứng dụng (không bị xóa khi cập nhật báo mới) cho đến khi bạn tự xóa.",
+                    text = "Saved stories stay permanently in the app (unaffected by daily news updates) until you delete them.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -685,15 +550,15 @@ fun SaveManageDialog(
                             contentDescription = null,
                             tint = Color(0xFFD97706)
                         )
-                        Text("Đánh dấu tin quan trọng", style = MaterialTheme.typography.titleSmall)
+                        Text("Mark as Important", style = MaterialTheme.typography.titleSmall)
                     }
                     Switch(checked = isImportant, onCheckedChange = { isImportant = it })
                 }
                 OutlinedTextField(
                     value = noteText,
                     onValueChange = { noteText = it },
-                    label = { Text("Ghi chú cá nhân (tùy chọn)") },
-                    placeholder = { Text("Ví dụ: Theo dõi chính sách AI EU...") },
+                    label = { Text("Personal note (optional)") },
+                    placeholder = { Text("e.g. Track EU AI Act impact...") },
                     minLines = 2,
                     maxLines = 4,
                     modifier = Modifier.fillMaxWidth()
@@ -707,7 +572,7 @@ fun SaveManageDialog(
                 ) {
                     Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(18.dp))
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("Xuất bài này thành file (.md) về điện thoại")
+                    Text("Export story as Markdown (.md)")
                 }
                 if (existingEntry != null && onRequestDelete != null) {
                     TextButton(
@@ -720,7 +585,7 @@ fun SaveManageDialog(
                     ) {
                         Icon(Icons.Rounded.DeleteOutline, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(modifier = Modifier.width(6.dp))
-                        Text("Xóa khỏi kho lưu trữ")
+                        Text("Remove from Saved Vault")
                     }
                 }
             }
@@ -730,12 +595,12 @@ fun SaveManageDialog(
                 onSave(isImportant, noteText.trim())
                 onDismiss()
             }) {
-                Text("Lưu thay đổi")
+                Text("Save")
             }
         },
         dismissButton = {
             TextButton(onClick = onDismiss) {
-                Text("Đóng")
+                Text("Close")
             }
         }
     )
@@ -749,10 +614,10 @@ fun DeleteSavedConfirmDialog(
 ) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Xác nhận xóa tin đã lưu", style = MaterialTheme.typography.titleLarge) },
+        title = { Text("Confirm Delete", style = MaterialTheme.typography.titleLarge) },
         text = {
             Text(
-                text = "Bạn chắc chắn muốn xóa bài viết \"$articleTitle\" khỏi kho lưu trữ?",
+                text = "Are you sure you want to permanently remove \"$articleTitle\" from your Saved Vault?",
                 style = MaterialTheme.typography.bodyMedium
             )
         },
@@ -764,12 +629,12 @@ fun DeleteSavedConfirmDialog(
                 },
                 colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.error)
             ) {
-                Text("Xóa vĩnh viễn")
+                Text("Delete")
             }
         },
         dismissButton = {
             TextButton(onClick = onDismiss) {
-                Text("Hủy")
+                Text("Cancel")
             }
         }
     )
@@ -779,11 +644,9 @@ fun DeleteSavedConfirmDialog(
 fun SettingsDialog(
     currentFeedUrl: String,
     currentGitHubToken: String,
-    layoutMode: ParallelLayoutMode,
     isDark: Boolean,
     onDismiss: () -> Unit,
     onSaveFeedConfig: (String, String) -> Unit,
-    onSetLayoutMode: (ParallelLayoutMode) -> Unit,
     onToggleDark: () -> Unit,
 ) {
     var urlText by remember(currentFeedUrl) { mutableStateOf(currentFeedUrl) }
@@ -792,12 +655,12 @@ fun SettingsDialog(
     AlertDialog(
         onDismissRequest = onDismiss,
         title = {
-            Text("Cài đặt bản tin / Settings", style = MaterialTheme.typography.titleLarge)
+            Text("Settings", style = MaterialTheme.typography.titleLarge)
         },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text(
-                    text = "Nhập URL thư mục data/ từ GitHub Raw để tự động tải tin mỗi ngày:",
+                    text = "Enter your GitHub Raw data/ folder URL to fetch daily briefings automatically:",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -812,7 +675,7 @@ fun SettingsDialog(
                 OutlinedTextField(
                     value = tokenText,
                     onValueChange = { tokenText = it },
-                    label = { Text("GitHub Token (chỉ cần nếu repo Private)") },
+                    label = { Text("GitHub Token (only needed if repo is Private)") },
                     placeholder = { Text("github_pat_... (Contents: Read-only)") },
                     visualTransformation = PasswordVisualTransformation(),
                     singleLine = true,
@@ -823,36 +686,7 @@ fun SettingsDialog(
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text("Chế độ song ngữ", style = MaterialTheme.typography.titleSmall)
-                        Text(
-                            text = if (layoutMode == ParallelLayoutMode.SIDE_BY_SIDE)
-                                "2 cột song song (EN | VI)"
-                            else
-                                "Xếp dọc từng đoạn (EN / VI)",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-                    OutlinedButton(
-                        onClick = {
-                            onSetLayoutMode(
-                                if (layoutMode == ParallelLayoutMode.STACKED)
-                                    ParallelLayoutMode.SIDE_BY_SIDE
-                                else
-                                    ParallelLayoutMode.STACKED
-                            )
-                        }
-                    ) {
-                        Text(if (layoutMode == ParallelLayoutMode.STACKED) "Xếp dọc" else "2 cột")
-                    }
-                }
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text("Giao diện tối (Dark Mode)", style = MaterialTheme.typography.titleSmall)
+                    Text("Dark Mode", style = MaterialTheme.typography.titleSmall)
                     Switch(checked = isDark, onCheckedChange = { onToggleDark() })
                 }
             }
@@ -862,12 +696,12 @@ fun SettingsDialog(
                 onSaveFeedConfig(urlText, tokenText)
                 onDismiss()
             }) {
-                Text("Lưu & Cập nhật")
+                Text("Save & Refresh")
             }
         },
         dismissButton = {
             TextButton(onClick = onDismiss) {
-                Text("Đóng")
+                Text("Close")
             }
         }
     )
@@ -883,12 +717,12 @@ fun EditionPickerDialog(
     AlertDialog(
         onDismissRequest = onDismiss,
         title = {
-            Text("Chọn ngày phát hành / Editions", style = MaterialTheme.typography.titleLarge)
+            Text("Select Edition", style = MaterialTheme.typography.titleLarge)
         },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (editions.isEmpty()) {
-                    Text("Chưa có dữ liệu lưu trữ thêm.", style = MaterialTheme.typography.bodyMedium)
+                    Text("No archived editions available yet.", style = MaterialTheme.typography.bodyMedium)
                 } else {
                     editions.take(10).forEach { entry ->
                         val selected = entry.date == currentDate
@@ -927,7 +761,7 @@ fun EditionPickerDialog(
                                     )
                                 }
                                 Text(
-                                    text = "${entry.totalArticles} tin",
+                                    text = "${entry.totalArticles} stories",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
@@ -939,7 +773,7 @@ fun EditionPickerDialog(
         },
         confirmButton = {
             TextButton(onClick = onDismiss) {
-                Text("Đóng")
+                Text("Close")
             }
         }
     )

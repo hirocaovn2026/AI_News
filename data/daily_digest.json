@@ -1,579 +1,679 @@
 {
-  "schema_version": 1,
-  "date": "2026-11-26",
-  "generated_at": "2026-11-26T16:06:16.687436+00:00",
+  "schema_version": 2,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T04:11:33.721866+00:00",
   "max_articles_per_topic": 10,
-  "total_articles": 20,
+  "total_articles": 40,
   "topics": [
     {
       "id": "ai",
-      "name_en": "AI & Tech",
-      "name_vi": "Trí tuệ nhân tạo",
-      "description_en": "Frontier models, AI research, chips, and global regulation.",
-      "description_vi": "Mô hình AI mới, nghiên cứu, bán dẫn và chính sách toàn cầu.",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
       "accent_hex": "#2563EB",
-      "overview_en": "Today's top tech news covers significant developments in AI hardware infrastructure, regulatory actions on AI data practices, and emerging consumer AI devices.",
-      "overview_vi": "Tin tức công nghệ hàng đầu hôm nay bao gồm các bước phát triển quan trọng về hạ tầng phần cứng AI, hành động quản lý dữ liệu AI và các thiết bị AI tiêu dùng mới.",
-      "article_count": 5,
+      "overview": "Top 10 AI & Tech stories curated from MIT Technology Review, The Verge AI, Reuters.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "b672c670d5642ec1",
+          "id": "016f644ab14df041",
           "topic_id": "ai",
           "rank": 1,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-          "published_at": "2026-11-26T09:54:40+00:00",
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+          "published_at": "2026-12-21T19:26:41+00:00",
           "read_minutes": 1,
-          "title_en": "42 state AGs try to stop Character.AI from selling user chats",
-          "title_vi": "42 tổng chưởng lý bang ngăn Character.AI bán đoạn chat của người dùng",
-          "summary_en": "A bipartisan coalition of 42 state attorneys general is working to prevent Character.AI from selling personal data during its Chapter 11 bankruptcy proceedings. The attorneys general accuse the company of planning to auction off private chat histories, specifically targeting the data of minors to the highest bidder.\n\nThe legal challenge highlights rising concerns over user privacy and the handling of sensitive personal information by distressed tech startups. State regulators are increasingly intervening to protect vulnerable users from having their conversational histories monetized without explicit consent.",
-          "summary_vi": "Một liên minh gồm 42 tổng chưởng lý tiểu bang đang nỗ lực ngăn chặn Character.AI bán dữ liệu cá nhân trong quá trình phá sản theo Chương 11. Các tổng chưởng lý cáo buộc công ty có kế hoạch đem đấu giá lịch sử trò chuyện riêng tư, đặc biệt là dữ liệu của trẻ vị thành niên cho người trả giá cao nhất.\n\nThử thách pháp lý này làm nổi bật những lo ngại ngày càng tăng về quyền riêng tư của người dùng và việc xử lý thông tin cá nhân nhạy cảm bởi các startup công nghệ gặp khó khăn. Các cơ quan quản lý bang đang ngày càng can thiệp để bảo vệ người dùng dễ bị tổn thương khỏi việc lịch sử trò chuyện bị thương mại hóa.",
-          "key_points_en": [
-            "A bipartisan coalition of 42 state attorneys general is intervening.",
-            "Character.AI faces accusations of planning to sell minors' data in bankruptcy.",
-            "Regulators aim to protect private chat histories from being auctioned off."
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week.\n\nTo some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.",
+          "key_points": [
+            "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+            "It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if…",
+            "To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time."
           ],
-          "key_points_vi": [
-            "Liên minh lưỡng đảng gồm 42 tổng chưởng lý tiểu bang đang can thiệp.",
-            "Character.AI đối mặt cáo buộc định bán dữ liệu trẻ vị thành niên khi phá sản.",
-            "Các cơ quan quản lý nhằm bảo vệ lịch sử chat riêng tư khỏi việc bị đấu giá."
-          ],
-          "why_it_matters_en": "This bipartisan intervention sets a major precedent for protecting minor user data during tech startup bankruptcies.",
-          "why_it_matters_vi": "Sự can thiệp này tạo ra tiền lệ lớn trong việc bảo vệ dữ liệu người dùng trẻ vị thành niên khi các startup công nghệ phá sản."
+          "why_it_matters": ""
         },
         {
-          "id": "e7c402a6898407e3",
+          "id": "d291fe78cb08d015",
           "topic_id": "ai",
           "rank": 2,
           "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/gettyimages-2269580650.jpg?quality=90&strip=all&crop=0%2C10.756615395926%2C100%2C78.486769208148&w=1200",
-          "published_at": "2026-11-25T17:44:51+00:00",
-          "read_minutes": 1,
-          "title_en": "FCC approves SpaceX plan for up to 1 million space data centers",
-          "title_vi": "FCC phê duyệt kế hoạch của SpaceX đưa tới 1 triệu trung tâm dữ liệu không gian",
-          "summary_en": "The FCC has authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of Elon Musk's Starmind initiative. The project aims to power Earth-bound artificial intelligence capabilities from space.\n\nSpaceX joins other companies like Google and Blue Origin in pursuing space-based AI data centers. This milestone marks the first time the agency has approved such a large-scale orbital computing constellation.",
-          "summary_vi": "FCC đã ủy quyền cho SpaceX triển khai tới 1 triệu vệ tinh được trang bị chip AI như một phần của sáng kiến Starmind thuộc sở hữu của Elon Musk. Dự án nhằm cung cấp năng lượng cho các khả năng trí tuệ nhân tạo trên Trái Đất từ không gian.\n\nSpaceX tham gia cùng các công ty khác như Google và Blue Origin trong việc theo đuổi các trung tâm dữ liệu AI trên không gian. Mốc quan trọng này đánh dấu lần đầu tiên cơ quan này phê duyệt một chòm sao điện toán quỹ đạo quy mô lớn như vậy.",
-          "key_points_en": [
-            "The FCC authorized SpaceX to deploy up to 1 million satellites.",
-            "The Starmind initiative aims to power AI capabilities from space.",
-            "SpaceX joins Google and Blue Origin in space-based data center pursuits."
+          "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-21T23:05:26+00:00",
+          "read_minutes": 2,
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "summary": "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\n\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.",
+          "key_points": [
+            "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.",
+            "Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united…",
+            "The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president."
           ],
-          "key_points_vi": [
-            "FCC đã ủy quyền cho SpaceX triển khai tới 1 triệu vệ tinh.",
-            "Sáng kiến Starmind nhằm cung cấp năng lượng cho AI từ không gian.",
-            "SpaceX tham gia cùng Google và Blue Origin trong lĩnh vực trung tâm dữ liệu không gian."
-          ],
-          "why_it_matters_en": "Orbital data centers could bypass terrestrial energy constraints and fundamentally transform global AI infrastructure.",
-          "why_it_matters_vi": "Các trung tâm dữ liệu quỹ đạo có thể vượt qua giới hạn năng lượng mặt đất và biến đổi căn bản hạ tầng AI toàn cầu."
+          "why_it_matters": ""
         },
         {
-          "id": "4b04005d0376a1e6",
+          "id": "dc24f400494a4ae7",
           "topic_id": "ai",
           "rank": 3,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-          "published_at": "2026-11-25T16:00:59+00:00",
-          "read_minutes": 1,
-          "title_en": "Nothing unveils AI earbuds with call recording and conversational summary",
-          "title_vi": "Nothing ra mắt tai nghe AI với tính năng ghi âm cuộc gọi và tóm tắt hội thoại",
-          "summary_en": "Nothing is showcasing a detailed look at its upcoming AI-powered earbuds, the Ear Note, ahead of their December 8th release. The buds feature call recording capabilities, while their charging case doubles as an AI-connected tool to record, transcribe, and summarize conversations.\n\nThe device represents an expanding hardware trend integrating ambient AI capabilities directly into everyday consumer accessories. Consumers can seamlessly capture voice notes and meeting summaries on the go.",
-          "summary_vi": "Nothing đang hé lộ chi tiết về dòng tai nghe tích hợp AI sắp ra mắt mang tên Ear Note trước ngày phát hành 8 tháng 12. Tai nghe có khả năng ghi âm cuộc gọi, trong khi hộp sạc kiêm công cụ kết nối AI để ghi âm, chuyển đổi thành văn bản và tóm tắt cuộc hội thoại.\n\nThiết bị đại diện cho xu hướng phần cứng mở rộng, tích hợp trực tiếp khả năng AI xung quanh vào các phụ kiện tiêu dùng hàng ngày. Người dùng có thể dễ dàng lưu lại ghi chú giọng nói và tóm tắt cuộc họp khi di chuyển.",
-          "key_points_en": [
-            "Nothing scheduled the Ear Note earbuds release for December 8th.",
-            "The earbuds can record phone calls directly.",
-            "The charging case records, transcribes, and summarizes conversations."
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+          "published_at": "2026-12-21T13:10:00+00:00",
+          "read_minutes": 2,
+          "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "summary": "The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines, which release significant amounts of unburned methane into the air.\n\nData centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running on the grid. If all the proposed projects are built and run near full capacity, they could generate hundreds of millions of tons of extra climate pollution per year.",
+          "key_points": [
+            "The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a…",
+            "Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to rely at least in part on reciprocating engines…",
+            "Data centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running on the grid."
           ],
-          "key_points_vi": [
-            "Nothing lên lịch phát hành tai nghe Ear Note vào ngày 8 tháng 12.",
-            "Tai nghe có thể ghi lại các cuộc gọi điện thoại trực tiếp.",
-            "Hộp sạc ghi âm, phiên âm và tóm tắt các cuộc trò chuyện."
-          ],
-          "why_it_matters_en": "Integrating ambient AI processing into everyday accessories expands conversational intelligence into physical consumer tech.",
-          "why_it_matters_vi": "Việc tích hợp xử lý AI xung quanh vào phụ kiện hàng ngày giúp mở rộng trí tuệ hội thoại sang công nghệ tiêu dùng vật lý."
+          "why_it_matters": ""
         },
         {
-          "id": "1e5e587394ded240",
+          "id": "c7899136aa49fc1c",
           "topic_id": "ai",
           "rank": 4,
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg?w=840",
-          "published_at": "2026-11-26T13:10:00+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T03:36:17+00:00",
           "read_minutes": 1,
-          "title_en": "Experimental bionic hand allows amputee to feel pressure independently",
-          "title_vi": "Tay bionic thử nghiệm cho phép người cụt tay cảm nhận áp lực độc lập",
-          "summary_en": "An experimental bionic hand wired directly to arm nerves has allowed a patient to feel pressure for the first time in years. As the ninth person to receive the implant, he is the first to take the device home and use it independently to handle delicate objects like grapes and eggs.\n\nResearchers hope his real-world experience will demonstrate how effectively the technology restores function and impacts the nervous system. This marks a meaningful step forward in advanced neural prosthetics.",
-          "summary_vi": "Một bàn tay bionic thử nghiệm được nối dây trực tiếp vào dây thần kinh cánh tay đã giúp một bệnh nhân cảm nhận được áp lực lần đầu tiên sau nhiều năm. Là người thứ chín nhận thiết bị cấy ghép này, anh là người đầu tiên đưa thiết bị về nhà và sử dụng độc lập để cầm nắm các vật mỏng manh như nho và trứng.\n\nCác nhà nghiên cứu hy vọng trải nghiệm thực tế của anh sẽ chứng minh mức độ hiệu quả của công nghệ trong việc khôi phục chức năng và tác động đến hệ thần kinh. Đây là bước tiến ý nghĩa trong lĩnh vực chi giả thần kinh tiên tiến.",
-          "key_points_en": [
-            "The bionic hand is wired directly into forearm nerves.",
-            "The patient is the first to use the experimental device independently at home.",
-            "It enables handling of delicate objects by restoring the sense of pressure."
-          ],
-          "key_points_vi": [
-            "Bàn tay bionic được nối dây trực tiếp vào dây thần kinh cẳng tay.",
-            "Bệnh nhân là người đầu tiên sử dụng thiết bị thử nghiệm độc lập tại nhà.",
-            "Thiết bị cho phép cầm nắm đồ vật mong manh nhờ khôi phục cảm giác áp lực."
-          ],
-          "why_it_matters_en": "Advances in nerve-integrated prosthetics offer unprecedented independence and sensory restoration for amputees.",
-          "why_it_matters_vi": "Những tiến bộ trong bộ phận giả tích hợp dây thần kinh mang lại sự độc lập chưa từng có và khôi phục giác quan cho người cụt tay."
+          "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+          "summary": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+          "key_points": [],
+          "why_it_matters": ""
         },
         {
-          "id": "4e78beff060a6231",
+          "id": "4a14f56018916307",
           "topic_id": "ai",
           "rank": 5,
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_RichlandParishDataCenter.jpg?resize=1200,600",
-          "published_at": "2026-11-25T17:00:00+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T03:24:47+00:00",
           "read_minutes": 1,
-          "title_en": "US data center boom accelerates a massive natural-gas resurgence",
-          "title_vi": "Bùng nổ trung tâm dữ liệu tại Mỹ thúc đẩy sự trỗi dậy mạnh mẽ của khí tự nhiên",
-          "summary_en": "The rapid expansion of artificial intelligence data centers across the United States is fueling a massive natural-gas resurgence. Although renewable power sources remain viable, rising electricity demand has led local utilities to dramatically expand planned natural-gas power plants.\n\nFor example, power requirements for a major tech data center project in Louisiana expanded significantly, pushing local utility plans from three natural-gas plants to ten. This trend illustrates the heavy energy footprint tied to AI infrastructure growth.",
-          "summary_vi": "Sự mở rộng nhanh chóng của các trung tâm dữ liệu trí tuệ nhân tạo trên khắp Hoa Kỳ đang thúc đẩy sự bùng nổ mạnh mẽ về khí tự nhiên. Mặc dù các nguồn năng lượng tái tạo vẫn khả thi, nhu cầu điện năng tăng cao đã khiến các công ty tiện ích địa phương mở rộng đáng kể các nhà máy điện khí tự nhiên.\n\nVí dụ, nhu cầu điện cho một dự án trung tâm dữ liệu lớn ở Louisiana đã tăng mạnh, đẩy kế hoạch của công ty điện lực địa phương từ ba nhà máy điện khí lên mười nhà máy. Xu hướng này minh họa lượng tiêu thụ năng lượng lớn gắn liền với sự phát triển hạ tầng AI.",
-          "key_points_en": [
-            "AI data center growth is fueling a US natural-gas energy boom.",
-            "Rising electricity demand has forced utilities to scale up fossil fuel plans.",
-            "A Louisiana data center project increased planned gas plants from three to ten."
+          "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+          "summary": "US House approves broad chips export-control legislation, sends bill to Trump",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "896a6f629dbdcb4c",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YNUNaSTdXWGVXWWhPSWQzUERYVm9abXFJdjJkOXZBOGpsMkZqM3h5ZFR0aTY0Ymx4WkwyVUF4ZDlzc3RuZ2tya2xzSVF5dHoxZkVrQVZVNkRQVzRoQVYw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T03:06:03+00:00",
+          "read_minutes": 1,
+          "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+          "summary": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "1364825c66201de3",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:52:00+00:00",
+          "read_minutes": 1,
+          "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "summary": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "20ba11ce12f9c7c1",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:35:00+00:00",
+          "read_minutes": 1,
+          "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "summary": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c557139f8e9d8f7f",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-21T19:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes. On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and professional work.” But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.\n\nAnthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models).",
+          "key_points": [
+            "‘We expect this approach to be unpopular,’ an Anthropic cofounder wrote of the changes.",
+            "On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding…",
+            "Anthropic cofounder Sam McCandlish framed the decision in Friday’s blog post as “expanding safeguards on the use of Claude for AI research,”…"
           ],
-          "key_points_vi": [
-            "Sự tăng trưởng trung tâm dữ liệu AI đang thúc đẩy bùng nổ năng lượng khí tự nhiên tại Mỹ.",
-            "Nhu cầu điện tăng buộc các công ty tiện ích mở rộng kế hoạch sử dụng nhiên liệu hóa thạch.",
-            "Một dự án trung tâm dữ liệu ở Louisiana tăng số nhà máy khí dự kiến từ 3 lên 10."
+          "why_it_matters": ""
+        },
+        {
+          "id": "9fd4e5c7d8dbe528",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+          "published_at": "2026-12-21T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "The six worst technologies of 2026",
+          "summary": "Hello, and welcome to MIT Technology Review ’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise.\n\nWe’d also love to hear your picks … and what we might have missed. What do you think is the top technology failing of the year? Whether it’s an app, a gadget, or a billion-dollar moonshot gone off the rails, you can give us your answer in the form found here .",
+          "key_points": [
+            "Hello, and welcome to MIT Technology Review ’s list of the top technological mistakes, menaces, and misfires of 2026.",
+            "The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we…",
+            "We’d also love to hear your picks … and what we might have missed."
           ],
-          "why_it_matters_en": "The surging energy needs of AI data centers complicate global carbon reduction efforts by extending fossil fuel dependence.",
-          "why_it_matters_vi": "Nhu cầu năng lượng tăng vọt của các trung tâm dữ liệu AI làm phức tạp các nỗ lực giảm carbon toàn cầu do kéo dài sự phụ thuộc vào nhiên liệu hóa thạch."
+          "why_it_matters": ""
         }
       ]
     },
     {
       "id": "space",
-      "name_en": "Space Science",
-      "name_vi": "Khoa học vũ trụ",
-      "description_en": "Space missions, telescopes, astronomy breakthroughs, and launches.",
-      "description_vi": "Sứ mệnh không gian, kính thiên văn, khám phá vũ trụ và phóng tàu.",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
       "accent_hex": "#7C3AED",
-      "overview_en": "Today's space science highlights feature commercial rocket launches, deep space observations, and massive satellite constellation approvals.",
-      "overview_vi": "Các điểm nổi bật về khoa học vũ trụ hôm nay bao gồm các vụ phóng tên lửa thương mại, quan sát không gian sâu và phê duyệt chòm sao vệ tinh lớn.",
-      "article_count": 5,
+      "overview": "Top 10 Space Science stories curated from NASA Breaking News, Space.com, Reuters.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "6c9e9132559f2315",
+          "id": "8a45e2df779e383d",
           "topic_id": "space",
           "rank": 1,
-          "source_name": "Space.com",
-          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/5fu2jLB5FYDbB2bLUEjaTD-1920-80.jpg",
-          "published_at": "2026-11-26T16:00:00+00:00",
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+          "published_at": "2026-12-21T23:43:48+00:00",
           "read_minutes": 1,
-          "title_en": "Rocket Lab launching Japanese satellite on Thanksgiving",
-          "title_vi": "Rocket Lab phóng vệ tinh Nhật Bản vào Ngày Lễ Tạ ơn",
-          "summary_en": "Rocket Lab is adding another satellite to a growing Japanese Earth-observation constellation with a scheduled Thanksgiving Day launch. An Electron rocket carrying a radar imaging satellite for Tokyo-based Synspective is lifting off from New Zealand.\n\nThe mission, titled 'Night Owls Never Sleep,' highlights commercial partnerships in Earth observation. Synspective is steadily building an expansive network of Strix spacecraft equipped with advanced synthetic aperture radar technology.",
-          "summary_vi": "Rocket Lab đang bổ sung thêm một vệ tinh vào chòm sao quan sát Trái Đất của Nhật Bản trong một vụ phóng vào Ngày Lễ Tạ ơn. Tên lửa Electron mang theo vệ tinh hình ảnh radar cho công ty Synspective cất cánh từ New Zealand.\n\nSứ mệnh mang tên 'Cú đêm không bao giờ ngủ' làm nổi bật các mối quan hệ đối tác thương mại trong lĩnh vực quan sát Trái Đất. Synspective đang xây dựng mạng lưới tàu vũ trụ Strix trang bị công nghệ radar.",
-          "key_points_en": [
-            "Electron rocket lifts off from New Zealand on Thanksgiving.",
-            "Payload is a radar imaging satellite for Japanese firm Synspective.",
-            "Mission is part of building an ongoing Earth-observation constellation."
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "summary": "Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.\n\nIt is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team always manages to pack science activities into the rover’s daily schedule. While we continue to obtain chemical data in the “Valle Grande” region, its morphologic complexity and potential for insight into the sedimentary processes that occurred during deposition and subsequent valley-forming erosion have focused much of our attention toward imaging activities.",
+          "key_points": [
+            "Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
+            "18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.",
+            "It is winter on Mars, so we must consider the amount of power available in our planning."
           ],
-          "key_points_vi": [
-            "Tên lửa Electron cất cánh từ New Zealand vào Ngày Lễ Tạ ơn.",
-            "Tải trọng là vệ tinh hình ảnh radar cho hãng Synspective của Nhật Bản.",
-            "Sứ mệnh là một phần trong việc xây dựng chòm sao quan sát Trái Đất."
-          ],
-          "why_it_matters_en": "Expands commercial Earth-observation capabilities through international aerospace collaboration.",
-          "why_it_matters_vi": "Mở rộng năng lực quan sát Trái Đất thương mại thông qua sự hợp tác hàng không vũ trụ quốc tế."
+          "why_it_matters": ""
         },
         {
-          "id": "438de1a7705931ee",
+          "id": "349b7910d8ac5d63",
           "topic_id": "space",
           "rank": 2,
-          "source_name": "Space.com",
-          "source_url": "https://www.space.com/astronomy/cosmic-betta-fish-glows-in-spectacular-nebula-portrait-space-photo-of-the-day-for-nov-26-2026",
-          "image_url": "https://cdn.mos.cms.futurecdn.net/jmDeT3Pp9Fe2CMvTWKNHSc-1920-80.png",
-          "published_at": "2026-11-26T15:00:00+00:00",
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+          "published_at": "2026-12-21T22:06:50+00:00",
           "read_minutes": 1,
-          "title_en": "Cosmic Betta Fish Nebula captured in spectacular portrait",
-          "title_vi": "Tinh vân Cá Xiêm vũ trụ xuất hiện trong bức ảnh ngoạn mục",
-          "summary_en": "An image captured by the Dark Energy Camera showcases the stunning Betta Fish Nebula, located roughly 6,800 light-years from Earth. Nestled in the Centaurus constellation, this ghostly wisp of gas is a remnant of a supernova explosion.\n\nFormed when a massive star erupted and blasted its outer layers outward, the nebula gets its name from its floaty, fishy shape. This celestial portrait offers astronomers valuable insights into supernova remnants and stellar evolution.",
-          "summary_vi": "Một hình ảnh do Máy ảnh Năng lượng tối chụp lại cho thấy Tinh vân Cá Xiêm tuyệt đẹp, nằm cách Trái Đất khoảng 6.800 năm ánh sáng. Nằm trong chòm sao Centaurus, dải khí kỳ ảo này là tàn dư của một vụ nổ siêu tân tinh.\n\nĐược hình thành khi một ngôi sao khổng lồ phun trào và thổi bay các lớp bên ngoài, tinh vân này có tên nhờ hình dáng giống loài cá. Bức chân dung thiên thể này cung cấp cho các nhà thiên văn học những hiểu biết có giá trị.",
-          "key_points_en": [
-            "Captured by the Dark Energy Camera in the Centaurus constellation.",
-            "Located approximately 6,800 light-years away from Earth.",
-            "Formed from the outer layers of a massive exploded star."
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "summary": "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029.\n\nThe first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods.",
+          "key_points": [
+            "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by…",
+            "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by…",
+            "The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems…"
           ],
-          "key_points_vi": [
-            "Được chụp bởi Máy ảnh Năng lượng tối trong chòm sao Centaurus.",
-            "Nằm cách Trái Đất khoảng 6.800 năm ánh sáng.",
-            "Được hình thành từ các lớp ngoài của một ngôi sao phát nổ khổng lồ."
-          ],
-          "why_it_matters_en": "Enhances our scientific understanding of stellar lifecycles and supernova remnant structures.",
-          "why_it_matters_vi": "Nâng cao hiểu biết khoa học về vòng đời của sao và cấu trúc tàn dư siêu tân tinh."
+          "why_it_matters": ""
         },
         {
-          "id": "d5f94155ad1a47e7",
+          "id": "66c5995d69bba171",
           "topic_id": "space",
           "rank": 3,
           "source_name": "NASA Breaking News",
-          "source_url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=2048&h=2048&fit=clip",
-          "published_at": "2026-11-26T05:05:00+00:00",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+          "published_at": "2026-12-21T21:27:20+00:00",
           "read_minutes": 1,
-          "title_en": "Milky Way shines over Lençóis Maranhenses in APOD",
-          "title_vi": "Dải Ngân Hà tỏa sáng trên Lençóis Maranhenses trong APOD",
-          "summary_en": "NASA's Astronomy Picture of the Day features a breathtaking view of the Milky Way glowing over Brazil. The galaxy shines brightly above the white sand dunes and dark lagoons of Lençóis Maranhenses National Park.\n\nThis striking capture demonstrates the interplay between terrestrial landscapes and celestial wonders. Professional astronomers provide daily explanations to help the public appreciate these cosmic phenomena.",
-          "summary_vi": "Bức ảnh thiên văn trong ngày của NASA ghi lại khung cảnh tuyệt đẹp của Dải Ngân Hà tỏa sáng trên bầu trời Brazil. Ngân Hà chiếu sáng rực rỡ bên trên các cồn cát trắng và đầm phá tối của Vườn quốc gia Lençóis Maranhenses.\n\nBức ảnh nổi bật này minh họa sự tương tác giữa cảnh quan trên mặt đất và các kỳ quan thiên thể. Các nhà thiên văn học cung cấp giải thích hàng ngày để công chúng trân trọng các hiện tượng.",
-          "key_points_en": [
-            "Featured as NASA's Astronomy Picture of the Day.",
-            "Captured over the white sand dunes of Lençóis Maranhenses in Brazil.",
-            "Highlights the bright rotation of the Milky Way in the night sky."
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "summary": "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled “Moon Joy.” NASA/Wayne Saxer Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
+          "key_points": [
+            "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part…",
+            "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a…",
+            "The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand."
           ],
-          "key_points_vi": [
-            "Được vinh danh là Bức ảnh thiên văn trong ngày của NASA.",
-            "Được chụp trên các cồn cát trắng của Lençóis Maranhenses tại Brazil.",
-            "Làm nổi bật vòng quay rực rỡ của Dải Ngân Hà trên bầu trời đêm."
-          ],
-          "why_it_matters_en": "Inspires public interest in astronomy by combining natural Earth geography with deep space views.",
-          "why_it_matters_vi": "Khơi dậy sự quan tâm của công chúng đối với thiên văn học bằng cách kết hợp địa lý Trái Đất với không gian sâu."
+          "why_it_matters": ""
         },
         {
-          "id": "38ca16a8b815893f",
+          "id": "33060ad256b995b4",
           "topic_id": "space",
           "rank": 4,
           "source_name": "NASA Breaking News",
-          "source_url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&h=618&fit=clip",
-          "published_at": "2026-11-25T17:53:42+00:00",
+          "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048",
+          "published_at": "2026-12-21T21:05:16+00:00",
           "read_minutes": 1,
-          "title_en": "NASA eyes strawberries and cucumbers for future space menus",
-          "title_vi": "NASA nhắm đến dâu tây và dưa chuột cho thực đơn vũ trụ tương lai",
-          "summary_en": "As NASA prepares for future exploration missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food. Space crops help offer vital nutrition and variety far from Earth.\n\nRecent testing points to strawberries, cucumbers, and lemon basil as promising options for deep space explorers. Beyond nutrition, these plants absorb carbon dioxide, produce oxygen, and recycle resources in controlled chambers.",
-          "summary_vi": "Khi NASA chuẩn bị cho các sứ mệnh thám hiểm tương lai tới Mặt Trăng và Sao Hỏa, các nhà nghiên cứu đang nghiên cứu các loại cây trồng cung cấp thực phẩm tươi cho phi hành gia. Cây trồng trong không gian giúp cung cấp dinh dưỡng thiết yếu.\n\nCác thử nghiệm gần đây chỉ ra dâu tây, dưa chuột và húng chanh là những lựa chọn đầy hứa hẹn cho các nhà thám hiểm không gian sâu. Ngoài dinh dưỡng, những thực vật này còn hấp thụ CO2 và tạo oxy.",
-          "key_points_en": [
-            "Research targets long-duration missions to the Moon and Mars.",
-            "Testing highlights strawberries, cucumbers, and lemon basil.",
-            "Plants provide nutrition while absorbing carbon dioxide and producing oxygen."
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "summary": "Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec. 21, 2026, during which agency leaders shared their vision for Moon Base Mission Control.\n\nNASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not pictured), and Apollo Flight Director Gene Kranz participate in a fireside chat during a Moon Base update on Dec. 21 at NASA’s Johnson Space Center in Houston. For more than six decades, NASA’s mission control has been at the heart of some of humanity’s greatest achievements in spaceflight.",
+          "key_points": [
+            "Apollo flight director Gene Kranz joins NASA leaders for a Moon Base update at NASA’s Johnson Space Center on Dec.",
+            "21, 2026, during which agency leaders shared their vision for Moon Base Mission Control.",
+            "NASA/David DeHoyos NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not…"
           ],
-          "key_points_vi": [
-            "Nghiên cứu nhắm đến các sứ mệnh dài hạn tới Mặt Trăng và Sao Hỏa.",
-            "Thử nghiệm làm nổi bật dâu tây, dưa chuột và húng chanh.",
-            "Cây trồng cung cấp dinh dưỡng đồng thời hấp thụ CO2 và sản xuất oxy."
-          ],
-          "why_it_matters_en": "Essential for sustaining human health and life support autonomy during long deep space voyages.",
-          "why_it_matters_vi": "Rất quan trọng để duy trì sức khỏe con người và tính tự chủ về hệ thống hỗ trợ sự sống trong không gian."
+          "why_it_matters": ""
         },
         {
-          "id": "22ec3cd4b26a966f",
+          "id": "c26d9643888ebbeb",
           "topic_id": "space",
           "rank": 5,
-          "source_name": "SpaceNews",
-          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWlmZVhFRHprYWpuWXlya1U1MDhEZGZ1NnFUbUREaUJZbExwMkhGaUhfWV9pYUFtN2RUODl3MWx0U1hEbnhCaUw0SGI2MjlNMzhJLUdYTExrcnpFNnFaWmthX3FqazMxZGx1RDl3VnpoekRPODRyd3NBb0pybGtRSHc3OXBNaHFkSjZWZW1FMEo?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-26T04:49:58+00:00",
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+          "published_at": "2026-12-22T02:49:33+00:00",
           "read_minutes": 1,
-          "title_en": "FCC authorizes SpaceX to deploy one million orbital data centers",
-          "title_vi": "FCC ủy quyền cho SpaceX triển khai một triệu trung tâm dữ liệu quỹ đạo",
-          "summary_en": "The Federal Communications Commission has officially authorized SpaceX to deploy an unprecedented constellation of one million orbital data centers. This ambitious initiative aims to bring advanced computing capabilities directly to space.\n\nThe regulatory approval marks a major milestone for orbital infrastructure development. Integrating massive data center networks in low Earth orbit could fundamentally transform global communication and space-based computing architectures.",
-          "summary_vi": "Ủy ban Truyền thông Liên bang đã chính thức cấp phép cho SpaceX triển khai một chòm sao gồm một triệu trung tâm dữ liệu quỹ đạo chưa từng có. Sáng kiến đầy tham vọng này nhằm đưa năng lực điện toán tiên tiến vào không gian.\n\nSự chấp thuận quản lý đánh dấu một cột mốc quan trọng đối với việc phát triển hạ tầng quỹ đạo. Việc tích hợp các mạng lưới trung tâm dữ liệu lớn ở quỹ đạo thấp của Trái Đất có thể biến đổi kiến trúc điện toán.",
-          "key_points_en": [
-            "FCC authorizes SpaceX for orbital data center deployment.",
-            "Plan involves launching one million data satellites into space.",
-            "Represents a massive scale-up in space-based computing infrastructure."
+          "title": "NASA working to fix faulty cooling unit on the International Space Station",
+          "summary": "A problem has cropped up on the International Space Station. One of the orbiting lab's two temperature-regulating external cooling systems, known as Loop B, shut down unexpectedly today (Dec.\n\n21) at about 9:30 a.m. EST (1530 GMT), NASA wrote in an update this evening . But there's no reason to panic, agency officials stressed.",
+          "key_points": [
+            "A problem has cropped up on the International Space Station.",
+            "One of the orbiting lab's two temperature-regulating external cooling systems, known as Loop B, shut down unexpectedly today (Dec.",
+            "21) at about 9:30 a.m."
           ],
-          "key_points_vi": [
-            "FCC ủy quyền cho SpaceX triển khai trung tâm dữ liệu quỹ đạo.",
-            "Kế hoạch liên quan đến việc phóng một triệu vệ tinh dữ liệu lên không gian.",
-            "Đại diện cho việc mở rộng quy mô lớn cơ sở hạ tầng điện toán vũ trụ."
+          "why_it_matters": ""
+        },
+        {
+          "id": "203e2d035bc2e31f",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/EH3XagqSA858VsgBua2DGm-1920-80.png",
+          "published_at": "2026-12-21T21:48:39+00:00",
+          "read_minutes": 1,
+          "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+          "summary": "STARBASE, Texas — For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket. The milestone catch, by the \"chopstick\" arms of the launch tower here in South Texas, occurred today (Dec.\n\n21), about 6.5 minutes into Starship's 16th test flight. SpaceX hadn't caught a Super Heavy first stage since Flight 8 in March 2025 , and today's snag was the first ever of the advanced \"Version 3\" booster. Now, all eyes are on the Flight 16 Starship upper stage, known as Ship 43, which will remain in low Earth orbit (LEO) until its own return attempt tomorrow (Dec.",
+          "key_points": [
+            "STARBASE, Texas — For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket.",
+            "The milestone catch, by the \"chopstick\" arms of the launch tower here in South Texas, occurred today (Dec.",
+            "21), about 6.5 minutes into Starship's 16th test flight."
           ],
-          "why_it_matters_en": "Pioneers the large-scale integration of commercial cloud computing and data infrastructure in space.",
-          "why_it_matters_vi": "Tiên phong trong việc tích hợp quy mô lớn điện toán đám mây thương mại và hạ tầng dữ liệu ngoài không gian."
+          "why_it_matters": ""
+        },
+        {
+          "id": "4a3935b9896630b7",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/sjJtwpqkVM8UczmDrJrZe6-1920-80.jpg",
+          "published_at": "2026-12-21T21:19:08+00:00",
+          "read_minutes": 1,
+          "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+          "summary": "One of the \"Alien\" franchise's most indelible actors, Lance Henriksen, sadly passed away on Dec. 17, 2026, at the age of 86.\n\nHenriksen enjoyed a long, fertile Hollywood career, including a small part in Spielberg's \" Close Encounters of the Third Kind ,\" where he played a member of the Mayflower Project’s alien welcoming committee and Dr. Lacombe’s (Francois Truffaut) personal aide at the secret Devil’s Tower landing zone known as The Dark Side of the Moon. But most sci-fi fans will know him from James Cameron's 1986 \" Aliens ,\" the gung-ho sequel to Ridley Scott's \"Alien.",
+          "key_points": [
+            "One of the \"Alien\" franchise's most indelible actors, Lance Henriksen, sadly passed away on Dec.",
+            "17, 2026, at the age of 86.",
+            "Henriksen enjoyed a long, fertile Hollywood career, including a small part in Spielberg's \" Close Encounters of the Third Kind ,\" where he played a…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e8108a94bce77157",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
+          "published_at": "2026-12-21T19:59:48+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+          "summary": "21, 1968, NASA's Apollo 8 mission launched to the moon. Apollo 8 was the second crewed mission in NASA's Apollo program.\n\nIt was also the first mission to bring humans to the moon. It lifted off from Kennedy Space Center in Florida on a Saturn V rocket . This was the first time that a Saturn V launched with people on board.",
+          "key_points": [
+            "21, 1968, NASA's Apollo 8 mission launched to the moon.",
+            "Apollo 8 was the second crewed mission in NASA's Apollo program.",
+            "It was also the first mission to bring humans to the moon."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6a4ee43758d26ac4",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T03:51:53+00:00",
+          "read_minutes": 1,
+          "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+          "summary": "Musk, SpaceX begin distributing shares to millions of children in US",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7fa1aa23fdd219fc",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T02:52:00+00:00",
+          "read_minutes": 1,
+          "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "summary": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "key_points": [],
+          "why_it_matters": ""
         }
       ]
     },
     {
       "id": "climate",
-      "name_en": "Climate",
-      "name_vi": "Khí hậu",
-      "description_en": "Climate milestones, extreme weather, emissions, and clean energy.",
-      "description_vi": "Biến đổi khí hậu, thời tiết cực đoan, phát thải và năng lượng sạch.",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
       "accent_hex": "#059669",
-      "overview_en": "Recent global climate developments highlight mounting pressures, including historic high temperature streaks, missed national emissions targets, and intense fallout from UN climate summits.",
-      "overview_vi": "Các diễn biến khí hậu toàn cầu gần đây nêu bật những áp lực gia tăng, bao gồm chuỗi nhiệt độ cao lịch sử, các mục tiêu phát thải quốc gia không đạt được và hậu quả gay gắt từ các hội nghị thượng đỉnh khí hậu của Liên hợp quốc.",
-      "article_count": 5,
+      "overview": "Top 10 Climate stories curated from The Guardian Climate, BBC Science & Environment, Reuters.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "c80c7607dfe8daa4",
+          "id": "832d10c93efcabb9",
           "topic_id": "climate",
           "rank": 1,
           "source_name": "The Guardian Climate",
-          "source_url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time",
-          "image_url": "https://i.guim.co.uk/img/media/a03a9d5da14e0d6e58807cfdd21dd330ca07727e/204_0_2835_2268/master/2835.jpg?width=140&quality=85&auto=format&fit=max&s=18fbcf645177ae6a4a6de4cb7fbb175f",
-          "published_at": "2026-11-25T14:52:30+00:00",
-          "read_minutes": 1,
-          "title_en": "World experiences six consecutive days 2C above preindustrial levels",
-          "title_vi": "Thế giới trải qua sáu ngày liên tiếp cao hơn 2 độ C so với mức tiền công nghiệp",
-          "summary_en": "For the first time, global surface temperatures have remained two degrees Celsius above preindustrial levels for six consecutive days. A daily global surface temperature record of 2.24C above baseline was hit recently.\n\nThis record hot streak is too brief to breach the Paris climate agreement target, but scientists warn it indicates accelerating global heating unless fossil fuel emissions are rapidly eliminated.",
-          "summary_vi": "Lần đầu tiên, nhiệt độ bề mặt toàn cầu duy trì ở mức cao hơn hai độ C so với thời kỳ tiền công nghiệp trong sáu ngày liên tiếp. Kỷ lục nhiệt độ bề mặt toàn cầu hàng ngày là 2,24 độ C trên mức cơ sở vừa được ghi nhận.\n\nĐợt nắng nóng kỷ lục này quá ngắn để vi phạm mục tiêu của thỏa thuận khí hậu Paris, nhưng các nhà khoa học cảnh báo đây là dấu hiệu cho thấy tình trạng Trái Đất ấm lên đang gia tăng.",
-          "key_points_en": [
-            "Global temperatures stayed 2C above preindustrial levels for six days.",
-            "A daily record high of 2.24C above baseline was reached recently.",
-            "Scientists warn this points to potentially accelerating global heating."
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "image_url": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
+          "published_at": "2026-12-22T03:29:38+00:00",
+          "read_minutes": 2,
+          "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
+          "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer created extreme bushfire conditions.\n\nIn Victoria , fire authorities issued two emergency warnings on Tuesday afternoon for people in the Corindhap and Dereel area, south of Ballarat, to leave immediately in the direction of Geelong because of two adjoining grass fires.",
+          "key_points": [
+            "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Almost 11,000 homes and…",
+            "Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the…",
+            "In Victoria , fire authorities issued two emergency warnings on Tuesday afternoon for people in the Corindhap and Dereel area, south of Ballarat, to…"
           ],
-          "key_points_vi": [
-            "Nhiệt độ toàn cầu duy trì cao hơn 2 độ C trong sáu ngày liên tiếp.",
-            "Kỷ lục nhiệt độ hàng ngày cao hơn 2,24 độ C so với mức cơ sở vừa đạt được.",
-            "Các nhà khoa học cảnh báo điều này cho thấy Trái Đất ấm lên nhanh chóng."
-          ],
-          "why_it_matters_en": "This unprecedented streak signals that global heating may be accelerating dangerously fast.",
-          "why_it_matters_vi": "Chuỗi ngày chưa từng có này báo hiệu rằng tình trạng Trái Đất ấm lên có thể đang gia tăng nguy hiểm."
+          "why_it_matters": ""
         },
         {
-          "id": "fc6d73eb978ac326",
+          "id": "1deb65f7ef0b34ca",
           "topic_id": "climate",
           "rank": 2,
-          "source_name": "The Guardian Climate",
-          "source_url": "https://www.theguardian.com/australia-news/2026/nov/26/australia-projected-to-miss-2035-emissions-targets-climate-policies",
-          "image_url": "https://i.guim.co.uk/img/media/6bc9fc5f6a817cf2c3f2ae94fa662f095a4a7e4a/152_0_2369_1896/master/2369.jpg?width=140&quality=85&auto=format&fit=max&s=cfed3809fab50aa7547ab0cc010d00dc",
-          "published_at": "2026-11-26T02:26:10+00:00",
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
+          "published_at": "2026-12-22T03:36:05+00:00",
           "read_minutes": 1,
-          "title_en": "Australia projected to miss 2035 emissions target without new policies",
-          "title_vi": "Australia dự kiến bỏ lỡ mục tiêu phát thải năm 2035 nếu không có chính sách mới",
-          "summary_en": "New official projections show Australia is nearly on track to reach its 2030 climate goal. However, the country will fall massively short of its 2035 target without substantial new policies.\n\nUnder existing policies, Australia will cut climate pollution by only 48% by 2035 compared to 2005 levels, missing the targeted reduction range of 62% to 70%.",
-          "summary_vi": "Các dự báo chính thức mới cho thấy Australia gần đạt được mục tiêu khí hậu năm 2030. Tuy nhiên, nước này sẽụt giảm mạnh so với mục tiêu năm 2035 nếu thiếu các chính sách mới.\n\nDưới các chính sách hiện tại, Australia chỉ cắt giảm 48% ô nhiễm khí hậu vào năm 2035 so với năm 2005, thấp hơn nhiều so với mức giảm từ 62% đến 70%.",
-          "key_points_en": [
-            "Australia is nearly on track to meet its 2030 emissions goal.",
-            "By 2035, emissions will drop by only 48% under current policies.",
-            "The official target requires a 62% to 70% reduction by 2035."
-          ],
-          "key_points_vi": [
-            "Australia gần đạt được mục tiêu giảm phát thải vào năm 2030.",
-            "Đến năm 2035, lượng phát thải chỉ giảm 48% theo các chính sách hiện hành.",
-            "Mục tiêu chính thức đòi hỏi giảm từ 62% đến 70% vào năm 2035."
-          ],
-          "why_it_matters_en": "It highlights the critical gap between current government actions and long-term climate targets.",
-          "why_it_matters_vi": "Nó nhấn mạnh khoảng cách quan trọng giữa hành động của chính phủ và mục tiêu khí hậu dài hạn."
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "key_points": [],
+          "why_it_matters": ""
         },
         {
-          "id": "bf021fc81dba38ee",
+          "id": "fedb8e03b196abf7",
           "topic_id": "climate",
           "rank": 3,
-          "source_name": "Carbon Brief",
-          "source_url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
-          "published_at": "2026-11-25T16:09:13+00:00",
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+          "image_url": "https://i.guim.co.uk/img/media/8acf346384bc03223414026dc0c8e7f3829edabc/937_0_4691_3753/master/4691.jpg?width=140&quality=85&auto=format&fit=max&s=2465cf94f4dec051a5e6157338dd14d0",
+          "published_at": "2026-12-21T20:00:43+00:00",
           "read_minutes": 1,
-          "title_en": "Media reaction highlights fallout and controversy following COP31 failure",
-          "title_vi": "Phản ứng truyền thông nổi bật hậu quả và tranh cãi sau thất bại của COP31",
-          "summary_en": "COP31 came to a dramatic close when a coalition of nations rejected the proposed Antalya pact. Countries cited the agreement's complete failure to mention fossil fuels.\n\nThe tense final moments and lack of a final pact sparked extensive global media coverage, raising questions about the future of consensus processes and oil-rich nations.",
-          "summary_vi": "COP31 đã kết thúc đầy kịch tính khi một liên minh các quốc gia bác bỏ hiệp định Antalya được đề xuất. Các quốc gia viện dẫn việc thỏa thuận hoàn toàn không nhắc đến nhiên liệu hóa thạch.\n\nNhững khoảnh khắc cuối cùng căng thẳng và việc thiếu một hiệp định chung đã châm ngòi cho sự chú ý lớn từ truyền thông toàn cầu, đặt ra câu hỏi về tương lai của các tiến trình đồng thuận.",
-          "key_points_en": [
-            "A coalition of nations rejected the proposed Antalya pact at COP31.",
-            "The rejection was driven by the absence of fossil fuel mentions.",
-            "The summit's dramatic end sparked widespread international media debate."
+          "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+          "summary": "Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism As winter starts to bite, the ski resort of Vall de Núria in the eastern Pyrenees draws families who ride the rack railway to the car-free mountain valley for its nearly a dozen mostly gentle, tree-lined runs. This season, a team of researchers will join them for a field trial that could have consequences for resorts across Europe. The aim is ambitious: to try to make it snow and delay the collapse of winter tourism as the continent inexorably warms up.",
+          "key_points": [
+            "Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism As winter starts to bite, the…",
+            "This season, a team of researchers will join them for a field trial that could have consequences for resorts across Europe.",
+            "The aim is ambitious: to try to make it snow and delay the collapse of winter tourism as the continent inexorably warms up."
           ],
-          "key_points_vi": [
-            "Một liên minh các quốc gia đã bác bỏ hiệp định Antalya tại COP31.",
-            "Sự việc bắt nguồn từ việc văn bản không đề cập đến nhiên liệu hóa thạch.",
-            "Kết thúc kịch tính của hội nghị đã châm ngòi cho tranh luận quốc tế rộng rãi."
-          ],
-          "why_it_matters_en": "The collapse of the COP31 pact tests the effectiveness of global climate negotiations.",
-          "why_it_matters_vi": "Sự sụp đổ của hiệp định COP31 thử thách tính hiệu quả của các cuộc đàm phán khí hậu toàn cầu."
+          "why_it_matters": ""
         },
         {
-          "id": "60f8b71a8c013655",
+          "id": "5746fc35407047e7",
           "topic_id": "climate",
           "rank": 4,
-          "source_name": "BBC Science & Environment",
-          "source_url": "https://www.bbc.co.uk/weather/articles/cr894e8dd7wqo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bf7/live/ebffd790-e8c5-11f1-ac76-db9e97f93d67.jpg",
-          "published_at": "2026-11-25T14:41:42+00:00",
-          "read_minutes": 1,
-          "title_en": "Approaching storm threatens New York's annual Thanksgiving Parade",
-          "title_vi": "Bão lớn đe dọa cuộc diễu hành Lễ Tạ ơn thường niên của thành phố New York",
-          "summary_en": "Strong winds from a potent Nor'easter storm are threatening the Macy's Thanksgiving Day Parade in New York City. The milestone 100th edition faces severe weather disruptions for the first time since World War Two.\n\nThe National Weather Service issued a high wind warning with gusts potentially reaching 60mph, raising risks that iconic balloons cannot fly.",
-          "summary_vi": "Gió mạnh từ một cơn bão Nor'easter đang đe dọa cuộc diễu hành Ngày Lễ Tạ ơn của Macy tại thành phố New York. Sự kiện kỷ niệm lần thứ 100 đối mặt với nguy cơ gián đoạn thời tiết từ Thế chiến Hai.\n\nDịch vụ Thời tiết Quốc gia đã ban hành cảnh báo gió lớn với sức gió giật có thể đạt 60 dặm/giờ, làm tăng rủi ro các quả bóng bay biểu tượng không thể bay.",
-          "key_points_en": [
-            "A potent Nor'easter storm threatens the New York Thanksgiving Parade.",
-            "Wind gusts could potentially reach 60mph during the warning period.",
-            "Iconic balloons face the risk of being grounded due to high winds."
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+          "image_url": "https://i.guim.co.uk/img/media/b0b51757629f412d998c70e0891fc17c02a45b4e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=01ad6e22967ec471054eb2e696317138",
+          "published_at": "2026-12-21T18:30:41+00:00",
+          "read_minutes": 2,
+          "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+          "summary": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces.\n\nBut the fact that the countries most exposed to climate risks are those that have done least to cause them, while the nations that have contributed most through historically high emissions are relatively insulated, makes the ethical case for supporting them overwhelming. Despite the rising danger in highly vulnerable areas, people continue to find innovative means of limiting the damage. In the words of a Brazilian volunteer firefighter , the only way to avoid despair at the destruction in the Amazon “is to keep fighting every single day”.",
+          "key_points": [
+            "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only…",
+            "Nor is it the sole threat that humanity faces.",
+            "But the fact that the countries most exposed to climate risks are those that have done least to cause them, while the nations that have contributed…"
           ],
-          "key_points_vi": [
-            "Cơn bão Nor'easter mạnh đe dọa cuộc diễu hành Lễ Tạ ơn ở New York.",
-            "Sức gió giật có thể đạt tới 60 dặm/giờ trong thời gian cảnh báo.",
-            "Các quả bóng bay biểu tượng đối mặt với nguy cơ không thể bay."
-          ],
-          "why_it_matters_en": "Severe weather events increasingly disrupt major cultural and public outdoor events.",
-          "why_it_matters_vi": "Các hiện tượng thời tiết khắc nghiệt ngày càng làm gián đoạn các sự kiện ngoài trời lớn."
+          "why_it_matters": ""
         },
         {
-          "id": "0872c7ada75db37e",
+          "id": "be7387c1db8e943f",
           "topic_id": "climate",
           "rank": 5,
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2RIalI0Uk5GZEJzRE9PVnpTeEVtNDcxLTVXNmptVDM5ZkhNU0xycm40M3BtNWlwWHFzOUtvc3l0WWxlTm80U1RYbDVENGtoQjFnbERyMTItaTZ5bFg2YTJ4QTg3OWNXVXQ3UFJGMGhmZEpHVklzM0ltcmhiM1Foa3pZdDlSNC10UUpRb3lhQlNpUQ?oc=5",
-          "image_url": null,
-          "published_at": "2026-11-25T10:53:00+00:00",
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-21T18:03:26+00:00",
           "read_minutes": 1,
-          "title_en": "Pope Leo laments lack of climate commitments after UN talks end",
-          "title_vi": "Giáo hoàng Leo phàn nàn về việc thiếu cam kết khí hậu sau hội đàm Liên hợp quốc",
-          "summary_en": "Pope Leo has expressed deep concern over the lack of concrete climate commitments. This follows the conclusion of UN climate talks that ended without a formal agreement.\n\nThe disappointing outcome highlights ongoing difficulties in bridging divides among nations regarding urgent environmental action and global emissions reduction.",
-          "summary_vi": "Giáo hoàng Leo đã bày tỏ sự quan ngại sâu sắc về việc thiếu các cam kết khí hậu cụ thể. Điều này diễn ra sau khi các cuộc đàm phán khí hậu của Liên hợp quốc kết thúc mà không đạt được thỏa thuận chính thức.\n\nKết quả đáng thất vọng này làm nổi bật những khó khăn trong việc thu hẹp bất đồng giữa các quốc gia về hành động môi trường và giảm phát thải.",
-          "key_points_en": [
-            "Pope Leo lamented the absence of solid climate commitments.",
-            "The remarks follow UN climate talks concluding without an agreement.",
-            "The outcome reflects ongoing global divisions on environmental action."
-          ],
-          "key_points_vi": [
-            "Giáo hoàng Leo phàn nàn về việc thiếu các cam kết khí hậu vững chắc.",
-            "Phát biểu đưa ra sau khi đàm phán của LHQ kết thúc không có thỏa thuận.",
-            "Kết quả phản ánh sự chia rẽ toàn cầu về hành động bảo vệ môi trường."
-          ],
-          "why_it_matters_en": "Moral voices like Pope Leo pressure world leaders to overcome political gridlock at climate summits.",
-          "why_it_matters_vi": "Tiếng nói đạo đức thúc đẩy các nhà lãnh đạo thế giới vượt qua bế tắc chính trị tại các hội nghị."
+          "title": "Winter storm threatens holiday travel in US",
+          "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a63f8183dd21e435",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+          "published_at": "2026-12-21T23:06:49+00:00",
+          "read_minutes": 1,
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0a54455ba6b866a6",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation",
+          "image_url": "https://i.guim.co.uk/img/media/b0a5abbd9679d4f94b092548b027e77785c2eda7/880_0_2398_1920/master/2398.jpg?width=140&quality=85&auto=format&fit=max&s=566b508e5c7e4e21c657eaccbc40a25c",
+          "published_at": "2026-12-21T11:35:03+00:00",
+          "read_minutes": 1,
+          "title": "‘Now I am able to plan’: the project helping farmers in Malawi prepare for El Niño",
+          "summary": "A Care International project gets real-time climate data to women working the land, taking the guesswork out of what and when to plant Donate to the charity appeal here Beneath the hazy, towering outline of Mount Mulanje in southern Malawi, Loveness Chaponda bends over a neat row of leafy green sweet potato vines, checking the soil’s moisture. The thriving green patch, part of a 0.3-hectare (0.7-acre) plot she rented near a stream, stands in contrast to the dry, unplanted earth bordering it, a calculated gamble against a drought that meteorologists warn is already gathering pace across the region.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e2d9a0173d4beac8",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFpUUlo2ZUhYSVZjX1p1UFRCaTlxYUV0ODZUSGwyaEpSbERWaXBjMmxFd3VuSW5wUkVZVFdadVZRanFRS0FOeFhxZkl6YkdHbWtBcGxEZnJGbWRKUE1oMElNWGdMZlNWTWxLbWllUEpTRzhpT1RlZDhnNXVhTEVadlJ5VmUyNFFVMGhQMVkyZUtWWFVZaXNTWlI4dkV2aVJ1NUE4bVpEQ2R6d21tUmlTZ3JqSVpzRDdUS3htek9pRUpOeEoyc1k4eGExZEJZQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T21:19:14+00:00",
+          "read_minutes": 1,
+          "title": "Oregon justice exits climate case after Koch questions role in environmental group's program",
+          "summary": "Oregon justice exits climate case after Koch questions role in environmental group's program",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "3f7b4700838213e1",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPX1d6a2hQVDdSTmlKeVVqTldGRHk3ZmtWcUFqbEQtVlpnUENNVWk2TERRYkpkVlg5U2YtT1RqMkF5cjFBSWxaaF9veXpNQm9uTGpyb3lWbEljTWF5aFRF?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T20:08:13+00:00",
+          "read_minutes": 1,
+          "title": "Reduced global atmospheric microplastic emissions from size-harmonized observations",
+          "summary": "Reduced global atmospheric microplastic emissions from size-harmonized observations",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "89dcffec96f6ba90",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+          "published_at": "2026-12-21T12:47:35+00:00",
+          "read_minutes": 1,
+          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+          "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+          "key_points": [],
+          "why_it_matters": ""
         }
       ]
     },
     {
       "id": "conflict",
-      "name_en": "Conflicts & War",
-      "name_vi": "Xung đột & Chiến tranh",
-      "description_en": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
-      "description_vi": "Diễn biến chiến sự, ngừng bắn, an ninh quốc tế và ngoại giao.",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
       "accent_hex": "#DC2626",
-      "overview_en": "Recent updates highlight ongoing military strikes in Gaza and regional diplomatic efforts, alongside international fallout from geopolitical conflicts in Ukraine and Iran.",
-      "overview_vi": "Các thông tin mới nhất tập trung vào các cuộc tấn công quân sự tại Gaza và nỗ lực ngoại giao khu vực, bên cạnh những tranh chấp quốc tế từ xung đột ở Ukraine và Iran.",
-      "article_count": 5,
+      "overview": "Top 10 Conflicts & War stories curated from BBC World News, Reuters, Al Jazeera.",
+      "article_count": 10,
       "articles": [
         {
-          "id": "877fb9a402f7d231",
+          "id": "d7ece4f7ca78af8f",
           "topic_id": "conflict",
           "rank": 1,
           "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b703/live/54fa7870-e981-11f1-99a1-253766e7ad8b.jpg",
-          "published_at": "2026-11-26T10:14:08+00:00",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-21T22:44:35+00:00",
           "read_minutes": 1,
-          "title_en": "Hamas official and wife among eight Palestinians killed in Israeli strikes",
-          "title_vi": "Quan chức Hamas và vợ nằm trong số tám người Palestine thiệt mạng do không kích",
-          "summary_en": "A Hamas political official and his wife were among eight Palestinians killed in three Israeli air strikes across the Gaza Strip on Thursday. Local sources reported that a residential apartment in Deir al-Balah was targeted at dawn, resulting in the death of deputy education minister Khaled Abu Nada and his wife.\n\nRescue teams and medical personnel transferred the bodies to Al-Aqsa Hospital in central Gaza and Al-Shifa Hospital in Gaza City. Israel's prime minister and defence minister stated in a joint release that the operation was targeted against militant infrastructure.",
-          "summary_vi": "Một quan chức chính trị của Hamas và vợ ông nằm trong số tám người Palestine thiệt mạng trong ba cuộc không kích của Israel trên Dải Gaza vào thứ Năm. Các nguồn tin địa phương cho biết một căn hộ dân cư ở Deir al-Balah đã bị nhắm mục tiêu vào lúc rạng sáng.\n\nCác đội cứu hộ và nhân viên y tế đã chuyển các thi thể đến Bệnh viện Al-Aqsa ở miền trung Gaza và Bệnh viện Al-Shifa ở Thành phố Gaza. Thủ tướng và Bộ trưởng Quốc phòng Israel tuyên bố trong một thông cáo chung rằng chiến dịch nhằm vào cơ sở hạ tầng quân sự.",
-          "key_points_en": [
-            "A Hamas political official and his wife were killed in Deir al-Balah.",
-            "Eight Palestinians total were reported killed across three air strikes.",
-            "Bodies were transferred to hospitals in central Gaza and Gaza City."
-          ],
-          "key_points_vi": [
-            "Một quan chức Hamas và vợ thiệt mạng tại Deir al-Balah.",
-            "Tổng cộng có 8 người Palestine thiệt mạng trong ba cuộc không kích.",
-            "Thi thể được đưa đến các bệnh viện ở miền trung Gaza và Thành phố Gaza."
-          ],
-          "why_it_matters_en": "The high-profile casualties underscore the relentless intensity of the ongoing Gaza conflict and its devastating toll.",
-          "why_it_matters_vi": "Thương vong ở cấp độ cao nhấn mạnh cường độ khốc liệt của cuộc xung đột Gaza đang diễn ra và cái giá tàn khốc của nó."
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+          "key_points": [],
+          "why_it_matters": ""
         },
         {
-          "id": "8593b0a8bee3b4f4",
+          "id": "05389a17921acb7d",
           "topic_id": "conflict",
           "rank": 2,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/11/26/why-is-italy-angry-with-ukraine-for-striking-russian-ships-off-libya?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b082eb4eac41-1795698356.jpg?resize=1920%2C1440",
-          "published_at": "2026-11-26T15:02:50+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T00:44:11+00:00",
           "read_minutes": 1,
-          "title_en": "Italy denounces Ukraine for striking Russian ships off Libyan waters",
-          "title_vi": "Ý lên án Ukraine vì tấn công tàu Nga ngoài khơi vùng biển Libya",
-          "summary_en": "Italy has denounced Ukraine for carrying out attacks against Russian vessels in Libyan waters, stating that it was wrong to violate Libya's sovereignty. Rome's rebuke marks a notable diplomatic crack in its relationship with Kyiv.\n\nThe friction coincides with growing European concern about foreign powers operating in a divided Libya and the risk of other nations being drawn deeper into the broader Russia-Ukraine conflict.",
-          "summary_vi": "Ý đã lên án Ukraine vì tiến hành các cuộc tấn công nhằm vào các tàu Nga ở vùng biển Libya, tuyên bố rằng việc vi phạm chủ quyền của Libya là sai trái. Sự quở trách của Roma đánh dấu một vết rạn nứt ngoại giao đáng chú ý.\n\nSự căng thẳng này trùng hợp với mối lo ngại ngày càng tăng ở châu Âu về các thế lực nước ngoài hoạt động tại một Libya bị chia cắt và nguy cơ các quốc gia bị lôi kéo vào xung đột rộng lớn hơn.",
-          "key_points_en": [
-            "Italy criticized Ukraine for targeting Russian ships in Libyan waters.",
-            "Rome argued the attacks violate Libya's sovereign integrity.",
-            "The dispute highlights fears of the war spreading to new regions."
-          ],
-          "key_points_vi": [
-            "Ý chỉ trích Ukraine nhắm vào tàu Nga tại vùng biển Libya.",
-            "Roma lập luận các cuộc tấn công vi phạm chủ quyền của Libya.",
-            "Tranh chấp làm nổi bật nỗi sợ chiến tranh lan rộng sang khu vực mới."
-          ],
-          "why_it_matters_en": "This friction exposes potential diplomatic fractures among Western allies as the Russia-Ukraine war spills over globally.",
-          "why_it_matters_vi": "Sự ma sát này phơi bày các rạn nứt ngoại giao tiềm tàng giữa các đồng minh phương Tây khi chiến tranh Nga-Ukraine lan rộng toàn cầu."
+          "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+          "summary": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+          "key_points": [],
+          "why_it_matters": ""
         },
         {
-          "id": "60d2d37bf0cfb2af",
+          "id": "10705e76f8554406",
           "topic_id": "conflict",
           "rank": 3,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/11/26/un-ruling-disputes-israeli-allegations-used-to-dismiss-unrwa-gaza-staff?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2023/11/346836E-highres-1701333865.jpg?resize=1920%2C1440",
-          "published_at": "2026-11-26T15:00:47+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T00:42:20+00:00",
           "read_minutes": 1,
-          "title_en": "UN tribunal casts doubt on evidence used to dismiss UNRWA staff",
-          "title_vi": "Tòa án Liên Hợp Quốc hoài nghi về bằng chứng sa thải nhân viên UNRWA",
-          "summary_en": "A United Nations tribunal has cast doubt on evidence used by UNRWA to dismiss staff in 2024, finding that the decision relied almost entirely on unsubstantiated Israeli allegations. UNRWA had dismissed nine employees over alleged October 7 attack ties.\n\nThe UNRWA Dispute Tribunal noted that internal investigations failed to include testimonies from the accused staff members, raising serious questions about procedural fairness and the credibility of the decision.",
-          "summary_vi": "Một tòa án của Liên Hợp Quốc đã hoài nghi về bằng chứng mà UNRWA dùng để sa thải nhân sự vào năm 2024, cho thấy quyết định này dựa gần như hoàn toàn vào các cáo buộc không có căn cứ từ Israel. UNRWA trước đó đã sa thải 9 nhân viên.\n\nTòa án Tranh chấp UNRWA lưu ý rằng các cuộc điều tra nội bộ đã bỏ qua lời khai từ các nhân viên bị buộc tội, làm dấy lên những câu hỏi nghiêm trọng về tính công bằng thủ tục.",
-          "key_points_en": [
-            "A UN tribunal questioned the basis for dismissing UNRWA employees.",
-            "Dismissals in 2024 relied on unsubstantiated allegations.",
-            "Internal probes lacked testimonies from the accused individuals."
-          ],
-          "key_points_vi": [
-            "Tòa án LHQ đặt câu hỏi về cơ sở sa thải nhân viên UNRWA.",
-            "Việc sa thải năm 2024 dựa trên các cáo buộc không có căn cứ.",
-            "Các cuộc điều tra nội bộ thiếu lời khai từ các cá nhân bị buộc tội."
-          ],
-          "why_it_matters_en": "The tribunal's findings challenge institutional transparency and accountability within major humanitarian operations.",
-          "why_it_matters_vi": "Những phát hiện của tòa án thách thức tính minh bạch và trách nhiệm giải trình thể chế trong các hoạt động nhân đạo lớn."
+          "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+          "summary": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+          "key_points": [],
+          "why_it_matters": ""
         },
         {
-          "id": "d7bd0a1f3f0b0f8d",
+          "id": "e98c838cc7525e4e",
           "topic_id": "conflict",
           "rank": 4,
-          "source_name": "Al Jazeera",
-          "source_url": "https://www.aljazeera.com/news/2026/11/26/qatari-egyptian-leaders-discuss-gaza-ceasefire-and-regional-security?traffic_source=rss",
-          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/Sheikh-Tamim-in-Egypt-1795704122.jpg?resize=1920%2C1440",
-          "published_at": "2026-11-26T15:45:59+00:00",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T23:37:30+00:00",
           "read_minutes": 1,
-          "title_en": "Qatari and Egyptian leaders discuss Gaza ceasefire and regional security",
-          "title_vi": "Lãnh đạo Qatar và Ai Cập thảo luận về lệnh ngừng bắn Gaza và an ninh",
-          "summary_en": "Qatari Emir Sheikh Tamim bin Hamad Al Thani and Egyptian President Abdel Fattah el-Sisi have discussed regional tensions and efforts to implement a Gaza ceasefire during talks in Cairo. The meeting aimed to strengthen bilateral ties.\n\nBoth leaders focused on investment, energy cooperation, and coordinating diplomatic efforts to de-escalate ongoing conflicts across the Middle East amidst persistent instability.",
-          "summary_vi": "Quốc vương Qatar Sheikh Tamim bin Hamad Al Thani và Tổng thống Ai Cập Abdel Fattah el-Sisi đã thảo luận về căng thẳng khu vực và các nỗ lực thực hiện lệnh ngừng bắn ở Gaza. Cuộc gặp nhằm củng cố quan hệ song phương.\n\nCả hai nhà lãnh đạo tập trung vào đầu tư, hợp tác năng lượng và phối hợp ngoại giao để hạ nhiệt các cuộc xung đột đang diễn ra khắp Trung Đông giữa lúc bất ổn.",
-          "key_points_en": [
-            "Qatari Emir met with Egyptian President in Cairo.",
-            "Talks centered on a Gaza ceasefire and regional security.",
-            "Leaders also explored bilateral investment and energy cooperation."
-          ],
-          "key_points_vi": [
-            "Quốc vương Qatar gặp Tổng thống Ai Cập tại Cairo.",
-            "Đàm phán tập trung vào lệnh ngừng bắn Gaza và an ninh khu vực.",
-            "Lãnh đạo hai nước cũng thảo luận về đầu tư và năng lượng."
-          ],
-          "why_it_matters_en": "Regional diplomatic coordination remains crucial for brokering durable truces and stabilizing the Middle East.",
-          "why_it_matters_vi": "Sự phối hợp ngoại giao khu vực vẫn đóng vai trò quan trọng trong việc đạt được thỏa thuận đình chiến bền vững và ổn định Trung Đông."
+          "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+          "summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+          "key_points": [],
+          "why_it_matters": ""
         },
         {
-          "id": "72ab36f33556d9d9",
+          "id": "3b1693f0f3ecb91d",
           "topic_id": "conflict",
           "rank": 5,
           "source_name": "BBC World News",
-          "source_url": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss",
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7152/live/395fc860-e975-11f1-acd8-af22a7ebb474.jpg",
-          "published_at": "2026-11-26T10:25:51+00:00",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+          "published_at": "2026-12-22T01:35:15+00:00",
           "read_minutes": 1,
-          "title_en": "Myanmar refuses to comply with parts of ICJ genocide ruling",
-          "title_vi": "Myanmar từ chối tuân thủ các phần trong phán quyết diệt chủng của ICJ",
-          "summary_en": "Myanmar will not comply with inappropriate parts of the genocide ruling by the International Court of Justice, military leader Min Aung Hlaing stated. The landmark ruling found Myanmar guilty of genocide against the Rohingya minority.\n\nMin Aung Hlaing defended the military actions, claiming security forces responded legitimately to attacks by armed groups. Myanmar stands as the first state found in violation of the 1948 Genocide Convention.",
-          "summary_vi": "Myanmar sẽ không tuân thủ các phần không phù hợp trong phán quyết diệt chủng của Tòa án Công lý Quốc tế, lãnh đạo quân sự Min Aung Hlaing tuyên bố. Phán quyết lịch sử kết luận Myanmar phạm tội diệt chủng đối với người Rohingya.\n\nMin Aung Hlaing biện minh cho các hành động quân sự, cho rằng lực lượng an ninh đã phản ứng hợp pháp trước các cuộc tấn công từ nhóm vũ trang. Myanmar là quốc gia đầu tiên vi phạm Công ước Diệt chủng.",
-          "key_points_en": [
-            "Myanmar rejects parts of the ICJ genocide ruling.",
-            "Military leader Min Aung Hlaing defended operations against the Rohingya.",
-            "The ICJ previously found Myanmar in violation of the 1948 convention."
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6003e99c52a89295",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-21T21:54:14+00:00",
+          "read_minutes": 1,
+          "title": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says",
+          "summary": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4d2906fed004080f",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-22T03:03:14+00:00",
+          "read_minutes": 1,
+          "title": "UN Security Council recommends Catherine Pollard as interim chief",
+          "summary": "The United Nations Security Council has unanimously recommended senior official Catherine Pollard as caretaker secretary-general after 11 failed attempts to choose a permanent chief. Liberia’s UN ambassador, Lewis Brown II, the council president, announced that the resolution was adopted on Monday during a private meeting by acclamation, meaning unanimously without a vote.\n\nPollard, 66, will become the first woman to lead the UN in its 81-year history if ratified by the 193-member General Assembly. She would serve from January 1 to February 28, replacing outgoing Secretary-General Antonio Guterres when he steps down on December 31 after a decade in office.",
+          "key_points": [
+            "The United Nations Security Council has unanimously recommended senior official Catherine Pollard as caretaker secretary-general after 11 failed…",
+            "Liberia’s UN ambassador, Lewis Brown II, the council president, announced that the resolution was adopted on Monday during a private meeting by…",
+            "Pollard, 66, will become the first woman to lead the UN in its 81-year history if ratified by the 193-member General Assembly."
           ],
-          "key_points_vi": [
-            "Myanmar bác bỏ các phần trong phán quyết diệt chủng của ICJ.",
-            "Lãnh đạo quân sự Min Aung Hlaing biện minh cho chiến dịch chống người Rohingya.",
-            "ICJ trước đó kết luận Myanmar vi phạm công ước năm 1948."
+          "why_it_matters": ""
+        },
+        {
+          "id": "c2571633a9cc9629",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-22T01:12:23+00:00",
+          "read_minutes": 1,
+          "title": "Poland detains four suspected of Russia-linked arson plots",
+          "summary": "Poland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia , officials say. Officers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday.\n\nAll four face espionage charges and have been placed in pre-trial detention for three months. Two of the suspects are accused of involvement in a July arson attack on a centre supporting Ukrainian refugees in the Latvian capital, Riga. The detentions followed a joint investigation with Latvia’s state security service (VDD), according to an ABW statement.",
+          "key_points": [
+            "Poland’s intelligence service has arrested four Polish nationals suspected of carrying out and plotting arson attacks on behalf of Russia…",
+            "Officers from the Internal Security Agency (ABW) detained the four men, aged 30 to 42, on November 19, the agency announced on Monday.",
+            "All four face espionage charges and have been placed in pre-trial detention for three months."
           ],
-          "why_it_matters_en": "Defiance of international judicial rulings undermines global accountability mechanisms for mass atrocities.",
-          "why_it_matters_vi": "Việc phớt lờ các phán quyết tư pháp quốc tế làm suy yếu cơ chế trách nhiệm giải trình toàn cầu đối với tội ác tànatrocity lớn."
+          "why_it_matters": ""
+        },
+        {
+          "id": "939d28aaca8f765b",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-21T18:35:49+00:00",
+          "read_minutes": 1,
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "170de6bf2740a464",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797898777.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-22T00:20:07+00:00",
+          "read_minutes": 1,
+          "title": "Sirens sound as Kuwait comes under Iranian attack",
+          "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats. Iran’s Revolutionary Guard said it targeted a Kuwaiti base where US troops are stationed and US Patriot missile positions in response to alleged violations of Iranian airspace.",
+          "key_points": [],
+          "why_it_matters": ""
         }
       ]
     }
