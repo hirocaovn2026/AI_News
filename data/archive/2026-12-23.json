@@ -1,0 +1,689 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T02:58:57.626133+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from The Verge AI, MIT Technology Review, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "952a81be1664f726",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+          "published_at": "2026-12-22T22:54:35+00:00",
+          "read_minutes": 1,
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "summary": "Superhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿ Superhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿ Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California.\n\nGrammarly disabled Expert Review in March, following The Verge ’s reporting.",
+          "key_points": [
+            "Superhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.",
+            "Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the…",
+            "Grammarly disabled Expert Review in March, following The Verge ’s reporting."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "69662d1d2642adac",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+          "published_at": "2026-12-22T13:10:00+00:00",
+          "read_minutes": 1,
+          "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "summary": "The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise.\n\nThis year’s picks range from ICE “torture gloves” to brainless clones for body parts. See what else made the naughty list . —Antonio Regalado For more tech misfires, revisit last year’s pick of technology flops , from the Cybertruck to a dire wolf that wasn’t.",
+          "key_points": [
+            "The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.",
+            "The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we…",
+            "This year’s picks range from ICE “torture gloves” to brainless clones for body parts."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cea0beffb7df0ec0",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-22T19:43:10+00:00",
+          "read_minutes": 1,
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "summary": "Some tell The Verge they don’t believe anyone at AI companies understands what their models are producing. OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.\n\nBut they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping “results” on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.",
+          "key_points": [
+            "Some tell The Verge they don’t believe anyone at AI companies understands what their models are producing.",
+            "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
+            "But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "af58351855b3f21e",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+          "published_at": "2026-12-22T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "AI in science: 5 existential questions, answered",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.\n\nBack in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas.",
+          "key_points": [
+            "The first robot designed to perform scientific research all on its own was called Adam.",
+            "Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+            "Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "396beba06e8ffeb1",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T00:48:21+00:00",
+          "read_minutes": 1,
+          "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+          "summary": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7f0852542c485a67",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T00:22:05+00:00",
+          "read_minutes": 1,
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "summary": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "bc9fffcfd38f7d02",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3RUUS1HR0dLUGZwQWg4QjBNUWk4Vy1fTjJQeVQ2a05xeWtMNXFtS1ZwSVpfc1lsUTJ6UTJvVWJhMy1vRVRYaWhfUEpMZTd4X00tbFhIS2k4bklmdVdyT1A3eG9mUVpfZnh0dDZScDVkWk0tWV94aVlWUGMzYXNqYk9CRVNHWmdxbU1tSUVOc05Na0tJREVmb3dwcGhHRFh2ckROUG1yOFHSAa4BQVVfeXFMUFNQd19fUENTVTZ6c0lTaHdrX3BEaWtiUEdUMmtCSmtVZXFmNWRMOFFEeGtieTJaX202Nl9tSmkyNEp3dmRyMmJKNDdONHg3Rzk5VnU4QWRxb003QXlqVFBSSk12dEZVRVdmbmRwQzcwTnU0djdZSE5MX3Q4c1V6NEVnM19PVUdlTy1mNWNpYTJLVzl1OGpUaHNjUF8tTzh2UFhRZXk1cWs0SDhWWDVn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T23:56:51+00:00",
+          "read_minutes": 1,
+          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "summary": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b3d7ea24137bde0d",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T23:17:58+00:00",
+          "read_minutes": 1,
+          "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+          "summary": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cfc0da101eac195c",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T23:02:00+00:00",
+          "read_minutes": 1,
+          "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+          "summary": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "093d2c7f55439276",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T22:56:00+00:00",
+          "read_minutes": 1,
+          "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+          "summary": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from NASA Breaking News, Space.com, AP News.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "1744f5057f9139c1",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+          "published_at": "2026-12-22T22:28:49+00:00",
+          "read_minutes": 2,
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "summary": "The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Monday, Oct. 26, 2026, to complete its short stack configuration.\n\nThe Artemis III mission will launch crew members in the Orion spacecraft on top of the SLS rocket to test rendezvous and docking capabilities between Orion and commercial spacecraft needed to land astronauts on the Moon. NASA/Frank Michaux NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m.",
+          "key_points": [
+            "The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly…",
+            "26, 2026, to complete its short stack configuration.",
+            "The Artemis III mission will launch crew members in the Orion spacecraft on top of the SLS rocket to test rendezvous and docking capabilities…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f59fb254ad97370a",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "image_url": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+          "published_at": "2026-12-22T21:57:06+00:00",
+          "read_minutes": 1,
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "summary": "NASA astronaut and Expedition 75 flight engineer Anil Menon conducts a spacewalk on Aug. 6, 2026, to prepare the International Space Station for future upgrades to its power system.\n\nCredit: NASA Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.",
+          "key_points": [
+            "NASA astronaut and Expedition 75 flight engineer Anil Menon conducts a spacewalk on Aug.",
+            "6, 2026, to prepare the International Space Station for future upgrades to its power system.",
+            "Credit: NASA Editor’s note: This advisory was updated on Dec."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "db2162fff9341ca0",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg?w=1920",
+          "published_at": "2026-12-22T20:29:55+00:00",
+          "read_minutes": 1,
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.\n\nThis year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first images. Among other efforts, NASA strengthened its workforce, supported the National Space Policy objectives, and propelled breakthroughs in nuclear power, aeronautics, and technology.",
+          "key_points": [
+            "2026 was a historic year for NASA.",
+            "Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the…",
+            "This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "088669c9bc52362e",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
+          "published_at": "2026-12-22T15:57:10+00:00",
+          "read_minutes": 1,
+          "title": "Space Out in the Large Magellanic Cloud",
+          "summary": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers.\n\nTake a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+. Space Out combines ultra high-definition images of space and Earth with calm music.",
+          "key_points": [
+            "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI)…",
+            "The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers.",
+            "Take a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5c1f432ec07f9224",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/CxmhmP3W9AUCswyFHkuFDS-1920-80.jpg",
+          "published_at": "2026-12-22T21:00:00+00:00",
+          "read_minutes": 2,
+          "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
+          "summary": "Anyone who'd already read \"Dune\" would have had moments of Paul Atreides-like prescience when watching \"Star Wars\" for the first time in 1977. The desert world, the kid with a destiny, the fascistic Empire… George Lucas may not have cited Frank Herbert's 1965 novel as an influence on his galaxy far, far away — \"They both have deserts,\" he noted when asked about the obvious similarities between the two universes — but the space sagas always had an awful lot in common.\n\n\"Star Wars\", of course, went on to become the defining pop culture phenomenon of the late 20th century, much more of a household name than Herbert's sprawling tale of sandworms and spice.",
+          "key_points": [
+            "Anyone who'd already read \"Dune\" would have had moments of Paul Atreides-like prescience when watching \"Star Wars\" for the first time in 1977.",
+            "The desert world, the kid with a destiny, the fascistic Empire… George Lucas may not have cited Frank Herbert's 1965 novel as an influence on his…",
+            "\"Star Wars\", of course, went on to become the defining pop culture phenomenon of the late 20th century, much more of a household name than Herbert's…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "67bbe79a62cc80dd",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
+          "published_at": "2026-12-22T19:00:00+00:00",
+          "read_minutes": 2,
+          "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+          "summary": "21), NASA welcomed back a legendary leader from its Apollo days for a discussion about the past and soon-to-be-future of command and control as the agency works toward sending robotic probes and human crews back to the surface of the moon. Former flight director Gene Kranz , who famously led Mission Control through the Apollo 11 moon landing and the in-flight emergency that threatened the Apollo 13 crew's safe return to Earth, joined NASA Administrator Jared Isaacman and Carlos García-Galán, program manager for NASA's efforts to establish a moon base , to discuss what is needed for a next-generation consolidated approach to mission management.",
+          "key_points": [
+            "21), NASA welcomed back a legendary leader from its Apollo days for a discussion about the past and soon-to-be-future of command and control as the…",
+            "Former flight director Gene Kranz , who famously led Mission Control through the Apollo 11 moon landing and the in-flight emergency that threatened…",
+            "\"So the question when we go into any of these discussions, whether it's internal to the NASA workforce, our contractors, or our partners here, is…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c32cf6af4c349316",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/5AJ4gQNNdEQQjEMEExjpRG-1920-80.jpg",
+          "published_at": "2026-12-22T18:16:43+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test…",
+          "summary": "22, 1966, the HL-10 Lifting Body took its first flight. The HL-10 was a heavy-lifting, horizontal landing plane built by the Northrop Corporation.\n\nThe \"HL\" in its name stands for \"horizontal landing,\" and the \"10\" indicates that this was the tenth design in the series. The $1.8 million aircraft was delivered to NASA's Langley Research Center in Virginia in January of 1966. Nearly a year later, Bruce Peterson piloted the plane for its inaugural flight.",
+          "key_points": [
+            "22, 1966, the HL-10 Lifting Body took its first flight.",
+            "The HL-10 was a heavy-lifting, horizontal landing plane built by the Northrop Corporation.",
+            "The \"HL\" in its name stands for \"horizontal landing,\" and the \"10\" indicates that this was the tenth design in the series."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "fe81a67bb8dd3be6",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T02:33:00+00:00",
+          "read_minutes": 1,
+          "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+          "summary": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "841eba8e61fa6c96",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/BTmHfJFdxtsECChvkgXbsY-1920-80.png",
+          "published_at": "2026-12-22T16:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
+          "summary": "As the heroes of the Marvel Cinematic Universe (MCU) have discovered, the multiverse is a fascinating but dangerous concept. So fascinating that \" Avengers: Doomsday \" is hardly the only pop culture phenomenon or work of fiction that has explored the idea of alternative universes.\n\nFamously, \" Star Trek: The Original Series \" introduced science fiction fans to the Mirror Universe populated with familiar versions of the Enterprise crew, albeit evil (and bearded) versions. \"Rick and Morty\" has really taken the multiverse concept to heart, with our protagonists only spending a couple of episodes in their actual universe before it turned into a Cronenbergian body horror nightmare, forcing them to flee to the most similar universe they could find, in which they have now…",
+          "key_points": [
+            "As the heroes of the Marvel Cinematic Universe (MCU) have discovered, the multiverse is a fascinating but dangerous concept.",
+            "So fascinating that \" Avengers: Doomsday \" is hardly the only pop culture phenomenon or work of fiction that has explored the idea of alternative…",
+            "Famously, \" Star Trek: The Original Series \" introduced science fiction fans to the Mirror Universe populated with familiar versions of the…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "386590c13a0a7cb8",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T01:50:00+00:00",
+          "read_minutes": 1,
+          "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+          "summary": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from The Guardian Climate, BBC Science & Environment, Nature.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "1b07ba92933c466d",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+          "image_url": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
+          "published_at": "2026-12-22T22:52:59+00:00",
+          "read_minutes": 1,
+          "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+          "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday. Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia , Victoria and Tasmania, with capitals hitting close to 40C.\n\nThe temperature was forecast to drop as much as 20C on Wednesday across the south-east, with cool winds, storms and rain expected.",
+          "key_points": [
+            "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on…",
+            "Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia , Victoria and Tasmania, with…",
+            "The temperature was forecast to drop as much as 20C on Wednesday across the south-east, with cool winds, storms and rain expected."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a8a5c2c1867a5cb9",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-22T19:30:55+00:00",
+          "read_minutes": 1,
+          "title": "Severe storm to cause major holiday disruption in the US",
+          "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes across multiple states during the holiday travel period. Follow the latest on severe weather in the United States here.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "721409b09eca8a6b",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "image_url": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560",
+          "published_at": "2026-12-22T15:19:34+00:00",
+          "read_minutes": 2,
+          "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+          "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of people across the three states faced soaring temperatures amid the third major heatwave of the summer. In Tasmania , an operation was launched on Tuesday evening to evacuate more than 170 bushwalkers and staff from a national park, and residents in some Launceston suburbs were told to take shelter.\n\nIn Victoria , warnings to evacuate immediately were issued on Tuesday evening for people in the Corindhap and Dereel area, south of Ballarat, as firefighters battled a grassfire not yet under control for nearly four hours.",
+          "key_points": [
+            "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Emergency…",
+            "In Tasmania , an operation was launched on Tuesday evening to evacuate more than 170 bushwalkers and staff from a national park, and residents in…",
+            "In Victoria , warnings to evacuate immediately were issued on Tuesday evening for people in the Corindhap and Dereel area, south of Ballarat, as…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "faf02e8a7e069a3d",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOFExV25yZzhBejhTd0NlYy10UUY2d0ZaSVl5X196ZVJwYVZpZllKaldITmdjWXEyaWNuLWFQaWtMRDhpYnZLTER4b2ZpYXhDSmF6bUxLMDhoTzJiRWVV?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T20:36:09+00:00",
+          "read_minutes": 1,
+          "title": "Electric vehicles accelerate pavement damage but deliver net climate and cost benefits",
+          "summary": "Electric vehicles accelerate pavement damage but deliver net climate and cost benefits",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "39fcc9f39414e8d9",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
+          "image_url": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=26508de76343156c2a7ecb96559a7229",
+          "published_at": "2026-12-22T08:14:35+00:00",
+          "read_minutes": 1,
+          "title": "Guardian readers raise more than £400,000 for charity appeal",
+          "summary": "Donations from thousands of people will help emergency responses to climate-related disasters around the world Donate to the 2026 Guardian charity appeal here More than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal , which is in support of some of the world’s poorest communities devastated by climate breakdown, including severe floods, drought and fires. The Guardian has partnered with three charities for the 2026 appeal, which runs into the new year: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a63f8183dd21e435",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+          "published_at": "2026-12-22T12:25:25+00:00",
+          "read_minutes": 1,
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "summary": "Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests \"These trees gave us free oxygen for generations. I cannot bear to see them fall.\" Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India.\n\nThousands of felled logs lie around him, with hundreds more trees marked for cutting. His village of Pali, in Maharashtra, lies in the biodiversity-rich Western Ghats. Its 1,500 residents have long relied on surrounding forests for food, fuel and livelihoods.",
+          "key_points": [
+            "Nearly 2,000 trees were felled for a hydropower project near a village in Karjat, sparking protests \"These trees gave us free oxygen for generations.",
+            "I cannot bear to see them fall.\" Prasad Deshmukh fights back tears as he surveys the forest being cleared near his village in western India.",
+            "Thousands of felled logs lie around him, with hundreds more trees marked for cutting."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5161e6f41eaf51be",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JVzNCcWJ0ejZSRzhFQ0VGdDE4MG9YbzlOYVJVbzJZZmVaM0hINnVXZ01yU3JMd0xjVHlqUzZuLVpjMmdrR1dwa1piNXEwUDFCUXdJUkJIXzhySWtuenhR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T18:41:50+00:00",
+          "read_minutes": 1,
+          "title": "Engaging in complementarity: a transdisciplinary approach to bridge thought collectives on carbon removal and demand…",
+          "summary": "Engaging in complementarity: a transdisciplinary approach to bridge thought collectives on carbon removal and demand reductions",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f024f81ac6ee075c",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY2phNkZVeFB2enFlSXlySkliSEZ3NWJJWWFOT3RveTlUWXZIM1JGZUpnSHRKOEhJUGtkejROTWVEQVJkZWhNdENPMDRDNkZGMHhwbEd1a0xieVd6TGFmWmlfcHpyNmVyeVFOcDIyTkxTZ0owWVFFRkNyZ0pYaFpfeS1HMGRUcHNKY0Jld3RWOEMxN0RlODBBOVBncGtFOTY4c1drSjhzZnJ2VHpWaUlEREUxVGRzYW5reGVRQ25BU1pQZnBC?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T15:13:36+00:00",
+          "read_minutes": 1,
+          "title": "Czech PM Babis asks EU to delay first auctions of new carbon trading system",
+          "summary": "Czech PM Babis asks EU to delay first auctions of new carbon trading system",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e4f42f5b482e10fc",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MYXJiZGxKenF0bERWT2NuaE5MNVA5c2JQMEpCaUVmaW9VSDhTY0FRR0k0V0duNmFrSXd0dk9kVGdtZ0JicWJRQXZ3blRhYmVoU2tCUDRrVjBGa3N1T21N?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T09:38:58+00:00",
+          "read_minutes": 1,
+          "title": "Causal effect of carbon emissions trading policy on environmental information disclosure quality: evidence from a…",
+          "summary": "Causal effect of carbon emissions trading policy on environmental information disclosure quality: evidence from a machine learning approach in China",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "43e5221c9cfc703f",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ialpJbzAtLW9VMkhCS29YNHFPeWpGVFlrMUJaLWFCUmlMd2Ywb2tSUGF5eDBXclhEa2pYcEluSkk3eWQ5NHVKbFpDYkQ3X0tlNm42YzhNY2V3eUdaM2Jr?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-22T14:54:07+00:00",
+          "read_minutes": 1,
+          "title": "Regional increases in tornadic activity through midcentury due to global warming",
+          "summary": "Regional increases in tornadic activity through midcentury due to global warming",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "b978c27fc9a38a94",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T01:07:10+00:00",
+          "read_minutes": 1,
+          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+          "summary": "Ukraine claims first successful FP-7 ballistic missile strike",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6522a5777c835c5b",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T00:52:08+00:00",
+          "read_minutes": 1,
+          "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+          "summary": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4cf4a2909db61377",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T00:48:21+00:00",
+          "read_minutes": 1,
+          "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+          "summary": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c547559dcdb9958d",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-23T00:45:49+00:00",
+          "read_minutes": 1,
+          "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+          "summary": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "832000a6961e6f82",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-22T22:17:03+00:00",
+          "read_minutes": 1,
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "summary": "US President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida on 22 December 2026. Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.\n\nIt comes amid heightened tension in the Middle East, with possible further strikes against Iran top of the agenda. Like Trump, Eisenkot appears less eager than his predecessor Benjamin Netanyahu to quickly resume attacks. But the new PM made clear ahead of the visit that there would be no change in policy in general towards Iran.",
+          "key_points": [
+            "US President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida on 22 December 2026.",
+            "Israel's new Prime Minister Gadi Eisenkot is in Florida meeting US President Donald Trump for the first time since taking power 12 days ago.",
+            "It comes amid heightened tension in the Middle East, with possible further strikes against Iran top of the agenda."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f93f872d681e743a",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-22T21:32:03+00:00",
+          "read_minutes": 2,
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "summary": "Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting Russia and Ukraine have stepped up attacks on bridges ahead of the first of three 48-hour ceasefires that starts on Wednesday night. Traffic was suspended across a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor.\n\nLinks to the Crimean peninsula have already been partly cut off by repeated missile strikes on the much larger Kerch bridge, which connects the occupied peninsula to the Russian mainland. It comes as six people have been killed in a Russian air attack on Tuesday in the southern city of Zaporizhzhia, according to Ukrainian authorities.",
+          "key_points": [
+            "Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting Russia and Ukraine have…",
+            "Traffic was suspended across a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the…",
+            "Links to the Crimean peninsula have already been partly cut off by repeated missile strikes on the much larger Kerch bridge, which connects the…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cfe0b2fee9b31738",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-22T20:04:03+00:00",
+          "read_minutes": 1,
+          "title": "What we know about Ukraine's new ballistic missile",
+          "summary": "As Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, Ukrainian president Zelensky claimed a domestically-produced ballistic missile had successfully hit a Russian target for the first time. Posting on X, Zelensky said \"Ukraine's FP-7 - our ballistic missile - was used against a Russian military target today. Sucessfully.\" BBC correspondent Paul Adams explains why this development is important in Ukraine's war against Russia.",
+          "key_points": [
+            "As Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, Ukrainian president Zelensky claimed a…",
+            "Posting on X, Zelensky said \"Ukraine's FP-7 - our ballistic missile - was used against a Russian military target today.",
+            "Sucessfully.\" BBC correspondent Paul Adams explains why this development is important in Ukraine's war against Russia."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d13c5f6ac6d6e993",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b11208b80-1797984544_3a7b2f-1797989206.jpg?resize=1200%2C630&quality=80",
+          "published_at": "2026-12-23T01:49:45+00:00",
+          "read_minutes": 2,
+          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "summary": "Trump says ‘no immediate plan’ for new Iran strikes after talks with Eisenkot United States President Donald Trump has said that he has no immediate plan to act against Iran after meeting Israel’s new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate in Florida. Trump’s comments on Tuesday came after the two leaders held their first face-to-face meeting since Eisenkot took office on December 10.\n\nThe US president said that Iran was on its heels militarily and economically and that new action was not needed at the moment. His comments came after Eisenkot’s predecessor, Benjamin Netanyahu, urged the two men to carry out new strikes on Iran. “There’s no immediate plan.",
+          "key_points": [
+            "Trump says ‘no immediate plan’ for new Iran strikes after talks with Eisenkot United States President Donald Trump has said that he has no immediate…",
+            "Trump’s comments on Tuesday came after the two leaders held their first face-to-face meeting since Eisenkot took office on December 10.",
+            "The US president said that Iran was on its heels militarily and economically and that new action was not needed at the moment."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6d4555d1adc52235",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797990476.jpg?resize=1620%2C1080&quality=80",
+          "published_at": "2026-12-23T01:48:47+00:00",
+          "read_minutes": 1,
+          "title": "Anti-Eisenkot government protests in Israel",
+          "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government. Demonstrations have been held almost every night since Eisenkot took power unseating the government of Benjamin Netanyahu.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ceff6e0868b8f0ac",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-23T01:20:45+00:00",
+          "read_minutes": 1,
+          "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+          "summary": "Israel’s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump’s support for the country during ’war and peace time’. Eisenkot made the comments at Mar-a-Lago after their first face-to-face meeting. Trump also spoke about the Abraham Accords.",
+          "key_points": [
+            "Israel’s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump’s support for the country during ’war and peace time’.",
+            "Eisenkot made the comments at Mar-a-Lago after their first face-to-face meeting.",
+            "Trump also spoke about the Abraham Accords."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
