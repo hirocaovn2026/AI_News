@@ -1,0 +1,673 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:41:02.257635+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from AP News, TechCrunch, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "d8fbd4967378a112",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ09idXJwemc0WEYtc29Jc2RPZGN5M1JjSWdoZThpd0hobWtHdEUzZzZtTHZNZ0V2OHpXcVhkMG44b0JFTi1Qcld0c21oSEhNWWM0a0U4OXU3ODhLWDdEbUtXaWNqVUw2T2hqT05TMUp6SmtaLVVBckEtb3dMVUJORmwydzYyc0ZMZlBoMlI2bnJoVGZBX19COGdEWXZibFFGQzVZc0UtWlZxNlhfSjIw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T01:31:00+00:00",
+          "read_minutes": 1,
+          "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
+          "summary": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0dc9b3d89bd5df6b",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3JieE0zVlhHQkoybzZhSGM5ek1vMzFVZkx4a2Y2bmU3djg5bWxQN19Kc2RFTGstUWE3QnNXc2hhc1BLc1AxMEtHa1JFNDNFZnVFcG16S19YZ0lXbzZWd0xkYUNWYzBjTjg5TlF3MFNYbWFqNmp1M093dWFZdWZ4cm9BQU44aWpJNG1pa3Y3U0lXY1U3eWc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T00:05:00+00:00",
+          "read_minutes": 1,
+          "title": "‘Million Dollar Baby’ actor Hilary Swank announces the birth of her third child",
+          "summary": "‘Million Dollar Baby’ actor Hilary Swank announces the birth of her third child",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "37844bc1b93aefe8",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxjUmF5YzZPVkI5clVaLW1VcnlFa2Vmb0ZGLXZjbGdRelpFb3BBajNnQ1hpcE5WRzQ3UklLT2ZBbWdNazJ5cU1tN1piaXRyM2hhRmZzeThJazJiV3pkVzRkSEV2c05VVFhQSk40WlZRaEVQZFdpTGFfQTV4dGxOMnhta293SDl6S3UzUEdVcGpFUEtFeUlzOTRZUnQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T23:59:00+00:00",
+          "read_minutes": 1,
+          "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+          "summary": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "473cc2d6820771fe",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EQlZ6RW8xbzRjUTJud3Y1WDZlRnFqQ0JfTWNwM0hTdDJVWXZweXFET2pMY3ZMemtsd3pOUFViMzBwbzJhMHAwWlRZdGpzTF91OVRUd09BUThMUHAzWmlxcFByY0M1ZUlaaUc0YlRQS2xpTXd0VUxoSk43OGlrdw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T23:45:00+00:00",
+          "read_minutes": 1,
+          "title": "A look back at the European unicorns of 2026",
+          "summary": "A look back at the European unicorns of 2026",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "51d06eb42b7dc978",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T21:18:05+00:00",
+          "read_minutes": 1,
+          "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+          "summary": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4aebccd17d6cdcbd",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T20:41:00+00:00",
+          "read_minutes": 1,
+          "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+          "summary": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "bc8fb8e704e7a951",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-25T12:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it — his post about being willing to come back signaled his regret at resigning, and he got a hero’s welcome among employees on his first day back.\n\nThen, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.",
+          "key_points": [
+            "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised…",
+            "But Huang himself wanted it — his post about being willing to come back signaled his regret at resigning, and he got a hero’s welcome among…",
+            "Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cd1f7b8c16c01d32",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T14:29:35+00:00",
+          "read_minutes": 1,
+          "title": "EQT-backed AI services firm Straive files for IPO in India",
+          "summary": "EQT-backed AI services firm Straive files for IPO in India",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "eceb750e2d1d9c36",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T12:00:01+00:00",
+          "read_minutes": 1,
+          "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "summary": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a630ea0637db68db",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T08:41:07+00:00",
+          "read_minutes": 1,
+          "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping",
+          "summary": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from Space.com, NASA Breaking News, BBC.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "d967102135e0f08c",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/eynSQX5LdHNqZaiahkmfhL-1920-80.jpg",
+          "published_at": "2026-12-25T17:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+          "summary": "Perfectly timed for the release of Dune: Part 3 in cinemas on Friday (Dec. 18), scientists have revealed a self-burrowing probe inspired by the giant sandworms in the popular science fiction franchise.\n\nThe robot could make it easier for engineers to investigate soil in hard-to-reach places where conventional drilling is difficult. Researchers at ETH Zurich in Switzerland have developed a worm-like probe that can burrow through sand using a pair of mechanical anchors, mimicking the underground movements of the enormous fictional creatures that roam the deserts of Arrakis in Frank Herbert's \" Dune .",
+          "key_points": [
+            "Perfectly timed for the release of Dune: Part 3 in cinemas on Friday (Dec.",
+            "18), scientists have revealed a self-burrowing probe inspired by the giant sandworms in the popular science fiction franchise.",
+            "The robot could make it easier for engineers to investigate soil in hard-to-reach places where conventional drilling is difficult."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7d3efec0e9d797b4",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/dHM6ACcfhwx35hjh5NGEqj-1920-80.jpg",
+          "published_at": "2026-12-25T16:57:39+00:00",
+          "read_minutes": 1,
+          "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+          "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a Christmas portrait aboard the International Space Station. (Image credit: NASA) \"The stockings were hung by the Common Berthing Mechanism hatch with care...\" What is it?\n\nOperating Segment (USOS) members of the Expedition 75 crew took time out of their schedule to share some holiday cheer , posing for this Christmas portrait in the Unity node aboard the International Space Station. From left to right: NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon. Why is it incredible?",
+          "key_points": [
+            "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a…",
+            "(Image credit: NASA) \"The stockings were hung by the Common Berthing Mechanism hatch with care...\" What is it?",
+            "Operating Segment (USOS) members of the Expedition 75 crew took time out of their schedule to share some holiday cheer , posing for this Christmas…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f13130949f7aece6",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/hbqVz2qDQbbcGPXn7vcUkg-1920-80.jpg",
+          "published_at": "2026-12-25T16:02:17+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+          "summary": "25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan , Saturn's largest moon. Huygens was a European spacecraft that hitched a ride to the Saturn system with the Cassini spacecraft .\n\nHuygens was asleep for the seven-year trip, but its internal timer told it to wake up right before it entered Titan's atmosphere . After Huygens parted with Cassini, the descent to Titan's surface took three whole weeks ( it landed on Jan. It spent two and a half hours parachuting through Titan's atmosphere and sending data to Cassini, which beamed that data back to Earth.",
+          "key_points": [
+            "25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan , Saturn's largest moon.",
+            "Huygens was a European spacecraft that hitched a ride to the Saturn system with the Cassini spacecraft .",
+            "Huygens was asleep for the seven-year trip, but its internal timer told it to wake up right before it entered Titan's atmosphere ."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "9c4281fb68edc47a",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/diGs6ymssvZe3N7rcySFTZ-1920-80.jpg",
+          "published_at": "2026-12-25T15:56:46+00:00",
+          "read_minutes": 1,
+          "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
+          "summary": "The Yuletide evening sky is especially rewarding now. The eastern sky is filled with brilliant stars — sort of a celestial Christmas tree.\n\nDistinctive groupings of stars forming part of the recognized constellation outlines, or lying within their boundaries, are known as asterisms. Ranging in size from sprawling naked-eye figures to minute stellar settings, they are found in every quarter of the sky and at all seasons of the year. The larger asterisms — ones like the Big Dipper in Ursa Major and the Great Square of Pegasus — are often better known than their host constellations.",
+          "key_points": [
+            "The Yuletide evening sky is especially rewarding now.",
+            "The eastern sky is filled with brilliant stars — sort of a celestial Christmas tree.",
+            "Distinctive groupings of stars forming part of the recognized constellation outlines, or lying within their boundaries, are known as asterisms."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "649f7df7237c1570",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+          "published_at": "2026-12-25T05:05:00+00:00",
+          "read_minutes": 1,
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nStar Forming Region S106: The Celestial Snow Angel Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue).",
+          "key_points": [
+            "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Star Forming Region S106: The Celestial Snow Angel Explanation: How does an angel get its wings ?"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "aa54bb024efafc02",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZeVkzUE5tYXBnUVN1bENLTkVNQ1dfUE16VmZZb1NPdTFaNjlRcXdRTEJyMnM5MWo2WjlGaUFUZ0xma21kcm9SY1k5N1U2eVlOQmpHdDBfVmNUazQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T00:00:29+00:00",
+          "read_minutes": 1,
+          "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+          "summary": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cf1236e179a4ec36",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T23:21:36+00:00",
+          "read_minutes": 1,
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "summary": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "69f527fbe0f99e66",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wMnRBRVRGd2NxV25OR3BWeXRqTkIybUprN2VoVXpZMTljc3BPcW5YWTlLeTg5MTRQSEhCa3BDWXliVDBnYUx1TWVXNTZIbXhzU1dlWDAzdGE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T19:25:43+00:00",
+          "read_minutes": 1,
+          "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+          "summary": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a8ec86f4964a28d3",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aUW1MN1dXLUdVRU9VcjdnWDhmdXBwbl9qaWNJYlZBdzA2RGthQkVkVHFvWWw5WEF1MDVveHVBb3pCOEZn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T18:37:59+00:00",
+          "read_minutes": 1,
+          "title": "World | Latest News & Updates",
+          "summary": "World | Latest News & Updates",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "510b34e6dfda0f3d",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-25T08:17:08+00:00",
+          "read_minutes": 1,
+          "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+          "summary": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from The Guardian Climate, BBC Science & Environment, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "203cd861374fea7b",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+          "image_url": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bcbca4c842f73c5900bd39351b548888",
+          "published_at": "2026-12-25T06:00:46+00:00",
+          "read_minutes": 1,
+          "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+          "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of life to its roots.\n\nThen move on to the next one. A few hours earlier the overgrown, wild and tangled row of leggy hawthorns and elms, some reaching 9 metres (30 feet) skywards either side of a soil embankment, looked too out of control to tame.",
+          "key_points": [
+            "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing.",
+            "Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still…",
+            "Then move on to the next one."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "3e03bb5d50b96374",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+          "published_at": "2026-12-25T01:21:15+00:00",
+          "read_minutes": 2,
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "summary": "Streets flood in the Howard Beach neighbourhood of New York City. Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.\n\nMore than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware. Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds. The National Weather Service (NWS) also issued flood advisories for parts of the eastern US, and drivers faced flooded streets in parts of Connecticut on Thursday afternoon.",
+          "key_points": [
+            "Streets flood in the Howard Beach neighbourhood of New York City.",
+            "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to…",
+            "More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "787bc1859f4c530a",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
+          "published_at": "2026-12-24T21:00:00+00:00",
+          "read_minutes": 1,
+          "title": "BBC Inside Science",
+          "summary": "Use BBC.com or the new BBC App to listen to BBC podcasts, Radio 4 and the World Service outside the UK. As El Nino reaches its expected maximum, Roland Pease hears from experts at the annual American Geophysical Union meeting about the science of this Pacific climate phenomenon, the role of global warming in its intensity this year, and how they are tracking its impacts across much of the globe.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "83fd0fe7d3883e27",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+          "image_url": "https://i.guim.co.uk/img/media/965fb731d4ba1f7a7329d0700a8d511560cadfc4/207_0_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=e2c358e61c0bfa85a334fc4b5b5509ff",
+          "published_at": "2026-12-24T15:10:04+00:00",
+          "read_minutes": 2,
+          "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
+          "summary": "From first aid lessons to food sharing, people across the UK are joining forces to build resilience in face of climate breakdown When Polly Kemp heard that a local charity wanted people in her area to revive the street WhatsApp groups and community spirit of the Covid lockdowns, it was exactly what she had been looking for. In 2020 she helped to run a mutual aid group for her road in Henley-on-Thames, Oxfordshire, collecting shopping and prescriptions for vulnerable neighbours. Now Greener Henley, a community climate and nature charity, wants groups such as hers to come back together in preparation for the floods, heatwaves and power cuts that it anticipates will become more frequent with climate breakdown.",
+          "key_points": [
+            "From first aid lessons to food sharing, people across the UK are joining forces to build resilience in face of climate breakdown When Polly Kemp…",
+            "In 2020 she helped to run a mutual aid group for her road in Henley-on-Thames, Oxfordshire, collecting shopping and prescriptions for vulnerable…",
+            "Now Greener Henley, a community climate and nature charity, wants groups such as hers to come back together in preparation for the floods, heatwaves…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cfe09688147fbf8f",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+          "image_url": "https://i.guim.co.uk/img/media/793959cb7742bea8591f6b601eb4190aca29cd7e/9_7_1482_1186/master/1482.jpg?width=140&quality=85&auto=format&fit=max&s=50fde03cc78626176bc40d2f4ac307ba",
+          "published_at": "2026-12-24T15:00:27+00:00",
+          "read_minutes": 1,
+          "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+          "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade Mountains, Leavenworth has built its entire identity, and its economy, around delivering that exact winter fantasy.\n\nWalk down Front Street in December, and the town looks like a holiday movie set come to life. Carolers stroll past half-timbered buildings draped in more than half a million lights. Inside shops like Kris Kringle, the spirit is year-round.",
+          "key_points": [
+            "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the…",
+            "Nestled in the eastern foothills of Washington’s Cascade Mountains, Leavenworth has built its entire identity, and its economy, around delivering…",
+            "Walk down Front Street in December, and the town looks like a holiday movie set come to life."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0b6739d0a0dc43e1",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbb3/live/5de33e30-ff7b-11f1-8061-f1fe7bbd3e63.jpg",
+          "published_at": "2026-12-24T18:33:42+00:00",
+          "read_minutes": 2,
+          "title": "Couple told to move caravan parked outside their flood-wrecked home",
+          "summary": "Mike Dowling has been living in the caravan for months with his partner Lindsey and their pet bird Pooh A couple who have been living in a caravan just outside their property since their home was destroyed in a flood have been told they have to move. Mike Dowling, 70, and Lindsey Jenkins, 58, moved into the caravan in the summer after a quarry blast displaced water that had collected inside an old mine, wrecking homes in Gwaelod-y-Garth, near Cardiff.\n\nThe caravan is parked on an area of land which separates the local playing fields owned by Cardiff council from the houses. The council said the caravan was permitted on the land temporarily and that \"considerable efforts\" were being made to \"identify suitable alternative locations for it\".",
+          "key_points": [
+            "Mike Dowling has been living in the caravan for months with his partner Lindsey and their pet bird Pooh A couple who have been living in a caravan…",
+            "Mike Dowling, 70, and Lindsey Jenkins, 58, moved into the caravan in the summer after a quarry blast displaced water that had collected inside an…",
+            "The caravan is parked on an area of land which separates the local playing fields owned by Cardiff council from the houses."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5da0a5e3fe360347",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+          "image_url": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
+          "published_at": "2026-12-24T12:00:22+00:00",
+          "read_minutes": 1,
+          "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+          "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.\n\nDatacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling. Floating datacenters, on the other hand, are powered by the ocean’s energy and cooled by sea water.",
+          "key_points": [
+            "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear.",
+            "Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to…",
+            "Datacenters on US soil are largely powered by methane gas and guzzle huge amounts of fresh water for cooling."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "44a4700a8c80c39b",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
+          "published_at": "2026-12-24T14:53:43+00:00",
+          "read_minutes": 2,
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "summary": "Aviation authorities have urged passengers to check their flight status before heading to the airport A stormy Christmas Eve is in store for tens of millions of Americans who will wake on Thursday to high winds, rain and more flight cancellations. The final hours before Christmas Day will present different weather threats to holiday travellers depending on where they are, with dozens of US states affected.\n\nThere was more rain overnight in the North East which may cause flooding on states north of New York and into Canada. Similar warnings are in place in the Pacific North West. On Wednesday, blizzards battered the central US, a tornado hit Texas, and flash flooding caused disruption in the Deep South.",
+          "key_points": [
+            "Aviation authorities have urged passengers to check their flight status before heading to the airport A stormy Christmas Eve is in store for tens of…",
+            "The final hours before Christmas Day will present different weather threats to holiday travellers depending on where they are, with dozens of US…",
+            "There was more rain overnight in the North East which may cause flooding on states north of New York and into Canada."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "85673a80e7497570",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-24T21:14:25+00:00",
+          "read_minutes": 1,
+          "title": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+          "summary": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4881b59cd420e8a4",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-24T04:19:43+00:00",
+          "read_minutes": 1,
+          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+          "summary": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "bb94320a4f5dedfa",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T01:26:15+00:00",
+          "read_minutes": 1,
+          "title": "US warship spotted off Cuba as fears of military strike mount",
+          "summary": "US warship spotted off Cuba as fears of military strike mount",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "87671c8a8555358f",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T00:58:44+00:00",
+          "read_minutes": 1,
+          "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+          "summary": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "33582c1a1c621e81",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T00:34:22+00:00",
+          "read_minutes": 1,
+          "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+          "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "9df64b9e307725c8",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-26T00:10:31+00:00",
+          "read_minutes": 1,
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "summary": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "03548d749655a655",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+          "published_at": "2026-12-26T02:03:46+00:00",
+          "read_minutes": 1,
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "summary": "Many residents of Kyiv have been sheltering overnight in the capital's underground metro stations Russia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said. \"Explosions in Kyiv,\" said Mayor Vitaly Klitschko.\n\nNo casualties were initially reported. The two sides had reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) - although both accused the other of violations. The truce was the first of three brokered by the US to cover Christmas, New Year and the Orthodox Christmas on 7 January.",
+          "key_points": [
+            "Many residents of Kyiv have been sheltering overnight in the capital's underground metro stations Russia launched a ballistic missile attack on…",
+            "\"Explosions in Kyiv,\" said Mayor Vitaly Klitschko.",
+            "No casualties were initially reported."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2cff660a75fc70fe",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f04bdb43a-1798243517.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-26T01:27:27+00:00",
+          "read_minutes": 1,
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "summary": "Russian missiles have attacked Kyiv about an hour after a 48-hour Christmas ceasefire between Russia and Ukraine ended, according to an official. The truce expired at 11:01pm Kyiv time on Friday (21:01 GMT).\n\n“Explosions in Kyiv. The capital is under ballistic missile attack. Take cover!” Mayor Vitali Klitschko wrote on Telegram at 12:11am local time on Saturday (22:11 GMT on Friday).",
+          "key_points": [
+            "Russian missiles have attacked Kyiv about an hour after a 48-hour Christmas ceasefire between Russia and Ukraine ended, according to an official.",
+            "The truce expired at 11:01pm Kyiv time on Friday (21:01 GMT).",
+            "“Explosions in Kyiv."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "08f2d5d5aafc9bd0",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798247282.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-26T01:08:32+00:00",
+          "read_minutes": 1,
+          "title": "Israeli military officer tells class to shoot four-year-old children",
+          "summary": "Israeli military officer tells class to shoot four-year-old children An Israeli military reserve officer was filmed undercover telling a class they must be prepared to shoot children as young as four. The footage was aired as part of an Israeli broadcaster’s investigation into religious Zionists’ efforts to influence the state.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e4e90d2c95423ff7",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798246804.jpg?resize=1620%2C1080&quality=80",
+          "published_at": "2026-12-26T01:01:03+00:00",
+          "read_minutes": 1,
+          "title": "Iranians mark Christmas amid war and economic hardship",
+          "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead as the country faces war and economic hardship.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a4e2c81ae6dff9d4",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+          "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2135e719bdbe23eb",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-25T16:09:00+00:00",
+          "read_minutes": 2,
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "summary": "Pope Leo XIV is the first American to lead the Catholic Church Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\". \"The baby Jesus is born in the gloom of the night to illumine the darkness of our world...\n\nYet how resistant the darkness is, how much it still surrounds us,\" the Pope said. He spoke of the darkness of youth violence and \"societies driven more by the thirst for profit\", as well as that felt by the lonely and homeless. \"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience,\" he said.",
+          "key_points": [
+            "Pope Leo XIV is the first American to lead the Catholic Church Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in…",
+            "\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world...",
+            "Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
