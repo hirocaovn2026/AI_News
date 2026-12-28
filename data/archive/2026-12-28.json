@@ -1,0 +1,673 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T02:28:54.032460+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from Reuters, CNBC, AP News.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "f680e0ad81930351",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T01:19:47+00:00",
+          "read_minutes": 1,
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "summary": "Trump will not sign China AI chip bill but will let it become law",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "04b66744b7cea6db",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T00:47:43+00:00",
+          "read_minutes": 1,
+          "title": "China completes US trade barrier probes, holds back findings",
+          "summary": "China completes US trade barrier probes, holds back findings",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d2e89b4b0bbd303f",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T00:35:21+00:00",
+          "read_minutes": 1,
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "summary": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "23d70f7cb0149249",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T00:34:46+00:00",
+          "read_minutes": 1,
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "fff85d01c5a8cc1d",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaWlFakhzVXI1d09OdGxscnl3OHgxVGVaY183R19KNDVNLThMOTdQcDVGZy0tQWZDQW1UZnlneUhYYWt4MnRQYWRjWm92cUZCaHJOeXc5cTdpRVVfY0VjTnFoZU1RWjFaY1MyMU9scVZGSHBZZVFSSEVoZVNneFRYSGw1Rmx0R3dpbUxBOU1KSUZhdUFZbWI0cWoxOXNuLURaeDZ3ONIBqgFBVV95cUxPaVFqLXhJclZjWUFaMGg2WWw2TF9sRVQ1eWROWFpZaVlFVk03VW1FTWV6VkJDZTQzR2plZHgySUg2R2xSVGx2OGg0eV9uczFWUmhVV1dCU294TmRaSlpsZS04RXg5V0R3a2QxaFFtVUJvRXJFdmJMbGtpT2JTZ3hHM3kxNjlmQzJBV3JZZk1ta1pFQnJra3hIb3VaVWpfUU5nOTFOa3NHOVlYZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T23:48:13+00:00",
+          "read_minutes": 1,
+          "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+          "summary": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "01a95e422288e319",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T23:19:00+00:00",
+          "read_minutes": 1,
+          "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+          "summary": "Trump says he won’t sign chips export control bill but it will become law without him",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "16711e46e1f2c577",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T22:59:00+00:00",
+          "read_minutes": 1,
+          "title": "What to know about rising tensions between the US and Cuba",
+          "summary": "What to know about rising tensions between the US and Cuba",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "bc3f781c66bc01b1",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T22:53:00+00:00",
+          "read_minutes": 1,
+          "title": "Trump targets Somali remittances in new national security move",
+          "summary": "Trump targets Somali remittances in new national security move",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2dcd1bd277a24e20",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T22:48:00+00:00",
+          "read_minutes": 1,
+          "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
+          "summary": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8c192398a1353e30",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eNIBtgFBVV95cUxOaFdjMjZlWWtmYVRSQjY2RWM3WElraXRhU2U0V1h6UmVSbmt0US1PbUpQUU1FcTBidFh5V1U0dFJxYllxbzd5MkNfVkw3Szg4Zk1zR0dCV2RBenRyTGFINmpXV1lDQzU4cF9DVVMydzBfcG9ISTdhdmRvdnVBZk9kZ2V2MmZDeEJ3azBnLWlvLXBKTGtrVE9EcmN3Q1l0LWNRUmVoYVY2b0p5WjMxYVljQmQ2Z2JPUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T22:45:36+00:00",
+          "read_minutes": 1,
+          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+          "summary": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from Space.com, NASA Breaking News, BBC.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "879b731ff03dfb13",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
+          "published_at": "2026-12-27T16:30:24+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+          "summary": "27, 1984, one of the most famous Mars meteorites was found in Antarctica. The meteorite, known as Allan Hills 84001 , was found in Allan Hills, which is a group of hills in Antarctica.\n\nIt was found by an American team of meteorite hunters from a National Science Foundation program called ANSMET, which stands for the Antarctic Search for Meteorites . Weighing in at just over 4 lbs., this space rock is considered to be one of the oldest Martian meteorites ever found on Earth . Scientists estimate that it crystallized from molten rock more than 4 billion years ago, when Mars still had liquid water on its surface.",
+          "key_points": [
+            "27, 1984, one of the most famous Mars meteorites was found in Antarctica.",
+            "The meteorite, known as Allan Hills 84001 , was found in Allan Hills, which is a group of hills in Antarctica.",
+            "It was found by an American team of meteorite hunters from a National Science Foundation program called ANSMET, which stands for the Antarctic…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "bf42a498b0db6260",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
+          "published_at": "2026-12-27T05:05:00+00:00",
+          "read_minutes": 2,
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nOriginal Annotated Geminid Meteors over the Mangyu Waterfall Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China .",
+          "key_points": [
+            "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Original Annotated Geminid Meteors over the Mangyu Waterfall Explanation: Meteors have been flowing out from the constellation Gemini ."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "638e07321c55d5a7",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uX2dBMFdQVWd0NFlxOGpsemhkdU9EaURBX2hCUlREQnIzbzUtMlNtTXF3UDZZQzUxT1V0Vks3ZFhWbFU0MUlrUUdWUFVjTWlQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T23:16:57+00:00",
+          "read_minutes": 1,
+          "title": "Ukraine War | Latest News & Updates",
+          "summary": "Ukraine War | Latest News & Updates",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "34371032a7ed42ee",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wQ0YwODlCNVFMem9KaVJGeG9BRE5pN29qdHNvMnJhVHNBWDNIbkFJTWdtT2tWSFdWSDVibVZ1czVVYldIc1NROTVJOVhodVM4UjVqOXlEQjIzdFU?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T23:05:52+00:00",
+          "read_minutes": 1,
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "summary": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d5239ebf68110c09",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg",
+          "published_at": "2026-12-27T13:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Our 6 favorite astrophotos of 2026, captured by you",
+          "summary": "From jaw-dropping eclipses to glowing nebulas and spectacular auroras, 2026 has had it all! Feast your eyes on 6 of the most incredible photos of 2026, which showcase the beauty of the cosmos and the incredible diversity of skywatching targets and natural phenomenon on display in Earth's sky.\n\nWhen you're done be sure to tell us which is your favorite and to share your photography goals for 2027 in the comments section below. We'd love to see your photo in our 2027 photo wrap next year! 6 incredible photos to celebrate 2026 1: Earthshine on the first quarter moon The first quarter moon shines over the city of Yorba Linda, California in March 2026.",
+          "key_points": [
+            "From jaw-dropping eclipses to glowing nebulas and spectacular auroras, 2026 has had it all!",
+            "Feast your eyes on 6 of the most incredible photos of 2026, which showcase the beauty of the cosmos and the incredible diversity of skywatching…",
+            "When you're done be sure to tell us which is your favorite and to share your photography goals for 2027 in the comments section below."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ab5760bb503d9ecf",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WZ2d4THpoUWQ1Qk9pbWdCY3QtNG9IX2tpUGVHNjhSNzhfT1dteHdPUzdzbTJxdy1HSzFOOENfRE1EbzBEU25FU3NjWGV5QXE4UXpqb29hT2E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T21:44:10+00:00",
+          "read_minutes": 1,
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "summary": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "203071deb0ffbffc",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T21:37:46+00:00",
+          "read_minutes": 1,
+          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "summary": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "189ae37710789552",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Spaceflight Now",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkxKWnVTcHFLb2R1dzFvTmhjWGVDVVRlaWVSNWl4bDc4b0pqQkw5RUVod0VPS0tWQ2dWU3IzVWhUd3Z2TC1WaWhCQTBtRHNQRHM4VW9KclA2MWJjWWNHcFNnT040OGRYV3RMYnhNQ29xTmotVk44b3hQOHM4Z0VhVk1USU1fYVZSVERGQ2l6S1NFSVVBME1lelc4WktfSzVyWGtwaVg5MlJ0M1RNLW5lQ2x4TkNBeVhj?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T21:16:14+00:00",
+          "read_minutes": 1,
+          "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "summary": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "20e9e5755e55d415",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/dSgvraL9w7i8Hk3EtS7fzi-1920-80.jpg",
+          "published_at": "2026-12-27T11:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+          "summary": "Two astronauts working outside of the International Space Station on Sunday (Dec. 27) successfully removed and replaced a failed coolant pump during the second in a series of three spacewalks.\n\nNASA astronaut Anil Menon and CSA ( Canadian Space Agency ) astronaut Joshua Kutryk continued their efforts to restore the station's cooling system to full functionality, beginning Sunday's spacewalk at 7:14 a.m. They initiated the work of disconnecting a failed pump on Christmas Eve (Dec. 24), but ran into problems disconnecting one of the fluid lines when a clamp would not come free.",
+          "key_points": [
+            "Two astronauts working outside of the International Space Station on Sunday (Dec.",
+            "27) successfully removed and replaced a failed coolant pump during the second in a series of three spacewalks.",
+            "NASA astronaut Anil Menon and CSA ( Canadian Space Agency ) astronaut Joshua Kutryk continued their efforts to restore the station's cooling system…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "954a71f64ede60f2",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Spaceflight Now",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVFTY0RtWFhPLUFUenk4Q1JibkRCNWhiZzAyVlg5dmdueFdBc19FU2dSRDNEZDhMa0lROHRKMjc4aW9teFVQUG9YMjBDekNlMWZRM2k2QmJUanBSQ1RIZzJpXy1zT0tRX0ZZWGkyWjJPSWRwNjc0X2FVbHpRajgzU25iM1J6QmhORExVc3pVSUxvSUkzZ1hqNGIySVpEeF9RMmdpTWF3ZWowdFA5TzU1ZGVHWHp0ZTdtMUdR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T20:55:45+00:00",
+          "read_minutes": 1,
+          "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+          "summary": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from BBC Science & Environment, The Guardian Climate, Google News Climate.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "43d143be19916695",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+          "published_at": "2026-12-27T22:04:40+00:00",
+          "read_minutes": 2,
+          "title": "US northeast braces for another powerful winter storm",
+          "summary": "The latest storm comes as the region recovers from an earlier weather system that flooded roads and grounded flights on Christmas Day. A powerful storm is forecast to hit the northeastern regions of the US and Canada late on Sunday, potentially bringing more headaches to busy holiday travel.\n\nA nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow and rain, along with winds of up to 60mph (96 km/h) that could knock down power lines. More than 60 million people are under flood alerts, which have been issued for the region's most populated cities, including New York and Washington DC, due to potential excessive rainfall. Another million people are under a winter storm watch or warning in parts of the interior Northeast and Virginia.",
+          "key_points": [
+            "The latest storm comes as the region recovers from an earlier weather system that flooded roads and grounded flights on Christmas Day.",
+            "A powerful storm is forecast to hit the northeastern regions of the US and Canada late on Sunday, potentially bringing more headaches to busy…",
+            "A nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow and rain, along with winds of up to 60mph (96 km/h) that…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "9310ed222570397e",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-27T13:34:38+00:00",
+          "read_minutes": 2,
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "summary": "(File photo) All of the deaths have been recorded in the Tarija region, where temperatures reached 40C this week Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El NiÃ±o phenomenon, the country's president says. President Rodrigo Paz said he was \"deeply saddened\" by the deaths in the region of Tarija, where temperatures reached 40C in the past week.\n\nAt the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said. The weather extremes in the South American nation, facilitated by its diverse geography, show the varied influence that the same El NiÃ±o can have on weather patterns.",
+          "key_points": [
+            "(File photo) All of the deaths have been recorded in the Tarija region, where temperatures reached 40C this week Thirteen people have died as a…",
+            "President Rodrigo Paz said he was \"deeply saddened\" by the deaths in the region of Tarija, where temperatures reached 40C in the past week.",
+            "At the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "37a3dc73916c085b",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+          "image_url": "https://i.guim.co.uk/img/media/ae9ed9a8ec666bcfb5d1242b8e3492dea325639c/909_0_5949_4760/master/5949.jpg?width=140&quality=85&auto=format&fit=max&s=fa52d566e2df8bf58cb9b71775705abd",
+          "published_at": "2026-12-27T07:00:43+00:00",
+          "read_minutes": 2,
+          "title": "What happened in Türkiye? Picking through the wreckage of Cop31",
+          "summary": "The fallout from a fractious summit and the fight over climate action • Don’t get Down to Earth delivered to your inbox? What happened in the final session of the two-week meeting, which overran by nearly 50 hours, was probably the most dramatic end yet to a UN climate “conference of the parties”.\n\nIn a full account coming this weekend, I will delve into exactly what happened behind the scenes at Cop31, but in the meantime, you probably want to know why and how it all fell apart. But first, this week’s most important reads. How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’ ‘Legally, they don’t exist’: the hybrid crabs puzzling biologists and fishers Their loss changed Appalachian forests for ever.",
+          "key_points": [
+            "The fallout from a fractious summit and the fight over climate action • Don’t get Down to Earth delivered to your inbox?",
+            "What happened in the final session of the two-week meeting, which overran by nearly 50 hours, was probably the most dramatic end yet to a UN climate…",
+            "In a full account coming this weekend, I will delve into exactly what happened behind the scenes at Cop31, but in the meantime, you probably want to…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e720dcbcce1a786f",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
+          "published_at": "2026-12-27T07:17:44+00:00",
+          "read_minutes": 2,
+          "title": "New Manx scheme could pay landowners to help nature",
+          "summary": "The trust wants projects to benefit wildlife and people as well as storing carbon Landowners on the Isle of Man could earn money by restoring nature under proposals drawn up by an environmental charity. Manx Wildlife Trust has drafted a set of rules, called the Manx Nature Standard, which would allow projects that remove carbon from the atmosphere to generate credits that businesses could buy.\n\nThe charity is now asking the public for its views on the proposals. Chief executive Graham Makepeace-Warne said the standard was designed \"to ensure that things are done properly\", so projects helped wildlife and local people, not just the climate. Restoring nature, on land or at sea, can remove carbon from the air.",
+          "key_points": [
+            "The trust wants projects to benefit wildlife and people as well as storing carbon Landowners on the Isle of Man could earn money by restoring nature…",
+            "Manx Wildlife Trust has drafted a set of rules, called the Manx Nature Standard, which would allow projects that remove carbon from the atmosphere…",
+            "The charity is now asking the public for its views on the proposals."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7fb067b05e5d673d",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg",
+          "published_at": "2026-12-27T07:14:48+00:00",
+          "read_minutes": 1,
+          "title": "Beavers and their baby create new wetland habitat",
+          "summary": "A family of beavers released into a Lincolnshire river 10 months ago are beginning to transform the landscape, raising hopes they could help to protect the area from floods and drought. Four of the semiaquatic rodents were introduced to the West Glen River at Boothby Wildland, near Grantham, in February.\n\nOfficials say it is England's largest beaver enclosure. Since then, the family has welcomed a baby, known as a kit, and started building dams that are already changing the flow of water. As the project enters its second year, conservationists hope the animals will help create new wetlands, improve wildlife habitats and make the landscape more resilient to extreme weather.",
+          "key_points": [
+            "A family of beavers released into a Lincolnshire river 10 months ago are beginning to transform the landscape, raising hopes they could help to…",
+            "Four of the semiaquatic rodents were introduced to the West Glen River at Boothby Wildland, near Grantham, in February.",
+            "Officials say it is England's largest beaver enclosure."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "465ad958045c9871",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Google News Climate",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Nc0JRNVZmQVBBaWZtd1k2Qy1OV2lfNlh5TDlBZnlaRTU5U3o1N0RDT2JkYWVYdHV0VG5PSXR6ZDRnb1JJRVdZek03WGNSR0tWZTBmaExESWJYU3I2RjRV?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T11:42:59+00:00",
+          "read_minutes": 1,
+          "title": "Ninemile Creek - Inside Climate News",
+          "summary": "Ninemile Creek Inside Climate News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "83aeca03b48c6396",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWx4a3prdnF1QjdFb25ZeHl2MmJ3aDU3d1JyWFd1R05xTkIwaWZJblZCbDQ1TU5MbVRGV1dnYmJ1bzRFVExKWkFDX0k1RVZNN0FHaWpLUDIyaUJLYk1PWXRFSXowNWhVTVNfZFJyTkU1bU5MWVhxR2JtTmt0eWo0VEttV1p4UzA0?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T09:55:00+00:00",
+          "read_minutes": 1,
+          "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+          "summary": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "93bf96adcbca9a6a",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+          "image_url": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef",
+          "published_at": "2026-12-26T16:50:08+00:00",
+          "read_minutes": 1,
+          "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+          "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas including New Brighton in Merseyside, the Mersey Estuary in Warrington and South Hayling and South Eastoke seafront in Hampshire, according to the Environment Agency.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0910594f6b041cdd",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+          "image_url": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=220ef2023f3f034741dcbd1cb22015c5",
+          "published_at": "2026-12-26T11:00:21+00:00",
+          "read_minutes": 2,
+          "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+          "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, experts say.\n\nCalifornia has already borne the brunt of the peaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities around the globe. The current “Godzilla” El Niño is set to be the strongest ever recorded and may surpass any such event of the past 1,000 years.",
+          "key_points": [
+            "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El…",
+            "Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting…",
+            "California has already borne the brunt of the peaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "12b01f7f09bf165d",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+          "image_url": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
+          "published_at": "2026-12-26T08:00:17+00:00",
+          "read_minutes": 1,
+          "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+          "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm. Shane, a 37-year-old fisher, was left badly injured.\n\nHis hip bone was knocked out of place and he now struggles to walk. He is one of many victims of Melissa , which demolished parts of Jamaica in October 2025.",
+          "key_points": [
+            "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity…",
+            "Shane, a 37-year-old fisher, was left badly injured.",
+            "His hip bone was knocked out of place and he now struggles to walk."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from BBC World News, Reuters, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "f4250a8c7f6842fb",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+          "published_at": "2026-12-27T23:05:52+00:00",
+          "read_minutes": 1,
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "summary": "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles. The \"important\" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added.\n\nIt comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday. Further deadly strikes were reported across Ukraine on Sunday. Zelensky has warned of possible \"massive\" Russian attacks ahead of New Year's Eve, when the second ceasefire is due to begin.",
+          "key_points": [
+            "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and…",
+            "The \"important\" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles…",
+            "It comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7ddc0b5b2362f7b7",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T01:24:04+00:00",
+          "read_minutes": 1,
+          "title": "Israel central bank chief to step down nearly two years early",
+          "summary": "Israel central bank chief to step down nearly two years early",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "44f12b449f6773e9",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T00:57:23+00:00",
+          "read_minutes": 1,
+          "title": "Large fire near Beirut after Lebanese sources report strikes, no Israeli confirmation",
+          "summary": "Large fire near Beirut after Lebanese sources report strikes, no Israeli confirmation",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4d8d19fbf915a979",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T00:49:54+00:00",
+          "read_minutes": 1,
+          "title": "US asked Iran for direct talks, says senior Iranian official",
+          "summary": "US asked Iran for direct talks, says senior Iranian official",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e5a5a29536124512",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-28T01:13:42+00:00",
+          "read_minutes": 1,
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "summary": "The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say. Concertgoers were preparing to watch French rapper Tiakola perform at the Ngoa-Ekelle military stadium in the capital, YaoundÃ©, on Saturday evening when witnesses say the crush happened at the entrance of the venue .\n\nA further 31 people were injured, although all are in a stable condition. \"This situation was caused by tensions between, on the one hand, the security arrangements put in place and, on the other, numerous spectators who had their entry tickets and were eager to gain access to the stadium,\" communications minister Rene Emmanuel Sadi told reporters.",
+          "key_points": [
+            "The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say.",
+            "Concertgoers were preparing to watch French rapper Tiakola perform at the Ngoa-Ekelle military stadium in the capital, YaoundÃ©, on Saturday evening…",
+            "A further 31 people were injured, although all are in a stable condition."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d8cd2d322df6da60",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T22:13:28+00:00",
+          "read_minutes": 1,
+          "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+          "summary": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c9af19bb9bec4574",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31b4899cf4-1798419593.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-28T01:52:16+00:00",
+          "read_minutes": 1,
+          "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+          "summary": "Three successive explosions have hit Hezbollah’s stronghold in Beirut’s southern suburbs amid conflicting reports about the origin of the blasts. The first blast was reported at 1:21am local time (23:21 GMT) on Monday in Beirut’s Madi neighbourhood, also known as Hay Madi, in the Hezbollah stronghold of Dahiyeh.\n\nLocal sources told Al Jazeera that a basement opposite the al-Khadim complex was targeted. Two other explosions were reported in the same neighbourhood at intervals of one minute each, with the target and the extent of losses unclear. Two Lebanese ⁠security sources ⁠told ⁠the Reuters news agency that Israel was behind the suspected attack.",
+          "key_points": [
+            "Three successive explosions have hit Hezbollah’s stronghold in Beirut’s southern suburbs amid conflicting reports about the origin of the blasts.",
+            "The first blast was reported at 1:21am local time (23:21 GMT) on Monday in Beirut’s Madi neighbourhood, also known as Hay Madi, in the Hezbollah…",
+            "Local sources told Al Jazeera that a basement opposite the al-Khadim complex was targeted."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ce77629382da172e",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+          "published_at": "2026-12-27T17:51:10+00:00",
+          "read_minutes": 2,
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "summary": "Hezbollah members were among those in attendence for Abu Issa's funeral Crowds of supporters have taken to the streets of Beirut for the funeral of Hezbollah's top military commander who was assassinated in an Israeli air strike in the south of the Lebanese capital. The Israel Defense Forces (IDF) said in a social media post on Saturday that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist group, \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\".\n\nHezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\". The strike marks Israel's most significant attack on the Lebanese armed group since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.",
+          "key_points": [
+            "Hezbollah members were among those in attendence for Abu Issa's funeral Crowds of supporters have taken to the streets of Beirut for the funeral of…",
+            "The Israel Defense Forces (IDF) said in a social media post on Saturday that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist…",
+            "Hezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\"."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "868fb2776a393766",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b3175c27bbf7-1798403522.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-28T00:17:14+00:00",
+          "read_minutes": 1,
+          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "summary": "Cuba’s healthcare system , once regarded for its low infant mortality rate and preventive care, is facing tremendous strain from expanded US sanctions that are impeding the delivery of essential medicines and equipment to vulnerable patients. After US special forces abducted Venezuela’s former President Nicolas Maduro in January, Washington imposed a fuel blockade on Cuba that cut it off from vital Venezuelan imports.\n\nThe prolonged electricity outages that followed, sometimes lasting up to 20 hours, have left Cuban hospitals unable to perform elective surgeries. The United Nations warned earlier this year that more than 100,000 patients, including 11,000 children, were left to wait for operations.",
+          "key_points": [
+            "Cuba’s healthcare system , once regarded for its low infant mortality rate and preventive care, is facing tremendous strain from expanded US…",
+            "After US special forces abducted Venezuela’s former President Nicolas Maduro in January, Washington imposed a fuel blockade on Cuba that cut it off…",
+            "The prolonged electricity outages that followed, sometimes lasting up to 20 hours, have left Cuban hospitals unable to perform elective surgeries."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cf5fdc696e225e6e",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3GN9K4__v1__HighRes__LebanonPolitics-1798419220_8ef583-1798419264.jpg?resize=1200%2C630&quality=80",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+          "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
