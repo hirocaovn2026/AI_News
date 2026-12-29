@@ -1,0 +1,681 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:28:47.366324+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from AP News, Reuters, MIT Technology Review.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "3d81c46e440aba3e",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T03:51:00+00:00",
+          "read_minutes": 1,
+          "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
+          "summary": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8993f291d6562e40",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T01:37:11+00:00",
+          "read_minutes": 1,
+          "title": "UK watchdog tells consumers not to share bank details with AI agents",
+          "summary": "UK watchdog tells consumers not to share bank details with AI agents",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f3b0b7416cfb392e",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+          "published_at": "2026-12-28T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "What’s next in space for 2027",
+          "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite.\n\nThe USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its own, including a commercial space station; the first in a series of controversial space mirrors to be pointed at Earth; and some next steps toward putting humans on the moon.",
+          "key_points": [
+            "In 2027 the world will mark 70 years since the dawn of the space age.",
+            "It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite.",
+            "The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "1e89209b413e46aa",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T00:07:00+00:00",
+          "read_minutes": 1,
+          "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+          "summary": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7cf75b0e6a7a02b1",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdU1TeFdKUXhyd2RDejI2Tlc0b1NTRUhjeW1GOG9FSU1kdWRZSnZLWFNCdTNTNnJYelF1QWpieGRpSG52VlcyTmRIZjRFMkZJY0NlcG16TUhhV0ROSFVZLVBKQmU0ZVVwUXZGcThJbTIxUzFHN3ZkOUdpTGhjZFkxZFJhOE9VQXdmcWxVNDdwRTZ2dXNSNTF4SzNzRTE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T23:32:00+00:00",
+          "read_minutes": 1,
+          "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+          "summary": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "dc71be854c6e7576",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T23:29:00+00:00",
+          "read_minutes": 1,
+          "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
+          "summary": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a03595c44601cb29",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWNjaVl1bGVCWjhBMDBiaFV2aTVXSzEzZzRRNGR6NGdKNnlhUFNwTFI0bGM4cUxiVlRta3VUazBidzZCRkdhT05Ueml2blVveG5NU3dZSmtTYkRQZDRHSldnTGR5eDlpeGV6VzFscmpjd1ppVFBHR1F2MGtsQzJ5RE9IUVF0LWk0NVRVbGpxOEFlMkpyaE5JVzE3UQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T22:59:41+00:00",
+          "read_minutes": 1,
+          "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+          "summary": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ba4bcea89c7efc83",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+          "published_at": "2026-12-28T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "This invisible light could make indoor air safer",
+          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it.\n\nThese lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air. But as they move from lab to market, scientists disagree over whether they’re actually ready for widespread use. Germicidal UV light is nothing new.",
+          "key_points": [
+            "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs.",
+            "Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a…",
+            "These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b03d5cd425e9cc5d",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-28T15:13:10+00:00",
+          "read_minutes": 1,
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "summary": "Trump claims the bill will ‘damage’ US relations with China. President Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC .\n\nIn a Truth Social post on Sunday , Trump writes that the new legislation is “misguided” and will do “serious damage to our relationship with China.” Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy.",
+          "key_points": [
+            "Trump claims the bill will ‘damage’ US relations with China.",
+            "President Donald Trump says he won’t sign an export control bill limiting China’s access to advanced AI chips, but will allow it to become law, as…",
+            "In a Truth Social post on Sunday , Trump writes that the new legislation is “misguided” and will do “serious damage to our relationship with China."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "727477bdce645a11",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGFFcHFvRWtXQ2ZxX1c5V1VqRkZmWC1wYWdXT201NEhFZEUzTzh4M3F6RzlXa1k1ZkdwdFZGRXRwSVhpeW13UG9PWmhZTFRKclA3Tl9PV3pMZ1dlRWZENG92cHdDUTdCaDBGdDFTODZGVWZ2REV2SlJwZXBQc3hZNldKMWJtZHJRYVphYQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T21:24:37+00:00",
+          "read_minutes": 1,
+          "title": "Megaspeed now faces criminal charges in Singapore",
+          "summary": "Megaspeed now faces criminal charges in Singapore",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from NASA Breaking News, Reuters Connect, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "820e20c373124b11",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+          "published_at": "2026-12-28T20:58:44+00:00",
+          "read_minutes": 2,
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "summary": "More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.\n\nCredit: UAE Space Agency NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December .",
+          "key_points": [
+            "More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct.",
+            "6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.",
+            "Credit: UAE Space Agency NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b85fbb18abf84c0d",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
+          "published_at": "2026-12-28T15:25:51+00:00",
+          "read_minutes": 1,
+          "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "summary": "NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the agency’s Earth system science and applications missions. At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic systems by offering complementary data and imagery with higher spatial resolution and unique arrays of spectral bands.\n\nCommercial data also provide enhanced capabilities, such as more frequent observations, taskable observations, and flexible, near real-time data access.",
+          "key_points": [
+            "NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the…",
+            "At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic…",
+            "Commercial data also provide enhanced capabilities, such as more frequent observations, taskable observations, and flexible, near real-time data…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e05fe7dd2a9ece89",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+          "published_at": "2026-12-28T15:13:01+00:00",
+          "read_minutes": 1,
+          "title": "Webb Telescope Brings Hidden Stars to Light",
+          "summary": "ESA/Webb, NASA & CSA, P. Nota NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.\n\n18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.",
+          "key_points": [
+            "ESA/Webb, NASA & CSA, P.",
+            "Nota NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.",
+            "18 image from NASA’s James Webb Space Telescope."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7c0a4e517b285dd3",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "Reuters Connect",
+          "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NQWN5UjVfQWQybnBNZWxSMG1jVzFrek5KenlQOVNqeHNhazRwYXZkakVfX2hWdG1CTUh4djRTbU1ibkk?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T04:23:45+00:00",
+          "read_minutes": 1,
+          "title": "Latest Live News Photos & Videos",
+          "summary": "Latest Live News Photos & Videos",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "76d6a2a0329ff715",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T03:01:44+00:00",
+          "read_minutes": 1,
+          "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba",
+          "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5b94a62ee6b0c317",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T02:58:07+00:00",
+          "read_minutes": 1,
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Why has the US struck Cuba and what do we know so far?",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e137ca6e44a16d8a",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LV1AzbVBDSV9VUEVReEVxWmNCUkZKc3dtRk42ZHlvYW5mdWM0eU1fQUZjOUIyX2tmaE4xVzRCdEk1aUNEaGptbEJOdWg1aXR5UWdoSTdSeTlLZmc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T02:49:28+00:00",
+          "read_minutes": 1,
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "summary": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6ba726159cb409c4",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtdm5Ec2xuc2FDYkU3ckhmMW9FTUlabjhMMUMxc0FBcFpxYWYtb21GcmhGclV6UHZES3JVZzljWGdkWGR1djlndllB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T02:22:48+00:00",
+          "read_minutes": 1,
+          "title": "US & Canada | Latest News & Updates",
+          "summary": "US & Canada | Latest News & Updates",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c7f525ccfe979218",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd01YZ3ZZY05wVnJKcVRhRy1oMUZyM3Q3Zm9PTGt6cXM1cUZ2X29BY0ZfUXhDLV9nNndaaEk0NDQ4eER6UTl0MHlmcEhYTUJMS2l6ZW1qb001Yk0?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T01:41:10+00:00",
+          "read_minutes": 1,
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "summary": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4ef000f911beca80",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/MRc36MGxSMhPzwzEwB23eH-1920-80.jpg",
+          "published_at": "2026-12-28T14:22:49+00:00",
+          "read_minutes": 1,
+          "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+          "summary": "The Artemis III Space Launch System \"short stack,\" seen being rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026, includes the SLS core stage, its four RS-25 engines and the two side-mounted solid rocket boosters.\n\nOmitted are the upper stage and Orion spacecraft. (Image credit: NASA) For the second time this year, an Artemis mission's Space Launch System (SLS) rocket has left the (Vehicle Assembly) Building. Seen about a two hours after it began moving, NASA's Artemis III SLS \"short stack\" continues on its rollout to Launch Pad 39B at Kennedy Space Center in Florida on Monday, Dec.",
+          "key_points": [
+            "The Artemis III Space Launch System \"short stack,\" seen being rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec.",
+            "28, 2026, includes the SLS core stage, its four RS-25 engines and the two side-mounted solid rocket boosters.",
+            "Omitted are the upper stage and Orion spacecraft."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from The Guardian Climate, Reuters, BBC Science & Environment.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "99d6dcae117d477c",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+          "image_url": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=140&quality=85&auto=format&fit=max&s=e7a6eb9a49a7517b91db5f64db21943a",
+          "published_at": "2026-12-28T13:00:22+00:00",
+          "read_minutes": 1,
+          "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+          "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7b471a38f71427e6",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+          "image_url": "https://i.guim.co.uk/img/media/453f45d47000bd7405cdc734bf801ca2de58d76e/168_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=48c23e86d306852e16ad2152cd7806a6",
+          "published_at": "2026-12-28T12:00:20+00:00",
+          "read_minutes": 1,
+          "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+          "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out.\n\n“It was quite a difficult time,” says Stubbington, now 24. Living at home in Bournemouth, she was one of almost 1 million young people in the UK not in education, employment or training (Neets).",
+          "key_points": [
+            "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16…",
+            "Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out.",
+            "“It was quite a difficult time,” says Stubbington, now 24."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "717badc683429b71",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/society/2026/dec/28/reader-donations-guardian-charity-appeal",
+          "image_url": "https://i.guim.co.uk/img/media/ce6a0f5b32594627829ccc8d5ecf328483017a07/190_134_4642_3713/master/4642.jpg?width=140&quality=85&auto=format&fit=max&s=a1219b3f709017415d385c80afe5428b",
+          "published_at": "2026-12-28T11:08:02+00:00",
+          "read_minutes": 1,
+          "title": "Reader donations pass £600,000 at halfway point of Guardian charity appeal",
+          "summary": "Donated funds from 2026 appeal will support communities devastated by climate crisis and extreme weather • Donate to the charity appeal here Readers’ donations to the Guardian’s 2026 charity appeal in support of communities devastated by the climate crisis and extreme weather have passed £600,000 as the campaign reaches its halfway point. The Guardian has partnered with three charities for the 2026 appeal, which runs into the new year: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "36bc9ad65d07abaa",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "image_url": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=140&quality=85&auto=format&fit=max&s=32a2aa31dd6ea4bdbb54046bfd1d6540",
+          "published_at": "2026-12-28T09:56:40+00:00",
+          "read_minutes": 1,
+          "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+          "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher. As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives.",
+          "key_points": [
+            "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s…",
+            "That is a conservative estimate and is certain to rise much higher.",
+            "As scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that unless the world…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d2aa5d8008afef55",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tdjJEU1ZwYkNMQW95QmVCeTdQQnY4MExFc1RxM2RGcVdXSUdmQ3d4ZTBfYzJiT0l2YUwyV215SGpFU1p2cmpOdzZHRUphcTZUTURlTk8xWUhmQTE3VXBPQmdkZURIY2JwTE9QMw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T13:44:16+00:00",
+          "read_minutes": 1,
+          "title": "Citicore Renewable Energy Corp (CREC.PS) | Stock Price & Latest News",
+          "summary": "Citicore Renewable Energy Corp (CREC.PS) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "43d143be19916695",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+          "published_at": "2026-12-27T22:04:40+00:00",
+          "read_minutes": 2,
+          "title": "US northeast braces for another powerful winter storm",
+          "summary": "The latest storm comes as the region recovers from an earlier weather system that flooded roads and grounded flights on Christmas Day. A powerful storm is forecast to hit the northeastern regions of the US and Canada late on Sunday, potentially bringing more headaches to busy holiday travel.\n\nA nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow and rain, along with winds of up to 60mph (96 km/h) that could knock down power lines. More than 60 million people are under flood alerts, which have been issued for the region's most populated cities, including New York and Washington DC, due to potential excessive rainfall. Another million people are under a winter storm watch or warning in parts of the interior Northeast and Virginia.",
+          "key_points": [
+            "The latest storm comes as the region recovers from an earlier weather system that flooded roads and grounded flights on Christmas Day.",
+            "A powerful storm is forecast to hit the northeastern regions of the US and Canada late on Sunday, potentially bringing more headaches to busy…",
+            "A nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow and rain, along with winds of up to 60mph (96 km/h) that…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "9310ed222570397e",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-27T13:34:38+00:00",
+          "read_minutes": 2,
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "summary": "(File photo) All of the deaths have been recorded in the Tarija region, where temperatures reached 40C this week Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El NiÃ±o phenomenon, the country's president says. President Rodrigo Paz said he was \"deeply saddened\" by the deaths in the region of Tarija, where temperatures reached 40C in the past week.\n\nAt the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said. The weather extremes in the South American nation, facilitated by its diverse geography, show the varied influence that the same El NiÃ±o can have on weather patterns.",
+          "key_points": [
+            "(File photo) All of the deaths have been recorded in the Tarija region, where temperatures reached 40C this week Thirteen people have died as a…",
+            "President Rodrigo Paz said he was \"deeply saddened\" by the deaths in the region of Tarija, where temperatures reached 40C in the past week.",
+            "At the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e720dcbcce1a786f",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
+          "published_at": "2026-12-27T07:17:44+00:00",
+          "read_minutes": 2,
+          "title": "New Manx scheme could pay landowners to help nature",
+          "summary": "The trust wants projects to benefit wildlife and people as well as storing carbon Landowners on the Isle of Man could earn money by restoring nature under proposals drawn up by an environmental charity. Manx Wildlife Trust has drafted a set of rules, called the Manx Nature Standard, which would allow projects that remove carbon from the atmosphere to generate credits that businesses could buy.\n\nThe charity is now asking the public for its views on the proposals. Chief executive Graham Makepeace-Warne said the standard was designed \"to ensure that things are done properly\", so projects helped wildlife and local people, not just the climate. Restoring nature, on land or at sea, can remove carbon from the air.",
+          "key_points": [
+            "The trust wants projects to benefit wildlife and people as well as storing carbon Landowners on the Isle of Man could earn money by restoring nature…",
+            "Manx Wildlife Trust has drafted a set of rules, called the Manx Nature Standard, which would allow projects that remove carbon from the atmosphere…",
+            "The charity is now asking the public for its views on the proposals."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7fb067b05e5d673d",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg",
+          "published_at": "2026-12-27T07:14:48+00:00",
+          "read_minutes": 1,
+          "title": "Beavers and their baby create new wetland habitat",
+          "summary": "A family of beavers released into a Lincolnshire river 10 months ago are beginning to transform the landscape, raising hopes they could help to protect the area from floods and drought. Four of the semiaquatic rodents were introduced to the West Glen River at Boothby Wildland, near Grantham, in February.\n\nOfficials say it is England's largest beaver enclosure. Since then, the family has welcomed a baby, known as a kit, and started building dams that are already changing the flow of water. As the project enters its second year, conservationists hope the animals will help create new wetlands, improve wildlife habitats and make the landscape more resilient to extreme weather.",
+          "key_points": [
+            "A family of beavers released into a Lincolnshire river 10 months ago are beginning to transform the landscape, raising hopes they could help to…",
+            "Four of the semiaquatic rodents were introduced to the West Glen River at Boothby Wildland, near Grantham, in February.",
+            "Officials say it is England's largest beaver enclosure."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "465ad958045c9871",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Google News Climate",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Nc0JRNVZmQVBBaWZtd1k2Qy1OV2lfNlh5TDlBZnlaRTU5U3o1N0RDT2JkYWVYdHV0VG5PSXR6ZDRnb1JJRVdZek03WGNSR0tWZTBmaExESWJYU3I2RjRV?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-27T11:42:59+00:00",
+          "read_minutes": 1,
+          "title": "Ninemile Creek - Inside Climate News",
+          "summary": "Ninemile Creek Inside Climate News",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "2db48c78c0c29a4e",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T04:18:52+00:00",
+          "read_minutes": 1,
+          "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+          "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0c8b1b056641c580",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T02:34:54+00:00",
+          "read_minutes": 1,
+          "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+          "summary": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c817b96a1cc53fae",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T02:23:45+00:00",
+          "read_minutes": 1,
+          "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+          "summary": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "162fac76178fa255",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T02:10:38+00:00",
+          "read_minutes": 1,
+          "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+          "summary": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "918a8879ed732dd5",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+          "published_at": "2026-12-29T02:58:07+00:00",
+          "read_minutes": 1,
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Bombs and severed ties: What's next after US strikes on Cuba? President Donald Trump said the US carried out a \"precision strike\" on Cuba on Monday, destroying a military facility and naval shipyard in the capital Havana.\n\nHe accused Cuba of building and testing weapons which could threaten the US at the site, and said the US was \"locked and loaded\" to respond should Cuba retaliate. Cuba's President Miguel DÃ­az-Canel said one person had been injured in the \"limited but completely unjustified\" strike. He said Havana would \"do everything possible to avoid a military escalation\", and later accused the US of wanting to \"exterminate\" the Cuban people.",
+          "key_points": [
+            "Bombs and severed ties: What's next after US strikes on Cuba?",
+            "President Donald Trump said the US carried out a \"precision strike\" on Cuba on Monday, destroying a military facility and naval shipyard in the…",
+            "He accused Cuba of building and testing weapons which could threaten the US at the site, and said the US was \"locked and loaded\" to respond should…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "71e349634dd81c64",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-25T040836Z_404797083_RC2QUOAVE54V_RTRMADP_3_SOUTHKOREA-MARKETS-1798505383.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-29T02:30:44+00:00",
+          "read_minutes": 2,
+          "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+          "summary": "Asia’s major stock markets have climbed following overnight losses on Wall Street, shrugging off the geopolitical uncertainty caused by the US attacks on Cuba. Taiwan’s Taiex gained as much as 2.1 percent in morning trading on Tuesday, while South Korea’s benchmark Kospi rose 1.6 percent.\n\nIn China, Hong Kong’s Hang Seng Index opened up 0.9 percent, while the SZSE Component Index in Shanghai edged up 0.3 percent. The gains in Asia followed a dip in US stocks after US President Donald Trump ordered strikes on a naval shipyard and military installation in Cuba’s capital, Havana, on Monday. In a phone interview with The Wall Street Journal, Trump said he did not expect to launch further attacks on Cuba.",
+          "key_points": [
+            "Asia’s major stock markets have climbed following overnight losses on Wall Street, shrugging off the geopolitical uncertainty caused by the US…",
+            "Taiwan’s Taiex gained as much as 2.1 percent in morning trading on Tuesday, while South Korea’s benchmark Kospi rose 1.6 percent.",
+            "In China, Hong Kong’s Hang Seng Index opened up 0.9 percent, while the SZSE Component Index in Shanghai edged up 0.3 percent."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "957bc6cc8ea63a4b",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6e4b12fa-1798205003.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-29T02:11:39+00:00",
+          "read_minutes": 1,
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "summary": "Thousands of people have continued to flee fighting in eastern Sudan’s Gadarif state over the past 48 hours, amid rising accusations that Ethiopia is backing the paramilitary Rapid Support Forces (RSF) in Sudan. The International Organization for Migration (IOM) said on Monday that an additional 3,550 people were displaced over two days from two towns and surrounding villages in Gadarif state, the Anadolu news agency reported.\n\nIOM field teams estimated that 2,550 people fled Basunda town and eight nearby villages on December 26 due to heightened insecurity, bringing total displacement from the Basunda locality since December 5 to 8,300.",
+          "key_points": [
+            "Thousands of people have continued to flee fighting in eastern Sudan’s Gadarif state over the past 48 hours, amid rising accusations that Ethiopia…",
+            "The International Organization for Migration (IOM) said on Monday that an additional 3,550 people were displaced over two days from two towns and…",
+            "IOM field teams estimated that 2,550 people fled Basunda town and eight nearby villages on December 26 due to heightened insecurity, bringing total…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "da1c05d69add5f57",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Haftar-horizontal-thumb-1798509329.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-29T01:57:06+00:00",
+          "read_minutes": 1,
+          "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+          "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath Saddam Haftar has been sworn in as commander-in-chief of eastern Libya’s national army, succeeding his father. In his speech, Haftar pledged continued support for US initiatives ‘to unify the executive authority’ and end Libya’s political division.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b0b793c3e3d6075e",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32f111d39c-1798500625.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-29T01:54:56+00:00",
+          "read_minutes": 1,
+          "title": "What does the US stand to gain from attacking Cuba?",
+          "summary": "United States President Donald Trump has justified his attack on Cuba by portraying the island as a national security threat. But experts say there is little evidence to support that claim and that it obscures the political and economic interests driving US policy towards Cuba.\n\nEarly Monday morning, Trump announced on Truth Social that the US had launched air strikes on military facilities in Havana, targeting what he described as Cuba’s offensive drone and missile programme. After weeks of threats from Washington and recent US military drills off the coast of Cuba , the attack marked a dramatic escalation in Trump’s long-running pressure campaign against the island.",
+          "key_points": [
+            "United States President Donald Trump has justified his attack on Cuba by portraying the island as a national security threat.",
+            "But experts say there is little evidence to support that claim and that it obscures the political and economic interests driving US policy towards…",
+            "Early Monday morning, Trump announced on Truth Social that the US had launched air strikes on military facilities in Havana, targeting what he…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e42929ca7ad12779",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-28T12:07:00+00:00",
+          "read_minutes": 1,
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "summary": "Two people in Havana have described hearing and seeing drones after US President Donald Trump said the United States had carried out a \"precision strike\" on a Cuban military base. Speaking to the AFP news agency, one man, who had been sleeping in the street, said the \"first impact\" woke everyone up and when they looked out they saw two drones passing by.\n\nMeanwhile, a woman described seeing drones diving downwards before hearing explosions. The Cuban government has said the attack violates international law - adding that it was \"completely unjustified\".",
+          "key_points": [
+            "Two people in Havana have described hearing and seeing drones after US President Donald Trump said the United States had carried out a \"precision…",
+            "Speaking to the AFP news agency, one man, who had been sleeping in the street, said the \"first impact\" woke everyone up and when they looked out…",
+            "Meanwhile, a woman described seeing drones diving downwards before hearing explosions."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
