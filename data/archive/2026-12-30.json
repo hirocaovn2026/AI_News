@@ -1,0 +1,685 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T03:07:14.561652+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from The Verge AI, Reuters, AP News.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "0a760adafa93db16",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+          "published_at": "2026-12-29T22:44:41+00:00",
+          "read_minutes": 1,
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "summary": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’ Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’ Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, “We’re such retards.\n\nHumans are so stupid. AI is definitely going to be better at building businesses than humans.” The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public .",
+          "key_points": [
+            "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.",
+            "In a recording obtained by the paper, he said, “We’re such retards.",
+            "Humans are so stupid."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "fb51607b1718ee5a",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T02:47:24+00:00",
+          "read_minutes": 1,
+          "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d73b88c5ea2eef2a",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T02:09:00+00:00",
+          "read_minutes": 1,
+          "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "summary": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "85c8870989fcd4d4",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGZNQ2FaMFV3ZG4yMHZsdGJwS2U3V19fUk1WV0lJMFMxWkpoOVUwWDczZ2ZjUjNvU0NGRnRpQ2hEM2JuU2daMFdFQWt5STk3VnNiQjl3M29lYnlQMEx6aThoaFhmX2xtNjVCS1M2YWliS1hQZm9tRXl6cnN3Q0VDaFdaRm4ycGFVUmEzUmowYmVvQVVnWXlIZktLU0FSRjd4Wkp1ag?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T02:06:00+00:00",
+          "read_minutes": 1,
+          "title": "Trump will sign the college sports bill into law at the White House on Monday",
+          "summary": "Trump will sign the college sports bill into law at the White House on Monday",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "895ac03212bcc2e3",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T01:41:15+00:00",
+          "read_minutes": 1,
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+          "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5633078f9e84b583",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T01:33:30+00:00",
+          "read_minutes": 1,
+          "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+          "summary": "Asia shares stumble, dollar steady ahead of Fed minutes",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "269227d6125c672d",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+          "published_at": "2026-12-29T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here .\n\nFifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt. The regolith looked like something from one of Earth’s deserts: desiccated, irradiated, and dead. Nevertheless, the probe began examining it for signs of life.",
+          "key_points": [
+            "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next.",
+            "You can read more from the series here .",
+            "Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "238dc8c40d6af524",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDljWWJRSnp6SlFkWjRsNHFpWXRzSWVtdUZkekpXeGQ5QldSR1dfdDUyYmpNRUc0TG81VUxJWl9YSzRhLVE0V3lHN2gxbUMyalQ1QUNYOFhTTXhGOG5NeWJwRXFkRXk0TGZXQjJuaGNiREJaV2dtR3lLX2tCUl9pMFU4ZE5vS1FwQS1BNnFUQXNNYzdUdkFVN3JkX2tRMlB1M1pqNQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T00:57:00+00:00",
+          "read_minutes": 1,
+          "title": "US eases some restrictions on flights over Cuba but flight disruptions persist",
+          "summary": "US eases some restrictions on flights over Cuba but flight disruptions persist",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "bf93d3a25b61b704",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhFRFpLXy1oTGU3QnJ0Qm9QZWVYX2hkQk13b204MS1lT3A5dXpUY1JrcnBaWVp0LXpFaWNDTUtoTS1PWDZ5djJPSUZzYkVDNmFhckVnRWh4UjBkRUtubVdKVTI3clc0b2w0UWlKRmNFV3JReUowNWNiU2thR3hhMHJfeV9fMmZncnFMTnhtZ0hKQ0pwUDNzYnNVd3NCTEVaX2FF?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T00:21:00+00:00",
+          "read_minutes": 1,
+          "title": "Hyundai and Kia settle with 50 states and DC over engine fire risk",
+          "summary": "Hyundai and Kia settle with 50 states and DC over engine fire risk",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0bebfc7c8e304d53",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SUnJVa1dnVGNrREI5c2MxVnVMbjBlYjZkd0t3VFp5Slo2bDNmV0JOM1ZrVUZ5MnZCaW1PLXFZWEd2SU5JNlJ4UGZEQVhrWFRXc3NrNUZNaEFhX29VVFVxV3NfYy1fRzN3NThIWldVWdIBdEFVX3lxTE5mYkRINUd0dEJ2SEZITHNvcUFFUEQtaHpacmlsUndNVGdpTk9xQUhDRHFhemFUamViMkxoSzZUQlBtX0tfOVlLc05OcURjUndrMXM1dWxHYVowcjRTU283dG5TR3UxbTR0RElfUGdsbEc4eWpB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T23:23:27+00:00",
+          "read_minutes": 1,
+          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+          "summary": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from NASA Breaking News, Space.com, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "426be1079b089598",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+          "published_at": "2026-12-29T21:05:59+00:00",
+          "read_minutes": 1,
+          "title": "NASA Awards Program Analysis, Support Services Contract",
+          "summary": "Credit: NASA NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million.\n\nThe contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period. The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia.",
+          "key_points": [
+            "Credit: NASA NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+            "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a…",
+            "The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "25dd83c86bc2e876",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+          "published_at": "2026-12-29T15:23:02+00:00",
+          "read_minutes": 1,
+          "title": "Dramatic, Colorful Scene in Orion A",
+          "summary": "Orion A is a star-forming region that resembles icicles. X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T.\n\nZamani; Image Processing: NASA/CXC/SAO/L. Frattare Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. Clouds like this are ideal locations for star formation.",
+          "key_points": [
+            "Orion A is a star-forming region that resembles icicles.",
+            "X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T.",
+            "Zamani; Image Processing: NASA/CXC/SAO/L."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e81c9c30f4a0aff6",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/orF5taD8wvqrjFwGEwgnx7-1920-80.jpg",
+          "published_at": "2026-12-29T20:11:35+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the…",
+          "summary": "29, 1777, Captain James Cook observed an annular solar eclipse , also known as a ring of fire in the sky. Captain Cook was a British explorer who sailed through uncharted areas and mapped much of the South Pacific.\n\nDuring his third and final voyage through the Pacific Ocean, he got to see the moon block out a part of the sun . Cook and his crew set sail from England in 1776 to find the Northwest Passage leading to Asia. They sailed around the southern tip of Africa and were making their way around Australia when it happened.",
+          "key_points": [
+            "29, 1777, Captain James Cook observed an annular solar eclipse , also known as a ring of fire in the sky.",
+            "Captain Cook was a British explorer who sailed through uncharted areas and mapped much of the South Pacific.",
+            "During his third and final voyage through the Pacific Ocean, he got to see the moon block out a part of the sun ."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "de811e481dc813ca",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T02:47:24+00:00",
+          "read_minutes": 1,
+          "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7e3d21fa62881514",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aWWVVdFV6MjJKU2lLdkdRMjIwVVV6MVkzZnUzNFR2VXdNcENEaHltU1lVZjJaVHhSajlnMm9maGEtbHBB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T01:26:14+00:00",
+          "read_minutes": 1,
+          "title": "Technology, Health, Environment, AI",
+          "summary": "Technology, Health, Environment, AI",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8479f61c8937f152",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T01:21:28+00:00",
+          "read_minutes": 1,
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "summary": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "bb1d9efd3a49a10e",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/LqDA66AUw3hsxHgnuQwZQP-1920-80.jpg",
+          "published_at": "2026-12-29T14:47:07+00:00",
+          "read_minutes": 1,
+          "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+          "summary": "As NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls by in the background, an osprey is caught resting in the grass at the Kennedy Space Center in Florida on Monday, Dec. (Image credit: NASA/Brandon Hancock) Bird watching takes on a new angle...\n\nNASA photographer Brandon Hancock caught this shot of a small brown and white osprey resting the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolled by in the background. At a maximum speed of 1 mile per hour, the crawler transporter moving the massive rocket and its mobile launch platform is loud but lumbering, so likely of little concern to the bird of prey.",
+          "key_points": [
+            "As NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls by in the background, an osprey is caught resting in the grass at the…",
+            "(Image credit: NASA/Brandon Hancock) Bird watching takes on a new angle...",
+            "NASA photographer Brandon Hancock caught this shot of a small brown and white osprey resting the grass as NASA's Artemis III SLS (Space Launch…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "195d24ff121c3fbf",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
+          "published_at": "2026-12-29T05:05:00+00:00",
+          "read_minutes": 2,
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nOriginal Annotated The Rings and Moons of Uranus Explanation: “ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light .",
+          "key_points": [
+            "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Original Annotated The Rings and Moons of Uranus Explanation: “ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "685e37cb46a5ab98",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/LfoVFGePJaTywHjSYnt3fQ-1920-80.jpg",
+          "published_at": "2026-12-29T14:00:00+00:00",
+          "read_minutes": 2,
+          "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+          "summary": "It's the end of the year, and you know what that means? It’s time for our obligatory and highly subjective year-end roundup of the finest science fiction fare that we were treated to in 2026.\n\nThis was somewhat of a banner year for genre enthusiasts, with a little bit of everything offered up from the streaming sphere to satisfy every taste and temperament. From live-action existential superhero shows and dark dystopian survival thrillers, to rousing animated space operas and melodramas mired in the multiverse, this year space and sci-fi fans were flush with provocative series that truly exemplified the best that this imaginative galaxy can possibly provide. Without further fuss, let’s launch into our 10 best sci-fi TV shows of 2026!",
+          "key_points": [
+            "It's the end of the year, and you know what that means?",
+            "It’s time for our obligatory and highly subjective year-end roundup of the finest science fiction fare that we were treated to in 2026.",
+            "This was somewhat of a banner year for genre enthusiasts, with a little bit of everything offered up from the streaming sphere to satisfy every…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5fe345950838f813",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&h=1600&fit=clip",
+          "published_at": "2026-12-29T05:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Counting Down to 2027: Three",
+          "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The edge of Iceland’s Vatnajökull ice cap curves like the number “3” in this false-color image captured on April 2, 2015, by the OLI (Operational Land Imager) on Landsat 8 .",
+          "key_points": [
+            "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics…",
+            "NASA Earth Observatory/Jesse Allen Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena…",
+            "The image above was cropped from the edge of a scene first published on April 10, 2015 ."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from The Guardian Climate, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "6a5caf9a969246a8",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+          "image_url": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
+          "published_at": "2026-12-29T16:00:04+00:00",
+          "read_minutes": 1,
+          "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+          "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time. The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles and San Francisco draws millions of visitors every year, offering dramatic views of the Pacific and access to ancient redwood forests.",
+          "key_points": [
+            "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion.",
+            "Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time.",
+            "The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles and San Francisco draws millions of visitors every…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a072da61461773f9",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "image_url": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=95a63d6cce224f8d3c7dc91b22add87d",
+          "published_at": "2026-12-29T11:00:51+00:00",
+          "read_minutes": 2,
+          "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry. The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to industry. But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct the analysis.",
+          "key_points": [
+            "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the…",
+            "The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to…",
+            "But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a54f50c480b6d02d",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+          "image_url": "https://i.guim.co.uk/img/media/c28bc263d5e2a4396f34e767a3a781da88a349c9/1199_0_6738_5390/master/6738.jpg?width=140&quality=85&auto=format&fit=max&s=8b3854e127613a4f31f5c7406845e745",
+          "published_at": "2026-12-29T11:00:51+00:00",
+          "read_minutes": 1,
+          "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+          "summary": "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and squeal. New technology – drones and hydrophones, electronic tagging and the advent of AI – are enabling us to observe, track and even interact with cetaceans, allowing us to enter the extraordinary world of the whale as never before.\n\nThe lives of these sentient mammals – with a culture that may be millions of years old – have been laid bare by 21st-century science.",
+          "key_points": [
+            "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of…",
+            "New technology – drones and hydrophones, electronic tagging and the advent of AI – are enabling us to observe, track and even interact with…",
+            "The lives of these sentient mammals – with a culture that may be millions of years old – have been laid bare by 21st-century science."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7f2cb41f65e1d5e9",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+          "image_url": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e33d7a13dea2af8489b892b6113e2386",
+          "published_at": "2026-12-29T10:45:23+00:00",
+          "read_minutes": 1,
+          "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
+          "summary": "Michael Shanks says government is ‘facing a line in the sand’ over whether to allow drilling in North Sea oilfield The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield. In the face of pressure to roll back net zero targets and approve drilling at Rosebank, Michael Shanks told the Guardian the UK was facing a “line in the sand” policy moment and could escape high energy prices only if it broke the link with fossil fuels.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "211322b544d25f66",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZkRqMmw5aHAzMXFMeDA3UV9jeUdCUndTNlZWMjFKcklQUnhjcEE4TU5uUGF2MVR5d0tPV3lLX0NSX01raFFKRm91YmxqWUU3b01Qd0Z4SlV5WjM0SWVmQThiMTh6QzJWT0doWndn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T14:27:28+00:00",
+          "read_minutes": 1,
+          "title": "Xinyi Solar Holdings Ltd (13X.HA) | Stock Price & Latest News",
+          "summary": "Xinyi Solar Holdings Ltd (13X.HA) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "abb634c58e8759dd",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wY19xWGtDUDlBTmN3eDl2aDBpTjNINGJEYkYtTEZMUTJOZkhrR3ZoMnVtc0tCWDRBWFQ0OXJnbzJUMEdiQ2tZdG9jNGp5NTJhM1lxZjJFMmJ6amdjU1Q1QTE1QkxYRTZTanptSGJ0ZmU?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T12:14:01+00:00",
+          "read_minutes": 1,
+          "title": "First Solar Inc (FSLRm.BA) | Stock Price & Latest News",
+          "summary": "First Solar Inc (FSLRm.BA) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "77ac6ba220bb6f11",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzNS01NFFLN0xlREtJVEVGelhWa21CdjdLTmxoQWdaMVBsLXZpRk85dmZ3TUg1LVk2cXNieG5DbXpiRHpXbHlFZGRyeTZiR0JQRXlKSzVnRi1oTml2MkYtQlZGWGhDdmp4NGc5RklGcw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T13:44:48+00:00",
+          "read_minutes": 1,
+          "title": "Citicore Renewable Energy Corp (CREC.PS) | Stock Price & Latest News",
+          "summary": "Citicore Renewable Energy Corp (CREC.PS) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "278d30e8ac122ded",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43eHo2VVZhbTJpOWVCOHpVZmYwNVV1OEFENGNqd05mblZJZ0VxTkRwWHVTSUVnRWNnNmxZTjk3Sm9aWTJwV2Rtb0xpQ0lESWRvNGZEVlVJRzM2cUtWT3FKaEgzU0ZRREw5NmkxZw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-28T13:17:14+00:00",
+          "read_minutes": 1,
+          "title": "Indian Renewable Energy Development Agency Ltd (INAR.M3) | Stock Price & Latest News",
+          "summary": "Indian Renewable Energy Development Agency Ltd (INAR.M3) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "99d6dcae117d477c",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+          "image_url": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=140&quality=85&auto=format&fit=max&s=e7a6eb9a49a7517b91db5f64db21943a",
+          "published_at": "2026-12-28T13:00:22+00:00",
+          "read_minutes": 1,
+          "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+          "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7b471a38f71427e6",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+          "image_url": "https://i.guim.co.uk/img/media/453f45d47000bd7405cdc734bf801ca2de58d76e/168_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=48c23e86d306852e16ad2152cd7806a6",
+          "published_at": "2026-12-28T12:00:20+00:00",
+          "read_minutes": 1,
+          "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+          "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out.\n\n“It was quite a difficult time,” says Stubbington, now 24. Living at home in Bournemouth, she was one of almost 1 million young people in the UK not in education, employment or training (Neets).",
+          "key_points": [
+            "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16…",
+            "Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out.",
+            "“It was quite a difficult time,” says Stubbington, now 24."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "17bb1361b5cc276c",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T02:31:57+00:00",
+          "read_minutes": 1,
+          "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+          "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2e1a5f776988e14d",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T01:09:16+00:00",
+          "read_minutes": 1,
+          "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+          "summary": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "570364722526166e",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T00:16:16+00:00",
+          "read_minutes": 1,
+          "title": "Russian air attack strikes buildings in Kyiv, mayor says",
+          "summary": "Russian air attack strikes buildings in Kyiv, mayor says",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8197451c549fc0de",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T23:30:25+00:00",
+          "read_minutes": 1,
+          "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+          "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8f01b38952565baa",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-30T01:21:28+00:00",
+          "read_minutes": 2,
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "summary": "US strike on Cuba violated international law, UN secretary general says The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation. Russia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike on a Havana shipyard on Monday.\n\nChina also condemned the attack, saying Cuba had just cause to safeguard its independence. But US envoy Mike Waltz said the strikes were intended to protect US territory and international shipping lanes and that it would not allow Cuba to develop \"one-way suicide drones...right off our shores\".",
+          "key_points": [
+            "US strike on Cuba violated international law, UN secretary general says The US has insisted that Cuba poses a \"growing offensive military threat\"…",
+            "Russia told an emergency UN Security Council meeting there \"can be no justification\" for what it called an \"entirely unprovoked and unlawful\" strike…",
+            "China also condemned the attack, saying Cuba had just cause to safeguard its independence."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d228bd798179b332",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+          "published_at": "2026-12-29T21:34:32+00:00",
+          "read_minutes": 1,
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "summary": "Within two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta MorÃºa's door in Alamar, outside the Cuban capital. The prominent Cuban dissident leads the Caribbean nation's Council for Democratic Transition, which said it had no knowledge of his whereabouts or well-being and considered him missing.\n\nCuesta MorÃºa's case comes amid much jumpiness and unease in Havana. Residents say there is an increased and more visible security presence in the capital with soldiers and police deployed on the streets. Among those feeling unsettled is Linet Martinez.",
+          "key_points": [
+            "Within two hours of the air strike at a warehouse in the Port of Havana, state security agents knocked at Manuel Cuesta MorÃºa's door in Alamar…",
+            "The prominent Cuban dissident leads the Caribbean nation's Council for Democratic Transition, which said it had no knowledge of his whereabouts or…",
+            "Cuesta MorÃºa's case comes amid much jumpiness and unease in Havana."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "43340065dac7c85b",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-30T02:30:36+00:00",
+          "read_minutes": 2,
+          "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+          "summary": "Yemen’s Houthis have claimed four attacks on energy facilities and an airport in Saudi Arabia, while warning that all Saudi ports along the Red Sea should be evacuated immediately. Late on Tuesday, Houthi military spokesperson Yahya Saree said in a statement that the group carried out four operations in western and southwestern Saudi Arabia in retaliation for what he described as the Saudi-led coalition’s air attacks on Houthi-controlled oil facilities in Yemen.\n\nSaree claimed the group attacked two energy storage facilities in Najran and Jazan, as well as a pumping station belonging to the state-owned oil company Aramco east of Yanbu, the kingdom’s key Red Sea oil export hub.",
+          "key_points": [
+            "Yemen’s Houthis have claimed four attacks on energy facilities and an airport in Saudi Arabia, while warning that all Saudi ports along the Red Sea…",
+            "Late on Tuesday, Houthi military spokesperson Yahya Saree said in a statement that the group carried out four operations in western and southwestern…",
+            "Saree claimed the group attacked two energy storage facilities in Najran and Jazan, as well as a pumping station belonging to the state-owned oil…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "aa2f1304fbd311a0",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3457ef-1798592495.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-30T02:19:40+00:00",
+          "read_minutes": 2,
+          "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+          "summary": "Atiku Abubakar, Nigeria’s main opposition presidential candidate, has pledged to restore fuel subsidies if elected in January. The African Democratic Congress (ADC) candidate first made the promise on December 8 at the launch of his manifesto and repeated it on Tuesday while campaigning in Kano, a northern city and key opposition stronghold.\n\n“I will bring back subsidy,” Abubakar said at the manifesto launch, according to the Reuters news agency. “Nigerians cannot afford to live without subsidy.” The January 16 election is set to be a tight three-way contest between Abubakar, President Bola Tinubu and Peter Obi of the Nigeria Democratic Congress. Speaking in Kano, Abubakar also promised to restore electricity subsidies in a country plagued by blackouts.",
+          "key_points": [
+            "Atiku Abubakar, Nigeria’s main opposition presidential candidate, has pledged to restore fuel subsidies if elected in January.",
+            "The African Democratic Congress (ADC) candidate first made the promise on December 8 at the launch of his manifesto and repeated it on Tuesday while…",
+            "“I will bring back subsidy,” Abubakar said at the manifesto launch, according to the Reuters news agency."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "918a8879ed732dd5",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+          "published_at": "2026-12-29T19:26:38+00:00",
+          "read_minutes": 1,
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Bombs and severed ties: What's next after US strikes on Cuba? The US carried out a \"precision strike\" on Cuba on Monday, destroying a military facility and naval shipyard in the capital Havana, according to President Donald Trump.\n\nTrump accused Cuba of building and testing weapons at the site that could threaten the US, and said the US was \"locked and loaded\" to respond should Cuba retaliate. Cuba's President Miguel DÃ­az-Canel said one person had been injured in the \"limited but completely unjustified\" strike. He said Havana would \"do everything possible to avoid a military escalation\", and later accused the US of wanting to \"exterminate\" the Cuban people.",
+          "key_points": [
+            "Bombs and severed ties: What's next after US strikes on Cuba?",
+            "The US carried out a \"precision strike\" on Cuba on Monday, destroying a military facility and naval shipyard in the capital Havana, according to…",
+            "Trump accused Cuba of building and testing weapons at the site that could threaten the US, and said the US was \"locked and loaded\" to respond should…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a56ebc85a270eb00",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-1.01.10-PM-1-1779876258.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-30T00:45:12+00:00",
+          "read_minutes": 2,
+          "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+          "summary": "Washington, DC – It has been an extraordinary year in United States foreign policy and conflict, beginning with the US military’s abduction of Venezuelan leader Nicolas Maduro in January. That was followed shortly by the US and Israel launching a war with Iran in February, and the year ended, in December, with a unilateral attack on Cuba.\n\nThroughout 2026, deadly US military strikes on alleged drug-smuggling boats in the Caribbean and the Pacific have persisted, as has Washington’s military support for Israel amid its ongoing genocide in Gaza and incursions into Lebanon and Syria. At the same time, the administration of US President Donald Trump has spearheaded an unprecedented campaign to “dismantle” the International Criminal Court (ICC).",
+          "key_points": [
+            "Washington, DC – It has been an extraordinary year in United States foreign policy and conflict, beginning with the US military’s abduction of…",
+            "That was followed shortly by the US and Israel launching a war with Iran in February, and the year ended, in December, with a unilateral attack on…",
+            "Throughout 2026, deadly US military strikes on alleged drug-smuggling boats in the Caribbean and the Pacific have persisted, as has Washington’s…"
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
