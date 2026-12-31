@@ -1,0 +1,697 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:12:59.841808+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from Reuters, AP News, MIT Technology Review.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "e31c10764c666aa6",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T02:36:53+00:00",
+          "read_minutes": 1,
+          "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c308add7067433f0",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T00:03:00+00:00",
+          "read_minutes": 1,
+          "title": "Stocks drop as AI uncertainty mounts",
+          "summary": "Stocks drop as AI uncertainty mounts",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ac6b09dac885803d",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmNjZEs3UXlzU05LM18ySmxHV0JoNlNoNHZBTkd1MElPbGU0TDhuVklGeDNxdmhrX2h0N0w4Z3MzaGg4YktCU3RTbUtyQ0NyV3BmYmFlaGRrS3c1clZsREtEazY4bG05bnRfRjAyaEpFRkV3U2J3ZkNZZVYzOWdONkdEMHFYZFJHVzRoUjlsNDQ2Zldid0RRRlNyYmlVQy01?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T22:52:43+00:00",
+          "read_minutes": 1,
+          "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+          "summary": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "3ad58fb7ea70fcc7",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+          "published_at": "2026-12-30T10:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Job titles of the future: Neural implant trainer",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no longer carry out so that algorithms could translate them into words on a computer display.\n\nBy the afternoon, after some early bugs in the system had been addressed, Harrell’s words were appearing immediately as he tried to say them. “It was a big emotional moment for him and for us,” Card says.",
+          "key_points": [
+            "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech…",
+            "Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+            "By the afternoon, after some early bugs in the system had been addressed, Harrell’s words were appearing immediately as he tried to say them."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2012b2442f766793",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+          "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
+          "published_at": "2026-12-30T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Here are the climate highs and lows of 2026",
+          "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.\n\nBut 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in many countries. On the other hand, a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash floods that killed thousands in Nepal, and the war in Iran sent energy markets reeling.",
+          "key_points": [
+            "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks.",
+            "We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.",
+            "But 2026 was a particularly whiplash-inducing year."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "1ddae935f4223429",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T22:13:20+00:00",
+          "read_minutes": 1,
+          "title": "Iranian state media carry video threatening Trump shooting",
+          "summary": "Iranian state media carry video threatening Trump shooting",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "73614403288dcd91",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-30T14:28:47+00:00",
+          "read_minutes": 1,
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "summary": "Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿ Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.﻿ The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
+          "key_points": [
+            "Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.",
+            "Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the…",
+            "In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e309b2302fd87f3a",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T20:53:31+00:00",
+          "read_minutes": 1,
+          "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+          "summary": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b25752e2c8b94a6c",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-30T13:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.\n\nThe chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave’s fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing .",
+          "key_points": [
+            "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+            "The industry was built with a great deal of support from Nvidia.",
+            "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "adb579e10f31b825",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTTVsRDM1dmVXdUZTNFlEZy1QYWpEeVBIcUZpM2FINzRUejZVWUJ1SzRmQ1NVZjJ3dlA5T3ZuYm9TVS1ZdEJIYy16STE2emNQREtYY0N2WnpmV1lsNTBWUFh2UERjNjdSTU96bUc3aEFCemp2RWVzSHR4bXRoQnJ4bUFOakFBejl2bExnQWtOcVg2Y3poQ2Zj?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T19:51:00+00:00",
+          "read_minutes": 1,
+          "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+          "summary": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from NASA Breaking News, Space.com, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "60fd82889a4f2555",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+          "published_at": "2026-12-30T20:20:27+00:00",
+          "read_minutes": 1,
+          "title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "summary": "NASA Engineering and Safety Center (NESC) portraits and Honor Awards Ceremony photos. NESC Leadership Award Janelle L.\n\nCoutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Gaskin In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.",
+          "key_points": [
+            "NASA Engineering and Safety Center (NESC) portraits and Honor Awards Ceremony photos.",
+            "NESC Leadership Award Janelle L.",
+            "Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "37d8e5c7e1a0b149",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "image_url": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+          "published_at": "2026-12-30T19:21:39+00:00",
+          "read_minutes": 1,
+          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+          "summary": "NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.\n\nThe short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission. NASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy…",
+          "key_points": [
+            "NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday…",
+            "28, 2026, at NASA’s Kennedy Space Center in Florida.",
+            "The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5ef0c39486c06552",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+          "published_at": "2026-12-30T19:07:59+00:00",
+          "read_minutes": 1,
+          "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+          "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov .\n\nDownload PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-ignition testing at 37% oxygen and 8.2 psi. Offgassing data are also provided.",
+          "key_points": [
+            "For more information, contact Kamili J.",
+            "Shaw, Langley Research Center, kamili.j.shaw@nasa.gov .",
+            "Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f3ebc34421e9100b",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/snowy-chicago/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
+          "published_at": "2026-12-30T16:33:12+00:00",
+          "read_minutes": 1,
+          "title": "Snowy Chicago",
+          "summary": "CSA/Joshua Kutryk A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.\n\nThe Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. Image credit: CSA/Joshua Kutryk",
+          "key_points": [
+            "CSA/Joshua Kutryk A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec.",
+            "16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+            "The Little Kankakee River (right) seemingly cracks through the snow-covered ground."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c5d1a2754f7cac5e",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/5JngwpvBr2Tfjqd39yHL4K-1920-80.jpg",
+          "published_at": "2026-12-30T16:44:32+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
+          "summary": "30, 1930, the first-ever photo of the Earth's curvature was taken. This photo was taken by Lieutenant Colonel Albert William Stevens, who was an officer in the U.S.\n\nArmy Air Corps and an aerial photographer. He also happened to be a balloonist, and he once broke a world record for a high-altitude balloon flight . Stevens took this photo while flying in a balloon over South Dakota.",
+          "key_points": [
+            "30, 1930, the first-ever photo of the Earth's curvature was taken.",
+            "This photo was taken by Lieutenant Colonel Albert William Stevens, who was an officer in the U.S.",
+            "Army Air Corps and an aerial photographer."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8118b929d5d56566",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T02:36:53+00:00",
+          "read_minutes": 1,
+          "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "1662be9a29b2088d",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/UrWAMwnugYUNqFgZS6E88c-1920-80.jpg",
+          "published_at": "2026-12-30T16:12:32+00:00",
+          "read_minutes": 1,
+          "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
+          "summary": "Houston, Texas is in view in this photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.\n\n(Image credit: NASA/Anil Menon) \"Space City\" as seen during a spacewalk. NASA astronaut Anil Menon shared this photo of Houston, Texas that he took during the second of three spacewalks to restore the cooling system for the International Space Station on Dec. \"Passing over Houston.",
+          "key_points": [
+            "Houston, Texas is in view in this photo taken during a Dec.",
+            "27, 2026 spacewalk outside of the International Space Station.",
+            "(Image credit: NASA/Anil Menon) \"Space City\" as seen during a spacewalk."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b8557269b40513c0",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/pv75rwN5NGxkasPgwDVAET-1920-80.png",
+          "published_at": "2026-12-30T16:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+          "summary": "It was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond. NASA's Artemis II mission sent astronauts on the first crewed journey around the moon in more than 50 years, while SpaceX hit major milestones in its push to make Starship fully reusable.\n\nMeanwhile, China advanced its reusable rocket technology, private launch companies in India and Europe made history with new orbital launches, and robotic explorers continued to send back remarkable views of Mars and beyond. From spectacular launch snapshots to once-in-a-lifetime views from space, here are 12 of the best spaceflight photos captured in 2026.",
+          "key_points": [
+            "It was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
+            "NASA's Artemis II mission sent astronauts on the first crewed journey around the moon in more than 50 years, while SpaceX hit major milestones in…",
+            "Meanwhile, China advanced its reusable rocket technology, private launch companies in India and Europe made history with new orbital launches, and…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "567a34506579bfea",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T00:18:02+00:00",
+          "read_minutes": 1,
+          "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "summary": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "606c36ad2abbc8c6",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T00:05:19+00:00",
+          "read_minutes": 1,
+          "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+          "summary": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from BBC Science & Environment, The Guardian Climate, Inside Climate News.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "4c6870f481440625",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+          "published_at": "2026-12-31T02:19:56+00:00",
+          "read_minutes": 2,
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "summary": "Powerful storm hits California, flooding streets and submerging vehicles The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history. The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.\n\nOrganisers told the BBC it will be moved to a later date, as a powerful storm that has been hitting the state with relentless rain and strong winds is forecast to go on for days. The storm has already caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of other large New Year's celebrations.",
+          "key_points": [
+            "Powerful storm hits California, flooding streets and submerging vehicles The Rose Parade, a nationally televised event in California watched by…",
+            "The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.",
+            "Organisers told the BBC it will be moved to a later date, as a powerful storm that has been hitting the state with relentless rain and strong winds…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "067eff2f717da3a3",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+          "image_url": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+          "published_at": "2026-12-30T19:50:05+00:00",
+          "read_minutes": 2,
+          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+          "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.\n\nThe periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries. Floods and mudslides brought the total of people killed in Ecuador from El Niño-linked rains to at least 108 since August, and recently killed 73 in Peru and 19 in Bolivia .",
+          "key_points": [
+            "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C…",
+            "Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.",
+            "The periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "998ea450cf574610",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-30T21:31:57+00:00",
+          "read_minutes": 1,
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "summary": "California is being battered by a powerful winter storm that is moving through the state, causing heavy flooding. Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a6e76fb08dd990fb",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+          "image_url": "https://i.guim.co.uk/img/media/ba7256a95bdb350fa4cc3e29946e6c61296ae4dd/878_404_3548_2838/master/3548.jpg?width=140&quality=85&auto=format&fit=max&s=ad0428a43ad2780e759c94c4a47c285b",
+          "published_at": "2026-12-30T13:00:21+00:00",
+          "read_minutes": 2,
+          "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+          "summary": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival Officially, 2026 was the year of the horse; in reality it seemed more like the year of the bear. From a record number of black bear sightings in Colorado, to a fatal grizzly attack in Canada, to huge culls in Russia and Japan, bears commanded our attention across the globe as they were driven out of forests by hunger and heat, all too often colliding with humans.\n\nEncounters ranged from winsome to deadly. Take, for example, the two young bears that wandered into a Colorado man’s home while he was using the toilet . (Luckily, the bears quickly left via the front door.",
+          "key_points": [
+            "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival…",
+            "From a record number of black bear sightings in Colorado, to a fatal grizzly attack in Canada, to huge culls in Russia and Japan, bears commanded…",
+            "Encounters ranged from winsome to deadly."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2ab49f11a7c40958",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+          "image_url": "https://i.guim.co.uk/img/media/f81aae41981b225836446c5c640f77f2035315ef/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94e1e8347de1d31548ab695bd09a7c6d",
+          "published_at": "2026-12-30T08:00:15+00:00",
+          "read_minutes": 2,
+          "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+          "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February.\n\nAnybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried. The closure of the strait of Hormuz sent the price of crude soaring above $100 a barrel . In the past, a sustained price move of that sort has been enough to derail the global economy.",
+          "key_points": [
+            "Investment in AI will continue to rise or the bubble will burst.",
+            "With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027…",
+            "Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "02675a06360f1177",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+          "published_at": "2026-12-30T12:01:59+00:00",
+          "read_minutes": 1,
+          "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+          "summary": "At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow. The fatalities have been reported by authorities in the states of Virginia, West Virginia and New York.\n\nEach incident took place on the roads, and some were blamed on falling trees. The storm, known as a nor'easter, temporarily left as many as 600,000 customers without power. The West Coast is now bracing for its own severe conditions.",
+          "key_points": [
+            "At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow.",
+            "The fatalities have been reported by authorities in the states of Virginia, West Virginia and New York.",
+            "Each incident took place on the roads, and some were blamed on falling trees."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "32ef6662754f1536",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lc1g0N0lDcktYLWkxU2lFT1ZpS3FKbWVPZUpSLWRtekZCX3ZZWDZJT2FhdjBZbm1NTzVLMFppbmFfdTNmOV90RjRVUHMzYjFYN3ZNX2hqbDV2QVhVZ2thQ3RTWVFpc1R1N3NRb3pId2dRb00?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T04:54:49+00:00",
+          "read_minutes": 1,
+          "title": "Derek Harrison, Author at Inside Climate News - Page 201 of 201",
+          "summary": "Derek Harrison, Author at Inside Climate News - Page 201 of 201",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6a5caf9a969246a8",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+          "image_url": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
+          "published_at": "2026-12-29T16:00:04+00:00",
+          "read_minutes": 1,
+          "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+          "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time. The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles and San Francisco draws millions of visitors every year, offering dramatic views of the Pacific and access to ancient redwood forests.",
+          "key_points": [
+            "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion.",
+            "Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time.",
+            "The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles and San Francisco draws millions of visitors every…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "211322b544d25f66",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZkRqMmw5aHAzMXFMeDA3UV9jeUdCUndTNlZWMjFKcklQUnhjcEE4TU5uUGF2MVR5d0tPV3lLX0NSX01raFFKRm91YmxqWUU3b01Qd0Z4SlV5WjM0SWVmQThiMTh6QzJWT0doWndn?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T14:27:28+00:00",
+          "read_minutes": 1,
+          "title": "Xinyi Solar Holdings Ltd (13X.HA) | Stock Price & Latest News",
+          "summary": "Xinyi Solar Holdings Ltd (13X.HA) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "abb634c58e8759dd",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wY19xWGtDUDlBTmN3eDl2aDBpTjNINGJEYkYtTEZMUTJOZkhrR3ZoMnVtc0tCWDRBWFQ0OXJnbzJUMEdiQ2tZdG9jNGp5NTJhM1lxZjJFMmJ6amdjU1Q1QTE1QkxYRTZTanptSGJ0ZmU?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-29T12:14:01+00:00",
+          "read_minutes": 1,
+          "title": "First Solar Inc (FSLRm.BA) | Stock Price & Latest News",
+          "summary": "First Solar Inc (FSLRm.BA) | Stock Price & Latest News",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "2041a68058fa8c9a",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T02:36:49+00:00",
+          "read_minutes": 1,
+          "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+          "summary": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e7e6842ff2fada9e",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T23:57:08+00:00",
+          "read_minutes": 1,
+          "title": "Some cargo, charter flights return to Havana after US military strikes",
+          "summary": "Some cargo, charter flights return to Havana after US military strikes",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "503cb04451f8c575",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-30T19:59:03+00:00",
+          "read_minutes": 1,
+          "title": "Watch: On the ground in Cuba after US strikes",
+          "summary": "Days after the US struck a warehouse in the Port of Havana, accusing Cuba of \"covertly building, developing and testing\" weapons at the site, President Donald Trump says the US is communicating regularly with Cuban officials. According to Trump, Secretary of State Marco Rubio is holding \"extremely good talks\" with Cuban figures on a \"daily basis, an hourly basis\". The BBC's Will Grant is on the ground in Cuba just days after the attack.",
+          "key_points": [
+            "Days after the US struck a warehouse in the Port of Havana, accusing Cuba of \"covertly building, developing and testing\" weapons at the site…",
+            "According to Trump, Secretary of State Marco Rubio is holding \"extremely good talks\" with Cuban figures on a \"daily basis, an hourly basis\".",
+            "The BBC's Will Grant is on the ground in Cuba just days after the attack."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0c3023063f048bf8",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T22:23:13+00:00",
+          "read_minutes": 1,
+          "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
+          "summary": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "19c3f604677a6b9c",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-30T22:10:04+00:00",
+          "read_minutes": 1,
+          "title": "Ukrainian prisoner of war proposes to girlfriend on camera after release",
+          "summary": "Ukrainian prisoner of war proposes to girlfriend on camera after release",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8217b201197bd68d",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+          "published_at": "2026-12-30T21:03:27+00:00",
+          "read_minutes": 2,
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "summary": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January. The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.\n\nEighteen people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border region of Kursk, the regional governor said. A large-scale attack by Moscow overnight killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands. Meanwhile, the first phase of a prisoner swap which will see 1,400 prisoners exchanged over two days took place in Belarus.",
+          "key_points": [
+            "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January.",
+            "The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes from both sides as well as Russian attacks on…",
+            "Eighteen people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia's border…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "356512d974ba55ff",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-31T02:33:12+00:00",
+          "read_minutes": 1,
+          "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+          "summary": "Jayapura, Indonesia – When Chrisna Mikhayani and her husband heard that angry protests had broken out in Wamena, a city in the highlands of Indonesia’s Papua region, they quickly closed the coffee kiosk at the front of their house. They did not know it would be for the last time.\n\nSoon afterwards, the power went out and a mob descended on their area. In the dark, Mikhayani – who has light skin and straight hair and is originally from the island of Sumatra – grabbed clothes, documents and a little money. Outside their home, the crowd, made up of Indigenous Papuans, was shouting: “Burn, burn the one with the straight hair!",
+          "key_points": [
+            "Jayapura, Indonesia – When Chrisna Mikhayani and her husband heard that angry protests had broken out in Wamena, a city in the highlands of…",
+            "They did not know it would be for the last time.",
+            "Soon afterwards, the power went out and a mob descended on their area."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "efeaa0eb060d398c",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/russia-ukraine-horizontal-thumb-1798683886.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-31T02:25:41+00:00",
+          "read_minutes": 1,
+          "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap A New Year’s truce between Russia and Ukraine took effect following a new wave of escalated attacks. 350 prisoners of war from each side were also exchanged just hours before the ceasefire.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "835d6d6e64308321",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b35536a6723b-1798656874.jpg?resize=1920%2C1440",
+          "published_at": "2026-12-31T01:25:51+00:00",
+          "read_minutes": 1,
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "summary": "Human rights watchdogs have called for updates about the conditions of dissidents in Cuba who were allegedly detained after the United States’ attack on the Port of Havana. On Wednesday, the Council for the Democratic Transition in Cuba (CTDC), a political advocacy initiative, said that the United Nations Committee on Enforced Disappearances (CED) had “approved urgent action” to determine the whereabouts of opposition leader Manuel Cuesta Morua.\n\nCuesta Morua is a leader on the council. The group said he was seized from his Havana residence in the hours after Monday’s attack and has since been held incommunicado.",
+          "key_points": [
+            "Human rights watchdogs have called for updates about the conditions of dissidents in Cuba who were allegedly detained after the United States’…",
+            "On Wednesday, the Council for the Democratic Transition in Cuba (CTDC), a political advocacy initiative, said that the United Nations Committee on…",
+            "Cuesta Morua is a leader on the council."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "37dda6382ba5528f",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798677938.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2026-12-31T00:45:45+00:00",
+          "read_minutes": 1,
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "summary": "An Israeli drone struck a Syrian passenger bus in Tripoli, northern Lebanon. Israel claims the bus was carrying weapons destined for Hezbollah, which the group denies. The Lebanese army found no munitions and detained two Syrian men.",
+          "key_points": [
+            "An Israeli drone struck a Syrian passenger bus in Tripoli, northern Lebanon.",
+            "Israel claims the bus was carrying weapons destined for Hezbollah, which the group denies.",
+            "The Lebanese army found no munitions and detained two Syrian men."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
