@@ -1,0 +1,697 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:22:07.472676+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from TechCrunch, AP News, Reuters.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "9308e0bfb28a02d3",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHhrN2Nsd25FYUY5R0t5OTFYZ3hxU0I5WDlqMnNaRzMtdGs4dW9iSGtQS1ZjNXBKRTNGY29wU09WbnBXN0hKT2JLdF93QVdrN0MtZWVvYkR4a0ttTngwTGZRWmVBUWQzSXUyLUpDX0dqYzRqRWhhV2NoTzJwcU15N1dVdE52b1hUOFdjVHBLZzFyOXJhZE1HSE5RRlE?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T00:27:13+00:00",
+          "read_minutes": 1,
+          "title": "The government squeezes in one more startup stake before 2027",
+          "summary": "The government squeezes in one more startup stake before 2027",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4d9e0f48c4c03b32",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T22:44:00+00:00",
+          "read_minutes": 1,
+          "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+          "summary": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a6a3b7ed3390ec65",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T22:27:29+00:00",
+          "read_minutes": 1,
+          "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+          "summary": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ac77ac8351718a31",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T22:09:32+00:00",
+          "read_minutes": 1,
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "summary": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "97c3506aab9c2f50",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T21:32:04+00:00",
+          "read_minutes": 1,
+          "title": "US stocks stumble to end 2026, down for fourth straight day",
+          "summary": "US stocks stumble to end 2026, down for fourth straight day",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "87ab4f4a74d285d8",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T21:14:28+00:00",
+          "read_minutes": 1,
+          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "summary": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ad9175bf0d885a36",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T20:21:17+00:00",
+          "read_minutes": 1,
+          "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+          "summary": "Oil top gainer among commodities in 2026, precious metals take a beating",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "643bf5ac3fa0d504",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "TechCrunch",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVljc2M4OU5VYXhQV2VIVnhBWmItb204TzFRNGZwN05jc2hoOUl4SlZRWmJtd2VnMW5pNnQ1YVFZNXdQN0RHT0QwVld1eU9fMjFRZjZmOTF0RHY3aHBWZnZ3dC03cTZtTkZmSG5BX0ZyWmEtSXJwemVibXNkcVlBb0FhQm1KVWJadTQxSlN1S3JDNkJmV1E?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T19:27:58+00:00",
+          "read_minutes": 1,
+          "title": "AI is coming up with math that even experts find strange",
+          "summary": "AI is coming up with math that even experts find strange",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6ecde1387a745639",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2026-12-31T12:00:00+00:00",
+          "read_minutes": 1,
+          "title": "2026’s biggest power play",
+          "summary": "Tech companies wield enormous power over the nation’s energy systems. At the start of the year, Meta’s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.\n\nLocal utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. “We’re very nervous,” one nearby resident told The Verge in February .",
+          "key_points": [
+            "Tech companies wield enormous power over the nation’s energy systems.",
+            "At the start of the year, Meta’s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the…",
+            "Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f970ca628e0eb31e",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcC1CRTN0bzdkZGRfcU9xWUM5Y1BacndzN19VS0hGOTZuSnhUYmktb3JQakFMdTBPNWJQZ2Z2RVlYU0EtcnZOcGg2VWg3bUxnNk50ZkRlSHNaYlEyakJ4emRiNVJMXzNwWHk2aWtvZkF0VXd3ejVDQmhPd3gyekVQdElYX1hrQUhLZ0RfVg?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T19:05:04+00:00",
+          "read_minutes": 1,
+          "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+          "summary": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from NASA Breaking News, Space.com.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "e0abc0f63400c02c",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/news-release/nasa/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+          "published_at": "2027-01-01T03:02:03+00:00",
+          "read_minutes": 1,
+          "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "summary": "Credit: NASA On Dec. 30 President Donald J.\n\nTrump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base. “There is an extraordinary future ahead for America in space, and we are incredibly fortunate to have the full support of President Trump and such strong bipartisan support in Congress to go realize it,” said NASA Administrator Jared Isaacman.",
+          "key_points": [
+            "Credit: NASA On Dec.",
+            "30 President Donald J.",
+            "Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "1296c03b7bc8c6a7",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
+          "published_at": "2026-12-31T17:00:05+00:00",
+          "read_minutes": 1,
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "summary": "Skywatching Skywatching Home What’s Up Meteor Showers Eclipses Daily Moon Guide More Tips & Guides Skywatching FAQ Night Sky Network Solar System A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!\n\nSkywatching Highlights Jan. 3: Venus near the crescent Moon before sunrise Jan. 3-4: Quadrantid meteor shower (try before dawn Jan.",
+          "key_points": [
+            "Skywatching Skywatching Home What’s Up Meteor Showers Eclipses Daily Moon Guide More Tips & Guides Skywatching FAQ Night Sky Network Solar System A…",
+            "Then, look for comet Encke!",
+            "Skywatching Highlights Jan."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5a39110077e2bb5a",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+          "published_at": "2026-12-31T15:38:20+00:00",
+          "read_minutes": 2,
+          "title": "Artemis III SLS Short Stack Rolls Out",
+          "summary": "NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.\n\nThe short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission. Artemis III will send four astronauts into low Earth orbit aboard NASA’s Orion spacecraft to demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in preparation for future crewed lunar landings. Image credit: NASA/John Kraus",
+          "key_points": [
+            "NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec.",
+            "28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space…",
+            "The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5f3616c4102a8106",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
+          "published_at": "2026-12-31T16:00:00+00:00",
+          "read_minutes": 1,
+          "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+          "summary": "What might an alien astronomer peering at Earth from across the vastness of the universe see? Certainly not its cities, mountains, forests or people.\n\nInstead, one of the most noticeable signs that our planet supports life would be the glints of sunlight reflecting off its oceans. That is the view captured last year by NASA's OSIRIS-APEX spacecraft, which imaged Earth as it swung past the planet for a gravity assist on its way to the near-Earth asteroid Apophis. Astronomers say the observations offer a rare chance to improve the models they use to identify potentially habitable worlds beyond our solar system.",
+          "key_points": [
+            "What might an alien astronomer peering at Earth from across the vastness of the universe see?",
+            "Certainly not its cities, mountains, forests or people.",
+            "Instead, one of the most noticeable signs that our planet supports life would be the glints of sunlight reflecting off its oceans."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6d7078772e49a7b2",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/aPctXRhVV6RR6og4RcHZV-1920-80.jpg",
+          "published_at": "2026-12-31T15:52:16+00:00",
+          "read_minutes": 1,
+          "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+          "summary": "NASA’s Artemis III SLS (Space Launch System) \"short stack\" is seen among blue lasers during a light show at Kennedy Space Center's Launch Complex 39B in Florida. The presentation was part of WinterFEST, an employee and their families celebration honoring the Artemis team’s accomplishments in 2026, including the launch of Artemis II, on Tuesday, Dec.\n\n(Image credit: NASA/John Kraus) A real rocket rave... NASA's Artemis team and their families came together at Kennedy Space Center in Florida on Tuesday, Dec. 29, 2026 to celebrate their successes in 2026.",
+          "key_points": [
+            "NASA’s Artemis III SLS (Space Launch System) \"short stack\" is seen among blue lasers during a light show at Kennedy Space Center's Launch Complex…",
+            "The presentation was part of WinterFEST, an employee and their families celebration honoring the Artemis team’s accomplishments in 2026, including…",
+            "(Image credit: NASA/John Kraus) A real rocket rave..."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "8f0268afba79ff54",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/mSFbQZis6rbsGLNVd5AiZb-1920-80.jpg",
+          "published_at": "2026-12-31T15:07:30+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+          "summary": "31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Iapetus was discovered by the Italian astronomer Giovanni Cassini in 1671.\n\nThe Cassini spacecraft flew by the moon multiple times while it was in orbit around Saturn. This was the first close flyby of Iapetus, and the Cassini spacecraft came within 77,000 miles of its surface. NASA's Deep Space Network received the first data from Cassini's flyby on New Year's Eve at 11:47 p.m.",
+          "key_points": [
+            "31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon.",
+            "Iapetus was discovered by the Italian astronomer Giovanni Cassini in 1671.",
+            "The Cassini spacecraft flew by the moon multiple times while it was in orbit around Saturn."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "f98ce7957da1a602",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+          "published_at": "2026-12-31T05:05:00+00:00",
+          "read_minutes": 1,
+          "title": "APOD: 2026 December 31 – A Year of Launches",
+          "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nA Year of Launches Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today’s featured image presents a much slower display.",
+          "key_points": [
+            "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "A Year of Launches Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5ba5f64debb9275d",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/DRNMzyLJ434QQJbabnrgKk-1920-80.jpg",
+          "published_at": "2026-12-31T13:00:00+00:00",
+          "read_minutes": 2,
+          "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+          "summary": "In 2027, skywatchers can look forward to two spectacular solar eclipses , including the longest total solar eclipse visible from land until 2114, a brilliant Mars at opposition, two supermoons and several meteor showers peaking under almost moonless skies. There are also opportunities to watch the moon pass in front of the Pleiades star cluster, see the solar system's brightest planets appear close together and witness two subtle lunar eclipses.\n\nAlthough most of these events can be enjoyed with the naked eye, a pair of binoculars or a small telescope can make some views easier. Solar eclipses, however, require proper eye protection except during the brief total phase of a total solar eclipse. Here are 15 must-see skywatching events to mark on your calendar for 2027.",
+          "key_points": [
+            "In 2027, skywatchers can look forward to two spectacular solar eclipses , including the longest total solar eclipse visible from land until 2114, a…",
+            "There are also opportunities to watch the moon pass in front of the Pleiades star cluster, see the solar system's brightest planets appear close…",
+            "Although most of these events can be enjoyed with the naked eye, a pair of binoculars or a small telescope can make some views easier."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "3de5f611987a80a8",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
+          "published_at": "2026-12-31T05:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Counting Down to 2027: One",
+          "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Rugged terrain on New Zealand’s South Island gives rise to a distinctive lenticular cloud formation on September 7, 2024, captured by the OLI (Operational Land Imager) on Landsat 8 .",
+          "key_points": [
+            "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics…",
+            "NASA Earth Observatory/Lauren Dauphin Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural…",
+            "The image above was cropped from a scene first published on September 13, 2024 ."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "456f76f545164000",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+          "published_at": "2026-12-31T11:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Travel through cosmic time with the best astronomy images of 2026",
+          "summary": "2026 has been a banner year for astronomy. From backyard astronomy finds to groundbreaking space telescopes, we loved exploring the cosmos with you all year long.\n\nBefore we launch into 2027, let's take a look back and revisit some of the best astronomy images from every month of 2026. December: The Carina Nebula The Carina Nebula, as captured by the Nancy Grace Roman Space Telescope. (Image credit: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)) This might be the best astronomy image of the entire year, not just December.",
+          "key_points": [
+            "2026 has been a banner year for astronomy.",
+            "From backyard astronomy finds to groundbreaking space telescopes, we loved exploring the cosmos with you all year long.",
+            "Before we launch into 2027, let's take a look back and revisit some of the best astronomy images from every month of 2026."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from BBC Science & Environment, The Guardian Climate, Nature.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "98b78682f46d57da",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+          "published_at": "2027-01-01T02:52:11+00:00",
+          "read_minutes": 1,
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "summary": "A tornado has ripped through the Los Angeles area as a powerful storm continued to ramp up strength on New Year's Eve. The \"significant\" weather system began on Wednesday however the worst impact is expected overnight as people celebrate the new year, the National Weather Service (NWS) told the BBC.\n\nThe storm has already prompted evacuations, flooded homes and businesses, as well as closed some roads and highways. \"It's gathering its strength,\" said Andrew Rorke, a senior forecaster at the NWS's office in Oxnard, which serves the LA area. \"Tomorrow is going to be a really wild weather day and the main force of the storm will move in,\" he added.",
+          "key_points": [
+            "A tornado has ripped through the Los Angeles area as a powerful storm continued to ramp up strength on New Year's Eve.",
+            "The \"significant\" weather system began on Wednesday however the worst impact is expected overnight as people celebrate the new year, the National…",
+            "The storm has already prompted evacuations, flooded homes and businesses, as well as closed some roads and highways."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4c6870f481440625",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+          "published_at": "2027-01-01T02:43:08+00:00",
+          "read_minutes": 2,
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "summary": "Powerful storm hits California, flooding streets and submerging vehicles The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history. The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.\n\nOrganisers said that the parade would be held instead on 2 January. The powerful storm, hitting the state with relentless rain and strong winds, was forecast to go on for days. The storm already has caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of other large New Year's celebrations.",
+          "key_points": [
+            "Powerful storm hits California, flooding streets and submerging vehicles The Rose Parade, a nationally televised event in California watched by…",
+            "The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.",
+            "Organisers said that the parade would be held instead on 2 January."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "37ff00e0496dc061",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+          "published_at": "2027-01-01T01:43:18+00:00",
+          "read_minutes": 2,
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "summary": "The Indian Air Force posted this picture online showing rescue operations in the Gurez and Sonarwein areas At least 60 people have been killed by a massive avalanche that struck a remote village in Indian-administered Kashmir in recent days, reports say. Federal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies \"is proving difficult\" because of extreme weather conditions.\n\nThe avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir. Roads have been blocked and heavy snowfall is preventing helicopters from landing, while the Himalayas is expected to receive more snowfall in the coming days.",
+          "key_points": [
+            "The Indian Air Force posted this picture online showing rescue operations in the Gurez and Sonarwein areas At least 60 people have been killed by a…",
+            "Federal minister Jitendra Singh put the death toll at 65, adding that the recovery of bodies \"is proving difficult\" because of extreme weather…",
+            "The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5e7fb1d88ea410ba",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+          "image_url": "https://i.guim.co.uk/img/media/372b472ebcb99e121649edb43f5abc1429f2670c/1_0_4189_3351/master/4189.jpg?width=140&quality=85&auto=format&fit=max&s=441bf34a2704e3d26eefdeb655086c5e",
+          "published_at": "2026-12-31T13:30:45+00:00",
+          "read_minutes": 1,
+          "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+          "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed globally.\n\nThis tactic is proving effective in holding governments, and some corporate polluters, to account. In the past year there had been legal action against datacentres, while courts around the world have resoundingly rejected arguments that full climate effects need not be assessed when making decisions about polluting projects.",
+          "key_points": [
+            "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November…",
+            "But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed globally.",
+            "This tactic is proving effective in holding governments, and some corporate polluters, to account."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "adfda011624aa220",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKamNkSnpEazI1WldNZk96emV3bGFPbHJWZDYzdXVOaDJZdzUyV2N6NFdKU0stbFBtLUZPM2gtVHNtZElGU09XT3NBM2ZzS1F0c29PUjJCRU1jNUpNV0c2RW1DT0o4QWI1X3VIWng4RUJLM2s?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T23:17:45+00:00",
+          "read_minutes": 1,
+          "title": "Collection policies | Climate Resilience & Heat Stress in Livestock",
+          "summary": "Collection policies | Climate Resilience & Heat Stress in Livestock",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "16c251f580aad771",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXk4N19Gc3BNcmtxcThTRU1xYTJXQnA2M0taeDVrbmFLVE1CdVdSa1ZMZ2lNMXI3Zk5XTE00ZGdZemQzZGdhUmZtLWxEaFFPN0xOWEtNYkRocXhDMVZJMS04MVhmMXJiUHVSWk5hSmU5OEFLY3NFN2lUSW9OUEN0N1FXdjNPc3Atb2pySDZqUUVJNHFRc0lPRWlSS1UyMTBNMXU5ZTZQYjYtbTZTVXQ4YVhQOVNWZWM5ZXVZSjVrZ2VnVktj?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T21:34:21+00:00",
+          "read_minutes": 1,
+          "title": "US judge rejects Trump administration bid to block Minnesota climate lawsuit",
+          "summary": "US judge rejects Trump administration bid to block Minnesota climate lawsuit",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "d99ec5919eacc039",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTm44Sk5SMlhPUl9GN1EzQnYzWGxtQkVEc3JVWFozcUhmM0RCT3VLTFV4ZHVTRXdEbm5OOFpOY0IyazNqVGJsOHpWRURLZ2I1ZDhTRWFyaEVOZUxFVXFmbGc0YlFCYXVWQnlXbFY4MTB4WDROeGx5U1lnN3pxT1QyV1RBV05hVi1nQmtoOTVKUlBya1d5ekE3dWFHUW1kUElaVUs1dkNiTWEzV1lMNm96MjZNZGdET1ZZaDFfMDZwbzlhTFdsUjVkUUh4aExfMWpoWXdTem14VVNuUEM2?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T20:20:00+00:00",
+          "read_minutes": 1,
+          "title": "Massive winter storm drenches Southern California as blizzard conditions hit mountains",
+          "summary": "Massive winter storm drenches Southern California as blizzard conditions hit mountains",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7db8b2e751d3eb75",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-31T12:34:04+00:00",
+          "read_minutes": 2,
+          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+          "summary": "A bitterly cold and potentially disruptive start to 2027 is looming, with snow, ice and severe gales threatening new year celebrations and travel plans across parts of the UK. The Met Office has issued further ice warnings for New Year's Eve, with hazardous conditions possible as people head out to celebrate and make their way home overnight.\n\nAmber and yellow cold health alerts are now in force across the whole of England which will run right through the weekend, with the UK Health Security Agency warning of increased health risks for older people and those with existing medical conditions. The more serious amber alert covers the whole of northern England, while the yellow alerts affect the rest of the country.",
+          "key_points": [
+            "A bitterly cold and potentially disruptive start to 2027 is looming, with snow, ice and severe gales threatening new year celebrations and travel…",
+            "The Met Office has issued further ice warnings for New Year's Eve, with hazardous conditions possible as people head out to celebrate and make their…",
+            "Amber and yellow cold health alerts are now in force across the whole of England which will run right through the weekend, with the UK Health…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0adb868df7f8a6b6",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVBNUkg4ME9uV3RZWVh2MXQwWmVnekY5czctbkZyWXRfQWFQb3o4VXZwN3loNnEwUUlnb3NVdjVqRFdySHJuTXAzYkd3MC1xX3pldnU4MUh0ZngzZm5LYjBkZ1dab3M0NEswZHRoaTFkREN6cmRVZndzajFybFNBcEFCR1FOTk55LUtGVENQNGtLV1k2d203ZERudG1QazhMc1FheXRELUVOUW1yWlI2NHBlYXAyZmc?oc=5",
+          "image_url": null,
+          "published_at": "2026-12-31T11:02:23+00:00",
+          "read_minutes": 1,
+          "title": "COMMENTARY: The year security trumped climate in the energy transition",
+          "summary": "COMMENTARY: The year security trumped climate in the energy transition",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "067eff2f717da3a3",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+          "image_url": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+          "published_at": "2026-12-30T19:50:05+00:00",
+          "read_minutes": 2,
+          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+          "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.\n\nThe periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries. Floods and mudslides brought the total of people killed in Ecuador from El Niño-linked rains to at least 108 since August, and recently killed 73 in Peru and 19 in Bolivia .",
+          "key_points": [
+            "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C…",
+            "Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.",
+            "The periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "e227732183e7b20b",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T02:16:00+00:00",
+          "read_minutes": 1,
+          "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+          "summary": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b46f8abaf374b630",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+          "published_at": "2026-12-31T21:46:27+00:00",
+          "read_minutes": 2,
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "summary": "Bombs and severed ties: What's next after US strikes on Cuba? US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.\n\n\"We're working to get them out,\" he said in an interview with NBC News. In the interview, Trump also said that he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida - though former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the threat or speaking to Trump about it. Trump has said the \"precision strike\" targeted Cuban drones and missiles that posed a threat to the US, but Cuba has denied this and accused the US of \"slander\".",
+          "key_points": [
+            "Bombs and severed ties: What's next after US strikes on Cuba?",
+            "US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in…",
+            "\"We're working to get them out,\" he said in an interview with NBC News."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "20c29aab60be3266",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T00:31:24+00:00",
+          "read_minutes": 1,
+          "title": "US raises tariff on Canadian autos, intensifying trade war",
+          "summary": "US raises tariff on Canadian autos, intensifying trade war",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "47705ce5799befd1",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T00:31:08+00:00",
+          "read_minutes": 1,
+          "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+          "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "06e06a6775bc374c",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T00:15:14+00:00",
+          "read_minutes": 1,
+          "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+          "summary": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "713e20e7ca177d8d",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+          "published_at": "2026-12-31T20:15:31+00:00",
+          "read_minutes": 2,
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "summary": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people.\n\nUkrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect. Moscow accused Kyiv of hundreds of violations along the front line but said that \"overall, a decrease in the intensity of fire has been observed\". The latest ceasefire took effect at 23:00 on Wednesday (21:00 GMT) and is due to last until the evening of 1 January.",
+          "key_points": [
+            "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims…",
+            "The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people.",
+            "Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "154891461c79508f",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+          "published_at": "2027-01-01T01:08:55+00:00",
+          "read_minutes": 1,
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "summary": "Actor Kiefer Sutherland is facing several criminal charges after being accused of threatening and assaulting an Uber driver in Hollywood. The British-Canadian actor, known for his role playing special agent Jack Bauer on TV show 24, is facing charges of criminal threats, battery and assault by means of force likely to produce great bodily injury, the Los Angeles City Attorney's Office told the BBC.\n\nThe charges come nearly a year after Sutherland was arrested in the alleged assault in January 2026. The ride-share driver was not injured. Sutherland has previously denied the allegations in statements to US media, arguing he was acting in self-defence.",
+          "key_points": [
+            "Actor Kiefer Sutherland is facing several criminal charges after being accused of threatening and assaulting an Uber driver in Hollywood.",
+            "The British-Canadian actor, known for his role playing special agent Jack Bauer on TV show 24, is facing charges of criminal threats, battery and…",
+            "The charges come nearly a year after Sutherland was arrested in the alleged assault in January 2026."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c96376d83796156d",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
+          "published_at": "2027-01-01T00:38:44+00:00",
+          "read_minutes": 1,
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "summary": "In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors. Among them is 31-year-old Sylvester Mbuyane, who has been doing the job for two years.\n\n\"Aviation has always been my dream,\" he says with a smile. \"I love this, I love computer games and technology, so this is perfect for me.\" Drones are often associated with battlefields around the world. But here in South Africa, Mbuyane and his colleagues are deploying them for a different purpose: tracking suspects and helping to prevent crime.",
+          "key_points": [
+            "In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors.",
+            "Among them is 31-year-old Sylvester Mbuyane, who has been doing the job for two years.",
+            "\"Aviation has always been my dream,\" he says with a smile."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "01b72dac976f40aa",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440",
+          "published_at": "2027-01-01T02:47:11+00:00",
+          "read_minutes": 1,
+          "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+          "summary": "North Korean leader Kim Jong Un has urged Cuban President Miguel Diaz-Canel to defend his country’s sovereignty following United States military strikes on the Caribbean island. In a letter marking the 68th anniversary of the Cuban revolution, Kim expressed support for Havana in the face of what he described as threats from hostile forces, North Korean state radio reported on Friday.\n\n“I hope your country will firmly safeguard its sovereignty and security against threats of aggression and pressure from hostile forces,” Kim wrote, according to the Korean Central Broadcasting Station, as reported by South Korea’s Yonhap news agency.",
+          "key_points": [
+            "North Korean leader Kim Jong Un has urged Cuban President Miguel Diaz-Canel to defend his country’s sovereignty following United States military…",
+            "In a letter marking the 68th anniversary of the Cuban revolution, Kim expressed support for Havana in the face of what he described as threats from…",
+            "“I hope your country will firmly safeguard its sovereignty and security against threats of aggression and pressure from hostile forces,” Kim wrote…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "434aa866ed321a0d",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798771535.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2027-01-01T02:45:44+00:00",
+          "read_minutes": 1,
+          "title": "Gaza families live in dire conditions as world ushers in New Year",
+          "summary": "Gaza families live in dire conditions as world ushers in New Year Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions, spending harsh winter nights in makeshift tents, without basic necessities this New Year, following Israel’s three-year genocide in Gaza.",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
