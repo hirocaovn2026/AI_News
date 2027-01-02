@@ -1,7 +1,13 @@
 {
-  "latest_date": "2027-01-01",
-  "updated_at": "2027-01-01T03:22:07.472676+00:00",
+  "latest_date": "2027-01-02",
+  "updated_at": "2027-01-02T02:58:21.976830+00:00",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "generated_at": "2027-01-02T02:58:21.976830+00:00",
+      "total_articles": 40,
+      "path": "archive/2027-01-02.json"
+    },
     {
       "date": "2027-01-01",
       "generated_at": "2027-01-01T03:22:07.472676+00:00",
@@ -175,12 +181,6 @@
       "generated_at": "2026-12-04T11:20:58.359279+00:00",
       "total_articles": 37,
       "path": "archive/2026-12-04.json"
-    },
-    {
-      "date": "2026-12-03",
-      "generated_at": "2026-12-02T17:55:14.711504+00:00",
-      "total_articles": 40,
-      "path": "archive/2026-12-03.json"
     }
   ]
 }

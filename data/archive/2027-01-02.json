@@ -1,0 +1,693 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:58:21.976830+00:00",
+  "max_articles_per_topic": 10,
+  "total_articles": 40,
+  "topics": [
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "description": "Frontier models, AI research, chips, and global regulation.",
+      "accent_hex": "#2563EB",
+      "overview": "Top 10 AI & Tech stories curated from The Verge AI, Reuters, CNBC.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "718bd1efa3a88e28",
+          "topic_id": "ai",
+          "rank": 1,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+          "published_at": "2027-01-01T21:08:31+00:00",
+          "read_minutes": 1,
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.\n\nPlaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide.",
+          "key_points": [
+            "Has someone ever recorded you with a Plaud AI voice recorder?",
+            "It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+            "Plaud just announced a data breach , one where a hacker actually accessed the data."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "9a10b1ecab96a1f7",
+          "topic_id": "ai",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-02T01:23:02+00:00",
+          "read_minutes": 1,
+          "title": "Reuters | Breaking International News & Views",
+          "summary": "Reuters | Breaking International News & Views",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2ba9fb6bcefb6d27",
+          "topic_id": "ai",
+          "rank": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2027-01-01T16:56:47+00:00",
+          "read_minutes": 1,
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "summary": "Claude’s apps sent chat titles to Sift for more than two years. Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.\n\nIn an update on Friday , Anthropic wrote that “Sift doesn’t need all this data, and we shouldn’t have sent it,” as reported earlier by Axios and Business Insider . Sift’s website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the background.",
+          "key_points": [
+            "Claude’s apps sent chat titles to Sift for more than two years.",
+            "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two…",
+            "In an update on Friday , Anthropic wrote that “Sift doesn’t need all this data, and we shouldn’t have sent it,” as reported earlier by Axios and…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "af68fb564191067d",
+          "topic_id": "ai",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T22:45:17+00:00",
+          "read_minutes": 1,
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "summary": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "fd0a4cbe6b399f63",
+          "topic_id": "ai",
+          "rank": 5,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published_at": "2027-01-01T13:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Meet the new tech laws of 2027",
+          "summary": "New tech rules are now in force, from California to New York. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.\n\nThe laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York’s new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states — and across the nation, they’ll provide data points for evaluating their effects.",
+          "key_points": [
+            "New tech rules are now in force, from California to New York.",
+            "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs…",
+            "The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a81596345961ccca",
+          "topic_id": "ai",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T18:34:52+00:00",
+          "read_minutes": 1,
+          "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+          "summary": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "df2c92a3a6bfb878",
+          "topic_id": "ai",
+          "rank": 7,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T15:39:31+00:00",
+          "read_minutes": 1,
+          "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+          "summary": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "36119a4ae8ccb6a4",
+          "topic_id": "ai",
+          "rank": 8,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXNKWHptRmwzVDBreGd3c3ZSNnJoU3RkLUpOMGtsdXlSTVR5d01KUFppX3ZHa25FYUVuZkhjX3VIVkxsRmJLYWk2VHN2ZW5MRThCZjBqcHNaSjdBT0VWejFXOVFCVlMwSmNTZndabi03UzRkSEV2Y05WS0lIclU2bVAzT0FWOUtWMXdGVFdKQi1qdk1jSVRoSXNtLVM1bTR1Y1lBWG95QmFnQdIBrwFBVV95cUxNcWlCOERqcjJEc2k4Tk5hMGFDR29ZcDBpR2MzWFA1R3EtenV6akk1UG1UNUFlanA1UkQyNFFBYUc0YnU4XzBZYVBXaHc4ck9JTEJYcTFjQUNJbE5CS2tua3l6NFgxYm04Q1lINnF0ZTk1bzhqZzQydXVJZ1FIWUpWTWIwYlBmUmpIbmJlZ0JfNG5NS1lGMC1Pbk9kWjIwckhLUmlZRWw1SjB0elZEbG93?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T14:21:05+00:00",
+          "read_minutes": 1,
+          "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+          "summary": "Anthropic to audit data practices, vendor ties after privacy incidents",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a828df7c72d1fe9d",
+          "topic_id": "ai",
+          "rank": 9,
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkhuTloxdjh2RzQxMXNzRVE2eHNEc1BzSURoSFg2MDdFOFVzNGFlVVZOQzhQVmtMXzRpRVBHOXZFb29xQk1Zc0RHeGhLeVNyU2RBemh0X0JuN05namdPaTc0QTJWVzFSNm9IMGNtUDIyUTFIVDA2alMxZDBxdmFVazRmSXlrVEtMU1lWcS1wTmlLaGlLOHM5bkE5eDQ5a0piWFo1TjZRVUtkclVVVDZyYg?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T11:45:00+00:00",
+          "read_minutes": 1,
+          "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+          "summary": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b3ea71083dc376ea",
+          "topic_id": "ai",
+          "rank": 10,
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T11:00:01+00:00",
+          "read_minutes": 1,
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into…",
+          "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan.",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space Science",
+      "description": "Space missions, telescopes, astronomy breakthroughs, and launches.",
+      "accent_hex": "#7C3AED",
+      "overview": "Top 10 Space Science stories curated from Space.com, Reuters, NASA Breaking News.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "5482d2202773757e",
+          "topic_id": "space",
+          "rank": 1,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/3zuqyZVTd8tag8YFLqJxXS-1920-80.jpg",
+          "published_at": "2027-01-01T16:33:36+00:00",
+          "read_minutes": 1,
+          "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest…",
+          "summary": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. At the time, Ceres was considered to be a planet.\n\nBut after astronomers found more things orbiting in the same region over the next few decades, they demoted Ceres and all those other objects to asteroid status. However, in 2006, the big debate about Pluto's planetary status led astronomers to redefine what it means to be a planet, and Ceres was reclassified as a dwarf planet along with. A detailed image of the dwarf planet Ceres captured by NASA's Dawn spacecraft.",
+          "key_points": [
+            "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter.",
+            "At the time, Ceres was considered to be a planet.",
+            "But after astronomers found more things orbiting in the same region over the next few decades, they demoted Ceres and all those other objects to…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5dbf2a80c245ead6",
+          "topic_id": "space",
+          "rank": 2,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/h6xdkwFDb7MN6HSzERU9A5-1920-80.jpg",
+          "published_at": "2027-01-01T16:07:40+00:00",
+          "read_minutes": 2,
+          "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+          "summary": "New Year's Eve fireworks are seen as bright sparkles amid the city lights across Europe as seen through a telephoto lens by astronauts on the International Space Station on Dec. (Image credit: NASA/Anil Menon) Happy New Year!\n\nLooking a bit like a nebula with newborn stars peppering the foreground, the view is actualy of Earth at night, as city lights shine amid the sparkle of fireworks being set off in celebration of New Year's Eve. \"Happy New Years Europe as the space station passes over Madrid, Northern Italy and Europe. The fireworks were visible like a sparkler across Earth as our European colleagues celebrated!\" wrote Expedition 75 flight engineer and NASA astronaut Anil Menon on social media .",
+          "key_points": [
+            "New Year's Eve fireworks are seen as bright sparkles amid the city lights across Europe as seen through a telephoto lens by astronauts on the…",
+            "(Image credit: NASA/Anil Menon) Happy New Year!",
+            "Looking a bit like a nebula with newborn stars peppering the foreground, the view is actualy of Earth at night, as city lights shine amid the…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "234f86255124a745",
+          "topic_id": "space",
+          "rank": 3,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
+          "published_at": "2027-01-01T16:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+          "summary": "If you're a planet enthusiast, you won't be disappointed if you pull an all-nighter to observe the winter sky this month. As soon as it gets dark, you can turn your attention to bright Saturn , well up in the south-southwest.\n\nTelescopically, its famous ring system is beginning to become more evident, opening from an inclination of 6.4 degrees on Jan. 1 to 7.3 degrees by month's end. Then, during the early to mid-evening hours, brilliant Jupiter followed about an hour later by ever-brightening Mars make their respective appearances in the east-northeast.",
+          "key_points": [
+            "If you're a planet enthusiast, you won't be disappointed if you pull an all-nighter to observe the winter sky this month.",
+            "As soon as it gets dark, you can turn your attention to bright Saturn , well up in the south-southwest.",
+            "Telescopically, its famous ring system is beginning to become more evident, opening from an inclination of 6.4 degrees on Jan."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "2d5cacfe2883b80d",
+          "topic_id": "space",
+          "rank": 4,
+          "source_name": "Space.com",
+          "source_url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+          "published_at": "2027-01-01T16:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "summary": "The coming year could bring some major milestones in space exploration, with new spacecraft heading to the moon and Mars, ambitious commercial spaceflight demonstrations and next-generation observatories preparing to open new windows on the universe. NASA's Artemis program will launch its next mission, while private companies such as SpaceX , Blue Origin and Sierra Space work to demonstrate technologies that could help make future missions beyond Earth orbit possible.\n\nMeanwhile, international space agencies are preparing a series of robotic and crewed spacecraft tests, including China's next-generation space telescope and India's push toward its first human spaceflight.",
+          "key_points": [
+            "The coming year could bring some major milestones in space exploration, with new spacecraft heading to the moon and Mars, ambitious commercial…",
+            "NASA's Artemis program will launch its next mission, while private companies such as SpaceX , Blue Origin and Sierra Space work to demonstrate…",
+            "Meanwhile, international space agencies are preparing a series of robotic and crewed spacecraft tests, including China's next-generation space…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "53a3a520032561d3",
+          "topic_id": "space",
+          "rank": 5,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQbXM5eVprVGZVbWUzczZDanhmblZzMUpMUXJxMFJNTlp6TEQ2MklNRC1kR1hmX3RWMkhkdDFwUzFsbC1TWjdOMF9mNXBRUG8waVhCcE81Y2lkZk9vVUtQTmgyS2RadFE?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-02T01:37:28+00:00",
+          "read_minutes": 1,
+          "title": "Iranian missiles intercepted in sky over Jerusalem, Tel Aviv",
+          "summary": "Iranian missiles intercepted in sky over Jerusalem, Tel Aviv",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "798989fd7198f0c9",
+          "topic_id": "space",
+          "rank": 6,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-02T01:23:02+00:00",
+          "read_minutes": 1,
+          "title": "Reuters | Breaking International News & Views",
+          "summary": "Reuters | Breaking International News & Views",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "e82bd3ae7aba1956",
+          "topic_id": "space",
+          "rank": 7,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+          "published_at": "2027-01-01T05:05:00+00:00",
+          "read_minutes": 2,
+          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+          "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nOriginal Annotated An Atlas of the Southern Summer Sky Explanation: If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere ’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula , the Carina Nebula , and both Magellanic Clouds .",
+          "key_points": [
+            "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy…",
+            "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+            "Original Annotated An Atlas of the Southern Summer Sky Explanation: If you could see deep into the southern sky, what wonders might appear?"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "6e62ba112a952279",
+          "topic_id": "space",
+          "rank": 8,
+          "source_name": "NASA Breaking News",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+          "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+          "published_at": "2027-01-01T05:00:00+00:00",
+          "read_minutes": 2,
+          "title": "2027 and Still Counting",
+          "summary": "Earth Observatory Science Earth Observatory 2027 and Still… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+          "key_points": [
+            "Earth Observatory Science Earth Observatory 2027 and Still… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land…",
+            "For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+            "Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "84d000b5b1752aa4",
+          "topic_id": "space",
+          "rank": 9,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xNEstMmEtdl9sQjQ0c014NmRsTzJmWldqSEJYZFB5VjFDblZnZUVaNndRTGgzeFJaejFrbThTUmp4U3N5UVg4bGJDS1lOaE1RdURENmdobmxYNlh6M0RJVDNWU2lYV0E?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T22:50:05+00:00",
+          "read_minutes": 1,
+          "title": "Hungarians hold candlelight vigil for slain Roma girl",
+          "summary": "Hungarians hold candlelight vigil for slain Roma girl",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5f1c234422a05793",
+          "topic_id": "space",
+          "rank": 10,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T22:45:17+00:00",
+          "read_minutes": 1,
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "summary": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Climate",
+      "description": "Climate milestones, extreme weather, emissions, and clean energy.",
+      "accent_hex": "#059669",
+      "overview": "Top 10 Climate stories curated from BBC Science & Environment, Carbon Brief, The Guardian Climate.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "c0221a0c7e371394",
+          "topic_id": "climate",
+          "rank": 1,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
+          "published_at": "2027-01-02T01:17:07+00:00",
+          "read_minutes": 2,
+          "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+          "summary": "One of the astronomical highlights of 2026 was August's solar eclipse, with another set to take place in August 2027 From a remarkable solar eclipse to summer shooting stars, there will be plenty of reasons to look skywards in 2027. One of the biggest astronomical events of the year will take place in August when a total solar eclipse plunges parts of southern Europe and northern Africa into darkness, with a partial eclipse visible across the UK.\n\nOther noteworthy events include a full Moon that appears particularly low in the sky and a lunar occultation, when the Moon passes in front of one of the best-known star clusters. Clear skies will be key to seeing many of these celestial events, so keep an eye on your local BBC forecast to check the weather nearer the time.",
+          "key_points": [
+            "One of the astronomical highlights of 2026 was August's solar eclipse, with another set to take place in August 2027 From a remarkable solar eclipse…",
+            "One of the biggest astronomical events of the year will take place in August when a total solar eclipse plunges parts of southern Europe and…",
+            "Other noteworthy events include a full Moon that appears particularly low in the sky and a lunar occultation, when the Moon passes in front of one…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "825ce7a0ce03c8b7",
+          "topic_id": "climate",
+          "rank": 2,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+          "published_at": "2027-01-02T00:36:58+00:00",
+          "read_minutes": 1,
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "summary": "Sledges were out on the snow-covered hills of the Pen Y Fan area of the Brecon Beacons Storm Eric is bringing snow, ice and strong winds, with weather warnings in place for parts of the UK into the weekend. The Met Office yellow warnings for ice have been in place across parts of the UK since Friday afternoon and end later on Saturday morning.\n\nRacing at the Cheltenham New Year's Day meet was abandoned due heavy rain . There are amber and yellow cold health alerts in England until Monday. The UK Health Security Agency (UKHSA) has warned of health risks for vulnerable people.",
+          "key_points": [
+            "Sledges were out on the snow-covered hills of the Pen Y Fan area of the Brecon Beacons Storm Eric is bringing snow, ice and strong winds, with…",
+            "The Met Office yellow warnings for ice have been in place across parts of the UK since Friday afternoon and end later on Saturday morning.",
+            "Racing at the Cheltenham New Year's Day meet was abandoned due heavy rain ."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "743c4c111dfbb82e",
+          "topic_id": "climate",
+          "rank": 3,
+          "source_name": "Carbon Brief",
+          "source_url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+          "image_url": "https://www.carbonbrief.org/wp-content/uploads/2026/12/ev-electricity-deman-2500x1539.png",
+          "published_at": "2027-01-01T06:00:00+00:00",
+          "read_minutes": 2,
+          "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+          "summary": "Print article Share Article Contents Expand menu Close Growing demand Record renewables Methodology UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data centres expanded and cooling needs spiked in record summer heat. Carbon Brief analysis shows that record output from renewables covered all of the increase in demand, while gas-power generation fell slightly.\n\nOverall, the analysis shows that the nation’s electricity demand rose by around 1.5% last year, matching similar increases in 2024 and 2025. Roughly half of the latest increase was due to the growing fleet of EVs, around a quarter from data centres and another fifth due to higher air conditioning (AC) use.",
+          "key_points": [
+            "Print article Share Article Contents Expand menu Close Growing demand Record renewables Methodology UK electricity demand rose for the third year in…",
+            "Carbon Brief analysis shows that record output from renewables covered all of the increase in demand, while gas-power generation fell slightly.",
+            "Overall, the analysis shows that the nation’s electricity demand rose by around 1.5% last year, matching similar increases in 2024 and 2025."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7fd0f0fca25c7e30",
+          "topic_id": "climate",
+          "rank": 4,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2027-01-01T15:42:07+00:00",
+          "read_minutes": 1,
+          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+          "summary": "Cold and disruptive weather across parts of the UK has marked the start of 2027, with snow, ice and severe gales disrupting some New Year's Day travel. The Met Office has issued various warnings, including for hazardous conditions and possible travel delays.\n\nAmber and yellow cold health alerts are in force across the whole of England throughout the weekend. The UK Health Security Agency (UKHSA) has warned of increased health risks for older people and those with existing medical conditions. Various yellow ice warnings are takin g effect on Friday between 16:00 and 18:00 for most of Scotland and Wales, the east coast and south-west of England and all of Northern Ireland.",
+          "key_points": [
+            "Cold and disruptive weather across parts of the UK has marked the start of 2027, with snow, ice and severe gales disrupting some New Year's Day…",
+            "The Met Office has issued various warnings, including for hazardous conditions and possible travel delays.",
+            "Amber and yellow cold health alerts are in force across the whole of England throughout the weekend."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "b6df926751068aa6",
+          "topic_id": "climate",
+          "rank": 5,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+          "image_url": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9",
+          "published_at": "2027-01-01T08:00:13+00:00",
+          "read_minutes": 1,
+          "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+          "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. However, some experts have warned that developing countries could be placed at a disadvantage by the UK’s new system of green tariffs and say it should be adjusted.\n\nThe CBAM – carbon border adjustment mechanism – enters into force on New Year’s Day, though for the first year companies will only have to keep records of their imports. Payments begin at the end of May 2028.",
+          "key_points": [
+            "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face…",
+            "However, some experts have warned that developing countries could be placed at a disadvantage by the UK’s new system of green tariffs and say it…",
+            "The CBAM – carbon border adjustment mechanism – enters into force on New Year’s Day, though for the first year companies will only have to keep…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "a3aae84d9810c88f",
+          "topic_id": "climate",
+          "rank": 6,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+          "image_url": "https://i.guim.co.uk/img/media/bd35f9fa173c12e2f1397009de9cd342ddeb7049/1911_0_5670_4536/master/5670.jpg?width=140&quality=85&auto=format&fit=max&s=229a0c1466503147a63c6dcd1ab97364",
+          "published_at": "2027-01-01T07:00:13+00:00",
+          "read_minutes": 1,
+          "title": "Could we fix the climate crisis by 2050? This is what it would take",
+          "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there?\n\nAjit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than the present 1.4C but far safer than the ruinous 2.8C that current policies portend for the end of the century. With luck, we will have baked the Earth mildly enough to cool it back to 1.5C, the landmark target world leaders set at the Paris climate summit in 2015.",
+          "key_points": [
+            "Humanity could turn things around and temperatures could start falling by 2050.",
+            "But what would that involve, and how could we get there?",
+            "Ajit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4d84a92646ae6a8d",
+          "topic_id": "climate",
+          "rank": 7,
+          "source_name": "Inside Climate News",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUDRWZmRXN2tiX0tuY1UzOTJOVTJLZU42N3QwQ3NQdV92UEE2dVlXZS1MTWRWbTJ3N0NXVmFVZUtyNzAyaDBUVFllVnd5aEgyY3hvVEJsdVBtYV9JaEtHaXdxbkRnRTJ6YjBmckVieUxRVlpPdUtaVDFGcHBMT0lMcy1lTnhIN3h0ck04dnFQTlhSWElOYWc?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T10:00:00+00:00",
+          "read_minutes": 1,
+          "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+          "summary": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "4c6870f481440625",
+          "topic_id": "climate",
+          "rank": 8,
+          "source_name": "BBC Science & Environment",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+          "published_at": "2027-01-01T02:43:08+00:00",
+          "read_minutes": 2,
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "summary": "Powerful storm hits California, flooding streets and submerging vehicles The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history. The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.\n\nOrganisers said that the parade would be held instead on 2 January. The powerful storm, hitting the state with relentless rain and strong winds, was forecast to go on for days. The storm already has caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of other large New Year's celebrations.",
+          "key_points": [
+            "Powerful storm hits California, flooding streets and submerging vehicles The Rose Parade, a nationally televised event in California watched by…",
+            "The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.",
+            "Organisers said that the parade would be held instead on 2 January."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "494e6ccfe5f511fc",
+          "topic_id": "climate",
+          "rank": 9,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+          "image_url": "https://i.guim.co.uk/img/media/99c669f02dd40a8a3fce90d936d6cefa6da7a104/696_0_2498_2000/master/2498.jpg?width=140&quality=85&auto=format&fit=max&s=3332a6af6b3657bb050b10c600ba2b39",
+          "published_at": "2026-12-31T14:46:28+00:00",
+          "read_minutes": 1,
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+          "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered.",
+          "key_points": [
+            "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have…",
+            "Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried…",
+            "Twenty-eight bodies have been recovered."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5e7fb1d88ea410ba",
+          "topic_id": "climate",
+          "rank": 10,
+          "source_name": "The Guardian Climate",
+          "source_url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+          "image_url": "https://i.guim.co.uk/img/media/372b472ebcb99e121649edb43f5abc1429f2670c/1_0_4189_3351/master/4189.jpg?width=140&quality=85&auto=format&fit=max&s=441bf34a2704e3d26eefdeb655086c5e",
+          "published_at": "2026-12-31T13:30:45+00:00",
+          "read_minutes": 1,
+          "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+          "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed globally.\n\nThis tactic is proving effective in holding governments, and some corporate polluters, to account. In the past year there had been legal action against datacentres, while courts around the world have resoundingly rejected arguments that full climate effects need not be assessed when making decisions about polluting projects.",
+          "key_points": [
+            "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November…",
+            "But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed globally.",
+            "This tactic is proving effective in holding governments, and some corporate polluters, to account."
+          ],
+          "why_it_matters": ""
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "name": "Conflicts & War",
+      "description": "Major armed conflicts, ceasefires, military shifts, and diplomacy.",
+      "accent_hex": "#DC2626",
+      "overview": "Top 10 Conflicts & War stories curated from Reuters, BBC World News, Al Jazeera.",
+      "article_count": 10,
+      "articles": [
+        {
+          "id": "d9b7fd9171858a73",
+          "topic_id": "conflict",
+          "rank": 1,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-02T01:40:04+00:00",
+          "read_minutes": 1,
+          "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+          "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7fe61bbf6bf61bf8",
+          "topic_id": "conflict",
+          "rank": 2,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-02T00:30:18+00:00",
+          "read_minutes": 1,
+          "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+          "summary": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "7f20730529d9b031",
+          "topic_id": "conflict",
+          "rank": 3,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T23:31:43+00:00",
+          "read_minutes": 1,
+          "title": "Trump says US struck Iran in missile, aerial and drone attack",
+          "summary": "Trump says US struck Iran in missile, aerial and drone attack",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "961fbd6a68998b0c",
+          "topic_id": "conflict",
+          "rank": 4,
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+          "image_url": null,
+          "published_at": "2027-01-01T23:19:46+00:00",
+          "read_minutes": 1,
+          "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+          "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "771278dd4b253300",
+          "topic_id": "conflict",
+          "rank": 5,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+          "published_at": "2027-01-01T23:42:46+00:00",
+          "read_minutes": 2,
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "summary": "Prime Minister Andy Burnham \"pressed for all alternatives to military action\" in the Middle East to be considered in a phone call with Donald Trump on Friday evening, Downing Street says. The US president said on Friday night that America had struck Iran in a \"missile, aerial, and drone attack\", with explosions reported across the country.\n\nBBC News has been told British bases were not used in the US strikes. Burnham outlined to Trump \"how the ongoing conflict impacted people both at home and in the region\", No 10 said in a statement less than an hour after the strikes began. Earlier, the Foreign Office said staff at the British embassy in Iran had been temporarily withdrawn on security grounds.",
+          "key_points": [
+            "Prime Minister Andy Burnham \"pressed for all alternatives to military action\" in the Middle East to be considered in a phone call with Donald Trump…",
+            "The US president said on Friday night that America had struck Iran in a \"missile, aerial, and drone attack\", with explosions reported across the…",
+            "BBC News has been told British bases were not used in the US strikes."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "c699ade6f42a9d5b",
+          "topic_id": "conflict",
+          "rank": 6,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+          "published_at": "2027-01-01T22:20:53+00:00",
+          "read_minutes": 2,
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "summary": "Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources. In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.\n\nThe Israeli military said it had targeted more than five \"terrorists\", including a sniper it said had infiltrated Israeli territory during the Hamas-led attacks on 7 October 2023. It identified five men killed as members of Hamas's military wing, who had been targeted in strikes at several locations across the Gaza Strip.",
+          "key_points": [
+            "Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources.",
+            "In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza…",
+            "The Israeli military said it had targeted more than five \"terrorists\", including a sniper it said had infiltrated Israeli territory during the…"
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "5c204d959850af1d",
+          "topic_id": "conflict",
+          "rank": 7,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853283.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2027-01-02T01:29:08+00:00",
+          "read_minutes": 1,
+          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+          "summary": "Iran fires missiles at Israel in retaliation to US-Israeli strikes Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran. Footage shows the missiles being intercepted above Tel Aviv.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "ef15f201dfe18fa8",
+          "topic_id": "conflict",
+          "rank": 8,
+          "source_name": "BBC World News",
+          "source_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+          "published_at": "2027-01-01T18:18:02+00:00",
+          "read_minutes": 1,
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "summary": "Watch: BBC's Will Grant tours Havana shipyard targeted by US strikes Cuba has defended its drone programme, saying air and naval drones made at a military site bombed by the US were intended only for \"defensive\" purposes. Speaking during a media tour of the Granma military-industrial complex in Havana on Friday, Captain Lazaro Hernandez Gomez said the site had housed up to 30 aerial drones and 50 naval drones, which could not \"in any way be offensive\".\n\nUS President Donald Trump has said he ordered the strike because the site was being used to develop \"offensive weapons\".",
+          "key_points": [
+            "Watch: BBC's Will Grant tours Havana shipyard targeted by US strikes Cuba has defended its drone programme, saying air and naval drones made at a…",
+            "Speaking during a media tour of the Granma military-industrial complex in Havana on Friday, Captain Lazaro Hernandez Gomez said the site had housed…",
+            "US President Donald Trump has said he ordered the strike because the site was being used to develop \"offensive weapons\"."
+          ],
+          "why_it_matters": ""
+        },
+        {
+          "id": "0d270b526463e14e",
+          "topic_id": "conflict",
+          "rank": 9,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798849472.jpg?resize=1920%2C1080&quality=80",
+          "published_at": "2027-01-02T00:24:43+00:00",
+          "read_minutes": 1,
+          "title": "Explosions reported in Tel Aviv and Jerusalem",
+          "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem and Israeli settlements in the occupied West Bank after the US and Israel resumed strikes on Iran. Israeli officials confirmed that missiles had been launched from Iran towards northern and central Israel.",
+          "key_points": [],
+          "why_it_matters": ""
+        },
+        {
+          "id": "cdb61684f8a8a356",
+          "topic_id": "conflict",
+          "rank": 10,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001467187565-1798842374.jpg?resize=1920%2C1440",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "read_minutes": 1,
+          "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+          "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+          "key_points": [],
+          "why_it_matters": ""
+        }
+      ]
+    }
+  ]
+}
